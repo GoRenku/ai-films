@@ -20,7 +20,7 @@ production: [{"label": "Direction and crew", "detail": "PJ Ace's credits name hi
 
 ## Why this episode matters
 
-[Part I](/films/nexus-prison-break-part-one/) brought Anika from Wet Markets of Kafar and Jace from Squid Heist into one story aboard an imperial ship. Part II is where they have to act together under fire. The released prompts point to a hangar reunion, a duel between Anika, the Red Captain and the Crimson Knight, and a decision between Jace and Sable. The shift from separate anthology adventures to a continuing plot is what makes this chapter worth following. PJ Ace says Part III comes next.
+[Part I](/films/nexus-prison-break-part-one/) brought Anika from Wet Markets of Kafar and Jace from Squid Heist into one story aboard an imperial ship. Part II is where they have to act together under fire. The released prompts point to a hangar reunion, a duel between Anika, the Red Captain and the Crimson Knight, and a decision between Jace and Sable. The shift from separate anthology adventures to a continuing plot is what makes this chapter worth following. [Part III](/films/nexus-prison-break-part-three/) followed on November 28.
 
 ## How it was made
 

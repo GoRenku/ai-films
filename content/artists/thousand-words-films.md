@@ -4,7 +4,7 @@ description: "A studio whose creature stories develop the customs and obligation
 focus: "Creature fables and continuing fantasy worlds"
 website: "https://www.youtube.com/@ThousandWordsFilmS"
 discoveredAt: "2026-11-06"
-lastVerifiedAt: "2026-11-28"
+lastVerifiedAt: "2026-11-29"
 sources: [{"label": "Original studio channel", "url": "https://www.youtube.com/@ThousandWordsFilmS"}, {"label": "Studio world and creature catalogue", "url": "https://thousandwordsfilms.com/"}, {"label": "The River Mother original", "url": "https://www.youtube.com/watch?v=J_G18bb0Izs"}, {"label": "The Clay Legion Episode 1 original release", "url": "https://www.youtube.com/watch?v=lD-m_MHcokA"}, {"label": "The Red Wolf original release", "url": "https://www.youtube.com/watch?v=iwbPRja7wyQ"}, {"label": "The King's Wolf original release", "url": "https://www.youtube.com/watch?v=aRoyUZaHWdE"}]
 ---
 
@@ -27,3 +27,7 @@ The studio’s published catalogue describes designing creatures before making s
 ## The Dragon Midwife
 
 [The Dragon Midwife](/films/the-dragon-midwife/), released November 28, sets a European folk legend, the midwife called out at night to a birth among the hidden folk, in the Swiss Alps. Its 36-minute winter runs in five chapters named for the season and the hatchling's size, and its director's note explains a cut scene and why the hunt leader is a man the midwife once delivered.
+
+## Leave the Pup
+
+[Leave the Pup](/films/leave-the-pup/), released November 29, is a quieter 31-minute drama set in Connemara in 1902, about a widow who asks her village to stop helping a stranded seal pup so its mother can return. The studio describes it as having no music score, only natural sound and voices, and grounds the premise in real grey seal behaviour and a local seal-ancestry belief recorded in 1684.

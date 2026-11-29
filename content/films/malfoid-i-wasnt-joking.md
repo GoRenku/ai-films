@@ -179,6 +179,14 @@ episodes:
     status: "Watch now"
     watchUrl: "https://www.youtube.com/watch?v=s72sa2azxsI"
     source: "https://www.youtube.com/watch?v=s72sa2azxsI"
+  - number: 14
+    title: "I Was Joking — I Can't Dance"
+    releasedOn: "2026-11-28"
+    addedAt: "2026-11-29"
+    runtimeMinutes: 2.37
+    status: "Watch now"
+    watchUrl: "https://www.youtube.com/watch?v=YIEVYNygjD4"
+    source: "https://www.youtube.com/watch?v=YIEVYNygjD4"
 ---
 
 After Harry is turned down for a ball, Malfoid offers to go with him. Harry hears a familiar insult where the speaker intends something sincere. The complete captioned scene makes that misunderstanding and its aftermath the story.

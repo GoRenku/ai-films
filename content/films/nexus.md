@@ -34,6 +34,8 @@ episodes:
     film: "nexus-prison-break-part-one"
   - film: "nexus-prison-break-part-two"
     addedAt: "2026-11-24"
+  - film: "nexus-prison-break-part-three"
+    addedAt: "2026-11-29"
 ---
 
 The first seven Nexus episodes explore a shared world through separate adventures. PJ Ace identifies **Prison Break — Part I** as **Episode 8, Part I**, where Anika from Episode 1 and Jace from Episode 4 begin a connected story aboard an imperial ship.
@@ -42,7 +44,7 @@ The first seven Nexus episodes explore a shared world through separate adventure
 
 PJ Ace's releases establish the viewing order below. The first episode, **Wet Markets of Kafar**, also served as the feature teaser. **Squid Heist**, previously catalogued here as **Sky Line Heist**, is Episode 4. The Episode 5 X release uses **Maki Death Games** and its YouTube counterpart uses **Monkey Death Games**. PJ Ace announced **The Last Whales of Caldera** as Episode 6 on October 21, although its YouTube title repeats the Episode 5 label. The official **Dino Demolition Squad** upload is numbered 7.
 
-The related **Airships of Egypt** competition trailer sits outside the numbered sequence. Parts II and III of Episode 8 were announced with Part I and will have their own release links when available.
+The related **Airships of Egypt** competition trailer sits outside the numbered sequence. Parts II and III of Episode 8 followed on November 20 and November 28; PJ Ace says a full extended cut of the episode comes next.
 
 ## Why it matters
 
