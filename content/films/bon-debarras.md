@@ -7,16 +7,16 @@ format: "Music video"
 genre: "Music video"
 runtimeMinutes: 3.175683333333333
 status: "Watch now"
-watchUrl: "https://x.com/Extraltodeus/status/2117361539674239003"
-watchLabel: "Watch the complete original"
+watchUrl: "https://www.youtube.com/watch?v=XH4lCeJccJs"
+watchLabel: "Watch the music video on YouTube"
 image: "/media/bon-debarras.jpg"
 imageAlt: "An elephant sleeps under a white duvet beside the Bon débarras title"
 imageCredit: "Extraltodeus / ClaudiaGI · original release artwork"
 imageSource: "https://x.com/Extraltodeus/status/2117361539674239003"
 discoveredAt: "2026-11-03"
-lastVerifiedAt: "2026-11-03"
+lastVerifiedAt: "2026-11-30"
 musician: "ClaudiaGI"
-sources: [{"label": "Original complete song-video and creator replies", "url": "https://x.com/Extraltodeus/status/2117361539674239003"}]
+sources: [{"label":"Extraltodeus — complete music video (YouTube, November 2)","url":"https://www.youtube.com/watch?v=XH4lCeJccJs"}, {"label": "Original complete song-video and creator replies", "url": "https://x.com/Extraltodeus/status/2117361539674239003"}]
 production: [{"label": "Release and performer identity", "detail": "Extraltodeus releases this complete November 2 music video as ClaudiaGI, with the English title Good Riddance! alongside Bon débarras. The checked original X player runs about 3:11. ClaudiaGI is a recurring synthetic project identity; no separate human vocalist is established.", "source": "https://x.com/Extraltodeus/status/2117361539674239003"}, {"label": "Production boundaries", "detail": "The checked release does not supply work-specific image/video models, lyric or music-generation credits, exact versions, named collaborators, full team, budget or schedule. The profile’s general MinimaxH3 Turbo / Krea2 statement and the tools of older songs are not assigned to this video.", "source": "https://x.com/Extraltodeus/status/2117361539674239003"}]
 ---
 

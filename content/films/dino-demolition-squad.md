@@ -7,14 +7,14 @@ format: "Short film"
 genre: "Fantasy action comedy"
 runtimeMinutes: 3.45
 status: "Watch now"
-watchUrl: "https://x.com/PJaccetturo/status/2116160696971088319"
-watchLabel: "Watch the complete original"
+watchUrl: "https://www.youtube.com/watch?v=-u63ZovsR7I"
+watchLabel: "Watch the film on YouTube"
 image: "/media/dino-demolition-squad.jpg"
 imageAlt: "Nexus fantasy creatures in the original Dino Demolition Squad release artwork"
 imageCredit: "Nexus / PJ Ace · original release artwork"
 imageSource: "https://x.com/PJaccetturo/status/2116160696971088319"
 discoveredAt: "2026-10-31"
-lastVerifiedAt: "2026-11-13"
+lastVerifiedAt: "2026-11-30"
 sources: [{"label": "PJ Ace’s numbered YouTube release", "url": "https://www.youtube.com/watch?v=-u63ZovsR7I"}, {"label":"Original release","url":"https://x.com/PJaccetturo/status/2116160696971088319"},{"label":"Story and director credits","url":"https://x.com/PJaccetturo/status/2116160697449284049"},{"label":"Chris Capel’s full production guide","url":"https://docs.google.com/document/d/1sZIV0170Io7i9TxAZn5LIfymvCbVRlLErPbS3vJREQk/edit"},{"label":"Dreamina series-partner disclosure","url":"https://x.com/PJaccetturo/status/2116160709839188288"}]
 production: [{"label":"Named authorship","detail":"PJ Ace credits story to himself and Dan Weller, and direction to Chris Capel. The linked director’s guide identifies this work as Nexus — Dino Demolition Squad.","source":"https://x.com/PJaccetturo/status/2116160697449284049"},{"label":"Staging and generation","detail":"Capel’s guide names Seedance without an exact version and Maya grayboxes for composition and camera movement. Appearance references are separated from staging references; successful layouts can be repaired without discarding the whole composition.","source":"https://docs.google.com/document/d/1sZIV0170Io7i9TxAZn5LIfymvCbVRlLErPbS3vJREQk/edit"},{"label":"Coverage and performance","detail":"The director describes generating broad coverage, extracting a clean frame for each angle, then regenerating individual performance takes. Eyelines, intent and timed physical beats are refined separately from framing.","source":"https://docs.google.com/document/d/1sZIV0170Io7i9TxAZn5LIfymvCbVRlLErPbS3vJREQk/edit"},{"label":"Cost and partner scope","detail":"PJ Ace reports a $28,775 film cost; its accounting and labour scope are not independently audited. Dreamina is thanked as series partner. Commercial terms and total crew are not disclosed.","source":"https://x.com/PJaccetturo/status/2116160696971088319"}]
 ---

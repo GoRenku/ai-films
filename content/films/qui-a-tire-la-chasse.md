@@ -7,14 +7,14 @@ format: "Music video"
 genre: "Music video"
 status: "Watch now"
 discoveredAt: "2026-11-10"
-lastVerifiedAt: "2026-11-10"
+lastVerifiedAt: "2026-11-30"
 image: "/media/qui-a-tire-la-chasse.jpg"
 imageAlt: "ClaudiaGI lifts a gold-handled plunger above a ring of water in a pink-tiled bathroom"
 imageCredit: "Extraltodeus / ClaudiaGI · original release thumbnail"
 imageSource: "https://x.com/Extraltodeus/status/2119838198268322187"
-sources: [{"label":"Original complete video","url":"https://x.com/Extraltodeus/status/2119838198268322187"}]
-watchUrl: "https://x.com/Extraltodeus/status/2119838198268322187"
-watchLabel: "Watch the original release"
+sources: [{"label":"Extraltodeus — complete music video (YouTube, November 9)","url":"https://www.youtube.com/watch?v=w77YcxU3Uw0"}, {"label":"Original complete video","url":"https://x.com/Extraltodeus/status/2119838198268322187"}]
+watchUrl: "https://www.youtube.com/watch?v=w77YcxU3Uw0"
+watchLabel: "Watch the music video on YouTube"
 runtimeMinutes: 3.43333
 musician: "ClaudiaGI"
 ---

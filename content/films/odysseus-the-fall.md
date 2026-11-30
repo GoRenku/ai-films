@@ -7,16 +7,16 @@ format: "Feature"
 genre: "Mythological adventure"
 runtimeMinutes: 150
 status: "Watch now"
-watchUrl: "https://x.com/AshKoosha/status/2116563745719624003"
-watchLabel: "Watch the free full film on X"
+watchUrl: "https://www.youtube.com/watch?v=4MsaD8BDN20"
+watchLabel: "Watch the free full film on YouTube"
 image: "/media/odysseus-the-fall.jpg"
 imageAlt: "Official trailer thumbnail for Odysseus: The Fall"
 imageCredit: "Fountain 0 · official trailer thumbnail"
 imageSource: "https://www.youtube.com/watch?v=c75yg7_zLRE"
 order: 4
-sources: [{"label":"Ash Koosha — new cost and likeness disclosure","url":"https://x.com/AshKoosha/status/2100897090884747697"},{"label":"Kling AI — scene clip and production announcement","url":"https://x.com/Kling_ai/status/2100424655840387292"},{"label":"Fountain 0 — official trailer","url":"https://www.youtube.com/watch?v=NZ2VI7dQ91A"},{"label":"Fountain 0 — rental catalogue","url":"https://watch.fountain0.com/movies"},{"label":"Fountain 0 — September 16 release announcement","url":"https://www.prnewswire.com/news-releases/fountain-0-announces-the-release-of-odysseus-the-fall-on-wednesday-september-16-the-first-completely-ai-generated-film-produced-at-the-level-of-a-big-budget-hollywood-movie-302880609.html"},{"label":"Fountain 0 — official viewing page","url":"https://watch.fountain0.com/movies/odysseusthefall"},{"label":"The Verge — independent review","url":"https://www.theverge.com/entertainment/996499/ai-odyssey-movie-review"},{"label":"Creator’s complete free X upload","url":"https://x.com/AshKoosha/status/2116563745719624003"},{"label":"Creator’s free-release announcement","url":"https://x.com/AshKoosha/status/2116559396000104756"}]
+sources: [{"label":"Fountain 0 — complete film (YouTube, November 1)","url":"https://www.youtube.com/watch?v=4MsaD8BDN20"}, {"label":"Ash Koosha — new cost and likeness disclosure","url":"https://x.com/AshKoosha/status/2100897090884747697"},{"label":"Kling AI — scene clip and production announcement","url":"https://x.com/Kling_ai/status/2100424655840387292"},{"label":"Fountain 0 — official trailer","url":"https://www.youtube.com/watch?v=NZ2VI7dQ91A"},{"label":"Fountain 0 — rental catalogue","url":"https://watch.fountain0.com/movies"},{"label":"Fountain 0 — September 16 release announcement","url":"https://www.prnewswire.com/news-releases/fountain-0-announces-the-release-of-odysseus-the-fall-on-wednesday-september-16-the-first-completely-ai-generated-film-produced-at-the-level-of-a-big-budget-hollywood-movie-302880609.html"},{"label":"Fountain 0 — official viewing page","url":"https://watch.fountain0.com/movies/odysseusthefall"},{"label":"The Verge — independent review","url":"https://www.theverge.com/entertainment/996499/ai-odyssey-movie-review"},{"label":"Creator’s complete free X upload","url":"https://x.com/AshKoosha/status/2116563745719624003"},{"label":"Creator’s free-release announcement","url":"https://x.com/AshKoosha/status/2116559396000104756"}]
 discoveredAt: "2026-09-17"
-lastVerifiedAt: "2026-11-01"
+lastVerifiedAt: "2026-11-30"
 production:
   [
     {"label": "Creator\u2019s later disclosure", "detail": "Koosha now reports $24,600 for the film and likenesses from 14 people. The earlier studio release said thirteen. The new post does not itemize costs or reconcile the count; retain the earlier collaborator credits and generation-support disclosure.", "source": "https://x.com/AshKoosha/status/2100897090884747697"},

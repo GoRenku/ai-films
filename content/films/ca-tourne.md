@@ -7,16 +7,16 @@ format: "Music video"
 genre: "Music video"
 runtimeMinutes: 2.69305
 status: "Watch now"
-watchUrl: "https://x.com/Extraltodeus/status/2118020868668260736"
-watchLabel: "Watch the complete original"
+watchUrl: "https://www.youtube.com/watch?v=UZQNWfYwG50"
+watchLabel: "Watch the music video on YouTube"
 image: "/media/ca-tourne.jpg"
 imageAlt: "ClaudiaGI smiles from a Ferris wheel above a city"
 imageCredit: "Extraltodeus / ClaudiaGI · original release artwork"
 imageSource: "https://x.com/Extraltodeus/status/2118020868668260736"
 discoveredAt: "2026-11-05"
-lastVerifiedAt: "2026-11-05"
+lastVerifiedAt: "2026-11-30"
 musician: "ClaudiaGI"
-sources: [{"label": "Original November 4 release and maker replies", "url": "https://x.com/Extraltodeus/status/2118020868668260736"}]
+sources: [{"label":"Extraltodeus — complete music video (YouTube, November 4)","url":"https://www.youtube.com/watch?v=UZQNWfYwG50"}, {"label": "Original November 4 release and maker replies", "url": "https://x.com/Extraltodeus/status/2118020868668260736"}]
 production: [{"label": "Claude and prior notes", "detail": "Extraltodeus describes the Claude pass as a one-shot and says Claude had access to notes kept since the beginning. The release leaves the exact Claude version, image and video models, music tools, crew size and costs unspecified.", "source": "https://x.com/Extraltodeus/status/2118020868668260736"}]
 ---
 

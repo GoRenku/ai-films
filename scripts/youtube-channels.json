@@ -1463,6 +1463,51 @@
    "artists": [
     "techtalknavigator"
    ]
+  },
+  {
+   "id": "UCer4C3OjMWkrWKz1ogi0iVA",
+   "title": "Quentin du PC",
+   "handle": "@QuentinDuPC",
+   "kind": "creator",
+   "artists": [
+    "extraltodeus"
+   ]
+  },
+  {
+   "id": "UCG14ruhs0YFG87wC9io2rbA",
+   "title": "Julz Cea",
+   "handle": "@julzcea",
+   "kind": "creator",
+   "artists": [
+    "julius-cea"
+   ]
+  },
+  {
+   "id": "UC8Rrgz54A50BLaNsUcBHKmQ",
+   "title": "WHO's Dreamscope",
+   "handle": "@whosdreamscope",
+   "kind": "creator",
+   "artists": [
+    "alliswell-studio"
+   ]
+  },
+  {
+   "id": "UCUjzgvR-4TDoLx0laVzVuXg",
+   "title": "Polet Production",
+   "handle": "@poletproduction",
+   "kind": "creator",
+   "artists": [
+    "kate-polet"
+   ]
+  },
+  {
+   "id": "UCQJ4AOVvLbTTLQEa0uQseDw",
+   "title": "Panaviscope",
+   "handle": "@panaviscope",
+   "kind": "creator",
+   "artists": [
+    "alex-duloz"
+   ]
   }
  ],
  "excluded": [

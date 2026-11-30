@@ -7,11 +7,12 @@ organiser: "Runway"
 cadence: "Annual"
 website: "https://aif.runwayml.com/"
 discoveredAt: "2026-11-02"
-lastVerifiedAt: "2026-11-02"
+lastVerifiedAt: "2026-11-30"
 sources:
   - {label: "Official festival site and 2026 winners", url: "https://aif.runwayml.com/"}
   - {label: "Screening room archive", url: "https://aif.runwayml.com/screening-room"}
   - {label: "Official terms", url: "https://aif.runway.com/terms"}
+  - {label: "2027 film terms and conditions", url: "https://aif.runwayml.com/terms-film"}
   - {label: "AP report on the 2025 New York screening", url: "https://www.clickondetroit.com/business/2025/06/06/film-festival-showcases-what-artificial-intelligence-can-do-on-the-big-screen/"}
 editions:
   - label: "2025"
@@ -47,6 +48,18 @@ editions:
       - {category: "Merit", result: "Honourable mention", film: "postman", credit: "YUUUKI", source: "https://aif.runwayml.com/"}
       - {category: "Merit", result: "Honourable mention", film: "divine-retribution", credit: "Minju Choi", source: "https://aif.runwayml.com/"}
       - {category: "Merit", result: "Honourable mention", film: "simiyu-lies-and-happiness", credit: "John Kirk Kelly", source: "https://aif.runwayml.com/"}
+  - label: "2027"
+    location: "New York and Tokyo, with Los Angeles to be announced"
+    url: "https://aif.runwayml.com/"
+    submitUrl: "https://aif.runwayml.com/"
+    eligibility: "Film track: short films of 3 to 10 minutes that tell a complete story in any genre or style and incorporate AI-generated video. Free to enter. Separate tracks for ads, fashion, gaming and design."
+    prizes: "Grand Prix $50,000 plus 1,000,000 Runway credits; Gold $25,000; Silver $10,000; two Honorees at $5,000 and five Merits at $1,000, each with Runway credits."
+    milestones:
+      - {kind: "Entries open", date: "2026-11-18", note: "9:00 am ET", source: "https://aif.runwayml.com/terms-film"}
+      - {kind: "Deadline", date: "2027-04-05", note: "12:00 pm ET", source: "https://aif.runwayml.com/"}
+      - {kind: "Results", date: "2027-04-30", note: "The terms say ten winners are announced on or about April 30", source: "https://aif.runwayml.com/terms-film"}
+      - {kind: "Screening", date: "2027-06-10", note: "New York. A Los Angeles date is still to be announced", source: "https://aif.runwayml.com/"}
+      - {kind: "Screening", date: "2027-07-02", note: "Tokyo", source: "https://aif.runwayml.com/"}
 ---
 
 ## Why it matters
@@ -59,4 +72,6 @@ The 2026 jury, drawn from film, studios and technology companies, scored entries
 
 In 2025, [Total Pixel Space](/films/total-pixel-space/) by Jacob Adler won the Grand Prix, ahead of Andrew Salter's [JAILBIRD](/films/jailbird/) and [ONE](/films/one/). That edition's results come from the organiser's archive, and AP dates its New York screening. Earlier editions are in the screening room; 2024 is not yet recorded here because its archive lists winners without award ranks.
 
-No 2027 call has been announced.
+### November 30, 2026
+
+Runway has opened its fifth edition. Film entries, now three to ten minutes, close on April 5, 2027 at noon Eastern time; the terms say ten winners will be announced on or about April 30. Screenings are set for New York on June 10 and Tokyo on July 2, with Los Angeles to be announced. The Gold prize rises to $25,000.

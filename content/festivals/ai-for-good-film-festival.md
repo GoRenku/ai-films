@@ -7,7 +7,7 @@ organiser: "International Telecommunication Union (ITU), AI for Good"
 cadence: "Annual"
 website: "https://aiforgood.itu.int/ai-for-good-film-festival/"
 discoveredAt: "2026-11-02"
-lastVerifiedAt: "2026-11-02"
+lastVerifiedAt: "2026-11-30"
 sources:
   - {label: "Official festival page, 2027 call, jury and 2026 winners", url: "https://aiforgood.itu.int/ai-for-good-film-festival/"}
   - {label: "2025 winner announcement", url: "https://aiforgood.itu.int/final-cut-the-ai-for-good-film-festival-2025-crowns-this-years-winning-film/"}
@@ -37,7 +37,7 @@ editions:
       - {kind: "Entries open", date: "2027-01-15", source: "https://aiforgood.itu.int/ai-for-good-film-festival/"}
       - {kind: "Deadline", date: "2027-05-01", note: "23:59 CEST", source: "https://aiforgood.itu.int/ai-for-good-film-festival/"}
       - {kind: "Shortlist", date: "2027-05-16", source: "https://aiforgood.itu.int/ai-for-good-film-festival/"}
-      - {kind: "Finalists", date: "2027-05-24", note: "The jury selects four finalists", source: "https://aiforgood.itu.int/ai-for-good-film-festival/"}
+      - {kind: "Finalists", date: "2027-05-24", note: "The jury judges the shortlist from May 17 to 23 and selects four finalists, who must send their information by May 31", source: "https://aiforgood.itu.int/ai-for-good-film-festival/"}
       - {kind: "Screening", date: "2027-06-22", note: "Premiere screening at Palexpo; awards during the summit in June", source: "https://aiforgood.itu.int/ai-for-good-film-festival/"}
 ---
 

@@ -7,14 +7,14 @@ format: "Music video"
 genre: "Music video"
 status: "Watch now"
 discoveredAt: "2026-11-14"
-lastVerifiedAt: "2026-11-14"
+lastVerifiedAt: "2026-11-30"
 image: "/media/before-i-knew-kelly-boesch.jpg"
 imageAlt: "Small boats sit in front of a festive waterside town with pastel towers"
 imageCredit: "Kelly Boesch · original release thumbnail"
 imageSource: "https://x.com/kellyeld/status/2121245599232409835"
-sources: [{"label": "Original music video", "url": "https://x.com/kellyeld/status/2121245599232409835"}]
-watchUrl: "https://x.com/kellyeld/status/2121245599232409835"
-watchLabel: "Watch the original music video"
+sources: [{"label":"Kelly Boesch — complete music video (YouTube, November 13)","url":"https://www.youtube.com/watch?v=mjY54H_tNL4"}, {"label": "Original music video", "url": "https://x.com/kellyeld/status/2121245599232409835"}]
+watchUrl: "https://www.youtube.com/watch?v=mjY54H_tNL4"
+watchLabel: "Watch the music video on YouTube"
 runtimeMinutes: 3.75
 musician: "Kelly Boesch"
 ---

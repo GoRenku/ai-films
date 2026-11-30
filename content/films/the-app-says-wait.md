@@ -7,15 +7,15 @@ format: "Music video"
 genre: "Music video"
 runtimeMinutes: 3.2958333333333334
 status: "Watch now"
-watchUrl: "https://x.com/AstrablueAI/status/2117639277375046050"
-watchLabel: "Watch the complete release"
+watchUrl: "https://www.youtube.com/watch?v=0cMU33cGF20"
+watchLabel: "Watch the music video on YouTube"
 image: "/media/the-app-says-wait.jpg"
 imageAlt: "Astra holds a phone beside the blue THE APP SAYS WAIT title"
 imageCredit: "Astra Blue AI · original X release artwork"
 imageSource: "https://x.com/AstrablueAI/status/2117639277375046050"
 discoveredAt: "2026-11-04"
-lastVerifiedAt: "2026-11-04"
-sources: [{"label": "Original complete release", "url": "https://x.com/AstrablueAI/status/2117639277375046050"}]
+lastVerifiedAt: "2026-11-30"
+sources: [{"label":"Astra Blue — official music video (YouTube, November 3)","url":"https://www.youtube.com/watch?v=0cMU33cGF20"}, {"label": "Original complete release", "url": "https://x.com/AstrablueAI/status/2117639277375046050"}]
 production: [{"label": "Authorship and unknown tools", "detail": "Released by Astra Blue AI as a complete music video. The Super Intelligence wording supplies no exact model/version, human singer, total team or budget.", "source": "https://x.com/AstrablueAI/status/2117639277375046050"}]
 musician: "Astra Blue AI"
 ---

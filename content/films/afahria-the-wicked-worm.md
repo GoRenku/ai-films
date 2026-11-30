@@ -6,11 +6,11 @@ year: 2026
 format: "Series"
 genre: "Dark fantasy comedy · series episode"
 status: "Watch now"
-watchUrl: "https://x.com/billywoodward/status/2107537407629197618"
-watchLabel: "Watch Episode 1 on X"
+watchUrl: "https://www.youtube.com/watch?v=EoPYpTAIBh0"
+watchLabel: "Watch Episode 1 on YouTube"
 discoveredAt: "2026-10-07"
-lastVerifiedAt: "2026-11-19"
-sources: [{"label": "Original complete episode", "url": "https://x.com/billywoodward/status/2107537407629197618"}, {"label": "Two-location blocking", "url": "https://x.com/billywoodward/status/2107548721294753898"}, {"label": "Preproduction", "url": "https://x.com/billywoodward/status/2107549926162858347"}, {"label": "Family-pub premise", "url": "https://x.com/billywoodward/status/2107552186364555629"}, {"label": "Production partnership", "url": "https://x.com/billywoodward/status/2107553062839529690"}, {"label": "Episode 2 complete release", "url": "https://x.com/billywoodward/status/2112927769503883399"}, {"label": "Blocking sheets and prompting", "url": "https://x.com/billywoodward/status/2112940085297521096"}, {"label": "Camera treatment", "url": "https://x.com/billywoodward/status/2112984730794909848"}, {"label": "Pronunciation example", "url": "https://x.com/billywoodward/status/2112996960151994444"}, {"label": "Episode 3 complete release", "url": "https://www.youtube.com/watch?v=OblhVYS0MKU"}, {"label": "Episode 3 maker announcement", "url": "https://x.com/billywoodward/status/2117664342900449476"}, {"label": "What’s in That Birthday Cake?! — complete original and credits", "url": "https://www.youtube.com/watch?v=YKnq4BdhAsQ"}]
+lastVerifiedAt: "2026-11-30"
+sources: [{"label": "Afahria — Episode 1 (YouTube, October 7)", "url": "https://www.youtube.com/watch?v=EoPYpTAIBh0"}, {"label": "Afahria — Episode 2 (YouTube, October 21)", "url": "https://www.youtube.com/watch?v=UVxH-AXfEm4"}, {"label": "Original complete episode", "url": "https://x.com/billywoodward/status/2107537407629197618"}, {"label": "Two-location blocking", "url": "https://x.com/billywoodward/status/2107548721294753898"}, {"label": "Preproduction", "url": "https://x.com/billywoodward/status/2107549926162858347"}, {"label": "Family-pub premise", "url": "https://x.com/billywoodward/status/2107552186364555629"}, {"label": "Production partnership", "url": "https://x.com/billywoodward/status/2107553062839529690"}, {"label": "Episode 2 complete release", "url": "https://x.com/billywoodward/status/2112927769503883399"}, {"label": "Blocking sheets and prompting", "url": "https://x.com/billywoodward/status/2112940085297521096"}, {"label": "Camera treatment", "url": "https://x.com/billywoodward/status/2112984730794909848"}, {"label": "Pronunciation example", "url": "https://x.com/billywoodward/status/2112996960151994444"}, {"label": "Episode 3 complete release", "url": "https://www.youtube.com/watch?v=OblhVYS0MKU"}, {"label": "Episode 3 maker announcement", "url": "https://x.com/billywoodward/status/2117664342900449476"}, {"label": "What’s in That Birthday Cake?! — complete original and credits", "url": "https://www.youtube.com/watch?v=YKnq4BdhAsQ"}]
 production: [{"label": "Production partnership", "detail": "Produced in partnership with Showrunner / Fable, according to Woodward. Individual crew roles, budget and model versions are not disclosed in the checked thread.", "source": "https://x.com/billywoodward/status/2107553062839529690"}, {"label": "Blocking and locations", "detail": "The creator describes a sitcom staged in two locations; location and blocking consistency across generations were his biggest challenge.", "source": "https://x.com/billywoodward/status/2107548721294753898"}, {"label": "Preproduction", "detail": "He created characters, props, environments and variations before generation to streamline production.", "source": "https://x.com/billywoodward/status/2107549926162858347"}, {"label": "Episode 2 production", "detail": "Woodward describes script, design, music reworking, editing and finishing; thanks Dreamina and Invideo. Blocking uses environment sheets, Claude-assisted prompts and references. No exact model versions, total budget or audited crew count is disclosed.", "source": "https://x.com/billywoodward/status/2112927769503883399"}]
 image: "/media/afahria-the-wicked-worm.jpg"
 imageAlt: "The fantastical pub ensemble in ornate Afahria release artwork"
@@ -23,7 +23,7 @@ episodes:
     releasedOn: "2026-10-06"
     runtimeMinutes: 3.57
     status: "Watch now"
-    watchUrl: "https://x.com/billywoodward/status/2107537407629197618"
+    watchUrl: "https://www.youtube.com/watch?v=EoPYpTAIBh0"
     source: "https://x.com/billywoodward/status/2107537407629197618"
   - number: 2
     synopsis: "The pub prepares a birthday celebration while Wick’s intended perfect evening unravels."
@@ -31,7 +31,7 @@ episodes:
     addedAt: "2026-10-22"
     runtimeMinutes: 3.15
     status: "Watch now"
-    watchUrl: "https://x.com/billywoodward/status/2112927769503883399"
+    watchUrl: "https://www.youtube.com/watch?v=UVxH-AXfEm4"
     source: "https://x.com/billywoodward/status/2112927769503883399"
   - number: 3
     title: "Essence of Murk"

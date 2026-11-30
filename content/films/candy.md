@@ -6,12 +6,12 @@ year: 2026
 format: "Short film"
 genre: "Science-fiction satire"
 status: "Watch now"
-watchUrl: "https://x.com/DiDi_OKK/status/2097992769629278549"
-watchLabel: "Watch at the source"
+watchUrl: "https://www.youtube.com/watch?v=fB_wr-FheSk"
+watchLabel: "Watch the film on YouTube"
 order: 3
 discoveredAt: "2026-09-17"
-lastVerifiedAt: "2026-11-19"
-sources: [{"label": "MoonPay — official Lumara finalist announcement", "url": "https://x.com/moonpay/status/2111099892504678861"}, {"label": "DiDi_OK — film and model disclosure", "url": "https://x.com/DiDi_OKK/status/2097992769629278549"}, {"label": "Official Lumara result and category definitions", "url": "https://lumarafilmfestival.com/"}, {"label": "Dated organiser winners announcement", "url": "https://x.com/AskVenice/status/2116243937744875615"}, {"label": "OPUS official results", "url": "https://opusfilmawards.com/winners"}, {"label": "OPUS programme and 8:59 runtime", "url": "https://opusfilmawards.com/invite/candy"}]
+lastVerifiedAt: "2026-11-30"
+sources: [{"label":"DiDi_OK — complete film (YouTube, September 10)","url":"https://www.youtube.com/watch?v=fB_wr-FheSk"}, {"label": "MoonPay — official Lumara finalist announcement", "url": "https://x.com/moonpay/status/2111099892504678861"}, {"label": "DiDi_OK — film and model disclosure", "url": "https://x.com/DiDi_OKK/status/2097992769629278549"}, {"label": "Official Lumara result and category definitions", "url": "https://lumarafilmfestival.com/"}, {"label": "Dated organiser winners announcement", "url": "https://x.com/AskVenice/status/2116243937744875615"}, {"label": "OPUS official results", "url": "https://opusfilmawards.com/winners"}, {"label": "OPUS programme and 8:59 runtime", "url": "https://opusfilmawards.com/invite/candy"}]
 production:
   [
     {

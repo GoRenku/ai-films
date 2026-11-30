@@ -7,15 +7,15 @@ format: "Short film"
 genre: "Gentle fantasy"
 runtimeMinutes: 2.007633333333333
 status: "Watch now"
-watchUrl: "https://x.com/kellyeld/status/2117112589096554623"
-watchLabel: "Watch the complete original"
+watchUrl: "https://www.youtube.com/watch?v=JXlEIx4arx4"
+watchLabel: "Watch the film on YouTube"
 image: "/media/the-toy-mender.jpg"
 imageAlt: "Worn stuffed toys line the shelves of a narrow, crowded repair workshop"
 imageCredit: "Kelly Boesch · original Toy Mender release artwork"
 imageSource: "https://x.com/kellyeld/status/2117112589096554623"
 discoveredAt: "2026-11-02"
-lastVerifiedAt: "2026-11-02"
-sources: [{"label":"Original complete short and work-specific disclosure","url":"https://x.com/kellyeld/status/2117112589096554623"},{"label":"Official creator portfolio","url":"https://www.kellyboesch.com/"}]
+lastVerifiedAt: "2026-11-30"
+sources: [{"label":"Kelly Boesch — complete short (YouTube, November 1)","url":"https://www.youtube.com/watch?v=JXlEIx4arx4"}, {"label":"Original complete short and work-specific disclosure","url":"https://x.com/kellyeld/status/2117112589096554623"},{"label":"Official creator portfolio","url":"https://www.kellyboesch.com/"}]
 production: [{"label":"Creator and release","detail":"Kelly Boesch presents this November 2 short as a story developed from her toy-mender character. The checked complete X player runs about two minutes (120.458 seconds). The catalogue title follows her release description; no separate on-screen title or additional named crew is established.","source":"https://x.com/kellyeld/status/2117112589096554623"},{"label":"Generation and programme support","detail":"Boesch identifies Seedance and thanks Dreamina for creative-partner programme access. No Seedance version, shot-by-shot model allocation or cash sponsorship amount is specified. This work-specific disclosure does not inherit the Midjourney, Kling or Suno credits of her other releases.","source":"https://x.com/kellyeld/status/2117112589096554623"},{"label":"Undisclosed roles","detail":"Image-generation tools, voice performers, music and sound credits, editing software, complete team, budget and schedule are not given in the checked original release.","source":"https://x.com/kellyeld/status/2117112589096554623"}]
 ---
 

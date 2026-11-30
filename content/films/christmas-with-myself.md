@@ -7,14 +7,14 @@ format: "Music video"
 genre: "Music video"
 status: "Watch now"
 discoveredAt: "2026-11-12"
-lastVerifiedAt: "2026-11-12"
+lastVerifiedAt: "2026-11-30"
 image: "/media/christmas-with-myself.jpg"
 imageAlt: "Snow falls on a village lane between decorated houses and a church spire"
 imageCredit: "Kelly Boesch · original video thumbnail"
 imageSource: "https://x.com/kellyeld/status/2120520253625295345"
-sources: [{"label": "Original full music video", "url": "https://x.com/kellyeld/status/2120520253625295345"}]
-watchUrl: "https://x.com/kellyeld/status/2120520253625295345"
-watchLabel: "Watch the original music video"
+sources: [{"label":"Kelly Boesch — complete music video (YouTube, November 11)","url":"https://www.youtube.com/watch?v=x3TtbtDbp7w"}, {"label": "Original full music video", "url": "https://x.com/kellyeld/status/2120520253625295345"}]
+watchUrl: "https://www.youtube.com/watch?v=x3TtbtDbp7w"
+watchLabel: "Watch the music video on YouTube"
 runtimeMinutes: 3.87385
 musician: "Kelly Boesch"
 ---

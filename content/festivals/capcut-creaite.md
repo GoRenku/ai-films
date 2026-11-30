@@ -7,7 +7,7 @@ organiser: "CapCut"
 cadence: "First edition"
 website: "https://capcut.creaite26.com/"
 discoveredAt: "2026-11-26"
-lastVerifiedAt: "2026-11-26"
+lastVerifiedAt: "2026-11-30"
 sources:
   - {label: "2026 winners, Spotlight Selections and jury", url: "https://capcut.creaite26.com/"}
   - {label: "2026 guidelines, judging criteria, prizes and FAQ", url: "https://capcut.creaite26.com/guidelines"}
@@ -30,9 +30,9 @@ editions:
       - {category: "Grand Prix", result: "Winner", film: "closet", credit: "Marcelo Pinto Coelho", addedAt: "2026-11-26", source: "https://capcut.creaite26.com/"}
       - {category: "Film Winner", result: "Winner", film: "they-came-when-we-left", credit: "Justinas Vosylius", addedAt: "2026-11-26", source: "https://capcut.creaite26.com/"}
       - {category: "Series Winner", result: "Winner", title: "grund thuft uto", credit: "asapgeng", watchUrl: "https://www.youtube.com/watch?v=ICL3bgOZNBs", addedAt: "2026-11-26", source: "https://capcut.creaite26.com/"}
-      - {category: "Creative Winner", result: "Winner", title: "Anything You Want", credit: "Blue Foxes (director, writer and editor Renan Giroldi)", watchUrl: "https://www.youtube.com/watch?v=M5TWHXzgImA", addedAt: "2026-11-26", source: "https://capcut.creaite26.com/"}
+      - {category: "Creative Winner", result: "Winner", film: "anything-you-want", credit: "Blue Foxes (director, writer and editor Renan Giroldi)", addedAt: "2026-11-26", source: "https://capcut.creaite26.com/"}
       - {category: "Commercial Winner", result: "Winner", title: "Wonder Toy Store: Imagination Starts Here", credit: "Victor Banya", watchUrl: "https://www.youtube.com/watch?v=mm8AUT5NKc4", addedAt: "2026-11-26", source: "https://capcut.creaite26.com/"}
-      - {category: "Student Vision Award", result: "Winner", title: "ChildFree", credit: "Kate Polet", watchUrl: "https://www.youtube.com/watch?v=68LI0rNYggk", addedAt: "2026-11-26", source: "https://capcut.creaite26.com/"}
+      - {category: "Student Vision Award", result: "Winner", film: "childfree", credit: "Kate Polet", addedAt: "2026-11-26", source: "https://capcut.creaite26.com/"}
       - {category: "Film Honoree", result: "Honourable mention", title: "Salty", credit: "Jordan Daniel Chesney", watchUrl: "https://www.youtube.com/watch?v=iapXQ-Y36sI", addedAt: "2026-11-26", source: "https://capcut.creaite26.com/"}
       - {category: "Series Honoree", result: "Honourable mention", title: "FINAL BOSS MADE DINNER", credit: "Denny Ramadhian Kurniawan", watchUrl: "https://www.youtube.com/watch?v=vjaVsKgQsXc", addedAt: "2026-11-26", source: "https://capcut.creaite26.com/"}
       - {category: "Creative Honoree", result: "Honourable mention", title: "A Moment's Respite", credit: "Bird", addedAt: "2026-11-26", source: "https://capcut.creaite26.com/"}

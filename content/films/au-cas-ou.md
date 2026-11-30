@@ -7,14 +7,14 @@ format: "Music video"
 genre: "Music video"
 status: "Watch now"
 discoveredAt: "2026-11-07"
-lastVerifiedAt: "2026-11-07"
+lastVerifiedAt: "2026-11-30"
 image: "/media/au-cas-ou.jpg"
 imageAlt: "A many-eyed creature with a yellow smiley face and white trainers on wet pavement"
 imageCredit: "Extraltodeus / ClaudiaGI · original release artwork"
 imageSource: "https://x.com/Extraltodeus/status/2118753535995043881"
-sources: [{"label": "Original complete video", "url": "https://x.com/Extraltodeus/status/2118753535995043881"}]
-watchUrl: "https://x.com/Extraltodeus/status/2118753535995043881"
-watchLabel: "Watch the original release"
+sources: [{"label":"Extraltodeus — complete music video (YouTube, November 6)","url":"https://www.youtube.com/watch?v=oPjnCzOc7Sw"}, {"label": "Original complete video", "url": "https://x.com/Extraltodeus/status/2118753535995043881"}]
+watchUrl: "https://www.youtube.com/watch?v=oPjnCzOc7Sw"
+watchLabel: "Watch the music video on YouTube"
 runtimeMinutes: 3.45277
 musician: "ClaudiaGI"
 ---

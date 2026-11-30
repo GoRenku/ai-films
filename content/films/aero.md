@@ -7,15 +7,15 @@ format: "Music video"
 genre: "Music video"
 runtimeMinutes: 3.3277666666666668
 status: "Watch now"
-watchUrl: "https://x.com/anabology/status/2117678493806792853"
-watchLabel: "Watch the complete release"
+watchUrl: "https://www.youtube.com/watch?v=mk7-yqaD5ek"
+watchLabel: "Watch the music video on YouTube"
 image: "/media/aero.webp"
 imageAlt: "Claudia appears in a Messenger video call and as a small dancing figure on the recreated Vista desktop"
 imageCredit: "anabology / claudia.gallery · official AERO frame at 0:17"
 imageSource: "https://claudia.gallery/aero/"
 discoveredAt: "2026-11-04"
-lastVerifiedAt: "2026-11-04"
-sources: [{"label": "Original complete release", "url": "https://x.com/anabology/status/2117678493806792853"}, {"label": "Official film and exact title", "url": "https://claudia.gallery/aero/"}, {"label": "Detailed making-of and cost scope", "url": "https://claudia.gallery/record/aero/readme/"}, {"label": "Maker iteration clarification", "url": "https://x.com/anabology/status/2117678496025825289"}]
+lastVerifiedAt: "2026-11-30"
+sources: [{"label":"anabology — complete music video as Touch Glass (YouTube, November 3)","url":"https://www.youtube.com/watch?v=mk7-yqaD5ek"}, {"label": "Original complete release", "url": "https://x.com/anabology/status/2117678493806792853"}, {"label": "Official film and exact title", "url": "https://claudia.gallery/aero/"}, {"label": "Detailed making-of and cost scope", "url": "https://claudia.gallery/record/aero/readme/"}, {"label": "Maker iteration clarification", "url": "https://x.com/anabology/status/2117678496025825289"}]
 production: [{"label": "Direction and production", "detail": "Directed by anabology; production lead Claude in Claude Code. Human song/take choices, notes and revisions are explicit; the first half was not one-shot.", "source": "https://claudia.gallery/record/aero/readme/"}, {"label": "Generation roles", "detail": "Midjourney v8.2 worlds/plates, GPT Image 2.5 character and first-frame work, Seedance 2.5 via Higgsfield API and Replicate for motion, Midjourney video loops, Suno song; exact Suno/Claude versions not supplied.", "source": "https://claudia.gallery/record/aero/readme/"}, {"label": "Rendering and sound", "detail": "JavaScript/canvas desktop with WebGL elements in headless Chromium; Blender Cycles and TripoSG for 3D, ffmpeg assembly. Vocal-stem guidance, phrase alignment and retuned Vista/Messenger sounds are described.", "source": "https://claudia.gallery/record/aero/readme/"}, {"label": "Scoped generation accounting", "detail": "Maker reports $337.23 in list-price API generation: $327.76 Seedance and $9.47 GPT Image, including three estimated image costs. Excludes unpriced Midjourney/Suno jobs, Claude tokens, infrastructure and human labour.", "source": "https://claudia.gallery/record/aero/readme/"}]
 musician: "Claudia"
 ---

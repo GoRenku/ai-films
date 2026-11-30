@@ -15,10 +15,9 @@ sources: [{"label": "Complete film — Glenn Triggs’s Dark Epic Films channel"
 production: []
 runtimeMinutes: 11
 image: "/media/papernaught.jpg"
-imageAlt: "Papernaught poster: a cardboard father and child beneath paper stars and a yellow sun"
-imageCredit: "Glenn Robert Triggs · Papernaught · poster via The Short Film Show"
-imageSource: "https://channel.theshortfilmshow.com/schedule?day=2026-09-19"
-imageFit: "contain"
+imageAlt: "Papernaught title artwork: a cardboard robot father and child on a paper cliff beneath a paper sun, a ringed planet and festival laurels"
+imageCredit: "Glenn Robert Triggs / Dark Epic Films · Papernaught YouTube release artwork"
+imageSource: "https://www.youtube.com/watch?v=NG6kkQK9G40"
 ---
 
 ## Why this film matters

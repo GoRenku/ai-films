@@ -7,16 +7,16 @@ format: "Short film"
 genre: "Surreal science fiction"
 runtimeMinutes: 2.4378333333333333
 status: "Watch now"
-watchUrl: "https://x.com/Gossip_Goblin/status/2117292256822792626"
-watchLabel: "Watch the complete original"
+watchUrl: "https://www.youtube.com/watch?v=ZPKJQvJuHRk"
+watchLabel: "Watch the film on YouTube"
 image: "/media/the-rise-of-zobo-zanzada.jpg"
 imageAlt: "A young blond painter works at an easel with brushes and a palette"
 imageCredit: "Gossip Goblin · original release artwork"
 imageSource: "https://x.com/Gossip_Goblin/status/2117292256822792626"
 discoveredAt: "2026-11-03"
-lastVerifiedAt: "2026-11-03"
+lastVerifiedAt: "2026-11-30"
 imageFit: "contain"
-sources: [{"label": "Original titled complete release", "url": "https://x.com/Gossip_Goblin/status/2117292256822792626"}, {"label": "Official studio", "url": "https://www.gossipgoblin.studio/"}]
+sources: [{"label":"Gossip Goblin — complete short as Zobo Zanzada (YouTube, November 2)","url":"https://www.youtube.com/watch?v=ZPKJQvJuHRk"}, {"label": "Original titled complete release", "url": "https://x.com/Gossip_Goblin/status/2117292256822792626"}, {"label": "Official studio", "url": "https://www.gossipgoblin.studio/"}]
 production: [{"label": "Authorship and release", "detail": "Gossip Goblin publishes the titled complete November 2 short. Its current original player runs about 2:26. The releasing identity is Zack London’s established studio; no separate credited director is named in this post.", "source": "https://x.com/Gossip_Goblin/status/2117292256822792626"}, {"label": "Undisclosed production details", "detail": "Work-specific models and versions, voice and music credits, named collaborators, complete team, cost and schedule are not supplied in the checked release. No connection to the forthcoming feature Gods Don’t Give Gifts is asserted.", "source": "https://x.com/Gossip_Goblin/status/2117292256822792626"}]
 ---
 

@@ -7,15 +7,15 @@ format: "Short film"
 genre: "Gothic psychological horror"
 runtimeMinutes: 7.1
 status: "Watch now"
-watchUrl: "https://x.com/ChrisGwinnLA/status/2116564036200591861"
-watchLabel: "Watch the complete original"
+watchUrl: "https://www.youtube.com/watch?v=HrfKlRiEX1k"
+watchLabel: "Watch the film on YouTube"
 image: "/media/when-death-whispers-your-name.jpg"
 imageAlt: "The yellow film title overlays a red-and-black illustrated villa entrance and silhouetted figures"
 imageCredit: "Christopher Gwinn / Grindhouse Glitch · original release artwork"
 imageSource: "https://x.com/ChrisGwinnLA/status/2116564036200591861"
 discoveredAt: "2026-11-01"
-lastVerifiedAt: "2026-11-01"
-sources: [{"label":"Complete original release","url":"https://x.com/ChrisGwinnLA/status/2116564036200591861"},{"label":"Full script-development account","url":"https://x.com/ChrisGwinnLA/status/2116712142003151158"}]
+lastVerifiedAt: "2026-11-30"
+sources: [{"label":"Grindhouse Glitch — complete short (YouTube, November 6)","url":"https://www.youtube.com/watch?v=HrfKlRiEX1k"}, {"label":"Complete original release","url":"https://x.com/ChrisGwinnLA/status/2116564036200591861"},{"label":"Full script-development account","url":"https://x.com/ChrisGwinnLA/status/2116712142003151158"}]
 production: [{"label":"Work-specific tools","detail":"Gwinn names Midjourney images and Seedance 2.5 video made through Dreamina, with creator-program context. Exact Midjourney version, payment terms, full human crew, music contributors and budget are not disclosed.","source":"https://x.com/ChrisGwinnLA/status/2116564036200591861"},{"label":"From test to script","detail":"The maker describes starting with two female character stills and an Eloise forest test before settling on a concept. He then wrote the first half, generated more organised shots, wrote the remainder and completed the clips, estimating less than a week’s work overall.","source":"https://x.com/ChrisGwinnLA/status/2116712142003151158"}]
 ---
 
