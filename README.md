@@ -639,3 +639,7 @@ Added three works by catalogue artists, all with full YouTube releases and 1280 
 ## November 29, 2026 — Leave the Pup and the end of Prison Break
 
 Added Thousand Words FilmS's 31-minute Leave the Pup, a Connemara drama from 1902 about a village asked to step back from a stranded seal pup, with no music score, from the studio's full YouTube release and 1280 px artwork. Added Nexus's Prison Break — Part III, which closes Episode 8, with the team's public performance cheat sheet for directing generated actors in Seedance on Dreamina; Parts I and II and the Nexus episode guide now link it. Malfoid's I Was Joking reaches Part 14. The dated journal links both new works and their artists. The homepage slate is unchanged: Hold Still leads for a second day.
+
+## November 30, 2026 — HALF FRAME, LAST TAKE and The Obsidian Dragon
+
+Added two TechTalkNavigator films from full YouTube releases with 1280 px artwork: HALF FRAME, the studio's twenty-minute long-film entry in the Robot Carnival AI Film Contest, and LAST TAKE, a 2:24 robot drama the studio lists as a jury special award winner at WFAIA 2026 in Tokyo. Added Thousand Words FilmS's 22-minute Bronze Age fantasy The Obsidian Dragon with its director's note. Obliteration now plays from Samyaza Speaks's own YouTube upload, with the X release kept in its sources. The dated journal links all four works and their artists. HALF FRAME now opens the homepage carousel; Good Boy Part II leaves the slate after its seven-day turn. The YouTube registry adds Samyaza and TechTalkNavigator's second channel.

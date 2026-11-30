@@ -1445,6 +1445,24 @@
    "artists": [
     "nathaniel-chan"
    ]
+  },
+  {
+   "id": "UCiGaHJJa-g_UyadCUPb2gMQ",
+   "title": "Samyaza",
+   "handle": "@samyazaspeaks",
+   "kind": "creator",
+   "artists": [
+    "samyaza-speaks"
+   ]
+  },
+  {
+   "id": "UC7PUJeDTUQ05Viu0TAPasnA",
+   "title": "テックトークナビゲーター【SUB】",
+   "handle": "@techtalknavi_sub",
+   "kind": "creator",
+   "artists": [
+    "techtalknavigator"
+   ]
   }
  ],
  "excluded": [

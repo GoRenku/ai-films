@@ -5,8 +5,8 @@ focus: "Speculative worlds, ceremonial staging and destructive scale"
 website: "https://x.com/SamyazaSpeaks"
 x: {"url": "https://x.com/SamyazaSpeaks", "label": "Samyaza Speaks — original creator on X", "source": "https://x.com/SamyazaSpeaks/status/2116214559019348403"}
 discoveredAt: "2026-11-01"
-lastVerifiedAt: "2026-11-01"
-sources: [{"label": "Original film release", "url": "https://x.com/SamyazaSpeaks/status/2116214559019348403"}, {"label": "Creator’s visual method", "url": "https://x.com/SamyazaSpeaks/status/2116240148581290438"}, {"label": "Creator’s dramatic intention", "url": "https://x.com/SamyazaSpeaks/status/2116227034053833214"}, {"label": "Creator’s fictional setting", "url": "https://x.com/SamyazaSpeaks/status/2116810122584547693"}]
+lastVerifiedAt: "2026-11-30"
+sources: [{"label": "Creator's YouTube channel", "url": "https://www.youtube.com/@samyazaspeaks"}, {"label": "Creator points to the YouTube channel", "url": "https://x.com/SamyazaSpeaks/status/2126842077015314519"}, {"label": "Original film release", "url": "https://x.com/SamyazaSpeaks/status/2116214559019348403"}, {"label": "Creator’s visual method", "url": "https://x.com/SamyazaSpeaks/status/2116240148581290438"}, {"label": "Creator’s dramatic intention", "url": "https://x.com/SamyazaSpeaks/status/2116227034053833214"}, {"label": "Creator’s fictional setting", "url": "https://x.com/SamyazaSpeaks/status/2116810122584547693"}]
 ---
 
 ## Why follow this creator

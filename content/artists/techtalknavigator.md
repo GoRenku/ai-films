@@ -5,8 +5,8 @@ focus: "Serial science-fiction animation and festival edits"
 website: "https://techtalknavi-studio.jp/"
 x: {"url": "https://x.com/TechTalkNAVI", "label": "TechTalkNavigator on X", "source": "https://techtalknavi-studio.jp/"}
 discoveredAt: "2026-11-12"
-lastVerifiedAt: "2026-11-24"
-sources: [{"label": "Studio portfolio", "url": "https://techtalknavi-studio.jp/"}, {"label": "Creator’s compilation and credits", "url": "https://www.youtube.com/watch?v=qjPNe9bYfuI"}, {"label": "AIFJ official awards", "url": "https://www.aifilm.jp/#award-winners-2026"}, {"label": "FRIENDLY FIRE — original release", "url": "https://www.youtube.com/watch?v=fOa4nKcU7A0"}, {"label": "TechTalkNavi Studio YouTube channel", "url": "https://www.youtube.com/@techtalknavistudio"}]
+lastVerifiedAt: "2026-11-30"
+sources: [{"label": "Studio portfolio", "url": "https://techtalknavi-studio.jp/"}, {"label": "Creator’s compilation and credits", "url": "https://www.youtube.com/watch?v=qjPNe9bYfuI"}, {"label": "AIFJ official awards", "url": "https://www.aifilm.jp/#award-winners-2026"}, {"label": "FRIENDLY FIRE — original release", "url": "https://www.youtube.com/watch?v=fOa4nKcU7A0"}, {"label": "TechTalkNavi Studio YouTube channel", "url": "https://www.youtube.com/@techtalknavistudio"}, {"label": "Second YouTube channel (HALF FRAME)", "url": "https://www.youtube.com/@techtalknavi_sub"}, {"label": "HALF FRAME — original release", "url": "https://www.youtube.com/watch?v=2o-fHxmuPYU"}, {"label": "LAST TAKE — original release", "url": "https://www.youtube.com/watch?v=YWKNbDHYMFI"}]
 ---
 
 ## Why follow this artist
@@ -16,3 +16,7 @@ TechTalkNavigator develops an original robot anime at TechTalkNavi Studio. [Conf
 ## November 24 — FRIENDLY FIRE
 
 [FRIENDLY FIRE](/films/friendly-fire-techtalknavi/) is a self-contained seven-minute mecha short made for the Higgsfield Talent Contest 2026. The creator lists what was generated (images, video, voices, music) and what was done by hand (titles, subtitles, the edit), and has published the project's design sheets.
+
+## November 30 — HALF FRAME and LAST TAKE
+
+[HALF FRAME](/films/half-frame/) is the studio's twenty-minute entry in the long-film category of the Robot Carnival AI Film Contest, set in a world where people have begun to wear robots. [LAST TAKE](/films/last-take-techtalknavi/), a two-and-a-half-minute drama about a robot waking in an abandoned film studio, is listed by the studio as a jury special award winner at the WORLD Floyo.AI CREATIVE AWARDS 2026 in Tokyo.
