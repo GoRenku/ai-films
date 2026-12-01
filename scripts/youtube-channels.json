@@ -1508,6 +1508,33 @@
    "artists": [
     "alex-duloz"
    ]
+  },
+  {
+   "id": "UCod-hmmeBxs4bl_BIjSag5A",
+   "title": "ROUNDY FILM (라운디필름)",
+   "handle": "@roundyfilm",
+   "kind": "creator",
+   "artists": [
+    "roundy-film"
+   ]
+  },
+  {
+   "id": "UCeBojevKd2gXgKID23_yjUw",
+   "title": "FILMLIKE",
+   "handle": "@filmlike-ai",
+   "kind": "creator",
+   "artists": [
+    "park-chan-soo"
+   ]
+  },
+  {
+   "id": "UCgZ3cg_KVdr_61oNi0ZUoOg",
+   "title": "Adfusion Studio®",
+   "handle": "@adfusionstudioai",
+   "kind": "creator",
+   "artists": [
+    "adfusion-studio"
+   ]
   }
  ],
  "excluded": [

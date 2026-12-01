@@ -1,5 +1,10 @@
 [
   {
+    "film": "nexus-killing-the-hive-queen",
+    "since": "2026-12-01",
+    "reason": "The whole of Nexus Episode 8 in one 17-minute 4K cut: two strangers chained together by magic manacles break out of an imperial prison ship under attack by a bug swarm. PJ Ace's release thread is a frank cost account of $35,000 in Seedance credits and what the team now does to waste less of it, from draft-mode previews to separate takes for dialogue and gunfire."
+  },
+  {
     "film": "half-frame",
     "since": "2026-11-30",
     "reason": "TechTalkNavigator's twenty-minute robot anime imagines a world where people have begun to wear robots, and asks whether the two can coexist. Made for the long-film category of the Robot Carnival AI Film Contest, it gained English subtitles four days after release because viewers abroad asked for them."
@@ -18,10 +23,5 @@
     "film": "the-last-warmth",
     "since": "2026-11-27",
     "reason": "The sun is not dead but held captive, and a young woman from a frozen northern village must carry the last ember into the wilderness. Sasha Fevralskaya, whose Kagome won Curious Refuge's horror competition, moves from a children's game to folk ritual, made in Higgsfield Cinema Studio for the Talent Contest."
-  },
-  {
-    "film": "out-of-character",
-    "since": "2026-11-26",
-    "reason": "An actress who exists only inside the worlds she was made for finds herself in a Western beside an orc from another genre entirely. Avaren's comedy turns a basic condition of generated film, characters written into whatever scene is asked of them, into the story itself; it was made for the Higgsfield Talent Contest and produced by The Blue Horizon."
   }
 ]

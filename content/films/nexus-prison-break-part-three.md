@@ -51,7 +51,7 @@ production:
 
 ## Why this episode matters
 
-Part III closes the three-week Episode 8 arc that [Part I](/films/nexus-prison-break-part-one/) and [Part II](/films/nexus-prison-break-part-two/) began, the first time Nexus carried characters from separate anthology episodes through one continuing story. PJ Ace says a full extended cut follows, after which the series goes back to shorter one-off episodes.
+Part III closes the three-week Episode 8 arc that [Part I](/films/nexus-prison-break-part-one/) and [Part II](/films/nexus-prison-break-part-two/) began, the first time Nexus carried characters from separate anthology episodes through one continuing story. PJ Ace said a full cut would follow, after which the series goes back to shorter one-off episodes. That cut arrived on November 30 as [Killing the Hive Queen](/films/nexus-killing-the-hive-queen/), the whole episode in 17 minutes on YouTube.
 
 What sets this chapter apart is what the team chose to talk about. Part I's thread was about plates and design, Part II's about camera and coverage. Part III's is about acting.
 
