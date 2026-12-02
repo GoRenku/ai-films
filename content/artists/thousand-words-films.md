@@ -4,8 +4,8 @@ description: "A studio whose creature stories develop the customs and obligation
 focus: "Creature fables and continuing fantasy worlds"
 website: "https://www.youtube.com/@ThousandWordsFilmS"
 discoveredAt: "2026-11-06"
-lastVerifiedAt: "2026-11-30"
-sources: [{"label": "Original studio channel", "url": "https://www.youtube.com/@ThousandWordsFilmS"}, {"label": "Studio world and creature catalogue", "url": "https://thousandwordsfilms.com/"}, {"label": "The River Mother original", "url": "https://www.youtube.com/watch?v=J_G18bb0Izs"}, {"label": "The Clay Legion Episode 1 original release", "url": "https://www.youtube.com/watch?v=lD-m_MHcokA"}, {"label": "The Red Wolf original release", "url": "https://www.youtube.com/watch?v=iwbPRja7wyQ"}, {"label": "The King's Wolf original release", "url": "https://www.youtube.com/watch?v=aRoyUZaHWdE"}, {"label": "The Obsidian Dragon original release", "url": "https://www.youtube.com/watch?v=FeHF6gw2VZA"}]
+lastVerifiedAt: "2026-12-02"
+sources: [{"label": "Original studio channel", "url": "https://www.youtube.com/@ThousandWordsFilmS"}, {"label": "Studio world and creature catalogue", "url": "https://thousandwordsfilms.com/"}, {"label": "The River Mother original", "url": "https://www.youtube.com/watch?v=J_G18bb0Izs"}, {"label": "The Clay Legion Episode 1 original release", "url": "https://www.youtube.com/watch?v=lD-m_MHcokA"}, {"label": "The Red Wolf original release", "url": "https://www.youtube.com/watch?v=iwbPRja7wyQ"}, {"label": "The King's Wolf original release", "url": "https://www.youtube.com/watch?v=aRoyUZaHWdE"}, {"label": "The Obsidian Dragon original release", "url": "https://www.youtube.com/watch?v=FeHF6gw2VZA"}, {"label": "The Arena Calf original release", "url": "https://www.youtube.com/watch?v=cOvTTAaAKOA"}]
 ---
 
 Thousand Words FilmS builds stories around people whose livelihoods depend on how they treat unfamiliar creatures. [The River Mother](/films/the-river-mother/) ties that question to a ferry crossing, while [The Samruk Keeper](/films/the-samruk-keeper/) tests it through a bird whose feathers have monetary value. [The Tall Beasts](/films/the-tall-beasts/) and [The Wulver’s Gift](/films/the-wulvers-gift/) explore protection and exploitation in different settings.
@@ -35,3 +35,7 @@ The studio’s published catalogue describes designing creatures before making s
 ## The Obsidian Dragon
 
 [The Obsidian Dragon](/films/the-obsidian-dragon/), released November 30, is a 22-minute fantasy on an invented Bronze Age island modelled on Thera. Its director's note says the studio set out to reverse the usual dragon story: the dragon's glowing seams warn of earthquakes, and the island blames it for them.
+
+## The Arena Calf
+
+[The Arena Calf](/films/the-arena-calf/), released December 2, runs 28 minutes and moves the studio's creature fables to the harbour city of an invented ancient empire. A keeper steals the medicine that saves her one-horned rhinoceros and is arrested by the festival master who wants the animal for his arena. As before, the description separates the real species, which survives in India and Nepal, from the invented city and people.
