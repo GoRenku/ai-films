@@ -5,7 +5,7 @@ focus: "Surreal fashion, music and choreographed synthetic figures"
 website: "https://www.kellyboesch.com/"
 x: {"url": "https://x.com/kellyeld", "label": "Kelly Boesch on X", "source": "https://linktr.ee/kellyboeschaiart"}
 discoveredAt: "2026-10-16"
-lastVerifiedAt: "2026-11-02"
+lastVerifiedAt: "2026-12-03"
 sources: [{"label":"Wouldn't It Be Something — original video and creator's note","url":"https://www.youtube.com/watch?v=8S69EmIHgUA"},{"label":"Official artist portfolio","url":"https://www.kellyboesch.com/"},{"label":"Creator-linked profiles and music","url":"https://linktr.ee/kellyboeschaiart"},{"label":"Between Me and You — original video and process","url":"https://www.youtube.com/watch?v=c2-HEkIvVqE"},{"label":"Somewhere Along the Way original release","url":"https://x.com/kellyeld/status/2112897019845165440"},{"label":"Seedance storytelling experiment — original maker post","url":"https://x.com/kellyeld/status/2113092624227922020"},{"label":"Nobody’s Watching complete original and process","url":"https://www.youtube.com/watch?v=BjqhS7vbYIg"},{"label":"Original release and Midjourney image disclosure","url":"https://x.com/kellyeld/status/2113631290633412726"},{"label":"Complete release and work-specific credits","url":"https://x.com/kellyeld/status/2115433552997486917"},{"label":"The Toy Mender original short and programme disclosure","url":"https://x.com/kellyeld/status/2117112589096554623"}]
 ---
 
@@ -40,3 +40,7 @@ A [complete 1:51 public post](https://x.com/kellyeld/status/2113092624227922020)
 ## November 2 — a character-led repair story
 
 [The Toy Mender](/films/the-toy-mender/) takes a character Boesch had developed into a complete two-minute workshop story. A visitor, damaged toys and careful handling give the work its emotional scale. The [original release](https://x.com/kellyeld/status/2117112589096554623) names Seedance and Dreamina creative-partner access without an exact model version or additional crew credits; her earlier music-video tool inventories are not transferred to it.
+
+## December 3 — The Keeper Of Lost Things
+
+[The Keeper Of Lost Things](/films/the-keeper-of-lost-things/) is a three-minute story told through one of her own songs: an old woman who looks after what other people have lost. Boesch's release describes a changed working order, starting from an instrumental, writing lyrics to it and only then making the images, and credits Suno for the music under her direction. It is tagged Seedance; other tools are not named.

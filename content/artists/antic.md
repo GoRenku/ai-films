@@ -5,7 +5,7 @@ focus: "Music-video direction, iterative editing and synthetic performance"
 website: "https://www.youtube.com/@atomantic"
 x: {"url": "https://x.com/antic", "label": "antic on X", "source": "https://x.com/antic/status/2110938488292192446"}
 discoveredAt: "2026-10-17"
-lastVerifiedAt: "2026-11-28"
+lastVerifiedAt: "2026-12-03"
 sources: [{"label": "Original complete music video", "url": "https://www.youtube.com/watch?v=gRYIcpNLjfg"}, {"label": "Creator-linked song and channel", "url": "https://x.com/antic/status/2110938488292192446"}, {"label": "Original time and authorship account", "url": "https://x.com/antic/status/2111142939464499584"}, {"label": "Song identity and Suno version", "url": "https://suno.com/song/0ae0d114-74ad-4b38-aae7-25e9837951fe"}, {"label": "Full maker production essay", "url": "https://antic.substack.com/p/music-video-production"}, {"label": "Hold Still original release and director credit", "url": "https://www.youtube.com/watch?v=oPJ-vNSrlrU"}]
 alias: "atomantic / Adam"
 ---
@@ -25,3 +25,7 @@ A [public production essay](https://antic.substack.com/p/music-video-production)
 ## November 28 — Hold Still
 
 [Hold Still](/films/hold-still/) follows two teenagers across one July night in 1986, graded to look like found flash prints and grainy 16mm. The release counts 82 scenes and more than 1,200 takes, a concrete measure of the iteration antic has written about since Cutting Room Floor.
+
+## December 3 — the final cut of Hold Still
+
+Adam Eivy published a [final cut of Hold Still](/films/hold-still/) on December 2, after more than 30 further edits, alongside the song's release on Spotify and Apple Music. The catalogue now links the final cut.

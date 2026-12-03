@@ -7,7 +7,7 @@ format: "Series"
 genre: "Romantic drama"
 status: "Watch now"
 discoveredAt: "2026-11-19"
-lastVerifiedAt: "2026-11-25"
+lastVerifiedAt: "2026-12-03"
 watchUrl: "https://www.youtube.com/watch?v=hqWNJ3L-EeI"
 watchLabel: "Watch Episode 1"
 image: "/media/salt.jpg"
@@ -19,6 +19,8 @@ sources:
     url: "https://www.youtube.com/watch?v=hqWNJ3L-EeI"
   - label: "Episode 2, The Lift Home — original release and description"
     url: "https://www.youtube.com/watch?v=JiMv3W6-SPw"
+  - label: "Episode 3, Sun Cream — original release and description"
+    url: "https://www.youtube.com/watch?v=9fGT_rWbasc"
 episodes:
   - number: 1
     title: "She Came Back"
@@ -40,6 +42,15 @@ episodes:
     imageCredit: "GlassWeaver Productions · Episode 2 release thumbnail"
     imageSource: "https://www.youtube.com/watch?v=JiMv3W6-SPw"
     source: "https://www.youtube.com/watch?v=JiMv3W6-SPw"
+  - number: 3
+    title: "Sun Cream"
+    synopsis: "Ren finally takes Aubrey out on the boat, as she promised three summers ago: a breakfast with Freddie, an afternoon alone in the bay and a phone call at the wrong moment. Then Priya wants to know what happened, and Ren finds a sketchbook she should not open."
+    releasedOn: "2026-12-02"
+    addedAt: "2026-12-03"
+    runtimeMinutes: 13.3833
+    status: "Watch now"
+    watchUrl: "https://www.youtube.com/watch?v=9fGT_rWbasc"
+    source: "https://www.youtube.com/watch?v=9fGT_rWbasc"
 ---
 
 ## Why this series matters
