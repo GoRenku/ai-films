@@ -1553,6 +1553,97 @@
    "artists": [
     "karya-bang-jumawa"
    ]
+  },
+  {
+   "id": "UCZ95IwtEjt4KnhDVHpr8qiw",
+   "title": "Zack Murray",
+   "handle": "@zackmmurray",
+   "kind": "creator",
+   "artists": [
+    "zack-murray"
+   ]
+  },
+  {
+   "id": "UCQ9m5N9BsQ0msXsdqkmJGaA",
+   "title": "Simone Ferretti",
+   "handle": "@sferroai",
+   "kind": "creator",
+   "artists": [
+    "darin-stewart"
+   ]
+  },
+  {
+   "id": "UCWmylReXAph38s_cafJX5Fw",
+   "title": "Joss Monzon",
+   "handle": "@jossmonzon",
+   "kind": "creator",
+   "artists": [
+    "joss-monzoni"
+   ]
+  },
+  {
+   "id": "UCXMm7ukPVPMHSed57X57Bww",
+   "title": "Selina Schneider",
+   "handle": "@selinaschneider-ai",
+   "kind": "creator",
+   "artists": [
+    "selina-schneider"
+   ]
+  },
+  {
+   "id": "UC1tA-6LIjlmY6qBddiCoTAA",
+   "title": "Direct the Machine",
+   "handle": "@directthemachine",
+   "kind": "creator",
+   "artists": [
+    "direct-the-machine"
+   ]
+  },
+  {
+   "id": "UCYrqRaLC8A8_E020ippZKpw",
+   "title": "Tamara Llorens",
+   "handle": "@tamarallorens",
+   "kind": "creator",
+   "artists": [
+    "tamara-llorens"
+   ]
+  },
+  {
+   "id": "UCP96q8EXcsX7TXexajiuxBw",
+   "title": "Eliott Mogenet",
+   "handle": "@eliott.mogenet",
+   "kind": "creator",
+   "artists": [
+    "eliott-mogenet"
+   ]
+  },
+  {
+   "id": "UCdPivwQYcGJtzeqbisC7TJA",
+   "title": "Antonio Sabatella",
+   "handle": "@antonio_sabatella",
+   "kind": "creator",
+   "artists": [
+    "antonio-sabatella"
+   ]
+  },
+  {
+   "id": "UCXNK0IHTX0BoktdtKjqIWoA",
+   "title": "Artlist",
+   "handle": "@artlist_io",
+   "kind": "platform",
+   "artists": [
+    "lita-bosch-pablo-maestres",
+    "darin-stewart"
+   ]
+  },
+  {
+   "id": "UCyvtJCZ1aaUhfaMNWI1mXqA",
+   "title": "Nik Kleverov",
+   "handle": "@kleverov",
+   "kind": "creator",
+   "artists": [
+    "nik-kleverov"
+   ]
   }
  ],
  "excluded": [

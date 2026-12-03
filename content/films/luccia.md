@@ -7,17 +7,17 @@ format: "Music video"
 genre: "Music video"
 status: "Watch now"
 image: "/media/luccia.jpg"
-imageAlt: "A wide-eyed figurine cowboy reads a newspaper beneath the Luccia / Naghel title"
-imageCredit: "Naghel / Lita Bosch & Pablo Maestres · Artlist official release artwork"
-imageSource: "https://artlist.io/tv/luccia"
+imageAlt: "A carved cowboy lies awake in bed under a blanket beside the Luccia and Naghel title"
+imageCredit: "Naghel / Lita Bosch & Pablo Maestres · Artlist official YouTube thumbnail"
+imageSource: "https://www.youtube.com/watch?v=DpjTanF-rJk"
 discoveredAt: "2026-10-15"
-lastVerifiedAt: "2026-10-15"
-sources: [{"label": "Official complete video and credits", "url": "https://artlist.io/tv/luccia"}, {"label": "Creator making-of interview", "url": "https://artlist.io/blog/artlist-making-of-luccia-ai-music-video/"}]
+lastVerifiedAt: "2026-12-03"
+sources: [{"label":"Artlist — complete music video and credits (YouTube, July 16)","url":"https://www.youtube.com/watch?v=DpjTanF-rJk"}, {"label": "Official complete video and credits", "url": "https://artlist.io/tv/luccia"}, {"label": "Creator making-of interview", "url": "https://artlist.io/blog/artlist-making-of-luccia-ai-music-video/"}]
 production: [{"label": "Disclosed workflow", "detail": "Nano Banana character/environment images; Photoshop cleanup; Seedance motion; DaVinci Resolve finish. Versions unspecified. The platform-published interview is an attributed maker account.", "source": "https://artlist.io/blog/artlist-making-of-luccia-ai-music-video/"}]
 musician: "Naghel"
 runtimeMinutes: 2.7063
-watchUrl: "https://artlist.io/tv/luccia"
-watchLabel: "Watch the full music video"
+watchUrl: "https://www.youtube.com/watch?v=DpjTanF-rJk"
+watchLabel: "Watch the music video on YouTube"
 ---
 
 The official **2:42** release credits **Lita Bosch and Pablo Maestres** as directors and **Naghel** as musician. Its spider’s escape and searching cowboy give the song a surreal story world rather than a visualizer loop. This is an Artlist-presented production; its making-of is published by the platform used in production.

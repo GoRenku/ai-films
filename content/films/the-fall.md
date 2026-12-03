@@ -6,16 +6,16 @@ year: 2026
 format: "Short film"
 genre: "Animated fantasy"
 status: "Watch now"
-watchUrl: "https://tv.wonderstudios.com/watch/the-fall"
-watchLabel: "Watch on Wonder TV"
+watchUrl: "https://www.youtube.com/watch?v=bAmfMzGgETY"
+watchLabel: "Watch the film on YouTube"
 image: "/media/the-fall.jpg"
 imageAlt: "The Fall poster: a horned buffalo, a pig and armored apes in a dark forest"
 imageCredit: "Joss Monzoni · The Fall · cover via Wonder TV"
 imageSource: "https://tv.wonderstudios.com/watch/the-fall"
 order: 6
 discoveredAt: "2026-09-17"
-lastVerifiedAt: "2026-10-26"
-sources: [{"label": "Wonder TV — full film and synopsis", "url": "https://tv.wonderstudios.com/watch/the-fall"}, {"label": "Wonder TV — September selection and 6:07 runtime", "url": "https://tv.wonderstudios.com/"}, {"label": "Joss Monzoni — full-film release and production disclosure", "url": "https://x.com/JossMonzoni/status/2083529712475771000"}, {"label": "Official nominee, category and submitted runtime", "url": "https://opusfilmawards.com/invite/the-fall"}, {"label": "Official event date and venue", "url": "https://opusfilmawards.com"}]
+lastVerifiedAt: "2026-12-03"
+sources: [{"label":"Joss Monzon — complete film (YouTube, August 31)","url":"https://www.youtube.com/watch?v=bAmfMzGgETY"}, {"label": "Wonder TV — full film and synopsis", "url": "https://tv.wonderstudios.com/watch/the-fall"}, {"label": "Wonder TV — September selection and 6:07 runtime", "url": "https://tv.wonderstudios.com/"}, {"label": "Joss Monzoni — full-film release and production disclosure", "url": "https://x.com/JossMonzoni/status/2083529712475771000"}, {"label": "Official nominee, category and submitted runtime", "url": "https://opusfilmawards.com/invite/the-fall"}, {"label": "Official event date and venue", "url": "https://opusfilmawards.com"}]
 production:
   - label: "Writing, direction and art"
     detail: "Joss Monzoni credits himself for these roles. His acknowledgment of supporters is not a complete crew list; a total team size is not disclosed in the release post."

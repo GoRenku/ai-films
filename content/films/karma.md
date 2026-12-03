@@ -7,15 +7,15 @@ format: "Short film"
 genre: "Horror"
 status: "Watch now"
 runtimeMinutes: 2
-watchUrl: "https://x.com/JossMonzoni/status/2108719172582826207"
-watchLabel: "Watch the full short on X"
+watchUrl: "https://www.youtube.com/watch?v=ldgUWWfNyhw"
+watchLabel: "Watch the film on YouTube"
 image: "/media/karma.jpg"
 imageAlt: "A child eating a lollipop on a waiting-room bench as an adult stands nearby"
 imageCredit: "Joss Monzoni · original KARMA video thumbnail"
 imageSource: "https://x.com/JossMonzoni/status/2108719172582826207"
 discoveredAt: "2026-10-10"
-lastVerifiedAt: "2026-10-30"
-sources: [{"label":"Monzoni — original complete release","url":"https://x.com/JossMonzoni/status/2108719172582826207"},{"label":"Creator’s CapCut campaign disclosure","url":"https://x.com/JossMonzoni/status/2115811511826542953"}]
+lastVerifiedAt: "2026-12-03"
+sources: [{"label":"Joss Monzon — complete film (YouTube, November 3)","url":"https://www.youtube.com/watch?v=ldgUWWfNyhw"}, {"label":"Monzoni — original complete release","url":"https://x.com/JossMonzoni/status/2108719172582826207"},{"label":"Creator’s CapCut campaign disclosure","url":"https://x.com/JossMonzoni/status/2115811511826542953"}]
 production: [{"label":"Creator and release","detail":"Released by Joss Monzoni on October 10, 2026. The original video plays for approximately 1 minute 42 seconds.","source":"https://x.com/JossMonzoni/status/2108719172582826207"},{"label":"Competition context","detail":"Monzoni says he made the short for the AI Horror Film Competition by Curious Refuge and Epidemic Sound. This is a submission context, not a verified selection, award or sponsorship.","source":"https://x.com/JossMonzoni/status/2108719172582826207"},{"label":"CapCut campaign disclosure","detail":"The October 29 reshare says KARMA was made in CapCut Video Studio for the CapCut Halloween campaign. Payment terms, exact underlying model and separate sound credits remain unknown. The earlier competition context is preserved.","source":"https://x.com/JossMonzoni/status/2115811511826542953"}]
 ---
 

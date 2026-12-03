@@ -7,15 +7,15 @@ format: "Music video"
 genre: "Music video"
 runtimeMinutes: 2.64305
 status: "Watch now"
-watchUrl: "https://x.com/Anto_Sabatella/status/2111212331267166257"
-watchLabel: "Watch the complete music video"
+watchUrl: "https://www.youtube.com/watch?v=-Tq9lel8jFA"
+watchLabel: "Watch the music video on YouTube"
 image: "/media/baby-you-flew.jpg"
 imageAlt: "A woman in white walks across an empty runway at dusk beside the film's title card"
 imageCredit: "Antonio Sabatella · original X video poster"
 imageSource: "https://x.com/Anto_Sabatella/status/2111212331267166257"
 discoveredAt: "2026-10-17"
-lastVerifiedAt: "2026-10-17"
-sources: [{"label": "Complete original creator release", "url": "https://x.com/Anto_Sabatella/status/2111212331267166257"}, {"label": "Manual shot and edit repair disclosure", "url": "https://x.com/Anto_Sabatella/status/2111239775474815120"}, {"label": "Original linked-player fan-film disclaimer", "url": "https://x.com/Anto_Sabatella/status/2111231119178002438"}, {"label": "Claudia creator’s acknowledgement", "url": "https://x.com/anabology/status/2111239690816786631"}]
+lastVerifiedAt: "2026-12-03"
+sources: [{"label":"Antonio Sabatella — complete music video (YouTube, October 16)","url":"https://www.youtube.com/watch?v=-Tq9lel8jFA"}, {"label": "Complete original creator release", "url": "https://x.com/Anto_Sabatella/status/2111212331267166257"}, {"label": "Manual shot and edit repair disclosure", "url": "https://x.com/Anto_Sabatella/status/2111239775474815120"}, {"label": "Original linked-player fan-film disclaimer", "url": "https://x.com/Anto_Sabatella/status/2111231119178002438"}, {"label": "Claudia creator’s acknowledgement", "url": "https://x.com/anabology/status/2111239690816786631"}]
 production: [{"label": "Authorship and scope", "detail": "Released by Antonio Sabatella as Claudia x Roadster. The linked-player description labels it a fan film without Tesla affiliation or endorsement. The synthetic character identity is not a human vocalist credit.", "source": "https://x.com/Anto_Sabatella/status/2111231119178002438"}, {"label": "Tools and collaboration", "detail": "The creator names Claudia, Claude, Midjourney and BytePlus, and thanks anabology for MCP access and inspiration. Exact image/video versions and audio-model identity are not specified in the inspected release.", "source": "https://x.com/Anto_Sabatella/status/2111212331267166257"}, {"label": "Manual work after generation", "detail": "Sabatella reports roughly half a day. His fuller reply says the first run gave a promising song and rough edit structure but poor shots; he redid shots manually and then fixed the edit. The claim is not a measured time-and-cost audit.", "source": "https://x.com/Anto_Sabatella/status/2111239775474815120"}]
 musician: "Claudia"
 ---

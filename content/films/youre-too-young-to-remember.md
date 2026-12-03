@@ -9,14 +9,15 @@ status: "Watch now"
 musician: "Claudia"
 runtimeMinutes: 3.4833333333333334
 discoveredAt: "2026-11-17"
-lastVerifiedAt: "2026-11-17"
-watchUrl: "https://sxsi.com/s/contest2-youre-too-young-to-remember/"
-watchLabel: "Watch the full music video"
+lastVerifiedAt: "2026-12-03"
+watchUrl: "https://www.youtube.com/watch?v=JoWrVO47-Xs"
+watchLabel: "Watch the music video on YouTube"
 image: "/media/youre-too-young-to-remember.jpg"
 imageAlt: "Claudia sits on a floral sofa beside a landline and a television showing static"
 imageCredit: "Direct the Machine · official production still"
 imageSource: "https://directthemachine.com/Y2Y2R/"
 sources:
+  - {"label":"Direct the Machine — complete music video (YouTube, November 17)","url":"https://www.youtube.com/watch?v=JoWrVO47-Xs"}
   - label: "Full release on the contest site"
     url: "https://sxsi.com/s/contest2-youre-too-young-to-remember/"
   - label: "Filmmaker’s shot-by-shot account and credits"

@@ -6,13 +6,12 @@ year: 2026
 format: "Short film"
 genre: "Fantasy heist"
 status: "Watch now"
-watchUrl: "https://x.com/PJaccetturo/status/2100218143625073088"
-watchLabel: "Watch at the source"
+watchUrl: "https://www.youtube.com/watch?v=vvIenAHD41A"
+watchLabel: "Watch the film on YouTube"
 order: 6
 discoveredAt: "2026-09-17"
-lastVerifiedAt: "2026-11-13"
-sources:
-  [
+lastVerifiedAt: "2026-12-03"
+sources: [{"label":"PJ Ace — complete Nexus Episode 4 (YouTube, September 16)","url":"https://www.youtube.com/watch?v=vvIenAHD41A"}, 
     {
       "label": "PJ Ace — release and production budget",
       "url": "https://x.com/PJaccetturo/status/2100218143625073088",
@@ -53,9 +52,9 @@ production:
     },
   ]
 image: "/media/sky-line-heist.jpg"
-imageAlt: "Official video poster for Sky Line Heist"
-imageCredit: "Nexus / PJ Ace · original video poster"
-imageSource: "https://x.com/PJaccetturo/status/2100218143625073088"
+imageAlt: "A masked bandit fires a flintlock pistol from a flying train above the clouds, under the Nexus title"
+imageCredit: "Nexus / PJ Ace · official YouTube thumbnail"
+imageSource: "https://www.youtube.com/watch?v=vvIenAHD41A"
 ---
 
 ## Why this film matters
