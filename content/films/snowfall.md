@@ -17,8 +17,10 @@ sources: [{"label": "BIFAN programme and filmmaker credit", "url": "https://www.
 production: [{"label": "AI use", "detail": "The director reports using various AI technologies apart from the screenplay.", "source": "https://www.bifan.kr/eng/program/program_view.asp?actEvent=view&pk_seq=6843&sc_category_seq=7017&sc_num=1"}]
 ---
 
-## Why this film matters
+## About the film
 
-The director describes a story that starts where words cease, using the snowbound setting to carry the absence at its centre. Bae says AI was used across the production apart from the screenplay.
+A blizzard frames a story of grief: Soyo is waiting for Yuko to return. Bae Jun-won describes Snowfall as a story that begins where words stop, with the snowbound setting carrying the absence at its centre. BIFAN screened the 14-minute film.
 
-BIFAN screened the 14-minute film. Public full-film playback is unverified.
+## How it was made
+
+Bae says the production used various AI technologies throughout, apart from the screenplay.

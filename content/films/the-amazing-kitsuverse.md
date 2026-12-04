@@ -18,8 +18,12 @@ imageSource: "https://www.aifilm.jp/nominations_en.html"
 imageFit: "contain"
 ---
 
-## Why this film matters
+## About the film
 
-The power to get anything with one gesture sets up the short’s consequences. The graduation film also offers a case of machine learning supporting a human animation workflow.
+A fox lures an older woman into a world where a single clap can grant any wish, and that power sets the short’s consequences in motion. Leo Neumann made the 5:44 film as a graduation project.
 
-AI Film Festival Japan programmed the 5:44 short and awarded it **OUTSTANDING** at its 2026 edition.
+AI Film Festival Japan programmed it and gave it an **OUTSTANDING** award at its 2026 edition.
+
+## How it was made
+
+In the festival’s programme note, Neumann describes using machine learning to support human creative work.

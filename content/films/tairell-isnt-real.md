@@ -20,12 +20,12 @@ imageCredit: "Dave Clark · artwork via AIF"
 imageSource: "https://aif.runwayml.com/"
 ---
 
-## Why this film matters
+## About the film
 
-The form and subject meet at the same question: how do viewers decide that a person on screen is real? That gives cosmetic perfection a dramatic role rather than making it the sole measure of success.
+An influencer’s perfect image becomes the source of doubt about his own existence. In **TAIRELL ISN’T REAL**, Dave Clark builds the story around how viewers decide whether a person on screen is real, so the character’s flawless look becomes part of the drama.
 
-AIF names the short a 2026 Honoree. Clark also discusses its relationship to his developing feature Touch Grass in his studio essay.
+AIF named the short a 2026 Honoree. In his studio essay, Clark also discusses how it relates to Touch Grass, the feature he is developing.
 
-## November 2 — full film available
+## Where to watch
 
-Dave Clark published the complete 5:04 film on his own YouTube channel on April 24, 2026. Runway later published the same-length film on its channel on June 19, 2026, as part of its AI Festival 2026 uploads. The button opens the director’s original upload.
+Clark published the complete 5:04 film on his own YouTube channel on April 24, 2026. Runway published it on its channel on June 19, 2026, among its AI Festival 2026 uploads. The watch button opens Clark’s original upload.

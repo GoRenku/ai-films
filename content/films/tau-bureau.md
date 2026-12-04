@@ -15,13 +15,16 @@ imageAlt: "Original release artwork for Tau Bureau"
 imageCredit: "Daniił Vołkaŭ · original YouTube release thumbnail"
 imageSource: "https://www.youtube.com/watch?v=rp8vcLMoMpU"
 sources: [{"label": "Original release, synopsis and authorship", "url": "https://www.youtube.com/watch?v=rp8vcLMoMpU"}]
-production: [{"label": "Authorship and disclosure limits", "detail": "Published by Daniił Vołkaŭ on his verified original channel. Exact generation models, production crew, cash budget and schedule are not disclosed in the checked release.", "source": "https://www.youtube.com/watch?v=rp8vcLMoMpU"}]
+production: [{"label": "Authorship", "detail": "Published by Daniił Vołkaŭ on his own YouTube channel. The release does not name the generation models, crew, budget or schedule.", "source": "https://www.youtube.com/watch?v=rp8vcLMoMpU"}]
 runtimeMinutes: 69.676
 ---
 
-## Why this film matters
+## About the film
 
-The premise gives temporal policing concrete human residues: a cup belonging to someone a spy alone remembers, a DJ carrying inherited grief, and small unrepeatable variations that resist a system built on loops. It connects bureaucratic power to the texture of memory rather than treating time travel only as a puzzle.
+Three agents of the Temporal Authority take on an enemy who turns repeated days, pauses and deadlines into commodities. **Tau Bureau** grounds its time policing in human traces: a cup belonging to someone only a spy remembers, a DJ carrying inherited grief, and small, unrepeatable variations that resist a system built on loops.
 
-The original channel publishes this as a **full film**, dated **November 1, 2026**, with a current player of approximately **69:41**. The catalogue addition is a discovery of that earlier release, not a new premiere. The maker’s stock-footage and paid-workflow links do not establish a film budget, production software or a crew count. Description and opening playback were checked; no whole-feature critical assessment is claimed.
+Daniił Vołkaŭ published it on his YouTube channel as a full film on **November 1, 2026**. It runs about 70 minutes.
 
+## How it was made
+
+The release does not name the models, the crew or a budget.

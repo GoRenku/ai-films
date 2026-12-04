@@ -33,7 +33,7 @@ production:
   [
     {
       "label": "Reported production",
-      "detail": "Approximately six months, with 13,000 selected generated outputs. Outputs are not the same thing as finished shots.",
+      "detail": "Approximately six months, with 13,000 selected generated outputs.",
       "source": "https://www.mk.co.kr/en/movies/12146484",
     },
     {
@@ -43,22 +43,22 @@ production:
     },
     {
       "label": "Named production participants",
-      "detail": "Seol Woo-in — director; Won Kyung-hye — assistant director; Ham Seul-gi — Ainos Studio CEO. The report also names team leaders Kang Tae-kyung and Oh Se-eun; this is not a complete crew list.",
+      "detail": "Seol Woo-in — director; Won Kyung-hye — assistant director; Ham Seul-gi — Ainos Studio CEO. The report also names team leaders Kang Tae-kyung and Oh Se-eun.",
       "source": "https://www.mk.co.kr/en/movies/12146484",
     },
   ]
 ---
 
-Ainos Studio presented Steelay, a 90-minute science-fiction action film, at a Seoul press screening on September 7, 2026. Megabox now lists an October 21, 2026 theatrical opening.
+## About the film
 
-## Why this film matters
+**Steelay** is a 90-minute South Korean science-fiction action feature from Ainos Studio, directed by Seol Woo-in. The studio presented it at a press screening in Seoul on September 7, 2026, and it opened in cinemas on October 21, 2026.
 
-The useful question here is editorial scale. Thousands of possible outputs must be reduced to a film with dramatic rhythm, intelligible action and visual continuity. The production figures suggest substantial selection and finishing work; they should not be read as a count of shots in the final edit.
+## How it was made
 
-This is a studio production with named human roles, rather than evidence that a model autonomously made a feature. The reported schedule and budget are recorded below. The current cinema listing establishes theatrical availability; we have not independently reviewed the complete film.
+According to Maeil Business’s report from the press screening, the film took about six months and drew on 13,000 selected generated outputs. The report puts the budget at under KRW 1 billion overall, with roughly KRW 500–600 million of it spent on generative AI tools. It names Seol Woo-in as director, Won Kyung-hye as assistant director, Ham Seul-gi as CEO of Ainos Studio, and team leaders Kang Tae-kyung and Oh Se-eun.
 
-## October 22 — theatrical opening confirmed
+## October 21 — in cinemas, and a sequel planned
 
-The [official Megabox listing](https://www.megabox.co.kr/movie-detail?rpstMovieNo=26062100) now confirms **October 21** as the opening date and **90 minutes** as the runtime, with a booking link. The primary link therefore points to current cinema information. This is theatrical availability, not a verified free stream.
+The [official Megabox listing](https://www.megabox.co.kr/movie-detail?rpstMovieNo=26062100) gives **October 21** as the opening date and **90 minutes** as the running time, with a booking link.
 
-In a direct interview reported by [Chosun](https://www.chosun.com/english/kpop-culture-en/2026/10/20/VIT5DCNTTBE2TCZ3UM3RLNHBQI/), Ham Seul-gi describes an early-2027 sequel target. It remains a plan. The newspaper questions narrative and design originality; those are its critic’s assessments, not this journal’s review. Its global runtime superlative is not adopted as established history. Earlier September production disclosures above retain their original scope; a later, differently scoped clip count is not silently substituted.
+In an interview with [Chosun](https://www.chosun.com/english/kpop-culture-en/2026/10/20/VIT5DCNTTBE2TCZ3UM3RLNHBQI/), Ham Seul-gi describes aiming for a sequel in early 2027. The paper’s critic questions how original the film’s story and design are.

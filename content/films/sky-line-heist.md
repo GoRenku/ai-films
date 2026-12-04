@@ -46,8 +46,8 @@ production:
       "source": "https://x.com/PJaccetturo/status/2100218148981256499",
     },
     {
-      "label": "Tools disclosed in the thread",
-      "detail": "Dreamina is acknowledged; the thread shares animation prompts and a Claude workflow guide. Exact per-shot model versions are not established by the cited credits.",
+      "label": "Tools",
+      "detail": "Dreamina is acknowledged; the thread shares animation prompts and a Claude workflow guide. Per-shot model versions are not given.",
       "source": "https://x.com/PJaccetturo/status/2100218143625073088",
     },
   ]
@@ -57,20 +57,16 @@ imageCredit: "Nexus / PJ Ace · official YouTube thumbnail"
 imageSource: "https://www.youtube.com/watch?v=vvIenAHD41A"
 ---
 
-## Why this film matters
+## About the film
 
-A fantastic creature becomes the center of a concrete conflict: Goldie, a squid that produces liquid gold, is held aboard an extravagant train. The premise turns world-building into stakes. The short extends Nexus's recurring interest in creatures under threat.
+Goldie is a squid that produces liquid gold, and she is being held aboard an extravagant sky train. **Squid Heist**, Episode 4 of PJ Ace’s Nexus anthology, builds its story around her, and like other Nexus stories it puts a creature under threat at the center.
 
-## What the team disclosed
+## How it was made
 
-PJ Ace reports a **$29,575 budget and ten-day production**, including five full-time animators. These are creator-reported figures, not a general price for making an AI film. The public credits name eight people across writing, direction, imagery, animation and editing.
+PJ Ace reports a **$29,575 budget and a ten-day production**, with five full-time animators. The credits name eight people: PJ Ace as creator, executive producer and co-writer; Dan Weller as co-writer; Beau Fipke as director, working on images and animation; Steven Quach, Matias Collado, Stephane Benini and Bruno Detante on images and animation; and Tyler Messervey as editor. The thread acknowledges Dreamina and shares the team’s animation prompts and a Claude workflow guide.
 
-## Practical decisions worth studying
+The breakdown describes three habits the team relied on:
 
-- **Direct visible behavior.** The breakdown recommends specifying a pause, a glance or a change in posture instead of naming an emotion and accepting a generic performance.
-- **Track story states.** A character reference should change when the story changes the character's appearance. The team created separate references for different physical states.
-- **Establish relative scale.** A clean reference of a character carrying Goldie provided a size relationship that could be reused in other scenes.
-
-These are the team's disclosed techniques, not universal guarantees. The linked post includes the released video and the full thread; its player includes additional material, so we have not assigned a precise narrative runtime.
-
-PJ Ace’s official upload calls this **Squid Heist**, Episode 4. It was previously catalogued here as **Sky Line Heist**.
+- **Direct visible behavior.** Ask for a pause, a glance or a change in posture instead of naming an emotion and getting a generic performance.
+- **Track story states.** When the story changes how a character looks, the reference changes too; the team made separate references for different physical states.
+- **Set the scale.** A clean reference of a character carrying Goldie fixed their relative size, and the team reused it in other scenes.

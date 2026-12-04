@@ -19,6 +19,6 @@ imageCredit: "Official project artwork via Higgsfield"
 imageSource: "https://higgsfield.ai/@curious_media_2026/projects/the-elevator"
 ---
 
-## Why this film matters
+## About the film
 
-The repeated opening of the elevator doors gives the short a structure for escalating the same situation, one floor at a time.
+An elevator ride takes a man through nine increasingly strange floors. Each time the doors open, the same situation escalates, one floor at a time. curious_media_2026’s short runs about nine minutes and is on the creator’s Higgsfield project page.

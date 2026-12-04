@@ -15,7 +15,7 @@ imageSource: "https://www.youtube.com/watch?v=usDgPd0cbrk"
 discoveredAt: "2026-10-19"
 lastVerifiedAt: "2026-11-18"
 sources: [{"label": "Complete Episode 6, authorship and earlier episode links", "url": "https://www.youtube.com/watch?v=XoO7dLCDBDs"}, {"label": "Maker’s episode-specific Pika production disclosure", "url": "https://x.com/machina9000/status/2111816436783952217"}, {"label": "Original series catalogue", "url": "https://www.youtube.com/@DaniilVolkau/videos"}, {"label": "Later Episode 6 promotion", "url": "https://x.com/machina9000/status/2112227988578193545"}, {"label": "Maker’s later Dreamina disclosure", "url": "https://x.com/machina9000/status/2112228204781896009"}, {"label": "Episode 7 complete original, synopsis and credits", "url": "https://www.youtube.com/watch?v=usDgPd0cbrk"}, {"label": "Episode 8 — full original, title, date and credits", "url": "https://www.youtube.com/watch?v=3uA1kuYpaMM"}]
-production: [{"label": "Series and episode scope", "detail": "The October 18 full release credits a film by Daniił Vołkaŭ and identifies Episode 6 as The Auction. The Episode 6 player runs 5:39; this is one episode’s runtime, not the season total. The official description links Episodes 1 and 5.", "source": "https://www.youtube.com/watch?v=XoO7dLCDBDs"}, {"label": "Episode-specific tool disclosure", "detail": "The maker says Episode 6 was created with the Pika ChatGPT Plugin inside ChatGPT. The announcement quotes Pika’s OpenAI partnership launch. Exact underlying models, voices, music, team size and budget are not disclosed; payment or supplied credits are not established.", "source": "https://x.com/machina9000/status/2111816436783952217"}, {"label": "Later Dreamina disclosure", "detail": "The October 19 Episode 6 promotion names Dreamina in a direct maker reply. The earlier Pika ChatGPT Plugin account is preserved. Sources do not allocate shots or explain the relationship between those tools; no exact model version or resolved single-tool pipeline is claimed.", "source": "https://x.com/machina9000/status/2112228204781896009"}, {"label": "Episode 7 scope", "detail": "The October 26 original names Episode 7 Proof of Purchase and Daniił Vołkaŭ; measured complete runtime is approximately 5:37. Exact generation models, voice/music contributors and budget remain unspecified for this episode.", "source": "https://www.youtube.com/watch?v=usDgPd0cbrk"}]
+production: [{"label": "Credit and episodes", "detail": "The October 18 release credits a film by Daniił Vołkaŭ and names Episode 6 The Auction. Episode 6 runs 5:39. The official description links Episodes 1 and 5.", "source": "https://www.youtube.com/watch?v=XoO7dLCDBDs"}, {"label": "Episode 6 tools", "detail": "The maker says Episode 6 was created with the Pika ChatGPT Plugin inside ChatGPT. The announcement quotes Pika’s OpenAI partnership launch. The underlying models, voices, music, team size and budget are not disclosed.", "source": "https://x.com/machina9000/status/2111816436783952217"}, {"label": "Episode 6 and Dreamina", "detail": "In a direct reply under the October 19 Episode 6 promotion, the maker names Dreamina. Neither post explains how the work was divided between Dreamina and the Pika ChatGPT Plugin.", "source": "https://x.com/machina9000/status/2112228204781896009"}, {"label": "Episode 7", "detail": "The October 26 release names Episode 7 Proof of Purchase and credits Daniił Vołkaŭ; it runs about 5:37. The models, voice and music contributors and budget are not given for this episode.", "source": "https://www.youtube.com/watch?v=usDgPd0cbrk"}]
 episodes:
   - number: 1
     status: "Watch now"
@@ -66,35 +66,30 @@ episodes:
     source: "https://www.youtube.com/watch?v=3uA1kuYpaMM"
 ---
 
-The complete **October 18 Episode 6** runs **5:39**. Jinx’s crew must interrupt the sale of his mother’s mind while the auction house keeps turning transfers into fees. At that release, the creator’s catalogue listed six numbered episodes; a completed season was not claimed.
+## About the series
 
-## Why this series matters
+**Space Pirates** follows Jinx and his pirate family as they take on a corporation that turns memory, ownership and family ties into transactions. Daniił Vołkaŭ releases it on YouTube in episodes of five to six minutes. [Start with Episode 1](https://www.youtube.com/watch?v=LARIOq5LcT4), or go to [Episode 5](https://www.youtube.com/watch?v=A6wL6tBSO5E), both linked by the maker.
 
-The jokes about billing are also plot rules. A discontinued robot becomes useful precisely because the corporation cannot charge it, while the boy’s offer buys time for the rescue. That joins institutional satire to family stakes instead of treating the futuristic setting as decoration.
+In **Episode 6, The Auction** (October 18, 5:39), Jinx’s crew tries to stop the sale of his mother’s mind while the auction house keeps turning every transfer into another fee. The jokes about billing are also plot rules: a discontinued robot can help because the corporation cannot charge it, and the boy’s offer buys time for the rescue. When it came out, the maker’s channel listed six numbered episodes.
 
-This entry uses the complete narrative episode, not just the short promotional excerpt. Its Pika partnership context remains visible, while undocumented compensation and model allocation remain unknown. The platform announcement does not replace authorship or supply a credit list.
+## How it was made
 
-[Start with Episode 1](https://www.youtube.com/watch?v=LARIOq5LcT4) or [see the previous episode](https://www.youtube.com/watch?v=A6wL6tBSO5E), as linked by the maker. The full Episode 6 description, available auto-captions, current playback, sampled scenes and artwork were checked. No complete audiovisual critical review is claimed.
+The maker says Episode 6 was created with the Pika ChatGPT Plugin inside ChatGPT, and the announcement quotes Pika’s launch of its OpenAI partnership. The models, voices, music, team and budget are not disclosed.
 
-## October 19 — a second production disclosure
+## October 19 — Dreamina and a second title
 
-A [later Episode 6 promotion](https://x.com/machina9000/status/2112227988578193545) calls the episode **Transfer Fee**, while the complete original YouTube upload remains **The Auction**. This is retained as promotional naming for the existing episode, not a duplicate release.
+A [later Episode 6 promotion](https://x.com/machina9000/status/2112227988578193545) calls the episode **Transfer Fee**; the YouTube upload keeps the title **The Auction**. In a [direct reply](https://x.com/machina9000/status/2112228204781896009), the maker says it was made with **Dreamina**. Neither post explains how the work was divided between Dreamina and the Pika ChatGPT Plugin.
 
-The maker’s [direct reply](https://x.com/machina9000/status/2112228204781896009) says it was made with **Dreamina**. That later statement sits alongside the earlier Pika ChatGPT Plugin disclosure. Neither source explains the division of work, so the exact roles and underlying model versions remain unknown.
+## October 26 — Episode 7: Proof of Purchase
 
-## October 27 — Episode 7: Proof of Purchase
+**[Proof of Purchase](https://www.youtube.com/watch?v=usDgPd0cbrk)** came out on **October 26** and runs 5:37. [Episode 6: The Auction](https://www.youtube.com/watch?v=XoO7dLCDBDs) is still available.
 
-The complete **[Proof of Purchase](https://www.youtube.com/watch?v=usDgPd0cbrk)** was uploaded **October 26** and runs **5:37**. It now supplies the series artwork; [Episode 6: The Auction](https://www.youtube.com/watch?v=XoO7dLCDBDs) remains linked with its own 5:39 runtime and disclosures.
+Jinx and his pirate family raid a corporate archive, where speaking aloud is a risk, before a contract is shredded at midnight. Saving his mother also means preserving evidence of his own mistake. The description credits **Daniił Vołkaŭ** and does not list the tools for this episode.
 
-Jinx and his pirate family raid a corporate archive before a contract is shredded at midnight. Saving his mother also means preserving evidence of his own mistake. The archive's sound-policing rule turns the series' bureaucratic satire into an immediate staging constraint: speech itself creates risk.
+## November 3 — Episode 8: Family Sharing
 
-The full description credits **Daniił Vołkaŭ** and names Episode 7. It supplies no new exact tool inventory or complete crew; Episode 6's Pika/Dreamina statements are not assigned to this later release. Original description, available automatic captions, current playback and sampled scenes were checked; no full critical viewing is claimed.
+[Episode 8](https://www.youtube.com/watch?v=3uA1kuYpaMM) came out on **November 3**. Its description names it **Family Sharing**, and the YouTube headline reads *One Free Call to Dad. Paid in Memories.* It runs 5:40.
 
+**OMNI-COGNITA** offers Jinx a free call home, with the charge taken from seven jars holding his memories of his mother. The pirate crew tries to register as his household and pay instead, and Voss arrives to decide who counts as family.
 
-## November 18 — Episode 8: Family Sharing
-
-The [complete original Episode 8](https://www.youtube.com/watch?v=3uA1kuYpaMM) was uploaded **November 3**. Its description names **Family Sharing**, while the YouTube headline is *One Free Call to Dad. Paid in Memories.* The creator lists **5:40**, and current playback was verified. November 18 is the catalogue update date, not the premiere.
-
-**OMNI-COGNITA** offers Jinx a free call home, with the charge taken from seven jars containing his memories of his mother. The pirate crew tries to register as his household and pay instead; Voss arrives to determine who qualifies as family. A familiar subscription term becomes a test of the chosen family at the centre of the series.
-
-The original description credits **a film by Daniił Vołkaŭ** and identifies the English-language episode. It supplies no new exact model inventory, voice or music credits, team size or budget. Earlier episodes’ Pika and Dreamina statements remain scoped to those releases. The complete description and current player were checked; no complete-episode critical viewing is claimed.
+The English-language episode is credited as **a film by Daniił Vołkaŭ**. Its description does not list the tools, voice or music credits, team size or budget.

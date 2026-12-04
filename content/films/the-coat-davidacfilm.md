@@ -19,10 +19,10 @@ imageCredit: "davidacfilm · original release frame via Higgsfield"
 imageSource: "https://higgsfield.ai/@davidacfilm/projects/the-coat"
 ---
 
-## Why this film matters
+## About the film
 
-The maker’s synopsis places a family attachment in a single object. The coat gives the story a concrete way to stage what it costs to let go.
+A coat knitted by a mother becomes difficult to let go of. In davidacfilm’s synopsis, a family attachment rests in a single object, and the coat gives the story a concrete way to show what it costs to let go.
 
-## Public release verified — November 19, 2026
+## Where to watch
 
-The complete film plays publicly on the creator’s Higgsfield project page, without a sign-in requirement in the checked session. The player runs approximately **9:20**. Playback was sampled and paused; this establishes availability, not a whole-film critical review. Project asset counts and platform credits are not treated as a cash production budget.
+The complete film, about nine and a half minutes long, plays on the creator’s Higgsfield project page.

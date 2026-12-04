@@ -19,10 +19,10 @@ imageCredit: "Official project artwork via Higgsfield"
 imageSource: "https://higgsfield.ai/@yoav_yariv/projects/soulless"
 ---
 
-## Why this film matters
+## About the film
 
-The project gives automation two roles in the same life. A machine takes away the pianist’s livelihood and another becomes the means to recover it.
+A jazz pianist injured by a driverless car returns to playing with help from a robotic dog. In yoav_yariv’s Soulless, one machine takes away the pianist’s livelihood and another becomes the way to recover it.
 
-## Public release verified — November 19, 2026
+## Where to watch
 
-The complete film plays publicly on the creator’s Higgsfield project page, without a sign-in requirement in the checked session. The player runs approximately **18:39**. Playback was sampled and paused; this establishes availability, not a whole-film critical review. Project asset counts and platform credits are not treated as a cash production budget.
+The complete film, about 18 and a half minutes long, plays on the creator’s Higgsfield project page.

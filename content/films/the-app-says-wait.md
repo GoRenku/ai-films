@@ -16,16 +16,16 @@ imageSource: "https://x.com/AstrablueAI/status/2117639277375046050"
 discoveredAt: "2026-11-04"
 lastVerifiedAt: "2026-11-30"
 sources: [{"label":"Astra Blue — official music video (YouTube, November 3)","url":"https://www.youtube.com/watch?v=0cMU33cGF20"}, {"label": "Original complete release", "url": "https://x.com/AstrablueAI/status/2117639277375046050"}]
-production: [{"label": "Authorship and unknown tools", "detail": "Released by Astra Blue AI as a complete music video. The Super Intelligence wording supplies no exact model/version, human singer, total team or budget.", "source": "https://x.com/AstrablueAI/status/2117639277375046050"}]
+production: [{"label": "Authorship and unknown tools", "detail": "Released by Astra Blue AI as a complete music video and credited as made by Super Intelligence. The release does not name a model, a singer, the team or a budget.", "source": "https://x.com/AstrablueAI/status/2117639277375046050"}]
 musician: "Astra Blue AI"
 ---
 
-The complete November 3 original X release runs approximately **3:18**. Astra's recurring blue-haired performer moves through institutional and interface settings while the song turns reassuring system language into a source of unease.
+## About the video
 
-## Why this video matters
+In **THE APP SAYS WAIT**, Astra’s recurring blue-haired performer moves through counters, terminals and administrative spaces while the song turns reassuring system language into a source of unease. Waiting becomes the subject: the host performs while decisions seem to be made somewhere else, and the song’s captions share the screen with the performance. The release frames the song with references to preparedness and a large crypto hack.
 
-The visual concept makes waiting active: a familiar synthetic host performs while counters, terminals and administrative spaces imply decisions being made elsewhere. Song captions share the screen with moving performance and changing scenes, rather than replacing the video with a lyric-only presentation.
+Astra Blue AI released the complete video, about 3:18, on November 3.
 
-The release's references to preparedness and a large crypto hack frame the song. They are not reported here as independently verified news or evidence of a conspiracy. **Astra Blue AI** is the credited releasing/music identity; “Made by Super Intelligence” remains the maker's broad framing, not an exact model or director credit. Work-specific tools, human singer, complete team and cost are undisclosed.
+## How it was made
 
-The original release and replies, complete current player, sampled performance and real title artwork were checked. This is a catalogue introduction, not a full critical review.
+**Astra Blue AI** is the credited releasing and music identity, and the release describes the video as “Made by Super Intelligence”. It does not name the tools, a singer, the team or the cost.

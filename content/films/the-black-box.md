@@ -34,7 +34,7 @@ production:
     },
     {
       "label": "Reported schedule",
-      "detail": "Three days, as claimed by Magnific.",
+      "detail": "Three days, according to Magnific.",
       "source": "https://es.linkedin.com/posts/john-olivos-118377161_aifilmmaking-generativeai-aivideo-activity-7494826332393168896-TNhf",
     },
     {
@@ -79,18 +79,18 @@ episodes:
     source: "https://www.youtube.com/watch?v=0-H7TmJNhsM"
 ---
 
-## Why this film matters
+## About the series
 
-The ten-minute opening episode combines a specific character motive with an invented arena. The filmmaking problem is to carry that motive through a coherent visual world, rather than letting the setting become the whole attraction.
+Kendrick Robinson enters a lethal fighting league to pay for his sister’s treatment. **The Black Box** is a miniseries from John Olivos and Magnific, and its ten-minute first episode sets out Kendrick’s motive and the invented arena he walks into.
 
-Olivos identifies shot-to-shot consistency as a central challenge. His account connects character design, light and composition to a single narrative intention. That is the part worth tracking as this miniseries develops.
+## How it was made
 
-## Episode 2: The Favor
+For the first episode, the production announcement names **Seedance 2.5** and Magnific’s own tools, and Magnific reports a three-day turnaround. The announcement credits five people: John Olivos as director, Ivan Jimenez R. as generative editor, Jess Saavedra and Mauricio Sarmiento Barreto as generative video artists, and Laura Elisa Posada Medina as producer.
 
-Magnific published the second episode, **The Favor**, on November 24. Kendrick's first bout is against Kraken, the league's undefeated champion, with his sister Nia's treatment riding on the result. The episode's release describes the sound falling away and time stretching in the cage, so the fight turns into a question of how much Kendrick actually controls.
+Olivos names shot-to-shot consistency as a central challenge, and describes tying character design, light and composition to a single narrative intention.
 
-The credits have grown and been redistributed. John Olivos keeps the original idea and art direction and is one of three AI visual artists, with Jessica Saavedra and Mauricio Sarmiento. Iván Jiménez, the generative editor on the first episode, now directs, edits, scores and sound-designs. Laura Posada is credited as writer, and Carmen Callejón and Cristina Cortés as producers. Magnific says the scenes were built in Magnific Spaces with Seedance 2.5 Pro for video.
+## November 24 — Episode 2: The Favor
 
-## Production and credits
+Magnific published the second episode, **The Favor**, on November 24. Kendrick’s first bout is against Kraken, the league’s undefeated champion, with his sister Nia’s treatment riding on the result. The episode’s release describes the sound falling away and time stretching in the cage, until the fight becomes a question of how much Kendrick actually controls.
 
-Magnific reports Seedance 2.5, its own production tools, and a three-day turnaround. Those are producer claims. The announcement names five creative contributors, listed below; that is the announcement's credited team, not an independently audited staffing total. The page is a series release, not evidence that all future installments are available.
+The credits have grown and shifted. John Olivos keeps the original idea and art direction and is one of three AI visual artists, with Jessica Saavedra and Mauricio Sarmiento. Iván Jiménez, the generative editor on the first episode, now directs, edits, scores and sound-designs. Laura Posada is credited as writer, and Carmen Callejón and Cristina Cortés as producers. Magnific says the scenes were built in Magnific Spaces, with Seedance 2.5 Pro for video.

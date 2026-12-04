@@ -20,12 +20,14 @@ episodeNoun: "Part"
 episodes: [{"number": 1, "releasedOn": "2026-11-05", "addedAt": "2026-11-11", "runtimeMinutes": 1.0465166666666665, "status": "Watch now", "watchUrl": "https://x.com/Dani__oros/status/2118395421479596091", "source": "https://x.com/Dani__oros/status/2118395421479596091"}, {"number": 2, "releasedOn": "2026-11-08", "addedAt": "2026-11-11", "runtimeMinutes": 1.0466666666666666, "status": "Watch now", "watchUrl": "https://x.com/Dani__oros/status/2119482582140350600", "source": "https://x.com/Dani__oros/status/2119482582140350600"}]
 ---
 
-## Why this series matters
+## About the series
 
-The first instalment uses the rider and creature as a moving point of reference in aerial action. The second returns to the same characters and continues their story. Danioros’s comparison makes it possible to see how blocking a camera before generation can help hold the action together from shot to shot.
+**Storm-Born** is a short animated fantasy serial by Danioros about a young rider and a winged creature in flight. Part 1 came out on November 5, 2026 and Part 2 on November 8, each about a minute long; the second part returns to the same characters and carries their story on.
 
-Danioros says the story and shot list came first. The maker used Claude to build a Three.js scene for camera blocking, then pulled selected previs keyframes as storyboard references for Seedance. Both release posts name Dreamina and its creator programme. The detailed previs disclosure accompanies Part 1. Exact model versions, individual production credits and costs remain undisclosed.
+## How it was made
+
+Danioros says the story and shot list came first. The maker then used Claude to build a Three.js scene for blocking the camera, and pulled selected previs keyframes from it as storyboard references for Seedance. A [side-by-side breakdown](https://x.com/Dani__oros/status/2118810956788863240) sets the previs against the finished Part 1. Both release posts name Dreamina and tag its creator programme. The posts do not give model versions, individual credits or costs.
 
 ## Part 2 — simplifying the previs
 
-In the [Part 2 comparison](https://x.com/Dani__oros/status/2121007626972741693), Danioros says the same Claude and Three.js workflow supplied keyframes for Seedance. Some details from the previs showed up in the generated footage. The maker reduced the detail in the reference, keeping the blocking while giving the final images less of the rough scene to copy. Dreamina is credited for this breakdown. No exact Seedance version is named.
+In the [Part 2 comparison](https://x.com/Dani__oros/status/2121007626972741693), Danioros says the same Claude and Three.js workflow supplied keyframes for Seedance, and that some details of the rough previs scene showed up in the generated footage. The maker stripped detail out of the reference while keeping the camera plan, so the final images had less of the rough scene to copy. Dreamina is credited for this breakdown.

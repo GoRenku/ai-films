@@ -41,11 +41,11 @@ production:
     source: "https://www.youtube.com/watch?v=dwCHFcnSbWg"
 ---
 
-## Why this film matters
+## About the film
 
 For thirty-six years Elsbeth Amrein has delivered every child in a high Alpine valley. One autumn night she is led to a cave above the village where a mother dragon cannot lay her egg. The egg comes, the lord's hunters chase the mother over the pass, and Elsbeth is left with a hatchling she must keep secret until the thaw.
 
-The film starts from a European folk legend, the midwife called out at night to a birth among the hidden folk. In most versions she is paid and sent home; here she is handed the egg. That turns a short tale into a winter of obligation. Its five chapters are named for the season and the hatchling's size, from small as a cat to wider than the cave mouth, so the danger grows in plain sight.
+The film starts from a European folk legend, the midwife called out at night to a birth among the hidden folk. In most versions she is paid and sent home; here she is handed the egg, and a short tale becomes a winter of obligation. Its five chapters are named for the season and the hatchling's size, from small as a cat to wider than the cave mouth, so the danger grows in plain sight.
 
 ## How it was made
 

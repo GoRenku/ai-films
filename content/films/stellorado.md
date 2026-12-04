@@ -16,16 +16,16 @@ imageSource: "https://www.youtube.com/watch?v=s9f9oa3Ae6c"
 discoveredAt: "2026-10-13"
 lastVerifiedAt: "2026-10-13"
 sources: [{"label": "Official artist-channel release", "url": "https://www.youtube.com/watch?v=s9f9oa3Ae6c"}, {"label": "Creator’s original release share", "url": "https://x.com/Skyebrows/status/2101364474766565514"}]
-production: [{"label": "Release and authorship", "detail": "The official Skyebrows artist channel published the complete 2:44 video on September 19 and links the distributed song. Its pinned creator comment identifies it as a return to an earlier anime concept, rather than a confirmed series announcement. The original X post identifies Skye Freeman / Skyebrows.", "source": "https://www.youtube.com/watch?v=s9f9oa3Ae6c"}, {"label": "Disclosures", "detail": "The checked full-release description does not name individual collaborators, exact image/video models, total crew, budget or schedule. They remain unknown; tools from other Skyebrows projects are not transferred.", "source": "https://www.youtube.com/watch?v=s9f9oa3Ae6c"}]
+production: [{"label": "Release and authorship", "detail": "The official Skyebrows artist channel published the complete 2:44 video on September 19 and links the distributed song. Its pinned creator comment identifies it as a return to an earlier anime concept. The original X post identifies Skye Freeman / Skyebrows.", "source": "https://www.youtube.com/watch?v=s9f9oa3Ae6c"}, {"label": "Unknowns", "detail": "The release description does not name collaborators, image or video models, crew, budget or schedule.", "source": "https://www.youtube.com/watch?v=s9f9oa3Ae6c"}]
 musician: "Skyebrows"
 ---
 
-Stellorado revisits an animated frontier world through a complete released song. The original artist-channel description and creator comment establish that return, with an earlier anime concept as its background.
+## About the video
 
-## Why this music video matters
+**Stellorado** returns to an animated frontier world that Skye Freeman, who releases music as Skyebrows, first developed as an anime concept. This time the world comes back as a music video, built around a released Skyebrows song and fast staged action.
 
-Its visual world supplies continuity for fast action rather than relying on a different style for every shot. Reconsidered under the music-video format, it no longer needs to prove that it is a complete narrative pilot. The useful questions are staging, visual identity and how the action carries the song.
+The complete 2:44 video came out on the Skyebrows artist channel on September 19, with a link to the song.
 
-## Viewing and credits
+## How it was made
 
-The original release, available production sources, playback and credited artwork were checked. This entry introduces the work; it is not a complete critical review. Undisclosed collaborators, total crew and production facts are not inferred from other projects.
+The release does not name collaborators, the models or the crew.

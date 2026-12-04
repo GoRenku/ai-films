@@ -19,12 +19,12 @@ sources: [{"label": "Complete film uploaded by Dejawa", "url": "https://www.yout
 production: [{"label": "Credits", "detail": "AI for Good credits Dejawa (Yunsun Lee), Dana (Jungmin Hong) and Panda Gomm (Kyungsoo Lee); the upload credits the same three as TEAM 4eyes.", "source": "https://aiforgood.itu.int/ai-for-good-film-festival/"}, {"label": "Remote production and schedule", "detail": "In ITU's interview, the makers say the film began as an experiment in making a film together remotely, with Dana in Vancouver and the others in Korea, and that they built it in 48 hours.", "source": "https://aiforgood.itu.int/final-cut-the-ai-for-good-film-festival-2025-crowns-this-years-winning-film/"}, {"label": "Technique", "detail": "The makers told ITU that keeping scenes visually consistent and getting natural movements and small gestures right was difficult, so they leaned into metaphor and mood instead of technical realism.", "source": "https://aiforgood.itu.int/final-cut-the-ai-for-good-film-festival-2025-crowns-this-years-winning-film/"}, {"label": "Release and unknowns", "detail": "The 3:29 film was uploaded to Dejawa's channel on April 27, 2026. ITU lists 2025 and South Korea as its production year and country. Specific models, tools and budget are not disclosed.", "source": "https://www.youtube.com/watch?v=YJWmxh901nk"}]
 ---
 
-## Why this film matters
+## About the film
 
-Souls of the Shipwreck tells grief and recovery as a fable: a woman sings colour back into the souls of a wreck, and they mend the ship. Its makers say they chose metaphor and mood over realism because consistency and fine gesture were hard to control, which makes the film a clear example of a style chosen around the tools' limits.
+After a storm, a woman dives into the sea, and her song restores colour to the souls of a forgotten shipwreck, who then mend the ship. **Souls of the Shipwreck** tells a story of grief and recovery as a fable.
 
-It was the overall winner of ITU's **AI for Good Film Festival 2025**, announced in Geneva on July 9, 2025.
+It is the work of Dejawa (Yunsun Lee), Dana (Jungmin Hong) and Panda Gomm (Kyungsoo Lee), credited on the upload as TEAM 4eyes. It was the overall winner of ITU’s **AI for Good Film Festival 2025**, announced in Geneva on July 9, 2025, and the 3:29 film went up on Dejawa’s YouTube channel on April 27, 2026.
 
-## Production evidence
+## How it was made
 
-The remote, 48-hour process is the makers' own account in ITU's interview. The tools used are not named. The journal has not watched the complete film.
+The three made the film remotely, with Dana in Vancouver and the others in Korea, and told ITU that they built it in 48 hours. Keeping scenes visually consistent and getting natural movement and small gestures right was difficult, they said, so they leaned into metaphor and mood instead of technical realism. The release does not name the tools.
