@@ -32,10 +32,12 @@ production:
     source: "https://www.youtube.com/watch?v=3EFpO4OjZq4"
 ---
 
-## Why this music video matters
+## About the video
 
 [The Replacement](/films/the-replacement/) ended with Claudia reading the boss's expenses. Part 2 picks up the morning after: Claudia comes through the boardroom window on a wrecking ball (and still brings Sara a coffee), the two AIs now run the company, and their former boss is having a rough first day. The artwork swaps the glass wall of Part 1 for a gold bulldozer on Wall Street and the line "We bought Earth".
 
-Jay Ashraf released it a day after Part 1 and bills it as the second of four, which makes this the first Sara Aurorix story told across several songs rather than one comic idea per video. Claudia is again credited to her creator, anabology.
+Jay Ashraf released it a day after Part 1 and bills it as the second of four Sara Aurorix × Claudia music films, the first Sara Aurorix story told across several songs. Claudia is again credited to her creator, anabology.
 
-The release credits Suno for the song and says the visuals and vocal performances were made with AI under human direction; unlike Part 1, it does not list the models.
+## How it was made
+
+Ashraf wrote, directed and edited the video. The release credits Suno for the song and says the visuals and vocal performances were made with AI under human direction. Unlike Part 1, it does not name the picture or lip-sync models.

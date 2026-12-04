@@ -16,14 +16,16 @@ imageAlt: "A mechanical woman seated in a retrofuturist kitchen"
 imageCredit: "Gossip Goblin · original The Toaster Rebellion video poster"
 imageSource: "https://x.com/Gossip_Goblin/status/2112935228104905156"
 sources: [{"label": "Gossip Goblin — complete short (YouTube)", "url": "https://www.youtube.com/watch?v=yayCXPPgXFk"}, {"label": "Original complete titled release", "url": "https://x.com/Gossip_Goblin/status/2112935228104905156"}]
-production: [{"label": "Release and unknown production details", "detail": "Published as The Toaster Rebellion by Gossip Goblin. The checked original release does not name tools, versions, a full crew, budget or schedule.", "source": "https://x.com/Gossip_Goblin/status/2112935228104905156"}]
+production: [{"label": "Release", "detail": "Published as The Toaster Rebellion by Gossip Goblin. The original release does not name tools, versions, a full crew, budget or schedule.", "source": "https://x.com/Gossip_Goblin/status/2112935228104905156"}]
 imageFit: "contain"
 ---
 
-## Why this short matters
+## About the film
 
-The complete October 21 release runs approximately **2:54**. Sampled scenes put a recognisable domestic relationship inside a retrofuturist household, with a recurring mechanical woman and ordinary appliances sharing the scene. The small setting gives the technological conflict a social scale: reactions, conversational staging and household details must carry the story.
+The Toaster Rebellion brings a science-fiction conflict home. Gossip Goblin sets it inside a retrofuturist household, where a mechanical woman and ordinary appliances share the scene, and the conflict with the machines stays at the scale of a home.
 
-The original titled release and identifiable creator establish a complete short rather than an isolated model demonstration. The creator’s brief caption supplies no exact models or versions, individual cast or full crew credits, budget or schedule. Those fields remain unknown; viewers’ guesses in replies are not production evidence.
+The complete short was released on October 21 and runs about 2:54.
 
-Original release, current playback, sampled footage and real poster were checked. This is an introduction to the released work, not a full critical review or evidence that it belongs to another announced feature.
+## How it was made
+
+Gossip Goblin released the film with a brief caption. It does not name the tools or versions, the cast or crew, or the budget and schedule.

@@ -16,11 +16,15 @@ imageSource: "https://x.com/machina9000/status/2116627608091713865"
 discoveredAt: "2026-11-01"
 lastVerifiedAt: "2026-11-01"
 sources: [{"label":"Complete original release","url":"https://x.com/machina9000/status/2116627608091713865"},{"label":"Complete production-method reply","url":"https://x.com/machina9000/status/2116627737477603805"}]
-production: [{"label":"Reference and generation settings","detail":"The maker names three anime character sheets and ten scenes in Pika H3 Flex Reference-to-Video, using a 768p draft with audio stems enabled. The same characters are carried across science fiction, noir, opera and cooking-show scenarios.","source":"https://x.com/machina9000/status/2116627737477603805"},{"label":"Title and production scope","detail":"No separate official title is supplied in the checked original post; this catalogue title is descriptive. The caption’s 47 retakes are part of the comic premise, not a verified generation count. Other collaborators, editor, complete team and costs remain unknown.","source":"https://x.com/machina9000/status/2116627608091713865"}]
+production: [{"label":"Reference and generation settings","detail":"The maker names three anime character sheets and ten scenes in Pika H3 Flex Reference-to-Video, using a 768p draft with audio stems enabled. The same characters are carried across science fiction, noir, opera and cooking-show scenarios.","source":"https://x.com/machina9000/status/2116627737477603805"},{"label":"Title and team","detail":"The original post gives the film no title. The caption’s 47 retakes belong to the comic premise. Other collaborators, the editor, the complete team and costs are not given.","source":"https://x.com/machina9000/status/2116627608091713865"}]
 ---
 
-## Why this short matters
+## About the film
 
-The repeated request for another take becomes the story. A duck performer and an increasingly demanding pickle director keep a connected comic relationship while the production world changes around them. Sampled footage shifts the duck into a space setting with a cardboard rocket and a bored-looking boom operator.
+A pickle director keeps asking for one more take of a rubber duck's death scene, and each retake lands in a different genre: science fiction, noir, opera, a cooking show. In the space scene, the duck stands among a cardboard rocket and a bored-looking boom operator.
 
-The complete **1:32** release is a ten-scene filmmaking comedy, rather than an isolated model showcase. Its method is useful because the reference set remains stable while genre and staging change. No official film title is invented, and the fictional retake count is kept separate from production accounting. Original release, current player, sampled scenes and full method reply were checked.
+Daniił Vołkaŭ posted the ten-scene comedy without a title. It runs **1:32**.
+
+## How it was made
+
+Vołkaŭ says he started from three anime character sheets and made ten scenes in **Pika H3 Flex Reference-to-Video**, using a 768p draft with audio stems enabled. The same characters carry through every genre. He does not name other collaborators, an editor or costs.

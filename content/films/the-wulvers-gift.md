@@ -17,9 +17,12 @@ lastVerifiedAt: "2026-11-06"
 sources: [{"label": "Original release", "url": "https://www.youtube.com/watch?v=4XXXrkw80Rs"}]
 ---
 
-## Why this work matters
+## About the film
 
+On a Scottish island, Ines Moar follows the footprints of a creature that leaves herring at her window. The island's merchant controls the food supply, so the quiet gift draws the supernatural visitor into a conflict over who can feed whom, and who is blamed when supplies and livestock are threatened.
 
-Ines Moar follows the footprints of a creature that leaves herring at her window. The gift matters because the island’s merchant controls access to food. The story makes the supernatural visitor part of a conflict over who can feed whom, and who is blamed when supplies and livestock are threatened.
+Thousand Words FilmS released the film on September 30.
 
-Thousand Words FilmS released the film September 30 and marks the upload as made with AI. Exact models, individual crew and cost are undisclosed.
+## How it was made
+
+The studio marks the upload as made with AI. It does not name the models, crew or cost.

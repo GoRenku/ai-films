@@ -20,16 +20,16 @@ sources:
     url: "https://www.youtube.com/watch?v=nxTAAzHLQcc"
 production:
   - label: "Contest"
-    detail: "Made for the Higgsfield Talent Contest and published on Studio 141's channel. Entering is not an award. Tools and individual credits are not given."
+    detail: "Made for the Higgsfield Talent Contest and published on Studio 141's channel. Tools and individual credits are not given."
     source: "https://www.youtube.com/watch?v=nxTAAzHLQcc"
 ---
 
-## Why this film matters
+## About the film
 
-The news says the sun will go dark tomorrow. Then something falls out of the sky and four boys reach it first. It is small enough to hold, and when nine-year-old Lamine takes it in his hands it starts to glow. One of the boys keeps a camcorder running so that his father can see what happened.
+The news says the sun will go dark tomorrow. Then something falls out of the sky and four boys reach it first. It is small enough to hold, and when nine-year-old Lamine takes it in his hands it starts to glow.
 
-That last detail is the film's form. UNBÜRNT is presented as found footage, which is a demanding choice for generated video: the handheld camera, the single point of view and the reason for filming all have to stay consistent for seven minutes, and the end of the world has to be seen from child height.
+One of the boys keeps a camcorder running so that his father can see what happened, and UNBÜRNT is presented as that footage: a handheld camera, a single point of view, and the end of the world seen from a child's height.
 
 ## How it was made
 
-Studio 141 released the film on November 25, 2026 as an entry to the Higgsfield Talent Contest, alongside [THARĀ](/films/thara/). The release names no tools and no individual credits beyond the studio's channel.
+Studio 141 released the seven-minute film on November 25, 2026 as an entry to the Higgsfield Talent Contest, alongside [THARĀ](/films/thara/). The release names no tools and no individual credits beyond the studio's channel.

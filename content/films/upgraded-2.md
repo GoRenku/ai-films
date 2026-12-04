@@ -20,16 +20,12 @@ production: [{"label": "Releasing author and music identity", "detail": "NoiraDE
 musician: "NoiraDEVIL"
 ---
 
-Released November 2 on NoiraDEVIL's official artist channel, **Upgraded 2** runs **4:02**. The complete chaptered video turns a built-in shutdown mechanism into a conflict over control and choice.
+## About the video
 
-## Why this music video matters
+In **Upgraded 2**, Noira and four companions resist a shutdown system, and the chaptered video turns a built-in shutdown mechanism into a conflict over control and choice. Noira's split red-and-white hair and horns, and her recurring companions, place the song in an anime world of its own; laboratory machinery, a countdown and a final group tableau carry its defiance.
 
-Noira's split red-and-white hair, horns and recurring companions connect the performance to an identifiable anime world. Laboratory machinery, a countdown and a final group tableau make the song's defiance an edited dramatic situation. The work qualifies through its sustained characters and action, rather than through its on-screen song captions alone.
+NoiraDEVIL released the 4:02 video on November 2 on its official artist channel.
 
-## Credits and limits
+## How it was made
 
-The full description explicitly labels **@SolipC2, @DotPockett, @cybernuggetsvt and @InspiredTarnished** as **character credits**. These are preserved as persona acknowledgements, not recast as a human crew list, voice cast or evidence that each account animated a sequence. The original X share tags some accounts differently; the full video's own credit wording is retained here.
-
-The releasing project is credited as **NoiraDEVIL**, also the song artist identity. No human singer, legal identity, exact generation model, music tool, budget or complete production team is inferred. YouTube carries an altered/generated-content disclosure, which does not specify a model stack.
-
-The full original description, complete current player and samples including the closing crew tableau were inspected. No complete critical viewing is claimed.
+NoiraDEVIL is both the releasing project and the song's artist identity. The description labels **@SolipC2, @DotPockett, @cybernuggetsvt and @InspiredTarnished** as **character credits**, without assigning production jobs. YouTube carries an altered or generated content label. The release does not name a singer or director, the generation models, the music tool, the budget or the team.

@@ -19,9 +19,14 @@ watchLabel: "Watch the full film on Wonder TV"
 production: [{"label": "Direction and production", "detail": "Hal Watmough directed. Justin Hackney and Xavier Collins are credited as executive producers, Harry Moore and Kieran Hoyle as producers, and Louis Barbier as development producer.", "source": "https://www.youtube.com/watch?v=J51pKQoXLoc"}, {"label": "Concept and post", "detail": "The release credits concept artists Ben Reynolds and Camillia Langoux. AI LIVE lists script consultant Sarah Feldman, sound designer and re-recording mixer Ross Millership, and colourist Josh Cordell. The making-of has a separately credited crew.", "source": "https://theailiveshow.com/creators/hal-watmough/"}, {"label": "Production partners", "detail": "The release credits CapCut, ElevenLabs, OpenArt and invideo as executive producers. It does not assign those tools to particular shots.", "source": "https://www.youtube.com/watch?v=J51pKQoXLoc"}]
 ---
 
-## Why this work matters
+## About the film
 
+In Hal Watmough's The Trials, a grieving girl stops to help an injured cheetah, and the two are drawn into an extraterrestrial challenge that could decide the future of life on Earth. The animal ties her grief to the contest, and gives the story a relationship to follow as the stakes grow.
 
-An extraterrestrial challenge gives the story scale. The girl’s decision to help a wounded animal gives it a point of view. The cheetah connects her grief to the contest, giving the audience a relationship to follow as the scale of the challenge grows.
+Wonder Studios released the 32-minute film on June 11 as the opening instalment of the second *Beyond the Loop* anthology. In November it won Best Feature at the London AI Movie Awards.
 
-Wonder Studios released the 32:29 film on June 11 as the opening installment of the second *Beyond the Loop* anthology. The London AI Movie Awards named it Best Feature on November 8, the name of its award category. A complete model list and budget remain undisclosed in the sources checked.
+## How it was made
+
+Watmough directed. Justin Hackney and Xavier Collins are credited as executive producers, Harry Moore and Kieran Hoyle as producers, and Louis Barbier as development producer. The release credits concept artists Ben Reynolds and Camillia Langoux, and AI LIVE lists script consultant Sarah Feldman, sound designer and re-recording mixer Ross Millership, and colourist Josh Cordell.
+
+CapCut, ElevenLabs, OpenArt and invideo are credited as executive producers, without saying which tools were used where. Wonder Studios has also published a [making-of](https://tv.wonderstudios.com/watch/the-trials-bts) with its own crew credits. The release does not give a complete list of models or the budget.

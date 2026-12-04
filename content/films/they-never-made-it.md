@@ -15,13 +15,16 @@ imageAlt: "Original release artwork for They Never Made It"
 imageCredit: "Daniił Vołkaŭ · original YouTube release thumbnail"
 imageSource: "https://www.youtube.com/watch?v=UyIYIi_6qAc"
 sources: [{"label": "Original release, synopsis and authorship", "url": "https://www.youtube.com/watch?v=UyIYIi_6qAc"}]
-production: [{"label": "Authorship and disclosure limits", "detail": "Published by Daniił Vołkaŭ on his verified original channel. Exact generation models, production crew, cash budget and schedule are not disclosed in the checked release.", "source": "https://www.youtube.com/watch?v=UyIYIi_6qAc"}, {"label": "Disclosed medium", "detail": "The original description credits Daniił Vołkaŭ and states that the film uses AI-generated visuals and voices.", "source": "https://www.youtube.com/watch?v=UyIYIi_6qAc"}]
+production: [{"label": "Authorship", "detail": "Published by Daniił Vołkaŭ on his own channel. Exact generation models, production crew, cash budget and schedule are not disclosed in the release.", "source": "https://www.youtube.com/watch?v=UyIYIi_6qAc"}, {"label": "Disclosed medium", "detail": "The original description credits Daniił Vołkaŭ and states that the film uses AI-generated visuals and voices.", "source": "https://www.youtube.com/watch?v=UyIYIi_6qAc"}]
 runtimeMinutes: 11.7934
 ---
 
-## Why this film matters
+## About the film
 
-The journey sets its travellers’ urgency against a different experience of time. A road comedy gives their hurry repeated opportunities to be frustrated by people and places, making the destination less important than their difficulty inhabiting the trip.
+Two men travel across China in Daniił Vołkaŭ's period road comedy about the absurdity of always being in a hurry.
 
-The maker’s complete original is dated **November 1, 2026** and states an **11:48** runtime. This is an older release newly found, not a November 20 premiere. The full original description and current complete 11:48 player were checked; an initial advertising interruption was cleared. Playback was sampled, without claiming a whole-film critical review.
+Vołkaŭ released the 12-minute film on his YouTube channel on **November 1, 2026**.
 
+## How it was made
+
+The release credits Vołkaŭ and says the film uses AI-generated visuals and voices. It does not name the models, crew, budget or schedule.

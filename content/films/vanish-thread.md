@@ -19,10 +19,12 @@ watchUrl: "https://x.com/withabsurd/status/2110409537627013466"
 watchLabel: "Watch the complete studio release"
 ---
 
-Absurd’s October 14 original post carries a complete **4:12** video titled **Vanish Thread**, describing a deliberate meeting of Remedios Varo’s and Leonora Carrington’s worlds. It is credited here to the releasing studio; an individual director is not established.
+## About the film
 
-## Why it matters
+Absurd describes **Vanish Thread** as a deliberate meeting of the worlds of Remedios Varo and Leonora Carrington. Figures, rooms and impossible objects turn painterly space into moving environments.
 
-The stated artistic premise concerns a sustained visual world, rather than a model’s isolated ability to animate one image. Sampled footage uses figures, rooms and impossible objects to turn painterly space into moving environments. It belongs here as a surrealist film experiment, without inventing a conventional plot or suggesting endorsement by the historical artists.
+The studio released the 4:12 work on October 14.
 
-The studio identifies its own platform as the production tool. Specific image/video models, score and sound credits, budget and total team are not disclosed in the original post or inspected replies. Playback and sampled scenes were checked; this is not a claim of complete critical viewing or independently verified rights clearance.
+## How it was made
+
+The studio says the work was made with Absurd, its own platform. The release does not name a director, the models, score and sound credits, the budget or the team.

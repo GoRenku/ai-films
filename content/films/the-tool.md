@@ -16,13 +16,15 @@ imageAlt: "A dark desk and screen beside a blue-lit window in The Tool release p
 imageCredit: "Odair Faléco · original X release artwork"
 imageSource: "https://x.com/oFaleco/status/2115018649664680444"
 sources: [{"label": "zero1cine — complete short essay with credits (YouTube)", "url": "https://www.youtube.com/watch?v=gSt5mhF86HM"}, {"label": "Complete titled original and maker explanation", "url": "https://x.com/oFaleco/status/2115018649664680444"}, {"label": "Filmmaker identity and verified account connection", "url": "https://ai.ofaleco.xyz/"}]
-production: [{"label": "Maker and platform", "detail": "Odair Faléco explicitly calls this a short video essay he made and names Dreamina. The post does not name Davi Moori as a collaborator; their separate Cornered partnership is not extended to this work.", "source": "https://x.com/oFaleco/status/2115018649664680444"}, {"label": "Unknown production details", "detail": "Exact Dreamina model/version, voice and music tools, editing software, full crew, schedule and budget are not disclosed in the original post.", "source": "https://x.com/oFaleco/status/2115018649664680444"}]
+production: [{"label": "Maker and platform", "detail": "Odair Faléco explicitly calls this a short video essay he made and names Dreamina.", "source": "https://x.com/oFaleco/status/2115018649664680444"}, {"label": "Not disclosed", "detail": "Exact Dreamina model/version, voice and music tools, editing software, full crew, schedule and budget are not disclosed in the original post.", "source": "https://x.com/oFaleco/status/2115018649664680444"}]
 ---
 
-## Why this essay matters
+## About the film
 
-Faléco uses generated imagery to question the conditions of generation itself. His stated subject is AI's double promise: bringing a person's vision into reach while creating new forms of dependence, exploitation and control. The title makes that contradiction concrete—an instrument is useful, but the relationship between a person and an instrument can also reverse.
+The Tool is a short video essay by Odair Faléco that turns generated imagery on the conditions of generation itself. His stated subject is AI's double promise: it puts a person's vision within reach while creating new forms of dependence, exploitation and control. The title holds that contradiction, since the relationship between a person and an instrument can also run the other way.
 
-The complete **October 27** original runs approximately **2:34**. This is an authored video essay, not a neutral report or a demonstration of a newly announced model. The maker names **Dreamina**, without exact model or voice/music roles. The claim of empowerment and control remains the essay's argument.
+The essay was released on October 27 and runs about 2:34. Faléco made it on his own; with Davi Moori he also made [Cornered](/artists/odair-faleco-and-davi-moori/).
 
-Authorship belongs to **Odair Faléco** as identified by the original post. His [Cornered collaboration with Davi Moori](/artists/odair-faleco-and-davi-moori/) does not supply an uncredited co-director here. Original release statement, current playback and sampled imagery were checked; no complete critical viewing or transcript review is claimed.
+## How it was made
+
+Faléco describes The Tool as a short video essay he made himself, and names **Dreamina**. His post does not give the Dreamina model or version, the voice and music tools, the editing software, the crew, the schedule or the budget.

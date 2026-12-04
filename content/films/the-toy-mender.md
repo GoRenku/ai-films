@@ -16,13 +16,15 @@ imageSource: "https://x.com/kellyeld/status/2117112589096554623"
 discoveredAt: "2026-11-02"
 lastVerifiedAt: "2026-11-30"
 sources: [{"label":"Kelly Boesch — complete short (YouTube, November 1)","url":"https://www.youtube.com/watch?v=JXlEIx4arx4"}, {"label":"Original complete short and work-specific disclosure","url":"https://x.com/kellyeld/status/2117112589096554623"},{"label":"Official creator portfolio","url":"https://www.kellyboesch.com/"}]
-production: [{"label":"Creator and release","detail":"Kelly Boesch presents this November 2 short as a story developed from her toy-mender character. The checked complete X player runs about two minutes (120.458 seconds). The catalogue title follows her release description; no separate on-screen title or additional named crew is established.","source":"https://x.com/kellyeld/status/2117112589096554623"},{"label":"Generation and programme support","detail":"Boesch identifies Seedance and thanks Dreamina for creative-partner programme access. No Seedance version, shot-by-shot model allocation or cash sponsorship amount is specified. This work-specific disclosure does not inherit the Midjourney, Kling or Suno credits of her other releases.","source":"https://x.com/kellyeld/status/2117112589096554623"},{"label":"Undisclosed roles","detail":"Image-generation tools, voice performers, music and sound credits, editing software, complete team, budget and schedule are not given in the checked original release.","source":"https://x.com/kellyeld/status/2117112589096554623"}]
+production: [{"label":"Creator and release","detail":"Kelly Boesch presents this November 2 short as a story developed from her toy-mender character. It runs about two minutes.","source":"https://x.com/kellyeld/status/2117112589096554623"},{"label":"Generation and programme support","detail":"Boesch identifies Seedance and thanks Dreamina for creative-partner programme access. No Seedance version, shot-by-shot model allocation or cash sponsorship amount is specified.","source":"https://x.com/kellyeld/status/2117112589096554623"},{"label":"Not disclosed","detail":"Image-generation tools, voice performers, music and sound credits, editing software, complete team, budget and schedule are not given in the original release.","source":"https://x.com/kellyeld/status/2117112589096554623"}]
 ---
 
-## Why this short matters
+## About the film
 
-The workshop is a place of accumulated use rather than a pristine fantasy showroom. Shelves of worn toys establish the repairer's world before his gestures do; an elderly visitor and a small giraffe then turn the attention to hands, handling and patient care. The sampled exchange makes repair an emotional relationship, not just an attractive character design.
+The Toy Mender grows out of Kelly Boesch's toy-mender character, an elderly repairer in a narrow workshop crowded with worn toys. A visitor arrives with a small giraffe, and the film turns to hands, handling and patient care, until mending damaged toys becomes a way of caring for people.
 
-This is a useful extension of Boesch's practice beyond music-led fashion and choreography. The recurring mender, a recognisable room and a shared task give the two-minute short a sustained situation. Its gentleness depends on maintaining that intimate scale and on making objects appear to matter to the people who hold them.
+The two-minute short takes Boesch beyond the music-led fashion and choreography of much of her other work, into a single room and a shared task.
 
-The maker's November 2 release, current complete player, several sampled scenes, public replies and original artwork were checked. This is an introduction rather than a full critical review. Seedance and Dreamina creative-partner access are disclosed for this short; other production details remain unknown.
+## How it was made
+
+Boesch made the film with **Seedance** and thanks Dreamina for access through its creative-partner programme. She does not give the Seedance version or a sponsorship amount. The release does not name the image tools, voices, music and sound, editing software, team, budget or schedule.

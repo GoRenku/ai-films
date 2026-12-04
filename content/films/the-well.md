@@ -20,12 +20,12 @@ imageCredit: "Dorian & Daniel · artwork via AIF"
 imageSource: "https://aif.runwayml.com/"
 ---
 
-## Why this film matters
+## About the film
 
-A mystery depends on control of information. The viewer must understand a space and its inhabitants well enough for a clue—or a misleading reaction—to matter. That makes this a useful counterpoint to shorts built entirely around visual surprise.
+A wolf has died, and a hare is drawn into the investigation, in Dorian & Daniel's animated mystery set in a snowbound trailer park. The film won Gold at AIF in 2026.
 
-AIF awarded the film Gold in 2026. The linked festival programme supplies named sound, music and writing credits.
+Dorian & Daniel published the complete 5:29 film on April 30, 2026 on their own YouTube channel, which also carries their commercial work.
 
-## November 2 — full film available
+## How it was made
 
-Dorian & Daniel published the complete film on their own YouTube channel, which also carries their commercial work, on April 30, 2026. Its 5:29 running time matches the duration in the GIFF programme.
+The GIFF programme credits Daniel Titz with the writing, Dorian & Daniel with photography and editing, Moritz Irion with sound and Bernhard Pausch with the music.

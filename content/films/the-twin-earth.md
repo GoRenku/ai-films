@@ -19,10 +19,12 @@ production: [{"label": "Named production tools", "detail": "The original credits
 runtimeMinutes: 3.99068
 ---
 
-## Why this earlier film matters
+## About the film
 
-A perfect twin of Earth appears in the sky. A scientist visits a society without the familiar structures of fear and violence, then returns to a world unable to receive that possibility without envy. The duplicate planet works as an ethical mirror rather than a destination for spectacle.
+A perfect twin of Earth appears in the sky. A scientist visits it and finds a society without the familiar structures of fear and violence, then comes home to a world that hears the report of a better planet with envy instead of wonder. In Jacopo Zanetti's allegory, the duplicate planet is a mirror more than a destination.
 
-This is an **older November 19, 2025 release**, newly added to the collection alongside Zanetti's newer work. The complete original runs **3:59**. The maker's own portfolio supplies the premise and embeds the film, establishing the connection between **Jacopo Zanetti**, **Jaio** and **Jaiostudios**.
+Zanetti, who also works as Jaio and Jaiostudios, released the four-minute film on November 19, 2025, before his newer [What’s the Job?](/films/whats-the-job/).
 
-The original description divides the technical roles clearly: **Midjourney frames, Kling clips, Topaz upscale, ElevenLabs voiceover, Epidemic Sound music/sound and DaVinci Resolve edit/color**. Exact model versions and a named human voice performer remain undisclosed. These credits belong to this 2025 film, not automatically to the newer What’s the Job? Full original description, current complete playback, portfolio synopsis and original artwork were checked; no full critical viewing is claimed. Award captions on the upload are maker claims; no additional prize result is inferred here.
+## How it was made
+
+The release divides the work clearly: **Midjourney** for frames, **Kling** for video clips, **Topaz** for 4K upscaling, **ElevenLabs** for the voiceover, **Epidemic Sound** for music and sound design, and **DaVinci Resolve** for the edit and colour. It does not give model versions or name a voice performer.

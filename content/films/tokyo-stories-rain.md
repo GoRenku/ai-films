@@ -18,10 +18,8 @@ imageCredit: "Int.Lab · TOKYO STORIES YouTube thumbnail"
 imageSource: "https://www.youtube.com/watch?v=LOT0ig9BZ4E"
 ---
 
-## Why this film matters
+## About the film
 
-The story makes a small gesture, returning something left behind, the reason to step back into the city. The jury singled out the ballet and the characters’ expressions.
+A visitor sheltering from the rain meets a ballet student in a Tokyo café. A small gesture, returning something left behind, becomes the reason to step back out into the city. The festival jury singled out the ballet and the characters' expressions.
 
-AI Film Festival Japan programmed the 10:00 short and awarded it **BEST AI MOVIE** at its 2026 edition.
-
-TYO’s original release matches the festival’s ten-minute short.
+Int.Lab's ten-minute film is part of the Tokyo Stories series, and TYO has published it in full. AI Film Festival Japan programmed it and awarded it **BEST AI MOVIE** at its 2026 edition.

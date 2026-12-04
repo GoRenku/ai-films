@@ -18,9 +18,12 @@ watchUrl: "https://www.youtube.com/watch?v=ESRkmbpsIqY"
 watchLabel: "Watch the original music video"
 ---
 
-## Why this work matters
+## About the video
 
+DotPockett returns to alternate-universe versions of Harry Potter and Draconia Malfoid, and builds the story around what the pair leave unsaid. The creator's description points to gestures too small to pass for declarations: held glances, withdrawn hands and the decision to stay.
 
-DotPockett returns to alternate-universe versions of Potter and Malfoid and builds the story around gestures too small to pass for declarations. The creator’s description points to held glances, withdrawn hands and the decision to stay. The familiar characters let small changes in behaviour carry the relationship.
+The video runs 4:34.
 
-The creator’s release runs 4:34. Its description labels the work as AI-made and gives no separate musician, crew or model credits.
+## How it was made
+
+DotPockett's release labels the video as made with AI. It does not credit a separate musician or crew, or name the models.

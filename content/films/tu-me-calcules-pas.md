@@ -26,12 +26,10 @@ production:
     source: "https://www.youtube.com/watch?v=F8M9s9KKh5g"
 ---
 
-## Why this music video matters
+## About the video
 
-The video opens with a phone chat at 23:12. Quentin turns being left on read into a staged confrontation, imagining twelve versions of himself appearing under Claudia’s balcony. The conceit gives the song’s complaint a visual escalation and lets the fictional performers carry a story across releases.
-
-The November 11 release identifies the video as round two of Quentin’s clash with ClaudiaGI by Extraltodeus and advertises English subtitles. The release gives the Quentin du PC performance identity.
+The video opens on a phone chat at 23:12. Left on read, Quentin du PC turns the silence into a staged confrontation, imagining twelve versions of himself turning up under Claudia's balcony. The release bills it as round two of Quentin's feud with ClaudiaGI, Extraltodeus's version of the Claudia character, and comes with French and English subtitles.
 
 ## How it was made
 
-Quentin du PC’s YouTube release lists the pipeline: his own lyrics, music from Suno, video from MiniMax H3 Max and Kling through fal.ai, and a SeedVR2 pass to bring the picture to 1080p. Claudia appears as ClaudiaGI, Extraltodeus’s version of the open character anabology created. The release states that every performer on screen is generated and that no image of a real person was used. The budget has not been disclosed.
+Quentin du PC's YouTube release lists the pipeline: his own lyrics, music from Suno, video from MiniMax H3 Max and Kling through fal.ai, and a SeedVR2 pass to bring the picture to 1080p. Claudia appears as ClaudiaGI, Extraltodeus's version of the open character anabology created. The release says Quentin, his copies and Claudia are all AI-generated characters, and that no image of a real person was used. It does not give a budget.

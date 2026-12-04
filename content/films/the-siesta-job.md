@@ -19,12 +19,12 @@ watchLabel: "Watch the film on YouTube"
 production: [{"label": "Co-creators", "detail": "Tamara Llorens and Miguel Picazo, credited by Llorens.", "source": "https://www.linkedin.com/posts/tamara-llorens_dreaminacpp-aianimation-aishortfilm-activity-7475197865510813698-TAmh"}, {"label": "Tools and support", "detail": "Llorens names Seedance 2 in Dreamina, CapCut editing and Dreamina AI partner-programme support.", "source": "https://www.linkedin.com/posts/tamara-llorens_dreaminacpp-aianimation-aishortfilm-activity-7475197865510813698-TAmh"}]
 ---
 
-## Why this film matters
+## About the film
 
-A retirement-home escape gives two elderly protagonists the initiative usually reserved for young road-movie outlaws. Their bodies and their rebellious intentions pull in different directions, creating a concrete source of comedy. Llorens has uploaded the complete 2:46 film to her YouTube channel; it was first released in CLOWD’s screening room.
+An elderly couple slips out of their retirement home for an afternoon of outlaw romance and trouble. Tamara Llorens's animated dark comedy hands two pensioners the kind of getaway road movies usually give to young outlaws.
 
-## Credits and production
+The film was first released in CLOWD's screening room, and Llorens has since uploaded the complete 2:46 cut to her YouTube channel. It won Best AI Animation at the OPUS Film Awards, which credit the award to Tamara Llorens.
 
-**Tamara Llorens and [Miguel Picazo](/artists/miguel-picazo/)** co-created the film, according to Llorens’s production post. She identifies **Seedance 2 in Dreamina**, editing in **CapCut**, and support through the **Dreamina AI partner programme**. The post does not divide every production role between the two creators.
+## How it was made
 
-OPUS’s Best AI Animation result credits **Tamara Llorens**. The catalogue preserves that award wording and the separately sourced collaboration credit.
+Llorens and [Miguel Picazo](/artists/miguel-picazo/) co-created the film, according to her production post. She names **Seedance 2 in Dreamina** for the video, **CapCut** for the edit, and support from the **Dreamina AI partner programme**. The post does not say how the production roles were divided between the two.

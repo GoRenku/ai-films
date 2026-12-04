@@ -26,14 +26,14 @@ production:
     detail: "Made as an entry for ElevenLabs' ElevenCreative Competition Vol. 2 on the theme The Year of More. The release is tagged as the work of an ElevenLabs ambassador."
     source: "https://www.youtube.com/watch?v=dcsbiuGjFsY"
   - label: "Unknowns"
-    detail: "Schedule and cost have not been disclosed."
+    detail: "The release does not give the schedule or cost."
     source: "https://www.youtube.com/watch?v=dcsbiuGjFsY"
 ---
 
-## Why this film matters
+## About the film
 
-Julz takes the competition theme, The Year of More, and makes it personal: more late nights, more rejections, more getting back up. The story is a simple loop in time. A director freezes at the moment of his triumph, goes back ten years to the night he nearly quit, and thanks his younger self. The poster states the idea in one image, the two of them back to back, one holding an award and the other a camcorder.
+Julz takes the competition theme, The Year of More, and makes it personal: more late nights, more rejections, more getting back up. The story is a simple loop in time. A director freezes at the moment of his triumph, goes back ten years to the night he nearly quit, and thanks his younger self. The poster puts the idea in one image, the two of them back to back, one holding an award and the other a camcorder.
 
 ## How it was made
 
-Everything, Julz says, was made inside ElevenCreative, ElevenLabs' creative suite, from the characters and sets to every shot and voice. It is a competition entry tagged as the work of an ElevenLabs ambassador, so the platform's involvement is part of the context.
+Everything, Julz says, was made inside ElevenCreative, ElevenLabs' creative suite, from the characters, sets and props to every shot and voice. He made the film for ElevenLabs' ElevenCreative Competition Vol. 2, and the release is tagged as the work of an ElevenLabs ambassador.

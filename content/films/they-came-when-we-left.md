@@ -19,6 +19,12 @@ imageSource: "https://www.youtube.com/watch?v=pVumNsuZopg"
 production: [{"label": "Production and edit", "detail": "Vosylius wrote and directed. He lists CapCut Video Studio as the main generation tool and credits Midjourney, Premiere Pro, ElevenLabs, Kling and Dreamina as additional tools.", "source": "https://filmfreeway.com/TheycamewhenWeleft"}]
 ---
 
-## Why this work matters
+## About the film
 
-Vosylius gives an abandoned Italian village the point of view of a child who knows its former inhabitants only through stories and objects. Wonder Studios’ production note describes the filmmaker building performances from small gestures and pauses selected from longer takes.
+An alien child searches the things humans left behind for signs that they might return. Justinas Vosylius sets the film in an abandoned Italian village, seen through the eyes of a child who knows its former inhabitants only through stories and objects.
+
+CapCut has published the complete eight-and-a-half-minute film on YouTube.
+
+## How it was made
+
+Vosylius wrote and directed. He lists **CapCut Video Studio** as the main generation tool, with **Midjourney**, **Premiere Pro**, **ElevenLabs**, **Kling** and **Dreamina** as additional tools. Wonder Studios' production note describes him building performances from small gestures and pauses selected from longer takes.

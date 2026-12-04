@@ -19,12 +19,8 @@ watchUrl: "https://www.youtube.com/watch?v=CtGFvac3PQs"
 watchLabel: "Watch the full film"
 ---
 
-## Why this film matters
+## About the film
 
-The show makes personal suffering a competitive asset. Familiar fairy-tale roles help the short set up the contest without spending its runtime explaining each contestant.
+Fairy-tale characters compete on a reality show for a single ticket to Neverland, and personal suffering becomes a competitive asset. The film's chapters introduce Pinocchio, Hansel and Gretel and Mr. Wolf before the winner is announced.
 
-AI Film Festival Japan programmed the 10:00 short and awarded it **OUTSTANDING** at its 2026 edition.
-
-## Public release verified — November 19, 2026
-
-The official **WAIFF Seoul** channel publishes a complete **10:18** release, dated March 23, 2026, crediting **Heo Min, Son Minho and Kim Hanin**. Its chapter markers identify Pinocchio, Hansel and Gretel, Mr. Wolf and the winner announcement. This public cut runs longer than AIFJ’s 10:00 programme listing; both timings are preserved as source-specific rather than assumed identical edits.
+Heo Min, Son Minho and Kim Hanin made the ten-minute animated black comedy. AI Film Festival Japan programmed it and awarded it **OUTSTANDING** at its 2026 edition. The official **WAIFF Seoul** channel published the complete film on March 23, 2026.

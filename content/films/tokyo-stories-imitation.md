@@ -18,10 +18,8 @@ imageCredit: "Kentaro Osawa · TOKYO STORIES YouTube release artwork"
 imageSource: "https://www.youtube.com/watch?v=jTxfwmRcuN8"
 ---
 
-## Why this film matters
+## About the film
 
-The film uses documentary form to make invented people and details feel observed. The festival’s jury highlighted the precision of those details.
+Kentaro Osawa's TOKYO IMITATION borrows the texture of documentary for a fictional portrait, presenting invented people and details as if they had been observed. The festival jury highlighted the precision of those details.
 
-AI Film Festival Japan programmed the 11:10 short and awarded it **OUTSTANDING** at its 2026 edition.
-
-TYO’s English version runs 11:10, matching the duration in the festival programme.
+The 11-minute film was produced for TYO Inc.'s Tokyo Stories AI short-film project. AI Film Festival Japan programmed it and awarded it **OUTSTANDING** at its 2026 edition.

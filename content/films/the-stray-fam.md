@@ -32,12 +32,12 @@ production:
     source: "https://capcut.creaite26.com/"
 ---
 
-## Why this film matters
+## About the film
 
-THE STRAY FAM tells a small tragedy from the survivor's side. A family of strays lives in a city alley until the night the mother does not come home, and the story is given to Luna, the little sister, as a memory. Framing it that way lets a three-and-a-half-minute film carry a mother, a brother and a loss without needing to stage all of it; the opening line, about the most beautiful sound in the world being a plastic bag, sets the scale at a kitten's height.
+THE STRAY FAM tells a small tragedy from the survivor's side. A family of strays lives in a city alley until the night the mother does not come home, and the story is told by Luna, the little sister, as a memory. The opening line, about the most beautiful sound in the world being a plastic bag, sets the story at a kitten's height.
 
-Cea closes on a plain request to viewers: look twice at the strays on your street and clear away traps and hazards.
+Julius Cea, who posts as Julz, closes on a plain request to viewers: look twice at the strays on your street, and clear away traps and hazards.
 
 ## How it was made
 
-Julius Cea, who posts as Julz, made the film for CapCut's CRE[AI]TE festival, where it was named a Spotlight Selection. He says it was created entirely with AI in CapCut Video Studio, with original characters built to look like stop-motion puppets and modelled on his own cats. The release artwork credits Seedance 2.0. Voice and music sources have not been disclosed.
+Cea made the film for the Film category of CapCut's CRE[AI]TE 2026 festival, where it was named one of 20 Spotlight Selections. He says it was created entirely with AI in CapCut Video Studio, with original characters designed to look like handcrafted gothic stop-motion puppets and modelled on his own cats. The release artwork credits Seedance 2.0. The release does not say where the voice and music came from.

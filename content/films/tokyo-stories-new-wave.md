@@ -18,10 +18,8 @@ imageCredit: "Arata Fukoe · artwork via AI Film Festival Japan"
 imageSource: "https://www.aifilm.jp/nominations_en.html"
 ---
 
-## Why this film matters
+## About the film
 
-Fukoe uses a consistent visual approach to hold the city portrait together. The festival jury singled out how that approach carried Tokyo’s energy.
+Arata Fukoe's TOKYO NEW WAVE is a city portrait built around the energy of Tokyo, held together by a consistent visual approach. The festival jury singled out how that approach carried the city's energy.
 
-AI Film Festival Japan programmed the 5:45 short and awarded it **OUTSTANDING** at its 2026 edition.
-
-The official English version runs about 5:42. The festival programme lists 5:45.
+The film was produced for TYO Inc.'s Tokyo Stories AI short-film project. AI Film Festival Japan programmed it and awarded it **OUTSTANDING** at its 2026 edition. The official English version runs about 5:42.

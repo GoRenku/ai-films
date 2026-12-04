@@ -19,10 +19,12 @@ imageSource: "https://aifilm.jp/spring.html"
 runtimeMinutes: 2.8667
 ---
 
-## Why this film matters
+## About the film
 
-The festival describes the tree as a fixed point from which Yeh imagines a century of change. That device gives a visual through-line to a future that the filmmaker can approach at several scales.
+Ivan Yeh made The Tree around AI Film Festival Japan's theme, Imagine 2126. The festival describes the tree as a fixed point from which Yeh imagines a century of change.
 
-## Public release verified — November 19, 2026
+The festival publishes the complete 2:52 film on its official YouTube channel, uploaded on May 15, 2026.
 
-AI Film Festival Japan publishes the complete **2:52** cut in its official channel, explicitly labeled FULL MOVIE. Its description credits Ivan Yeh and names **LTX Studio** and **KlingAI**, without model versions or a complete tool inventory. The upload is dated May 15, 2026; this check does not establish a new release.
+## How it was made
+
+The festival's description credits Ivan Yeh and names **LTX Studio** and **KlingAI**, without model versions.

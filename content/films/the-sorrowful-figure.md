@@ -20,16 +20,14 @@ sources: [{"label": "Full film, premise and credits", "url": "https://www.youtub
 production: [{"label": "Direction and writing", "detail": "Directed by Guillermo Miranda and Javier de la Chica; written by de la Chica and Álex Rey.", "source": "https://www.youtube.com/watch?v=Ixj6Zu9bahU"}, {"label": "Storyboard and visual work", "detail": "Víctor Ponce is assistant director and storyboard artist. Javier de la Chica is credited for art direction and AI animation.", "source": "https://www.youtube.com/watch?v=Ixj6Zu9bahU"}, {"label": "Music, edit and sound", "detail": "Carlos Bonito composed the original music. Guillermo Miranda handled editing and sound; Miguel Galván was assistant editor.", "source": "https://www.youtube.com/watch?v=Ixj6Zu9bahU"}, {"label": "Voices", "detail": "Arturo Liberos and Juan Rabadán are the credited voice cast.", "source": "https://www.youtube.com/watch?v=Ixj6Zu9bahU"}, {"label": "Production and operations", "detail": "Contanimation Films and Magnific Originals produced the film. Mercedes Santalla led operations; Joaquin Cuenca, Jose Florido and Angela Sarria are executive producers.", "source": "https://www.youtube.com/watch?v=Ixj6Zu9bahU"}]
 ---
 
-**La Triste Figura**, the first short in **Contanimation TV**, adapts Don Quixote’s encounter with the windmills. The full upload runs approximately **11 minutes 35 seconds**, including credits.
+## About the film
 
-## Why this film matters
+**La Triste Figura**, the first short in **Contanimation TV**, retells Don Quixote's encounter with the windmills. In the filmmakers' telling, the giants Quixote imagines become visible: his battle is staged at the scale of an epic, while Sancho's view of the same afternoon supplies the comedy.
 
-The filmmakers’ premise is a strong example of using visual form to express an unreliable point of view. Rather than observing Quixote’s delusion only from the outside, the story gives his imagined battle the scale of an epic. Sancho’s perspective supplies the comic counterweight.
+Guillermo Miranda and Javier de la Chica directed, from a script by de la Chica and Álex Rey, with Arturo Liberos and Juan Rabadán as the voices. The full upload runs about **11 minutes 35 seconds**, including credits.
 
-That is a concrete reason for the film’s spectacle: it belongs to a character’s interpretation of reality. The extensive named credits also make this a useful production reference for directors combining generated animation with specialist contributions.
+## How it was made
 
-## Production disclosures and limits
+Contanimation Films and Magnific Originals produced the film, and the release credits each role. Víctor Ponce is assistant director and storyboard artist, and de la Chica is credited for art direction and AI animation. Carlos Bonito composed the original music; Miranda handled editing and sound, with Miguel Galván as assistant editor. Mercedes Santalla led operations, and Joaquin Cuenca, Jose Florido and Angela Sarria are executive producers.
 
-The original release supplies the role-by-role credits above. They are disclosed credits, not an independently verified total crew count. Exact generation models, software versions, budget and production duration are not specified. Magnific’s co-production credit does not establish which of its models was used.
-
-Full-release playback was checked on September 25. This entry describes the documented premise and process; it is not a completed critical viewing.
+The release does not name the generation models or software, or give the budget or production time.

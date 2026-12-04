@@ -20,9 +20,12 @@ production: [{"label": "Shot continuity", "detail": "The creator reports 44 shot
 musician: "Sadie"
 ---
 
-## Why this work matters
+## About the video
 
+A café worker dreams of a fairy tale, then wonders whether she wants one. **Is That Too Much to Ask?** is an original song credited to Sadie, the performer persona of JeffTriesThings' earlier [Lately](/films/jeff-untitled-music-video/), and the video follows one recurring character through the song, with princess cameos along the way.
 
-The maker describes a complete original-song video built from 44 shots, with one recurring character and princess cameos. Keeping one protagonist identifiable across that many cuts lets the audience follow her as the settings and other characters change. An early shot frames her at a counter as an animated star trails across the image.
+The maker released it on YouTube on November 11. It runs about 3:37.
 
-It runs about 3:37. The X post that first carried it gave no title; the maker's November 11 YouTube release names it **Is That Too Much to Ask?**, an original song credited to Sadie, the same performer persona as his earlier [Lately](/films/jeff-untitled-music-video/). The tools for this cut are not named.
+## How it was made
+
+The maker says the video is built from 44 shots, with one recurring character, cut to the original song. The release does not name the tools.

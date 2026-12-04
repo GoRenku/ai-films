@@ -18,10 +18,12 @@ imageCredit: "Masaaki Uchino · TOKYO ECHO · TOKYO STORIES YouTube release thum
 imageSource: "https://www.youtube.com/watch?v=JIP9nM1e92A"
 ---
 
-## Why this film matters
+## About the film
 
-The short makes a city portrait out of the people who imagine it. It uses invented bodies to carry feelings gathered from accounts of the real city.
+TOKYO ECHO makes a city portrait out of the people who imagine it. Masaaki Uchino gathers young people's online accounts of Tokyo and gives their feelings to fictional figures on screen.
 
-AI Film Festival Japan programmed the 5:00 short and awarded it **SPECIAL MENTION** at its 2026 edition.
+The five-minute film is part of TYO Inc.'s Tokyo Stories project. AI Film Festival Japan programmed it and awarded it **SPECIAL MENTION** at its 2026 edition.
 
-TYO’s official release runs about five minutes. Uchino’s production note describes drawing on online comments about Tokyo to build fictional characters.
+## How it was made
+
+TYO produced the film for its Tokyo Stories AI short-film project. In his [production note](https://note.com/tokyostories_tyo/n/na5e667643a63), Uchino describes drawing on online comments about Tokyo to build the fictional characters.
