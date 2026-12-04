@@ -19,12 +19,14 @@ sources: [{"label": "Complete original, December 2025 upload and tool list", "ur
 production: [{"label": "Authorship", "detail": "The Chroma submission credits the film to Loïc Ramboanasolo and links the same YouTube Short published on the Tell me Songs channel, which also hosts his LEELOO trailer. No other crew is credited.", "source": "https://watch.chromaawards.com/submission/cbf4b16e-090f-4aab-9595-b512569134cd"}, {"label": "Tools named by the maker", "detail": "The release lists Kling, Hailuo Minimax, Midjourney, Freepik, Google Veo, Higgsfield, Magnific, Suno and ElevenLabs; the Chroma submission names Google, Kling AI and OpenArt. Neither says which tools produced which shots.", "source": "https://www.youtube.com/watch?v=EvS0424JWP8"}]
 ---
 
-## Why this film matters
+## About the film
 
-Remember Me works in the micro-drama format: vertical, two minutes and built for phone viewing, a format usually associated with serialised melodrama. It applies those constraints to a single high-stakes premise of being erased from other people's memory and fighting to be remembered. The test is whether that emotional arc can resolve inside a format designed for speed.
+Someone the whole world has forgotten must risk everything to make the people they love remember. *Remember Me* tells that story as a vertical micro-drama, two minutes long and made for watching on a phone.
 
-The Chroma Awards gallery lists it as the **first-place winner in Film - Micro-Dramas** in Season 1.
+Loïc Ramboanasolo released the film in December 2025. The Chroma Awards gallery lists it as the **first-place winner in Film - Micro-Dramas** in Season 1.
 
-## Production evidence
+## How it was made
 
-The release names a broad tool list, but no model versions, collaborators or budget. Credit rests on the organiser's submission page. This entry relies on the organiser's premise and the release description; the journal has not watched the complete film.
+The Chroma submission credits the film to Ramboanasolo and names no other crew. It links the same YouTube Short, published on the Tell me Songs channel, which also hosts his LEELOO trailer.
+
+The release lists Kling, Hailuo Minimax, Midjourney, Freepik, Google Veo, Higgsfield, Magnific, Suno and ElevenLabs; the Chroma submission names Google, Kling AI and OpenArt. Neither says which tools produced which shots, and the release gives no model versions, collaborators or budget.

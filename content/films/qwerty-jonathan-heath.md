@@ -15,8 +15,12 @@ sources: [{"label": "DISRUPT AI Film Festival — complete film", "url": "https:
 production: [{"label": "Credits and tools", "detail": "The festival credits Jonathan Heath. It has not published other credits, the tools used or a production account. DISRUPT required generative AI to create the core creative elements, with conventional editing allowed for the final cut.", "source": "https://daiff.com.au/about"}]
 ---
 
-## Why this film matters
+## About the film
 
-QWERTY won Best Short Film, the under-three-minute category, at the 2026 DISRUPT AI Film Festival. Two jurors single it out in the festival's report. Lee Hickin of Australia's National AI Centre says it stood out for an original concept and for sound, editing and mix that made him forget he was judging AI. Tessa Conrad calls it laugh-out-loud funny and a blend of film styles.
+Jonathan Heath's *QWERTY* won Best Short Film, the under-three-minute category, at the 2026 DISRUPT AI Film Festival in Australia. In the festival's report, Lee Hickin of Australia's National AI Centre says it stood out for an original concept and for sound, editing and mix that made him forget he was judging AI. Tessa Conrad calls it laugh-out-loud funny and a blend of film styles.
 
-The festival published the complete three-minute film on its YouTube channel on November 18. No synopsis, credits or tools have been published. The release thumbnail is a small frame on black, so there is no artwork here yet.
+The festival published the complete three-minute film on its YouTube channel on November 18.
+
+## How it was made
+
+DISRUPT required entrants to create the core creative elements with generative AI, with conventional editing allowed for the final cut. The festival has not published a synopsis, other credits or the tools Heath used.

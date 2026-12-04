@@ -12,8 +12,10 @@ sources: [{"label": "Official film or programme", "url": "https://www.sparknify.
 production: []
 ---
 
-## Why this film matters
+## About the film
 
-The short appears in both OMNI’s awards and Sparknify’s short-film programme. OMNI’s score award makes the work a lead for following the relationship between Liang’s sound and image choices. Neither listing identifies the score’s production tools.
+Jiayang Liang's *Peking Opera Paradise* won Best Score at OMNI Hyperphantasia. The short also appears in Sparknify's short-film programme.
 
-Public full-film playback is unverified.
+## How it was made
+
+Neither festival listing names the tools behind the score.

@@ -19,12 +19,12 @@ sources: [{"label": "Complete film on Runway's channel", "url": "https://www.you
 production: [{"label": "Credits and release", "detail": "Runway credits John Kirk Kelly; the festival listing gives no runtime, and its June 19, 2026 upload runs 3:34.", "source": "https://aif.runwayml.com/"}, {"label": "Unknown production details", "detail": "Runway's materials do not disclose models, tools, collaborators or budget.", "source": "https://www.youtube.com/watch?v=gtfeGwwnxFI"}]
 ---
 
-## Why this film matters
+## About the film
 
-Simiyu, Lies and Happiness works as an ensemble portrait rather than a plot: thoughts and moments from the lives of guests and workers around one inn in Australia in the early 1980s. Period atmosphere and a specific place carry the film, which makes it a test of restraint and observation in generated imagery.
+John Kirk Kelly’s *Simiyu, Lies and Happiness* is an ensemble portrait: thoughts and moments from the lives of guests and workers connected to one inn in Australia in the early 1980s.
 
-Runway's 2026 AI Festival gave it a **Merit** and hosts the full film.
+Runway's 2026 AI Festival gave it a **Merit** and hosts the full film on its channel.
 
-## Production evidence
+## How it was made
 
-Only the credit, synopsis and runtime are established. The journal has not watched the complete film.
+Runway's materials do not list the models, tools, collaborators or budget.

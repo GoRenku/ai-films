@@ -68,26 +68,24 @@ episodes:
     source: "https://www.youtube.com/watch?v=drZuq0JVJgM"
 ---
 
-## Why this series matters
+## About the series
 
-Episode 1, **She Came Back**, gives a reunion an immediate social obstacle. Aubrey returns to Ren’s struggling Cornish café after three years away, accompanied by her mother and with a fiancé expected to arrive. The shared past and the work of catering a party occupy the same small setting.
+Aubrey comes back to Ren’s struggling Cornish café after three years away, with her mother beside her and a fiancé due to follow. In Episode 1, **She Came Back**, their shared past and the work of catering a party have to fit into the same small place. GlassWeaver Productions calls SALT a slow-burn British sapphic drama.
 
-The checked opening recalls the women’s earlier intimacy; a later café sequence seats Aubrey beside her mother across the service counter. That change in grouping makes the reunion public and constrained. It is an authored, approximately fourteen-minute drama rather than an isolated character test.
+GlassWeaver published the first episode, about fourteen minutes long, on **November 18, 2026**. The creator’s description notes intimate scenes and references to eating disorders.
 
-## Release and credits
+## How it was made
 
-GlassWeaver Productions published the complete first episode **November 18, 2026**. The original description calls SALT a slow-burn British sapphic drama and announces Episode 2 without giving a date. It discloses AI video production but does not name individual filmmakers, performers, exact generation models, team size or budget. A music attribution on the release identifies **Tragic Cello by Ashot Danielyan**; this is not a complete soundtrack credit list.
-
-The creator’s description notes intimate scenes and references to eating disorders.
+The episode descriptions say the series was made with AI video. They do not name individual filmmakers, performers, generation models, team size or budget. A music attribution on Episode 1 identifies **Tragic Cello by Ashot Danielyan**.
 
 ## Episode 2: The Lift Home
 
-The second episode followed six days later, on **November 24**, at about 14 minutes. It moves the story out of the café: a tasting at the white house, a meeting that is less accidental than it looks, and a drive home in the rain with the couple’s old song on the radio. Freddie, the fiancé the first episode kept offstage, now arrives early and cuts it short. As in the first episode, the description sets the private reunion against other people’s plans for the couple.
+The second episode followed six days later, on **November 24**, at about 14 minutes. It moves the story out of the café: a tasting at the white house, a meeting that is less accidental than it looks, and a drive home in the rain with the couple’s old song on the radio. Freddie, the fiancé the first episode kept offstage, arrives early and cuts it short.
 
-GlassWeaver now releases each episode a week early to Patreon members and says that, from Episode 5, members will get an extended cut with scenes removed from the YouTube version. The YouTube episodes are the editions listed here. The release still names no individual filmmakers or models. Episode 3 is announced without a date.
+GlassWeaver now releases each episode a week early to Patreon members and says that, from Episode 5, members will get an extended cut with scenes removed from the YouTube version.
 
 ## Episodes 3 and 4: Sun Cream and The Regatta
 
-**Sun Cream** (December 2) finally puts Ren and Aubrey on the boat Ren promised her three summers ago, and ends with a sketchbook Ren should not open. **The Regatta** (December 3, about 11 minutes) turns on that sketchbook: Ren hands it back, the harbour regatta comes round, and Aubrey asks her to dance, as a joke. Then every light in the harbour goes out. Four episodes in, the series keeps building each instalment around one public occasion, a party, a tasting, a boat trip, a regatta, that forces the two women into the same space with other people watching.
+**Sun Cream** (December 2) finally puts Ren and Aubrey on the boat Ren promised her three summers ago, and ends with a sketchbook Ren should not open. **The Regatta** (December 3, about 11 minutes) turns on that sketchbook: Ren hands it back, the harbour regatta comes round, and Aubrey asks her to dance, as a joke. Then every light in the harbour goes out.
 
-The descriptions still name no individual filmmakers or models. Episode 5 is announced without a date.
+Each instalment so far gathers the two women around one occasion, a party, a tasting, a boat trip, a regatta, with other people watching. Episode 5 is announced without a date.

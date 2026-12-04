@@ -20,12 +20,12 @@ episodeNoun: "Part"
 episodes: [{"status": "Watch now", "watchUrl": "https://www.youtube.com/watch?v=Er6uw7sCILU", "source": "https://www.youtube.com/watch?v=Er6uw7sCILU", "runtimeMinutes": 22.89802, "releasedOn": "2026-07-19", "number": 1}, {"status": "Watch now", "watchUrl": "https://www.youtube.com/watch?v=D5t-qDBAkCk", "source": "https://www.youtube.com/watch?v=D5t-qDBAkCk", "runtimeMinutes": 15.69702, "releasedOn": "2026-07-25", "number": 2}, {"status": "Watch now", "watchUrl": "https://www.youtube.com/watch?v=4gRNgoU4bg0", "source": "https://www.youtube.com/watch?v=4gRNgoU4bg0", "runtimeMinutes": 19.34702, "releasedOn": "2026-08-15", "number": 3}, {"status": "Watch now", "watchUrl": "https://www.youtube.com/watch?v=enP5PVl3MQ0", "source": "https://www.youtube.com/watch?v=enP5PVl3MQ0", "runtimeMinutes": 19.29802, "releasedOn": "2026-08-22", "title": "Final"}]
 ---
 
-## Why this series matters
+## About the series
 
-**Sho** begins as an ordinary man before discovering a forgotten identity as **Raiden**. Scarlet, the warrior Dark and giant creatures pull that identity into conflict. The ongoing question is what a recovered power means for a person and the people around him, giving the armored action a continuing character problem.
+**Sho** is an ordinary man until he discovers a forgotten identity as **Raiden**. Scarlet, the warrior Dark and giant creatures draw him into a conflict between armored warriors, monsters and ancient powers, and the story follows what that recovered power means for him and the people around him.
 
-The original channel provides **Parts 1–3 and Final**, released July 19–August 22. All four complete releases are publicly playable; the finale is kept under its actual title rather than an invented episode number. This is a separate story from the studio’s [ATLAS](/films/atlas/), despite a recurring protagonist name and related visual interests.
+Sho AI Studio released the series on its channel in four complete parts, **Parts 1–3 and Final**, between July 19 and August 22. It is a separate story from the studio’s [ATLAS](/films/atlas/), though the protagonist's name recurs.
 
-The maker identifies their own story, designs, dialogue, scene direction, music direction and final edit, and lists **Seedance, Leonardo AI, OpenArt and Suno AI**. The exact visual/audio allocation and versions are not given. No human singer, total crew or cost is inferred from that list.
+## How it was made
 
-Expanded original descriptions, current full playback, dates, measured durations and release artwork were checked. No full-series critical viewing is claimed.
+The maker credits themself with the story, characters, designs, dialogue, scene and music direction and the final edit. The release lists **Seedance, Leonardo AI and OpenArt** for generated media and **Suno AI**, under a Pro Plan, for the original ending song. It does not say which tool made which shots, or give versions, performers, team size or budget.

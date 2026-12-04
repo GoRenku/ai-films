@@ -19,10 +19,10 @@ imageCredit: "Official WAIFF release artwork"
 imageSource: "https://vimeo.com/1167445152"
 ---
 
-## Why this film matters
+## About the film
 
-Doicov describes a courtship disrupted by technology. The film puts the spectacle of virtual space to work as a contrast with the simplicity of a real encounter.
+Marius Doicov describes *RendAI-vous* as a courtship disrupted by technology: an encounter that sets the spectacle of a fantastical virtual world against the simplicity of meeting in person.
 
-## Public release verified — November 19, 2026
+## June 10, 2026 — on WAIFF's YouTube channel
 
-The official **WAIFF** channel supplies a complete, playable **5:13** release under **RendAI vous, DOICOV MARIUS (MEILLEUR FILM JEUNESSE)**, dated June 10, 2026. This provides a current public alternative to the previously linked Vimeo release without changing the recorded film year.
+The official **WAIFF** channel published the complete film on June 10, 2026, under the title **RendAI vous, DOICOV MARIUS (MEILLEUR FILM JEUNESSE)**. The film also has a [Vimeo release](https://vimeo.com/1167445152).

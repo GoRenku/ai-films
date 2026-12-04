@@ -16,15 +16,15 @@ imageSource: "https://www.magnific.com/originals/roots"
 discoveredAt: "2026-10-21"
 lastVerifiedAt: "2026-11-26"
 sources: [{"label": "Magnific — complete animated short (YouTube)", "url": "https://www.youtube.com/watch?v=ik930OI9AN0"}, {"label": "Official full-film player, synopsis and studio credit", "url": "https://www.magnific.com/originals/roots"}, {"label": "Original studio catalogue", "url": "https://www.magnific.com/originals"}]
-production: [{"label": "Authorship and viewing scope", "detail": "The official page identifies Roots as a 2026 animated short created by Magnific Studios. The full Watch now player runs 4:41, distinct from the page’s looping 32-second background preview. An exact premiere date is not established by the listing.", "source": "https://www.magnific.com/originals/roots"}, {"label": "Character continuity", "detail": "The official character gallery distinguishes child, teen, adult and old Fredo, alongside family members. These are fictional-character listings, not established human performer credits. The release gives a concrete continuity problem across ages.", "source": "https://www.magnific.com/originals/roots"}, {"label": "Production limits", "detail": "Magnific identifies its in-house multidisciplinary team as the creator. Individual directing/writing credits, exact models, human crew size, production time and budget are not supplied in the checked film page. Suggested platform workflows are not evidence that this film used every advertised tool.", "source": "https://www.magnific.com/originals/roots"}]
+production: [{"label": "Authorship and release", "detail": "The official page identifies Roots as a 2026 animated short created by Magnific Studios. The full film runs 4:41.", "source": "https://www.magnific.com/originals/roots"}, {"label": "Characters across ages", "detail": "The official character gallery shows Fredo as a child, a teenager, an adult and an old man, alongside members of his family.", "source": "https://www.magnific.com/originals/roots"}, {"label": "Team and unknowns", "detail": "Magnific identifies its in-house multidisciplinary team as the creator. The film page does not give individual directing or writing credits, models, crew size, production time or budget.", "source": "https://www.magnific.com/originals/roots"}]
 ---
 
-The official **2026** release runs about **4:41**. Magnific published it on YouTube on March 3 and also hosts it on its Originals page.
+## About the film
 
-## Why it matters
+Fredo’s bond with a tree carries his family’s memory across childhood and later life. Magnific’s character gallery follows Fredo as a child, a teenager, an adult and an old man, alongside his family.
 
-A tree gives Fredo’s family story a physical point of continuity. The same place and growing object can hold a memory while the people around it age. The official character gallery makes that construction visible through child, teen, adult and old versions of Fredo, rather than relying on an anonymous sequence of sentimental images.
+**Magnific Studios** published the 4:41 short on YouTube on March 3 and also hosts it on its Originals page.
 
-The film’s imagery and its family premise give a specific reason to follow the studio beyond a platform showcase. At the same time, the surrounding tool suggestions are marketing: they do not establish the exact production pipeline. **Magnific Studios** is the verified creator; missing individual credits remain unknown instead of blocking an otherwise identifiable complete release.
+## How it was made
 
-The original synopsis, character gallery, full player duration, current playback, sampled footage and artwork were checked. This introduction does not claim a complete audiovisual critical review.
+Magnific credits the film to its in-house multidisciplinary team. The film page does not give individual directing or writing credits, the models, crew size, production time or budget.

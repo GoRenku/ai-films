@@ -19,8 +19,10 @@ imageSource: "https://www.odinseyeent.com/post-truth"
 imageFit: "contain"
 ---
 
-## Why this film matters
+## About the film
 
-This is an essay-film use of AI, where the principal task is constructing an argument. The question to carry into a viewing is whether the images clarify its ideas or deliberately unsettle our trust in them.
+*Post Truth* is a feature-length essay documentary about information overload and how unstable truth has become. Antalya’s official programme lists it as a 102-minute Turkish production in English, and the distributor BASKA SINEMA announced a Turkish theatrical release on July 11, 2025.
 
-Antalya’s official programme records a 102-minute Turkish production in English. Distributor BASKA SINEMA announced a Turkish theatrical release on July 11, 2025. A current full-film stream has not been verified.
+## How it was made
+
+Alkan Avcıoğlu directed, edited and composed the film, and wrote the screenplay with Vikki Bardot. Mars Prodüksiyon produced it.

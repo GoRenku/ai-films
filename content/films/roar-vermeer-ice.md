@@ -19,10 +19,10 @@ imageCredit: "Official project artwork via Higgsfield"
 imageSource: "https://higgsfield.ai/@vermeer_ice_9000/projects/roar"
 ---
 
-## Why this film matters
+## About the film
 
-The maker’s synopsis ties the dinosaur park’s spectacle to the daughter’s memory of time with her father.
+A father and daughter visit a dinosaur park in *ROAR*, a story about formative memories. The maker’s synopsis ties the park’s spectacle to the daughter’s memory of time spent with her father.
 
-## Public release verified — November 19, 2026
+## Where to watch
 
-The complete film plays publicly on the creator’s Higgsfield project page, without a sign-in requirement in the checked session. The player runs approximately **3:15**. Playback was sampled and paused; this establishes availability, not a whole-film critical review. Project asset counts and platform credits are not treated as a cash production budget.
+The complete film plays on the creator’s Higgsfield project page, without signing in, and runs about **3:15**.

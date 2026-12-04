@@ -20,10 +20,12 @@ sources: [{"label": "Original music-video release", "url": "https://www.youtube.
 production: [{"label": "Song and concept", "detail": "Javier Fan says the song was made about a future of scrolling with your mind, pitching the concept as Neuralink meeting Total Recall in an atompunk style.", "source": "https://x.com/javif4_/status/2124334719118536917"}, {"label": "Tools", "detail": "The creator's announcement credits Suno and slopcannontv. Their exact roles, other models and versions are not stated.", "source": "https://x.com/javif4_/status/2124334719118536917"}]
 ---
 
-Javier Fan's November 22 release turns a news cycle about brain-chip telepathy into a slopcore pop number. The 3:42 video, titled with the subtitle **(TELEPATHY)**, imagines "hands free, eyes white" scrolling as a mass upgrade staged with chrome helmets, headsets and raised white gloves.
+## About the video
 
-## Why this music video matters
+Javier Fan's November 22 release turns a news cycle about brain-chip telepathy into a slopcore pop number. Subtitled **(TELEPATHY)**, the video imagines "hands free, eyes white" scrolling as a cheerful mass upgrade, staged with chrome helmets, headsets and raised white gloves.
 
-The [javiexmachina](/artists/javiexmachina/) project treats each song as part of a recurring world, as in [I'M YOUR SLOP](/films/im-your-slop/). Here the creator pitches the concept as Neuralink meeting Total Recall in an atompunk style, which gives a topical joke a sustained visual idea rather than a one-off gag.
+The [javiexmachina](/artists/javiexmachina/) project treats each song as part of a recurring world, as in [I'M YOUR SLOP](/films/im-your-slop/). Fan pitches this one as Neuralink meeting Total Recall in an atompunk style.
 
-The announcement credits Suno and slopcannontv without explaining their roles. Other tools, versions and collaborators have not been disclosed.
+## How it was made
+
+Fan says he made the song about a future of scrolling with your mind. His announcement credits Suno and slopcannontv without describing their roles; it does not list other tools, versions or collaborators.

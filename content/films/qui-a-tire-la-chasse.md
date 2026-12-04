@@ -19,8 +19,12 @@ runtimeMinutes: 3.43333
 musician: "ClaudiaGI"
 ---
 
-## Why this music video matters
+## About the video
 
-A small bathroom gives ClaudiaGI an unusually specific space to perform in. Foam becomes a costume, a plunger becomes a stage prop, and the release artwork turns a splash into a frame around the singer. The joke works through the contrast between the mundane setting and the scale of the pop performance.
+In *Qui a tiré la chasse?!*, which Extraltodeus translates as “Who flushed?!”, ClaudiaGI stages a full pop performance in a small pink-tiled bathroom. Foam becomes a costume, a plunger becomes a stage prop, and the release artwork turns a splash into a frame around the singer.
 
-Extraltodeus released the 3:26 video on November 9 under the ClaudiaGI credit and translates the title as “Who flushed?!” The post jokes about fluid dynamics, while the release does not specify a film-specific model, simulation workflow, collaborators or budget.
+Extraltodeus released the video on November 9 under the ClaudiaGI credit.
+
+## How it was made
+
+The release post jokes about fluid dynamics. It does not name the models, a simulation workflow, collaborators or a budget.

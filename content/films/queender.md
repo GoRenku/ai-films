@@ -32,12 +32,12 @@ production:
     source: "https://www.youtube.com/watch?v=HcqigNrXwog"
 ---
 
-## Why this film matters
+## About the film
 
-A tiny knight discovers Queender, a magic mirror where princesses go looking for love, and decides that courage will make up for height. Dragons, awkward palace dinners and dates that do not go the way they do in fairy tales follow, until he learns that love does not always wear a crown. It is a dating-app joke told as a fairy tale, and the release artwork gives away the tone: the knight alone at a banquet, his plate empty and his date's wine spilled.
+A tiny knight discovers Queender, a magic mirror where princesses go looking for love, and decides that courage will make up for height. Dragons, awkward palace dinners and dates that do not go the way they do in fairy tales follow, until he learns that love does not always wear a crown. It is a dating-app joke told as a fairy tale.
 
-Magnific's earlier originals, such as [Candela](/films/candela/), were credited only to the studio. This one names its whole team: Mario Alonso wrote and directed it and shared the AI visuals with Marina Rueda; Rueda and Myriam Mira edited it and designed the sound; Mira wrote the music; and Cris Gómez is credited as AI creative technologist. That split, with a technologist role separate from the people generating images, is a useful picture of how a small studio team divides this work.
+Mario Alonso came up with the idea, wrote it and directed it for Magnific Studios. Where Magnific's earlier originals, such as [Candela](/films/candela/), were credited to the studio alone, Queender names its whole team.
 
 ## How it was made
 
-Magnific, an AI image and video platform, produced the film under its Magnific Originals label. The release does not say which models were used, how long the film took or what it cost.
+Magnific, an AI image and video platform, produced the film under its in-house Magnific Originals label. Alonso shared the AI visuals with Marina Rueda; Rueda and Myriam Mira edited the film and designed the sound; Mira wrote the music; and Cris Gómez is credited as AI creative technologist. Carmen Callejón and Cristina Cortés produced, with Joaquín Cuenca and Luisa Mateos as executive producers. The release does not say which models were used, how long the film took or what it cost.

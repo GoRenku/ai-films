@@ -19,10 +19,10 @@ imageCredit: "Official video thumbnail"
 imageSource: "https://www.youtube.com/watch?v=TT-2-YK5AAg"
 ---
 
-## Why this film matters
+## About the film
 
-Fini calls the work augmented performance art. Her production account says she directs herself and an actor and fencing master as real performers while using Seedance 2 through early Dreamina access to extend the action.
+Francesca Fini calls *SIMUL/ACTION #1* augmented performance art. Physical gestures and staged encounters are carried into a surreal generated space, with Fini herself and an actor and fencing master as the two real performers.
 
-## Full public player verified — November 20
+## How it was made
 
-The creator’s original full upload plays in a separate signed-out session. Its current player runs approximately **9:01**. This replaces the earlier unconfirmed catalogue timing with the measured public cut; it does not establish a new premiere or a complete critical viewing. The earlier advertising interruption was resolved.
+In her [production account](https://www.linkedin.com/posts/francesca-fini-74606882_simulaction-1-activity-7443110639100850176-Tkej), Fini says she directed the two performers and used Seedance 2, through early access on Dreamina, to extend the action.

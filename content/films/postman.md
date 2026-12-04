@@ -19,12 +19,12 @@ sources: [{"label": "Complete film on Runway's channel", "url": "https://www.you
 production: [{"label": "Credits and release", "detail": "Runway credits YUUUKI and lists the film at 7:00; its June 19, 2026 upload runs 7:00.", "source": "https://aif.runwayml.com/"}, {"label": "Unknown production details", "detail": "Models, tools, collaborators and budget are not disclosed in the festival listing or the upload.", "source": "https://www.youtube.com/watch?v=0eiwtCpNo2c"}]
 ---
 
-## Why this film matters
+## About the film
 
-POSTMAN sets an analogue gesture—delivering a letter by hand—against a world organised around efficiency. Its official artwork gives the protagonist a television for a head, so expression has to come from posture, movement and staging rather than a face.
+In a near future where letters have vanished, a protagonist finds an old letter and sets out to deliver it by hand. Runway's artwork for the film shows a robot with an old television for a head, holding a glowing envelope in a scrapyard.
 
-Runway's 2026 AI Festival gave it a **Merit** and hosts the complete animation.
+POSTMAN received a **Merit** at Runway's 2026 AI Festival, and Runway hosts the complete seven-minute animation on its channel.
 
-## Production evidence
+## How it was made
 
-Only the credit, synopsis and runtime are established. The maker is credited by the single name YUUUKI; no portfolio was confirmed. The journal has not watched the complete film.
+Runway credits the film to YUUUKI, a single name. The festival listing and the upload do not list the models, tools, collaborators or budget.

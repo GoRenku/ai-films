@@ -19,9 +19,10 @@ watchUrl: "https://www.youtube.com/watch?v=O75-62slhpU"
 watchLabel: "Watch the music video on YouTube"
 ---
 
-## Why this work matters
+## About the video
 
+In *Pas calculé*, Extraltodeus gives ClaudiaGI her own answer to Quentin du PC, who had complained in public about being ignored. She replies with a French pop comeback. The release artwork puts her on a lit field, with dancers and coloured smoke behind her, and across the two videos each fictional performer gets a point of view of their own.
 
-Extraltodeus gives ClaudiaGI her own response to Quentin du PC’s complaint about being ignored. The field, dancers and coloured smoke in the release artwork turn the answer into a public performance. Across the two videos each fictional performer gets a distinct point of view.
+## How it was made
 
-The complete original player runs about 3:31. The release names ClaudiaGI as the performing identity. Individual audio credits, exact model versions and budget are undisclosed.
+The release names ClaudiaGI as the performing identity. It does not list individual audio credits, model versions or a budget.

@@ -19,9 +19,12 @@ watchLabel: "Studio release information"
 production: [{"label": "Core team and continuity", "detail": "The Korean Film Council reports seven people and describes using Kling AI features with Photoshop to maintain character appearance and visual tone.", "source": "https://www.koreanfilm.or.kr/eng/news/news.jsp?blbdComCd=601006&mode=VIEW&seq=6439"}, {"label": "Direction and co-production", "detail": "Directed by Eekjun Yang, Juwon Jung and Shinwoo Moon, using the studio’s English credits. Produced by Mateo AI Studio and MBC C&I AI Content Lab.", "source": "https://kr.linkedin.com/posts/mateoaistudio_%EB%9D%BC%ED%8C%8C%EC%97%98-raphael-%EB%A7%88%ED%85%8C%EC%98%A4ai%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4-activity-7519108399133872128-oPm6"}]
 ---
 
-## Why this work matters
+## About the film
 
+*Raphael* follows Alexey, an android weapon built in the image of a dictator, through a post-apocalyptic world. Encounters with an unregistered child and a human bride unsettle his sense of who he is.
 
-*Raphael* follows Alexey, a weapon built in the image of a dictator, as encounters with a child and a human bride complicate his sense of identity. Keeping Alexey recognisable in quiet scenes as well as large battles is part of making that change legible.
+Mateo AI Studio and MBC C&I AI Content Lab co-produced the feature, which is directed by Eekjun Yang, Juwon Jung and Shinwoo Moon. The studio announces a **November 25, 2026** opening at Lotte Cinema in South Korea and lists an earlier opening slot at the Busan International AI Film Festival. According to the Korean Film Council, about five minutes of the film were presented at the Cannes film market.
 
-Mateo AI Studio and MBC C&I AI Content Lab co-produced the film. The studio announces a **November 25, 2026** opening at Lotte Cinema in South Korea and lists an earlier Busan International AI Film Festival opening slot. The Korean Film Council describes about five minutes presented at the Cannes film market. *The Korea Times* reports a 138-minute version and 14 months of editing. Full public playback and exact model versions remain unverified.
+## How it was made
+
+The Korean Film Council reports a core team of seven, who used Kling AI features with Photoshop to keep the characters' appearance and the visual tone consistent. *The Korea Times* reports a 138-minute version and 14 months of editing. The studio does not give model versions.

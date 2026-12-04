@@ -27,10 +27,10 @@ production:
     source: "https://www.youtube.com/watch?v=15cZ-50FvcM"
 ---
 
-## Why this film matters
+## About the film
 
-Prompted Date turns a technical habit into a comedy of manners. Ned, dumped on a blind date, prompts his ideal partner into being and then keeps revising her, and the joke depends on the same character changing visibly from edit to edit while staying recognisably herself.
+Dumped on a blind date, Ned opens his laptop and prompts the perfect girl into being. Then he edits her, again and again. Julz Cea's comedy of manners runs just under two and a half minutes.
 
 ## How it was made
 
-That is also the production problem. Julz says the woman was built from more than twelve chained edits of one image in Seedream 5.5 and animated with Seedance 2.5, all on PixVerse's canvas. The film was made under PixVerse's creator partner programme.
+Julz says the woman was built from more than twelve chained edits of one image in Seedream 5.5, then animated with Seedance 2.5, all on PixVerse's canvas. The film was made under PixVerse's creator partner programme.

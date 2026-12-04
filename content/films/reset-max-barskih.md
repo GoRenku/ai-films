@@ -26,16 +26,16 @@ production:
     detail: "Barskih says he made the film alone with AI as his crew: every frame, voice and sound was generated, while the story, shot list, cutting rhythm and colour were his decisions. Made with Higgsfield."
     source: "https://www.youtube.com/watch?v=BMLTQ0ouz1U"
   - label: "Contest"
-    detail: "Submitted to the Higgsfield Film Festival, according to the release. A submission is not an award."
+    detail: "Submitted to the Higgsfield Film Festival, according to the release."
     source: "https://www.youtube.com/watch?v=BMLTQ0ouz1U"
 ---
 
-## Why this film matters
+## About the film
 
 RESET is a two-hander at the end of the world. The universe has decided to return Earth to its beginning, because given the freedom to choose, its peoples chose dominion over love in every age. On the Moon the planet's last two rulers, a queen of light and a king of fire, heirs to a war older than memory, meet to argue about a verdict that cannot be changed.
 
-Barskih's director's statement names what he was trying to prove: that an AI film can be quiet, can hold a frame and trust a face, and can let two characters look at each other while a world ends behind them. Eleven minutes of conversation between two figures is close to the opposite of the montage most generated films rely on.
+In his director's statement, Max Barskih says he wanted the film to be quiet: to hold a frame, trust a face and let two characters look at each other while a world ends behind them.
 
 ## How it was made
 
-Barskih says he made the film alone, with artificial intelligence as his crew. Every frame, voice and sound was generated, and he lists what he directed: the story, the shot list, the rhythm of each cut, the silences and the colour of every image. Kostiantyn Semerei is credited with colour correction. The film was made with Higgsfield and submitted to the Higgsfield Film Festival; the specific models have not been named.
+Barskih says he made the film alone, with artificial intelligence as his crew. Every frame, voice and sound was generated, and he lists what he directed: the story, the shot list, the rhythm of each cut, the silences and the colour of every image. Kostiantyn Semerei is credited with colour correction. The film was made with Higgsfield and submitted to the Higgsfield Film Festival. The release does not name the specific models.

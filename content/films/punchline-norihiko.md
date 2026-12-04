@@ -19,10 +19,8 @@ imageCredit: "Norihiko Mizushima · official YouTube thumbnail"
 imageSource: "https://www.youtube.com/watch?v=PKsIGYya2xI"
 ---
 
-## Why this film matters
+## About the film
 
-The premise makes comic timing a story problem. The friends have to learn how to listen and leave space for each other if they want a laugh.
+Two high school students whom everyone fears try their hand at manzai, the Japanese two-person comedy form. To get a laugh, they have to learn to listen and leave space for each other.
 
-AI Film Festival Japan programmed the 11:01 short and awarded it **OUTSTANDING** at its 2026 edition.
-
-Norihiko’s official YouTube release matches the festival’s 11-minute cut.
+AI Film Festival Japan programmed Norihiko Mizushima's 11-minute short and gave it an **OUTSTANDING** award at its 2026 edition. Mizushima has released the full film on YouTube.
