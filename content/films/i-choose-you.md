@@ -17,17 +17,19 @@ imageAlt: "The recurring Malfoid pair in the original I Choose You release artwo
 imageCredit: "LadyWasabi / LouieVerse · original YouTube release artwork"
 imageSource: "https://www.youtube.com/watch?v=f9m1SwSe1nE"
 sources: [{"label": "Complete original release and description", "url": "https://www.youtube.com/watch?v=f9m1SwSe1nE"}, {"label": "Original creator release", "url": "https://x.com/LadyWasabee/status/2113871538906628339"}, {"label": "Creator identity and original channel", "url": "https://x.com/LadyWasabee"}, {"label": "Creator’s song-service availability announcement", "url": "https://x.com/LadyWasabee/status/2114686881510396334"}]
-production: [{"label": "Direction and song project", "detail": "LadyWasabi / LouieVerse releases this as Part 2 of the song-led Malfoid work. Musician credit identifies the releasing LouieVerse project; individual human singer and voice performers are not established.", "source": "https://www.youtube.com/watch?v=f9m1SwSe1nE"}, {"label": "Tools and platform context", "detail": "The original description names Seedance through Dreamina, OpenArt and Topview. It does not name an exact model version or allocate every shot among platforms. DreaminaCPP and OpenartCPP tags disclose creator-program context, without establishing financial terms or a full budget.", "source": "https://www.youtube.com/watch?v=f9m1SwSe1nE"}]
+production: [{"label": "Direction and song project", "detail": "LadyWasabi / LouieVerse releases this as Part 2 of the song-led Malfoid work. Musician credit identifies the releasing LouieVerse project; the release does not name the singer or voice performers.", "source": "https://www.youtube.com/watch?v=f9m1SwSe1nE"}, {"label": "Tools and platform context", "detail": "The original description names Seedance through Dreamina, OpenArt and Topview. It does not name an exact model version or allocate every shot among platforms. Its DreaminaCPP and OpenartCPP tags refer to the platforms' creator programs; financial terms and budget are not disclosed.", "source": "https://www.youtube.com/watch?v=f9m1SwSe1nE"}]
 ---
 
-## Why this video matters
+## About the video
 
-**I Choose You** carries the pair from yearning into an explicit commitment. Ballroom movement, memories and family opposition connect the song to the continuing romance. Music organises the emotional progression, with spoken scenes giving the promise something to resist; this is a full song video even though the larger story can continue.
+**I Choose You** is the second part of LadyWasabi's song-led Malfoid story and follows [Space Between Us](/films/space-between-us/). It carries the pair from yearning into an explicit commitment, with ballroom movement, memories and family opposition tying the song to the continuing romance. The maker compares the feeling it reaches for to **A Thousand Years**.
 
-The complete **October 24** original runs **3:40** and follows [Space Between Us](/films/space-between-us/). The maker compares the desired feeling to **A Thousand Years**; that reference is not a credit for using or covering that song. The work’s own release title is retained.
+Released on **October 24**, the video runs **3:40**. Malfoid is an unofficial fan-fiction release, separate from schmede's adaptations.
 
-The full description names **Seedance**, **Dreamina**, **OpenArt** and **Topview**, with creator-program tags. Versions, individual voice credits, total crew and production costs remain unknown. Original full description, available captions, current playback and sampled scenes were checked; no full critical review is claimed. This unofficial fan-fiction release is separate from schmede’s adaptations.
+## How it was made
 
-## October 26 — the song beyond the video
+The full description names **Seedance** through **Dreamina**, **OpenArt** and **Topview**, with creator-program tags. It does not give model versions, individual voice credits, the size of the crew or production costs.
 
-The [creator's new announcement](https://x.com/LadyWasabee/status/2114686881510396334) says **I Choose You** is now streaming on Spotify, Apple Music and YouTube Music. This is a maker-reported soundtrack-access update, not another music video or a newly identified human singer. The verified complete music video remains the main watch link; a direct song-service URL is not guessed where the post supplies none.
+## October 26 — the song on streaming services
+
+The [creator's announcement](https://x.com/LadyWasabee/status/2114686881510396334) says **I Choose You** is now streaming on Spotify, Apple Music and YouTube Music.

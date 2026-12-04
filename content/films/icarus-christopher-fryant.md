@@ -20,19 +20,19 @@ sources:
     url: "https://www.youtube.com/watch?v=RSc0rnne5fw"
 production:
   - label: "Direction and generation"
-    detail: "Christopher Fryant’s original upload says he created the video with RunwayML. It does not identify a model/version, additional crew, voice performers, schedule or budget; those details are not inferred from his later work."
+    detail: "Christopher Fryant’s original upload says he created the video with RunwayML. It does not identify a model or version, additional crew, voice performers, schedule or budget."
     source: "https://www.youtube.com/watch?v=RSc0rnne5fw"
   - label: "Licensed song"
-    detail: "The original description identifies How Do You Feel? by Wave System and says the music was licensed through Musicbed. This is the filmmaker’s licensing statement, not a claim that the music was AI-generated."
+    detail: "The original description identifies How Do You Feel? by Wave System and says the music was licensed through Musicbed."
     source: "https://www.youtube.com/watch?v=RSc0rnne5fw"
 ---
 
-## Why this music video matters
+## About the video
 
-A solitary figure repeatedly faces luminous landscapes and fire. The opening’s silhouetted body and warm light return in a much harsher form when flames fill the frame. This recurring relationship between body, light and danger gives the song-length cut a sustained visual motif rather than making it a loop or a collection of unrelated capability tests.
+Christopher Fryant made Icarus for Wave System's How Do You Feel?, setting a solitary figure against luminous landscapes and fire. He labels the release both an AI short film and a music video.
 
-Fryant labels the release both an AI short film and a music video. It is catalogued here as a **music video for Wave System’s How Do You Feel?**, keeping the musician distinct from the filmmaker. It also broadens the record of Fryant’s work before the later Circadian Stories releases.
+Fryant posted it on **May 31, 2024**, before his later Circadian Stories releases. It runs about **3:40**.
 
-## Release and evidence
+## How it was made
 
-The official upload is dated **May 31, 2024**, and its current player runs approximately **3:40** (the search listing rounds to 3:41). It is a newly catalogued older work, not a November 2026 premiere. The full original description, current playback and opening, middle and late images were checked in a verified isolated, signed-out private context. No complete audiovisual critical review is claimed.
+Fryant's original upload says he created the video with RunwayML, and that the music was licensed through Musicbed. It does not name a model or version, other crew, voice performers, schedule or budget.

@@ -13,7 +13,7 @@ imageSource: "https://realista.tv/"
 discoveredAt: "2026-10-15"
 lastVerifiedAt: "2026-10-15"
 sources: [{"label": "Original episode catalogue and access", "url": "https://realista.tv/"}, {"label": "Creator sound and authorship disclosure", "url": "https://niccolosavinelli.com/"}, {"label": "Official BAIFF programme", "url": "https://programme.baiff.eu/"}]
-production: [{"label": "Music and sound", "detail": "Savinelli states that he writes, produces and mixes the score and sound design in the studio; the generated imagery does not establish AI-generated music.", "source": "https://niccolosavinelli.com/"}]
+production: [{"label": "Music and sound", "detail": "Savinelli states that he writes, produces and mixes the score and sound design in the studio.", "source": "https://niccolosavinelli.com/"}]
 watchUrl: "https://realista.tv/"
 watchLabel: "Watch Selva at Realista · email unlock required"
 episodes:
@@ -38,12 +38,18 @@ episodes:
     source: "https://realista.tv/"
 ---
 
-Realista lists **Selva**, **Antinferno** and **Limbo** as available episodes of its Dante adaptation. Further circles remain in production. The landing page’s season headline is not evidence that every episode is finished.
+## About the series
 
-BAIFF’s official programme lists INFERNO in the October 15 afternoon session beginning **16:30** at **Fondazione Querini Stampalia, Venice**. Realista identifies the presentation as guest screenings of Antinferno and Limbo. The programme’s combined “23” duration is not assigned here to a single episode. A scheduled presentation is not a claim that the screening has already taken place.
+INFERNO is Realista's adaptation of Dante, made by Niccolò Savinelli, pairing generated journeys through Hell with an original composed score. Realista lists **Selva**, **Antinferno** and **Limbo** as available episodes; further circles are in production.
 
-## Why it matters
+## October 15 — at BAIFF in Venice
 
-Dante offers a demanding structure for serial image-making: each new environment must express a different moral condition while retaining the journey’s continuity. The explicitly composed soundtrack also gives this project a clear artistic identity beyond its generation method.
+BAIFF's official programme lists INFERNO in the October 15 afternoon session beginning **16:30** at **Fondazione Querini Stampalia, Venice**. Realista describes the presentation as guest screenings of Antinferno and Limbo.
 
-The studio labels the early episodes free, but selecting one currently opens an **email-unlock form**. That access condition is why this entry is not labelled unrestricted Watch now. No email was submitted and full playback was not verified. Episode runtimes, exact visual models, budget and total crew remain unknown.
+## Where to watch
+
+Realista labels the early episodes free. Selecting one opens a form that asks for an email address to unlock it.
+
+## How it was made
+
+Savinelli says he writes, produces and mixes the score and sound design in the studio. The episode runtimes, visual models, budget and crew are not disclosed.

@@ -19,9 +19,12 @@ watchLabel: "Watch MINIMA’s video in the quoted original release"
 musician: "MINIMA"
 ---
 
-## Why this work matters
+## About the video
 
+Yōkai sing over a grotesque banquet in kusarabi, and MINIMA uses the feast as a small society where responsibility and food are shared out unevenly. The lyrics mix Japanese, invented words and archaic sounds. The artist describes using repetition, texture and interruption to make the feast feel familiar and unsettling at the same time.
 
-MINIMA uses a banquet as a small society where responsibility and food are distributed unevenly. The mix of Japanese, invented words and archaic sounds leaves some meaning to rhythm and imagery. The artist describes using repetition, texture and interruption to make the feast feel familiar and unsettling at the same time.
+The Short Shorts Film Festival & Asia autumn programme lists a 2:28 cut.
 
-The festival lists a 2:28 cut. The maker’s X announcement includes the 4K release, whose player runs about 2:33. MINIMA names Hailuo / MiniMax and CapCut for that release. Exact model versions and additional credits were not disclosed in the sources checked.
+## How it was made
+
+MINIMA's announcement on X carries the 4K release, which runs about 2:33, and names Hailuo / MiniMax and CapCut as the tools. Model versions and any further credits are not disclosed.

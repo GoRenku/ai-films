@@ -20,12 +20,14 @@ sources: [{"label":"Official music video and full credits","url":"https://www.yo
 production: [{"label":"Credits","detail":"The release credits Sijin Liu (劉熙真) as director, Ruby Nian as generative lead, Huyu as lyric video designer, Cheng Jie Sung for title design, Willy Huang as colorist, and Dan, Bai yun and Julia Wang for shooting. Bai yun sings; DanLanPa produced, arranged and mixed.","source":"https://www.youtube.com/watch?v=0zN-_BD0gGM"},{"label":"Disclosed tools","detail":"The release states the visuals were made with Dreamina AI using Octo and Dreamina Seedance 2.0.","source":"https://www.youtube.com/watch?v=0zN-_BD0gGM"},{"label":"Technique, schedule and budget","detail":"Stash reports that hand-drawn storyboards were fed directly into Dreamina for more controlled motion, that faces and hands needed manual adjustment to match the singer's likeness, and that insects were rendered at very high resolution with motion blur added in compositing. The video was completed in three weeks on a limited budget; the figure is not given.","source":"https://www.stashmedia.tv/sijin-liu-dreams-up-ici-remix-music-video-for-bai-yun/"},{"label":"Release","detail":"Uploaded to Bai yun's official channel on June 3, 2026; runs 2:32.","source":"https://www.youtube.com/watch?v=0zN-_BD0gGM"}]
 ---
 
-## Why this music video matters
+## About the video
 
-Bai yun describes the song as written in a period of feeling lost, drifting from reality and trapped inside her own mind. Sijin Liu's video answers that with a small, consistent symbolic vocabulary rather than a plot: according to Stash, a white ant for erosion from within, hands that tighten into shackles, lily of the valley, and a ladybird the singer associates with hope. The credits combine live shooting with generated imagery, so the problem is keeping a real performer's likeness and a surreal language coherent across the song.
+Bai yun describes the song as written in a period of feeling lost, drifting from reality and trapped inside her own mind. Sijin Liu builds the video from a small set of recurring symbols: according to Stash, a white ant for erosion from within, hands that tighten into shackles, lily of the valley, and a ladybird the singer associates with hope.
 
 OMNI International AI Film Festival named it the **Golden Sound: Music Video** winner at OMNI 1.5 Hyperphantasia in Sydney on July 3, 2026.
 
-## Production evidence
+## How it was made
 
-The release names the full video and music team and the Dreamina tools; Stash adds the storyboard-led workflow, the manual fixes and the three-week schedule. The size of the budget and the split between filmed and generated shots are not disclosed. The journal checked the release, credits, feature and festival result; it has not watched the complete video.
+Liu directed, with Ruby Nian as generative lead, Huyu designing the lyric video, Cheng Jie Sung on titles and Willy Huang on colour. Dan, Bai yun and Julia Wang shot the live footage. Bai yun sings, and DanLanPa produced, arranged and mixed the track. The release says the visuals were made with Dreamina AI, using Octo and Dreamina Seedance 2.0.
+
+Stash reports that Liu's hand-drawn storyboards were fed directly into Dreamina for more controlled motion, that faces and hands were adjusted by hand to match the singer's likeness, and that the insects were rendered at very high resolution, with motion blur added in compositing. The video was finished in three weeks on a limited budget. The budget figure and the split between filmed and generated shots are not disclosed. It went up on Bai yun's official channel on June 3, 2026.

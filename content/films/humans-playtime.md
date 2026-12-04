@@ -19,12 +19,12 @@ sources: [{"label": "Complete original on ambiguous's channel, November 2025 upl
 production: [{"label": "Credits", "detail": "The Chroma submission credits Holden Boyles as director and gives Thailand and the United States as its regions. It was released on the channel of ambiguous, a team the channel describes as led by Cody Updegrave, Holden Boyles and Eli Pinkerton; the release itself names no further crew.", "source": "https://watch.chromaawards.com/submission/339bdafb-6fd3-4ccc-8346-7c8fe6375d23"}, {"label": "Declared tools", "detail": "The submission lists Google's Veo/Flow/Gemini family and Adobe Creative Cloud. Model versions and the division of work are not disclosed.", "source": "https://watch.chromaawards.com/submission/339bdafb-6fd3-4ccc-8346-7c8fe6375d23"}]
 ---
 
-## Why this film matters
+## About the film
 
-Humans: Playtime treats ordinary human leisure as material for an outsider's catalogue, and its own one-line description, ending '90% accuracy', signals that the catalogue is meant to be unreliable. The formal question is whether a sequence of comic observations can hold together as a film through tone and framing rather than plot. Its official artwork, with a giant lobster attacking a lawn on the Moon, shows the scale of absurdity it works with.
+Humans: Playtime surveys "the ways that humans play", and its one-line release description promises 90 percent accuracy. It comes from ambiguous, a team its channel describes as led by Cody Updegrave, Holden Boyles and Eli Pinkerton, with Boyles credited as director.
 
 The Chroma Awards gallery lists it as the **first-place winner in Film - Experimental & Open Format** in Season 1.
 
-## Production evidence
+## How it was made
 
-The organiser credits Holden Boyles as director; the release on ambiguous's channel adds no crew list or synopsis beyond its one line. Exact models, collaborators and budget are unknown. Its narrative structure is not described in the official sources, so this entry characterises it only as an experimental comedy. The journal has not watched the complete film.
+The Chroma submission credits Holden Boyles as director, gives Thailand and the United States as its regions, and lists Google's Veo, Flow and Gemini family alongside Adobe Creative Cloud. ambiguous released it on its YouTube channel in November 2025 with a single line of description. The model versions, any further collaborators and the budget are not disclosed.

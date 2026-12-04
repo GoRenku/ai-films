@@ -18,9 +18,12 @@ watchUrl: "https://www.shortshorts.org/2026autumn/en/program/imuune-prime/"
 watchLabel: "Festival programme and online theater information"
 ---
 
-## Why this work matters
+## About the film
 
+Chris arrives in a future he was never meant to see, where a system inherent to Earth has begun eliminating humanity, and looks for a way to intervene. In the festival's synopsis, the threat to the planet is a system.
 
-The festival synopsis makes the planetary threat a system rather than a single adversary. It follows Chris as he looks for a way to intervene in a future he was never meant to see. The programme gives TechTalkNavigator’s work a different science-fiction premise from the studio’s robot animation.
+The filmmaker calls it *Immune Prime*. The Short Shorts Film Festival & Asia English programme spells it *IMUUNE PRIME*, credits TechTalkNavigator as director and lists a **10:29** runtime. The creator announced an Online Grand Theater window through **November 22, 2026**.
 
-The filmmaker calls it *Immune Prime*. The Short Shorts Film Festival & Asia English programme spells it *IMUUNE PRIME*, credits TechTalkNavigator as director and lists a **10:29** runtime. The creator announced an Online Grand Theater window through **November 22, 2026**. A permanent public stream and work-specific model credits remain unverified.
+## How it was made
+
+The festival programme credits TechTalkNavigator as director. It does not list the models used.

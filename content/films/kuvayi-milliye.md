@@ -28,12 +28,10 @@ episodes:
     source: "https://x.com/diaryoffather/status/2124435319441314131"
 ---
 
-## Why this series matters
+## About the series
 
-The Diary of Father first appeared in the catalogue with [Forever](/films/forever-special-episode/), a special about Atatürk's last days told through his friend Salih Bozok. Kuvâ-yi Milliye widens the frame from one public figure to the irregular "national forces" that fought the occupation of Anatolia before a regular army existed. The first episode, **Toroslarda Kuşatma** (Siege in the Taurus), is set in April and May 1920, and the release reduces its premise to a single line: forty-five villagers, seven hundred French soldiers.
+The Diary of Father's earlier work includes [Forever](/films/forever-special-episode/), a special about Atatürk's last days told through his friend Salih Bozok. Kuvâ-yi Milliye moves from one public figure to the irregular "national forces" that fought the occupation of Anatolia before a regular army existed. The first episode, **Toroslarda Kuşatma** (Siege in the Taurus), is set in April and May 1920, and the release sums up its premise in a single line: forty-five villagers, seven hundred French soldiers.
 
-The poster puts a woman with a dust-streaked face at its centre rather than an officer, pointing toward the villagers of the tagline rather than commanders.
+## How it was made
 
-## How it is made
-
-The project again links a bibliography for the episode, as it did for Forever, and tags Higgsfield as a creator partner. Individual cast and crew credits, the specific models and the terms of the partnership have not been disclosed. The first episode runs about four minutes and is released on X.
+As it did for Forever, the project links a bibliography for the episode, and it tags Higgsfield and its creator programme as creator partners. Individual cast and crew credits, the models and the terms of the partnership are not disclosed. The first episode runs about four minutes and was released on X on November 22.

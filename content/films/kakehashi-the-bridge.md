@@ -18,10 +18,12 @@ watchUrl: "https://www.youtube.com/watch?v=4ECFapDvhZk"
 watchLabel: "Watch the full film"
 ---
 
-## Why this film matters
+## About the film
 
-Set in **Tokyo in 1999**, this short follows a salaryman across a Sumida bridge. He passes a woman, then finds himself returned to the same encounter until he stops. The time loop makes attention to another person a dramatic choice rather than an abstract message. This reading follows the filmmaker’s portfolio synopsis.
+Tokyo, 1999. In Luke Mazey's synopsis, a salaryman crossing a bridge over the Sumida passes a woman, then finds himself returned to the same encounter until he stops.
 
-## Festival and availability
+OPUS awarded it the **OPUS People’s Choice Award** on November 14.
 
-The portfolio and OPUS programme agree on a **2:03** film credited to **Luke Mazey / Slophouse**. OPUS awarded it the **OPUS People’s Choice Award** on November 14. The [original full upload](https://www.youtube.com/watch?v=4ECFapDvhZk), publicly linked from the filmmaker’s portfolio and dated **July 20, 2026**, now plays at approximately **2:02**; the programme lists 2:03. Its full description and current playback were checked in signed-out private browsing. No model inventory or individual voice cast is supplied, and no complete critical review is claimed.
+## How it was made
+
+The filmmaker's portfolio and the OPUS programme credit the **2:03** film to **Luke Mazey / Slophouse**. The [original full upload](https://www.youtube.com/watch?v=4ECFapDvhZk), linked from the portfolio, is dated **July 20, 2026**. The release does not list the models or a voice cast.

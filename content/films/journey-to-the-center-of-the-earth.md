@@ -18,11 +18,12 @@ lastVerifiedAt: "2026-11-27"
 sources: [{"label": "Original full release, chapters and director's note", "url": "https://www.youtube.com/watch?v=a9cijpwyDCY"}, {"label": "Original studio channel", "url": "https://www.youtube.com/@ThousandWordsFilmS"}]
 production: [{"label": "Writing", "detail": "Original story and screenplay by Thousand Words FilmS, freely adapted from Jules Verne's public-domain 1864 novel.", "source": "https://www.youtube.com/watch?v=a9cijpwyDCY"}, {"label": "Generated visuals and voices", "detail": "The release discloses AI-generated visuals and voices; music comes from the YouTube Audio Library.", "source": "https://www.youtube.com/watch?v=a9cijpwyDCY"}, {"label": "Invention and sources", "detail": "The release separates what comes from Verne (Lidenbrock, Axel, Hans, the descent, the underground sea) from what the studio invented (the rival Strauch and his porter Bjarni, the map of drawings, the salamander Glim and other creatures), and bases Glim on the real olm.", "source": "https://www.youtube.com/watch?v=a9cijpwyDCY"}, {"label": "Structure", "detail": "Chapter cards were first named for events, then renamed for places on the route, so the screen says where the travellers are without announcing what comes next.", "source": "https://www.youtube.com/watch?v=a9cijpwyDCY"}]
 ---
-## Why this film matters
+
+## About the film
 
 Iceland, June 1863. Professor Lidenbrock, his nephew Axel and their guide Hans wait in the crater of Snaefells for the noon shadow to touch the right chimney. In this version their old map has no words, only drawings, among them a pale salamander with blue spots, and a rival professor with an umbrella and a cheerful porter is going down too. Below the dry galleries waits a sea under a stone sky, a five-metre blind salamander called Glim, two sea giants, a storm and a shore of giant bones.
 
-The 39-minute film is a careful adaptation. The release lists what comes from Verne and what the studio invented, and the director's note explains the central change: Verne's professor follows a message in runes, but here the route is read from pictures, the same way the audience reads it. Glim is modelled on the olm, the real blind cave salamander of the Dinaric karst, scaled up and given rows of blue lights.
+The film runs 39 minutes. The release lists what comes from Verne and what the studio invented, and the director's note explains the central change: Verne's professor follows a message in runes, but here the route is read from pictures, the same way the audience reads it. Glim is modelled on the olm, the real blind cave salamander of the Dinaric karst, scaled up and given rows of blue lights.
 
 ## How it was made
 

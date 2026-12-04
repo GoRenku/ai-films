@@ -16,20 +16,20 @@ imageSource: "https://www.youtube.com/watch?v=dy6Ly3YniKo"
 discoveredAt: "2026-10-19"
 lastVerifiedAt: "2026-10-24"
 sources: [{"label": "Original October 8 premiere, song and production credits", "url": "https://www.youtube.com/watch?v=dy6Ly3YniKo"}, {"label": "Creator’s complete English-titled share", "url": "https://x.com/Extraltodeus/status/2113708044454629377"}]
-production: [{"label": "Song and production coordination", "detail": "The creator credits Claude Opus 5.5 with coordination and lyrics, Suno V6 mini with music, and ClaudiaGI as the project/persona in the title. A separate human vocalist is not identified.", "source": "https://www.youtube.com/watch?v=dy6Ly3YniKo"}, {"label": "Visual tools", "detail": "The original credits name local Krea2 reference images, Qwen2.1 image editing, MinimaxH3 video and Depth Anything 3 depth maps, with ComfyUI as the interface. Spellings follow the maker’s release.", "source": "https://www.youtube.com/watch?v=dy6Ly3YniKo"}, {"label": "Human scope and cost limits", "detail": "The maker reports one human involved, wholly generated imagery and no real-person reference images. The informal electricity/subscription comparison is not a measured cost ledger or complete production budget.", "source": "https://www.youtube.com/watch?v=dy6Ly3YniKo"}]
+production: [{"label": "Song and production coordination", "detail": "The creator credits Claude Opus 5.5 with coordination and lyrics, Suno V6 mini with music, and ClaudiaGI as the project/persona in the title. A separate human vocalist is not identified.", "source": "https://www.youtube.com/watch?v=dy6Ly3YniKo"}, {"label": "Visual tools", "detail": "The original credits name local Krea2 reference images, Qwen2.1 image editing, MinimaxH3 video and Depth Anything 3 depth maps, with ComfyUI as the interface. Spellings follow the maker’s release.", "source": "https://www.youtube.com/watch?v=dy6Ly3YniKo"}, {"label": "Team and cost", "detail": "The maker reports one human involved, wholly generated imagery and no real-person reference images, and gives an informal comparison of electricity and subscription costs. No production budget is given.", "source": "https://www.youtube.com/watch?v=dy6Ly3YniKo"}]
 musician: "ClaudiaGI"
 ---
 
-The original **October 8** premiere runs about **4:13**. This is an earlier release newly added to the journal, not an October 19 premiere. **ClaudiaGI** is Extraltodeus’s credited synthetic performer identity, separate from anabology’s directing credit on other Claudia projects.
+## About the video
 
-## Why this music video matters
+ClaudiaGI's song sets two readings of the same transformed world against each other: a world emptied by disaster, and a world healed of suffering. The full release description publishes the song text.
 
-The song sets two incompatible readings of transformation against one another: a world emptied by disaster and a world healed of suffering. Repeated imagery and language can therefore change meaning without changing their reassuring delivery. The final uncertainty gives the recurring singer a narrative function beyond an attractive image.
+**ClaudiaGI** is Extraltodeus's credited synthetic performer identity, separate from anabology's directing credit on other Claudia projects. The video premiered on **October 8** and runs about **4:13**.
 
-The original full description publishes the song text and specific tool roles, allowing the dramatic premise and production claims to be checked together. Those credits are scoped to this video; the informal cost comparison is not converted into a cash budget.
+## How it was made
 
-The full original player, expanded description and sampled imagery were checked. No complete critical review is claimed.
+Extraltodeus credits Claude Opus 5.5 with coordination and lyrics and Suno V6 mini with the music. For the visuals, the credits name local Krea2 reference images, Qwen2.1 image editing, MinimaxH3 video and Depth Anything 3 depth maps, with ComfyUI as the interface. The maker reports one human involved, wholly generated imagery and no reference images of real people, and offers an informal comparison of electricity and subscription costs. No separate human vocalist is named.
 
-## October 24 — another complete access link
+## October 23 — Music Doesn't Stop
 
-The creator’s **[Music Doesn’t Stop](https://x.com/Extraltodeus/status/2113708044454629377)** post, dated October 23, is a complete **4:13** presentation of this work under an English title. It is retained as an alternate access link, not a new song-video entry or evidence of an English vocal dub. The original YouTube release and its work-specific production credits remain canonical.
+On October 23 the creator shared the complete **4:13** video on X under the English title **[Music Doesn’t Stop](https://x.com/Extraltodeus/status/2113708044454629377)**.

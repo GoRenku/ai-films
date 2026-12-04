@@ -20,12 +20,10 @@ production: [{"label": "Video method", "detail": "The creator says the entire vi
 musician: "Nightway Fantasy"
 ---
 
-The official **October 15** release runs **3:55**. Nightway Fantasy describes a descent through pride and isolation toward humility, surrender and a loss of control. Dark electronics and fractured choral textures are part of the maker’s stated musical concept.
+## About the video
 
-## Why it matters
+Nightway Fantasy describes the song as a descent through pride and isolation toward humility, surrender and a loss of control. Dark electronics and fractured choral textures are part of the maker's stated musical concept. The video was released on **October 15** and runs **3:55**.
 
-This is a complete music video with an animated visual progression, not a lyric-only upload or a repeating visualizer. Sampled footage turns faces, hands and intense light into a heightened interior drama. The relevant question is how a recurring visual language can carry an emotional change across a song.
+## How it was made
 
-The disclosed constraint is unusual: the maker reports no keyframes or image references and says most effects were built into the designs. That makes the relationship between design and movement worth examining. It is a creator account, not independent verification that every effect or edit was generated, and it does not name a film-wide model stack.
-
-The expanded original description, official artist links, playback and sampled scenes were checked. No full critical review or uncredited human performance is implied.
+The creator says the whole video was made with text-to-video, without keyframes or image references, and that most of the effects were built into the designs. The video model and version are not named. The release, credited to Nightway Fantasy, lists no separate composer, vocalist, audio tool, editor, team size or budget.

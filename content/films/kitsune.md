@@ -20,8 +20,10 @@ imageCredit: "Henry Daubrez · KITSUNE · Vimeo thumbnail"
 imageSource: "https://vimeo.com/1047370252"
 ---
 
-## Why this film matters
+## About the film
 
-The maker’s stated aim is warmth. That gives the film a useful criterion: do the choices of gesture, timing and sound make its relationship convincing?
+In Henry Daubrez's KITSUNE, two lonely souls find an emotional connection across an impossible distance. Daubrez says his aim was warmth.
 
-The production notes are especially valuable because they reveal selection pressure. A large volume of generated material still has to become a short, intentional film.
+## How it was made
+
+Daubrez says every shot was made with Google Veo 2 text-to-video. He reports curating more than 1,700 sequences from an estimated 5,000–7,000 generations, while writing and rewriting the film repeatedly. The sound combines MMAudio and stock effects, with music from Udio for this version, and he describes substantial editing, sound design and post-processing.

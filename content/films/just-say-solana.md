@@ -14,6 +14,6 @@ watchUrl: "https://www.youtube.com/watch?v=JnqUjIW55kM&t=1930s"
 watchLabel: "Watch in the Lumara programme"
 ---
 
-## Why this film matters
+## About the film
 
-Lumara’s Rekt Award places finance and crypto satire within the festival’s short-film programme. The official recording links to the film’s place in the programme.
+JUST SAY SOLANA, by Yassine Le Gall, won Lumara's Rekt Award, the festival's prize for finance and crypto satire within its short-film programme. The official recording of the Lumara programme is linked at the point where the film begins.

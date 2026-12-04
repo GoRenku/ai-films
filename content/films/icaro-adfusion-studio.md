@@ -28,22 +28,22 @@ production:
     detail: "The release says images were generated in Higgsfield's Cinema Studio with Seedance, and that the sound, effects and original music were generated in ElevenLabs."
     source: "https://www.youtube.com/watch?v=VZ_kaBaIaVM"
   - label: "Festival"
-    detail: "The studio says the film was presented at the Higgsfield Global Film Festival 2026. It is not among that festival's published winners."
+    detail: "The studio says the film was presented at the Higgsfield Global Film Festival 2026."
     source: "https://www.youtube.com/watch?v=VZ_kaBaIaVM"
   - label: "Form and language"
     detail: "The studio describes it as fiction that uses the language of documentary. Spanish, with English subtitles available."
     source: "https://www.youtube.com/watch?v=VZ_kaBaIaVM"
   - label: "Unknowns"
-    detail: "Team size, schedule and budget have not been disclosed."
+    detail: "Team size, schedule and budget are not disclosed."
     source: "https://www.youtube.com/watch?v=VZ_kaBaIaVM"
 ---
 
-## Why this film matters
+## About the film
 
-ÍCARO borrows a myth about flying too high and turns it into a quiet film about a man who keeps looking upward: toward a profession, a position, a mountain, an answer. Tomás wants to reach a place without fear, doubt or contradiction. The film's argument, as the studio puts it, is that science, philosophy, therapy, tradition, art and ceremony are tools to use and then set down, like a canoe after the crossing, rather than final answers.
+ÍCARO borrows the myth of flying too high for the story of Tomás, a man who keeps looking upward: toward a profession, a position, a mountain, an answer. He wants to reach a place without fear, doubt or contradiction, and spends years climbing before he understands that life was happening on the way up. As the studio puts it, science, philosophy, therapy, tradition, art and ceremony are tools to use and then set down, like a canoe after the crossing, and not final answers.
 
-The choice of form is what makes it worth a look. The studio stresses that this is not a documentary but a fiction that speaks in documentary's language, an unusual mode for AI film, which mostly reaches for genre spectacle.
+The studio describes the film as a fiction that speaks in the language of documentary. It is in Spanish, with English subtitles, and runs about fifteen minutes.
 
 ## How it was made
 
-Adfusion Studio, a production company whose channel otherwise carries commercials and contest shorts, made it with Inti Sonqo. Images came from Higgsfield's Cinema Studio with Seedance, and all sound, effects and music from ElevenLabs. The studio says it was presented at the Higgsfield Global Film Festival 2026.
+Adfusion Studio, a production company whose channel also carries commercials and contest shorts, made it with Inti Sonqo, whom the release thanks for contributing from the start. Images came from Higgsfield's Cinema Studio with Seedance, and the sound, effects and original music from ElevenLabs. The studio says the film was presented at the Higgsfield Global Film Festival 2026. The release does not give individual names, team size, schedule or budget.

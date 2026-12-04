@@ -30,12 +30,12 @@ episodes:
     source: "https://press.foxnews.com/2026/10/fox-nation-set-to-premiere-houdini-back-from-the-dead-marking-platforms-first-full-length-project-created-entirely-with-ai-generated-imagery"
 ---
 
-FOX Nation announced an **October 14** launch for Red Rock Films’ three-part series. The broadcaster is a subscription service; the linked public video is a **trailer**, not a free complete episode. Full subscriber playback has not been verified here. The producer’s broader portfolio still uses coming-soon wording, while the dated broadcaster release and Magnific’s launch-day post provide the more specific release context.
+## About the series
 
-## Why it matters
+Houdini: Back from the Dead is a three-part documentary from Red Rock Films that reconstructs Harry Houdini as the subject of a present-day interview. FOX Nation, a subscription service, launched it on **October 14**; the official trailer is free on YouTube.
 
-The imagined present-day interview turns historical reconstruction into a performance problem: whose words are being spoken, and what separates a record from its interpretation? That distinction deserves attention alongside the synthetic appearance.
+## How it was made
 
-FOX says scripts were human-written, supported by archival research and expert review. Its account describes licensed archive footage and more than 400 historical photographs, with actors supplying movement, cadence and performance before AI transformed their appearance. Those are production claims, not this journal’s audit of historical accuracy. It would be misleading to call the series actor-free.
+According to FOX, the scripts were written by people and supported by archival research and expert review. The broadcaster describes licensed archive footage and more than 400 historical photographs, with actors supplying the movement, cadence and performance before AI transformed their appearance.
 
-Magnific separately confirms collaboration with Red Rock, without specifying every tool, exact models, individual credits, crew size or budget. No such details are inferred from Magnific’s current product catalogue.
+Magnific confirmed on October 14 that it had worked with Red Rock on the production. Neither announcement lists the specific tools or models, individual credits, crew size or budget.
