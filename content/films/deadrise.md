@@ -20,15 +20,19 @@ sources:
     url: "https://www.youtube.com/watch?v=nKiaMMDbObI"
 production:
   - label: "Five-day production and low-light staging"
-    detail: "JSFILMZ reports making the film in five days using Seedance 2.5 through Topview. The filmmaker used shadowy settings to test whether the model could sustain a low-light horror look and drew on 1930s nautical cartoons for its visual references."
+    detail: "JSFILMZ reports making the film in five days using Seedance 2.5 through Topview. The filmmaker chose shadowy settings to see how far the model could carry a low-light horror look, and drew on 1930s nautical cartoons for its visual references."
     source: "https://www.youtube.com/watch?v=nKiaMMDbObI"
   - label: "Sound editing"
     detail: "The release credits Johan Sugarev for sound editing."
     source: "https://www.youtube.com/watch?v=nKiaMMDbObI"
 ---
 
-## Why this work matters
+## About the film
 
-A ship’s crew brings a woman named Olivia aboard and gradually loses control of the space it knows best. In the lamp-lit passages below deck, faces and doorways give the viewer only a partial sense of what is there. The familiar sailor archetype, signaled by the Popeye fan-film billing, makes a sharp foothold for a story that turns a rescue into a source of dread.
+A ship's crew pulls a woman named Olivia from the open sea, and then begins to lose control of the space it knows best as crewmates disappear. JSFILMZ bills the eleven-minute short as a Popeye horror film, setting a familiar cartoon sailor inside a story that turns a rescue into dread.
 
-The October 18 upload gives the film’s title as *DEADRISE* in its description and uses *Popeye Horror Short Film Using Seedance 2.5* as the YouTube title. JSFILMZ says the film was made for Short Shorts Film Festival & Asia 2026. A festival selection or screening, a full crew roster and voice-performer credits are unverified.
+JSFILMZ released it on YouTube on October 18 as *Popeye Horror Short Film Using Seedance 2.5*; the description gives the title as *DEADRISE*. JSFILMZ says the film was made for Short Shorts Film Festival & Asia 2026.
+
+## How it was made
+
+JSFILMZ reports making the film in five days with Seedance 2.5 through Topview, choosing shadowy settings for a low-light horror look and drawing on 1930s nautical cartoons for visual reference. Johan Sugarev is credited for sound editing.

@@ -16,13 +16,15 @@ imageSource: "https://www.youtube.com/watch?v=WDdB-xsEYG8"
 discoveredAt: "2026-10-18"
 lastVerifiedAt: "2026-10-18"
 sources: [{"label": "Original September 14 complete release and credit statement", "url": "https://www.youtube.com/watch?v=WDdB-xsEYG8"}, {"label": "Creator’s original channel", "url": "https://www.youtube.com/@jun_pabon"}]
-production: [{"label": "Writer and director", "detail": "Jun Pabon’s own release credits writing, direction and generation to its maker and describes the work as created inside Higgsfield for the Global Film Festival. This is a submission-context claim, not an independently established selection or award.", "source": "https://www.youtube.com/watch?v=WDdB-xsEYG8"}, {"label": "Production scope and unknowns", "detail": "The description says no actors, set or camera were used and tags Cinema Studio and Seedance. It does not establish exact model versions, a shot-by-shot tool allocation, named voice/composition roles, total crew or budget.", "source": "https://www.youtube.com/watch?v=WDdB-xsEYG8"}]
+production: [{"label": "Writer and director", "detail": "Jun Pabon’s own release credits writing, direction and generation to its maker and describes the work as created inside Higgsfield for the Global Film Festival.", "source": "https://www.youtube.com/watch?v=WDdB-xsEYG8"}, {"label": "Tools", "detail": "The description says no actors, set or camera were used and tags Cinema Studio and Seedance. It does not give model versions, voice or music credits, a crew or a budget.", "source": "https://www.youtube.com/watch?v=WDdB-xsEYG8"}]
 ---
 
-The original **September 14** release runs **21:52**. It is newly added to the journal in October, not newly premiered. An imperial tournament ties regional participation to a fragile peace, while the protagonist’s personal losses pull against its ceremonial rules.
+## About the film
 
-## Why it matters
+An imperial tournament binds the regions to a fragile peace, and a masked fighter enters it carrying personal losses that pull against its ceremonial rules. In Dominio, the contest carries political stakes beyond any single fight, and the story turns on revenge, in an arena that pairs fighters with creatures. The film runs almost 22 minutes.
 
-The contest has political consequences beyond winning a fight. The distinction between declared rules and actual violence gives the action a reason to escalate. A sustained arena, recurring human-and-creature pairings and a revenge motive make continuity and dramatic causality meaningful challenges across a substantial running time.
+Jun Pabon wrote and directed the film, and released it in full on YouTube on **September 14**.
 
-Pabon’s original channel establishes authorship without requiring a guessed biography or X handle. The expanded description, complete player, sampled scenes, available auto-generated captions and original artwork were checked. Caption spellings are not treated as authoritative character credits, and no complete audiovisual critical review is claimed.
+## How it was made
+
+Pabon's release says the film was created inside Higgsfield for the Global Film Festival, without actors, sets or a camera, and tags Cinema Studio and Seedance. It does not give model versions, voice or music credits, a crew or a budget.

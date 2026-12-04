@@ -16,20 +16,22 @@ imageSource: "https://www.youtube.com/watch?v=YgzpBKtqmKY"
 discoveredAt: "2026-10-18"
 lastVerifiedAt: "2026-10-30"
 sources: [{"label":"Original October 17 full release","url":"https://www.youtube.com/watch?v=YgzpBKtqmKY"},{"label":"Official gallery and footage credits","url":"https://claudia.gallery/downforce/"},{"label":"Full production record","url":"https://claudia.gallery/record/downforce/readme/"},{"label":"Maker’s song-platform announcement","url":"https://x.com/anabology/status/2115880652335718781"}]
-production: [{"label": "Authorship and source footage", "detail": "anabology directs and supplies their own Suno song. The record credits Claude Code / Opus 5.5 production and footage to Tesla’s demo streams, an unidentified lineup-camera operator and SpaceX’s 2018 Starman material. Claudia is a fictional inserted pilot, not evidence of an actual driver.", "source": "https://claudia.gallery/record/downforce/readme/"}, {"label": "Work-specific tools", "detail": "Maker names Midjourney v8.2 plates, Wan 3.0 camera moves and cockpit shots, Seedance 2.5 repairs, a custom JavaScript graphics/edit engine and Chromium rendering.", "source": "https://claudia.gallery/record/downforce/readme/"}, {"label": "Practical method", "detail": "Generated camera moves begin from source frames. Each take gets a usable time window; repairs use reference views of the car. This is the maker’s workflow account, not an independent test of vehicle accuracy.", "source": "https://claudia.gallery/record/downforce/readme/"}, {"label": "Scope of production figures", "detail": "Reported ~13 hours, 14 director messages, 183 shots and $143.17 list-price video generation. The 172 agent launches include restarts and do not count human crew; no complete budget is disclosed.", "source": "https://claudia.gallery/record/downforce/readme/"}]
+production: [{"label": "Authorship and source footage", "detail": "anabology directs and supplies their own Suno song. The record credits Claude Code / Opus 5.5 production and footage to Tesla’s demo streams, an unidentified lineup-camera operator and SpaceX’s 2018 Starman material. Claudia is a fictional pilot inserted into the footage.", "source": "https://claudia.gallery/record/downforce/readme/"}, {"label": "Work-specific tools", "detail": "Maker names Midjourney v8.2 plates, Wan 3.0 camera moves and cockpit shots, Seedance 2.5 repairs, a custom JavaScript graphics/edit engine and Chromium rendering.", "source": "https://claudia.gallery/record/downforce/readme/"}, {"label": "Practical method", "detail": "Generated camera moves begin from source frames. Each take gets a usable time window; repairs use reference views of the car.", "source": "https://claudia.gallery/record/downforce/readme/"}, {"label": "Time and cost", "detail": "The record reports about 13 hours, 14 director messages, 183 shots, 172 agent launches including restarts, and $143.17 in list-price video generation.", "source": "https://claudia.gallery/record/downforce/readme/"}]
 musician: "Claudia"
 ---
 
-The original **October 17** upload is a complete **3:10** music video. **Claudia** names the recurring synthetic performer, while anabology retains direction and song-making credit.
+## About the video
 
-## Why it matters
+DOWNFORCE puts **Claudia**, anabology's recurring synthetic performer, in the pilot's seat among live-action footage of the Tesla Roadster. Her presence gives the photographed material an invented point of view, while tightly timed motion and graphic lettering carry the song across the changes of source.
 
-The useful filmmaking problem is continuity between photographed material, generated performance and graphics. A stable pilot identity gives the footage an invented viewpoint; motion and lettering carry the song across changes of source.
+anabology directed the three-minute video and made the song, and released it on **October 17**.
 
-Its unusually detailed record includes rejected takes, brief usable windows and human corrections to distorted wheels and car shapes. Those limits are as useful as the successful inserts. Vehicle telemetry and the real-world event are presented as the maker’s source account, not independently audited reporting or a claim that generated shots document an actual performance.
+## How it was made
 
-The official full player, gallery, production record and artwork were checked. No complete critical viewing is claimed.
+The [production record](https://claudia.gallery/record/downforce/readme/) credits Claude Code / Opus 5.5 with production. The footage comes from Tesla's demo streams, an unidentified camera operator filming the lineup, and SpaceX's 2018 Starman material; Claudia is a fictional pilot inserted into it. The maker names Midjourney v8.2 for plates, Wan 3.0 for camera moves and cockpit shots, Seedance 2.5 for repairs, and a custom JavaScript graphics and edit engine rendered in Chromium.
 
-## October 29 — song availability
+Generated camera moves start from frames of the source footage, and each take has a short window that can be used. The record keeps the rejected takes, and the human corrections to wheels and car shapes that came out distorted; repairs drew on reference views of the car. It reports about 13 hours of work, 14 director messages, 183 shots, 172 agent launches including restarts, and $143.17 in video generation at list price.
 
-[anabology’s release update](https://x.com/anabology/status/2115880652335718781) says the song is now on Spotify and other platforms, linking the [Spotify track](https://open.spotify.com/track/2iw4s82HmHKo2jYmH8vCeb). This is a music-availability update to the existing video, not a second film or a change to its original direction and footage credits. Playback on the additional music services was not independently tested.
+## October 29 — the song on Spotify
+
+anabology [announced](https://x.com/anabology/status/2115880652335718781) that the song is now on Spotify and other platforms, linking the [Spotify track](https://open.spotify.com/track/2iw4s82HmHKo2jYmH8vCeb).

@@ -16,14 +16,16 @@ imageSource: "https://www.youtube.com/watch?v=50dpec8beYM"
 discoveredAt: "2026-10-18"
 lastVerifiedAt: "2026-10-18"
 sources: [{"label": "Original complete release and title credit", "url": "https://www.youtube.com/watch?v=50dpec8beYM"}, {"label": "Original release post captioned Innovation is conquest", "url": "https://x.com/Extraltodeus/status/2111383907715154312"}]
-production: [{"label": "Release and artist identity", "detail": "The original October 17 channel release names Volta in its title. The matching X upload is captioned Innovation is conquest and runs 3:24. Volta is a performer/project identity; a separate human singer is not established.", "source": "https://www.youtube.com/watch?v=50dpec8beYM"}, {"label": "Disclosures and unknowns", "detail": "The full description identifies AI-made media but does not allocate tools, lyric/music authorship, exact models, crew or budget. Villain Era’s model credits are not transferred to this release.", "source": "https://www.youtube.com/watch?v=50dpec8beYM"}]
+production: [{"label": "Release and artist identity", "detail": "The original October 17 channel release names Volta in its title. The matching X upload is captioned Innovation is conquest and runs 3:24. Volta is the project’s performer persona; no separate singer is named.", "source": "https://www.youtube.com/watch?v=50dpec8beYM"}, {"label": "Tools and credits", "detail": "The full description says the media was made with AI but does not name the tools or models, or credit the lyrics, music, crew or budget.", "source": "https://www.youtube.com/watch?v=50dpec8beYM"}]
 musician: "Volta"
 ---
 
-The complete **3:24** October 17 upload supplies the actual title behind Extraltodeus’s X post captioned **“Innovation is conquest.”** It is one release with two different labels, not two films.
+## About the video
 
-## Why it matters
+Volta, the silver-haired performer of Extraltodeus's [Villain Era](/films/villain-era/), returns for a complete song. Lightning, flame and bodily transformation surround a confrontational persona across a little under three and a half minutes.
 
-The silver-haired performer connects this video with [Villain Era](/films/villain-era/). In sampled scenes, lightning, flame and bodily transformation organise a sustained confrontational persona. That continuity across releases gives the spectacle an authorial context beyond an isolated effects shot.
+Extraltodeus released the video on YouTube on **October 17** under the title Coming Home on Fire, and posted the same video on X with the caption **"Innovation is conquest."**
 
-The original channel, complete player, expanded description, matching X post and artwork were checked. The creator’s earlier tool disclosures do not establish this song’s production stack. No complete critical review or undisclosed musician credit is claimed.
+## How it was made
+
+The full description says the media was made with AI, but does not say which tools were used, who wrote the lyrics and music, or list a team or budget.

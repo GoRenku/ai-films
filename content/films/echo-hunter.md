@@ -40,20 +40,18 @@ production:
     },
     {
       "label": "Public crew",
-      "detail": "Kavan the Kid — director; Jonathan Yunger — executive producer; Mike J Mitch — listed crew / Phantom X co-founder. This page is not a full end-credit roll.",
+      "detail": "Kavan the Kid — director; Jonathan Yunger — executive producer; Mike J Mitch — listed crew / Phantom X co-founder.",
       "source": "https://www.arcanalabs.ai/echo-hunter-movie",
     },
   ]
 ---
 
-In a society that uses clones for replacement organs, a hunter begins to doubt the system he serves. Kavan Cardoza's short pairs a generated setting with a professional ensemble.
+## About the film
 
-## Why this film matters
+In a society that grows clones for replacement organs, a hunter begins to doubt the system he serves when a forgotten past breaks through. Kavan Cardoza's 22-minute short sets a professional ensemble inside a generated world: Breckin Meyer as Garrick, Taylor John Smith as Jax, Danielle Bisutti as Sloane, Gedeon Burkhard as Raymond and Hanna Balicki as Lee.
 
-The film offers a concrete alternative to treating synthetic cinema as actorless cinema. The production interview describes voice and facial capture with SAG-AFTRA performers. The creative challenge is to retain intention, timing and identity when the actor's contribution is translated into generated images.
+A separate prequel, [Echo Hunter: A Memory Too Far](/films/echo-hunter-a-memory-too-far/), is set one year earlier.
 
-That distinction matters when comparing workflows: an invented face, a licensed likeness and a recorded performance are different kinds of source material. Echo Hunter is included for its actor-centered experiment, not simply for a claim of technical novelty.
+## How it was made
 
-## Production evidence
-
-Arcana's film page lists the cast and principal team below and links behind-the-scenes material. We have not converted the platform's general model catalogue into a film-specific tool list. Runtime is approximately 22 minutes; early coverage described a longer running time.
+According to the [Forbes production interview](https://www.forbes.com/sites/charliefink/2025/05/21/arcana-labs-to-debut-ai-produced-thriller-echo-hunter/), the production used voice and facial capture with SAG-AFTRA performers, translating their performances into generated images. Kavan the Kid directed, with Jonathan Yunger as executive producer and Phantom X co-founder Mike J Mitch among the listed crew. Arcana Labs' [film page](https://www.arcanalabs.ai/echo-hunter-movie) lists the cast and principal team and links behind-the-scenes material.

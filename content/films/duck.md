@@ -19,8 +19,6 @@ imageSource: "https://aifilmlab.co.uk/"
 imageFit: "contain"
 ---
 
-## Why this film is on the watchlist
+## About the film
 
-The film represents a longer narrative commitment within Alvarez’s body of work. That warrants following its availability and production disclosures.
-
-OMNI verifies the title, filmmaker, UK attribution and running time; AI Film Lab also lists Duck among its films. A full-film link, synopsis and model breakdown have not been verified. This is a festival record, not a claimed critical review.
+Duck is a 30-minute film by the UK filmmaker José Alvarez, one of the longer stories in his body of work. OMNI gave it an Honorable Mention, and Alvarez's AI Film Lab lists it among its films.

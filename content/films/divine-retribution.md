@@ -16,15 +16,15 @@ imageAlt: "The brushed Korean title 살(煞) beside a glowing red lotus on black
 imageCredit: "Minju Choi / Runway · official YouTube thumbnail"
 imageSource: "https://www.youtube.com/watch?v=1I_7GuRTq0I"
 sources: [{"label": "Complete film on Runway's channel", "url": "https://www.youtube.com/watch?v=1I_7GuRTq0I"}, {"label": "Runway AI Festival 2026 Merit", "url": "https://aif.runwayml.com/"}, {"label": "Runway synopsis", "url": "https://aif.runwayml.com/screening-room"}]
-production: [{"label": "Credits and release", "detail": "Runway credits Minju Choi and lists the film at 7:39; its June 19, 2026 upload runs 7:39.", "source": "https://aif.runwayml.com/"}, {"label": "Unknown production details", "detail": "The festival listing and Runway's upload do not disclose models, tools, collaborators or budget.", "source": "https://www.youtube.com/watch?v=1I_7GuRTq0I"}]
+production: [{"label": "Credits and release", "detail": "Runway credits Minju Choi and published the 7:39 film on June 19, 2026.", "source": "https://aif.runwayml.com/"}, {"label": "Tools and team", "detail": "The festival listing and Runway's upload do not name the models, tools, collaborators or budget.", "source": "https://www.youtube.com/watch?v=1I_7GuRTq0I"}]
 ---
 
-## Why this film matters
+## About the film
 
-Divine Retribution places a supernatural birth inside a Joseon-era village and tells it through a mother, a shaman and villagers caught between fear and faith. Period setting and folk belief demand consistent costume, ritual and place, which makes the film a test of whether generated imagery can carry historical texture rather than generic fantasy.
+In a Joseon-era village, a strange birth sets a mother, a shaman and frightened villagers against one another. Minju Choi's folk horror short follows them as they are caught between fear and faith.
 
-Runway's 2026 AI Festival gave it a **Merit** and hosts the full film.
+Runway's 2026 AI Festival gave the film a **Merit**, and Runway published the complete film, about seven and a half minutes long, on its YouTube channel on June 19, 2026.
 
-## Production evidence
+## How it was made
 
-Only Runway's credit, synopsis and runtime are established here. The journal has not watched the complete film.
+Runway credits Minju Choi. The festival listing and the upload do not name the models, tools, collaborators or budget.

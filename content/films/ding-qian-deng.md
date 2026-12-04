@@ -16,11 +16,15 @@ imageSource: "https://www.youtube.com/watch?v=eLAxaTSJetk"
 discoveredAt: "2026-11-23"
 lastVerifiedAt: "2026-11-23"
 sources: [{"label": "DISRUPT AI Film Festival — complete film", "url": "https://www.youtube.com/watch?v=eLAxaTSJetk"}, {"label": "DISRUPT 2026 winners", "url": "https://daiff.com.au/2026-winners"}, {"label": "DISRUPT 2026 festival report", "url": "https://assets.tbwamelbourne.com.au/DAIFF/DISRUPT_Festival_2026.pdf"}]
-production: [{"label": "Credits and tools", "detail": "The festival credits Qian Deng. It has not published other credits, the tools used or a production account. DISRUPT required generative AI to create the core creative elements, with conventional editing allowed for the final cut.", "source": "https://daiff.com.au/about"}]
+production: [{"label": "Credits and tools", "detail": "The festival credits Qian Deng and has not published other credits, the tools used or a production account. DISRUPT required generative AI to create the core creative elements, with conventional editing allowed for the final cut.", "source": "https://daiff.com.au/about"}]
 ---
 
-## Why this film matters
+## About the film
 
-Ding! won Best Student Film at the 2026 DISRUPT AI Film Festival, a category open to students enrolled in an Australian school or university, for films under three minutes. Its release frame shows a stylised, exhausted office worker in a steel corridor.
+Qian Deng's Ding! is a three-minute animated short whose release image shows a pale, exhausted cartoon office worker standing in a gleaming steel corridor. It won Best Student Film at the 2026 DISRUPT AI Film Festival in Australia, a category for films under three minutes by students enrolled at an Australian school or university.
 
-The festival published the complete three-minute film on its YouTube channel on November 18. Its synopsis, credits and tools have not been published.
+The festival published the complete film on its YouTube channel on November 18.
+
+## How it was made
+
+The festival credits Qian Deng and has not published a synopsis, other credits or the tools used. DISRUPT's rules required generative AI to create the core creative elements of each film, with conventional editing allowed for the final cut.

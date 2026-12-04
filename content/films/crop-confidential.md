@@ -16,17 +16,17 @@ imageSource: "https://www.youtube.com/watch?v=hD105vi7Qos"
 discoveredAt: "2026-10-11"
 lastVerifiedAt: "2026-10-11"
 sources: [{"label": "Original full release and description", "url": "https://www.youtube.com/watch?v=hD105vi7Qos"}, {"label": "Creator — October 10 share", "url": "https://x.com/machina9000/status/2108909589605347616"}]
-production: [{"label": "Authorship and release scope", "detail": "The original creator channel identifies Crop Confidential as a film by Daniil Volkau. The full upload is dated September 26, 2026 and plays for approximately 5:33. The October 10 X post is a later share.", "source": "https://www.youtube.com/watch?v=hD105vi7Qos"}, {"label": "Tools and disclosure limits", "detail": "The creator tags Seedance in the October 10 X share, without specifying a version or a film-wide workflow. The full-release description does not disclose a complete tool inventory, named collaborators, team size, schedule or budget. No production details are transferred from his other films or uninspected membership material.", "source": "https://x.com/machina9000/status/2108909589605347616"}]
+production: [{"label": "Authorship and release scope", "detail": "The original creator channel identifies Crop Confidential as a film by Daniil Volkau. The full upload is dated September 26, 2026 and runs about 5:33. The October 10 X post is a later, shorter share.", "source": "https://www.youtube.com/watch?v=hD105vi7Qos"}, {"label": "Tools", "detail": "The creator tags Seedance in the October 10 X share, without naming a version or describing the workflow. The full-release description does not list the other tools, collaborators, team size, schedule or budget.", "source": "https://x.com/machina9000/status/2108909589605347616"}]
 ---
 
-A drone repeats its route above a farm. A technician discovers that its task is not what he was told, and a courier must move the evidence through a potentially surveilled building. The creator’s full-release description frames **Crop Confidential** around a compromised farm, a dead drop and the cost of carrying proof.
+## About the film
 
-## Why this film matters
+A drone repeats its route above a farm. A technician discovers that its task is not what he was told, and a courier has to carry the evidence out through a building that may be watching her. Daniił Vołkaŭ's own description frames **Crop Confidential** around a compromised farm, a dead drop and the cost of carrying proof.
 
-Its science-fiction premise turns into a practical suspense problem: finding evidence is only the beginning if the system under investigation also controls the route out. The shift from an agricultural landscape to a watched interior gives surveillance a concrete dramatic structure. It adds a grounded thriller to Vołkaŭ’s recurring interests in evidence and institutions.
+The story moves from open fields to a watched interior. It joins Vołkaŭ's other films about evidence and institutions.
 
-## The full film and the shorter share
+Vołkaŭ uploaded the full five-and-a-half-minute film to YouTube on **September 26, 2026**. On October 10 he shared a 60-second cut on X and linked the full film in his reply.
 
-The original YouTube upload is dated **September 26, 2026** and plays for approximately **5:33**. Vołkaŭ’s October 10 X post describes a 60-second short, but his own reply links the longer YouTube version as the full film. The main watch link here leads to that complete version; neither its runtime nor its release date is taken from the shorter X share.
+## How it was made
 
-The expanded full-release description identifies it as a short film by Daniił Vołkaŭ. Playback, description and artwork were checked; this entry does not claim a full critical viewing.
+Vołkaŭ tags Seedance in his October 10 post, without naming a version or describing the workflow. The release does not list the other tools, collaborators, team size, schedule or budget.

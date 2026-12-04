@@ -19,10 +19,12 @@ sources: [{"label": "Original complete release", "url": "https://x.com/Dani__oro
 production: [{"label": "Schedule and tools", "detail": "Danioros says the film was made in four days with Seedance 2.5 on Dreamina.", "source": "https://x.com/Dani__oros/status/2089187312118993153"}, {"label": "Length", "detail": "The maker calls it a first attempt at a longer story, after usually keeping AI videos under 90 seconds.", "source": "https://x.com/Dani__oros/status/2089187312118993153"}]
 ---
 
-Danioros released **Do Not Wake Her** on X on **August 17, 2026** and described it as the most ambitious short the maker had made so far. The original video runs about two minutes. Its release poster shows a city street emptying as a colossal face with coloured tendrils rises between the buildings.
+## About the film
 
-## Why this work matters
+The video's release poster shows people running down a city street as a colossal face with coloured tendrils rises between the buildings. Danioros released **Do Not Wake Her** on X on **August 17, 2026**, calling it the most ambitious short the maker had made so far. It runs about two minutes.
 
-The film marks a step in length for a maker who, by their own account, normally keeps videos under 90 seconds. It was a first attempt at a longer story, made in four days with Seedance 2.5. The later serial [Storm-Born](/films/storm-born/) took that further by planning cameras in a 3D previs before generating, and in November Danioros announced a sequel to this film, with **Part 2** as a placeholder title and no release date.
+In November Danioros announced a sequel, under the placeholder title **Part 2**, with no release date yet.
 
-The release post does not describe the plot, and the maker has not published other tools, credits or a non-X upload.
+## How it was made
+
+Danioros says the film was made in four days with Seedance 2.5 on Dreamina, as a first attempt at a longer story by a maker who usually keeps videos under 90 seconds. The later serial [Storm-Born](/films/storm-born/) went further, planning cameras in a 3D previs before generating. The release post does not describe the plot or list other tools or credits.

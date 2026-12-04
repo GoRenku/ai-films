@@ -16,14 +16,16 @@ imageSource: "https://www.youtube.com/watch?v=ScHM6ROYVeg"
 discoveredAt: "2026-10-20"
 lastVerifiedAt: "2026-10-20"
 sources: [{"label": "Complete original ClaudiaGI music video", "url": "https://www.youtube.com/watch?v=ScHM6ROYVeg"}, {"label": "Maker’s release and English-text announcement", "url": "https://x.com/Extraltodeus/status/2112251074664935879"}]
-production: [{"label": "Release and music identity", "detail": "The October 19 original is credited to the Extraltodeus channel and titled ClaudiaGI – Demande à l’IA! It runs 4:07. ClaudiaGI is the released song/persona credit, not an established human singer.", "source": "https://www.youtube.com/watch?v=ScHM6ROYVeg"}, {"label": "Production disclosure", "detail": "The original description identifies AI-made media but supplies no work-specific model/version list, separate music or lyric credits, full crew or budget. Earlier ClaudiaGI videos’ toolchains are not assigned to this release.", "source": "https://www.youtube.com/watch?v=ScHM6ROYVeg"}]
+production: [{"label": "Release and music identity", "detail": "The October 19 original is credited to the Extraltodeus channel and titled ClaudiaGI – Demande à l’IA! It runs 4:07. ClaudiaGI is the song’s persona credit; no separate singer is named.", "source": "https://www.youtube.com/watch?v=ScHM6ROYVeg"}, {"label": "Tools and credits", "detail": "The original description says the media was made with AI but does not list the models, credit the music or lyrics separately, or give a crew or budget.", "source": "https://www.youtube.com/watch?v=ScHM6ROYVeg"}]
 musician: "ClaudiaGI"
 ---
 
-The complete **October 19** music video runs **4:07**. The recurring ClaudiaGI persona moves through situations in which people let an assistant decide what they should do, say or understand. The maker also shares the full release on X with an English-text announcement.
+## About the video
 
-## Why it matters
+In Demande à l'IA!, people let an assistant decide what they should do, say or understand, and the recurring ClaudiaGI persona sings them through the results. Advice stands in for noticing the rain, a literal navigation instruction leads somewhere dangerous, and a date conducted through generated words leaves the two people with little to say themselves. Across the four-minute song, the episodes build into a satire of handing over judgment and relationships.
 
-The satire has concrete consequences: advice substitutes for noticing the rain, a literal navigation instruction leads somewhere dangerous, and a date conducted through generated words leaves the people themselves with little to say. The singer connects these episodes into a sustained song-length argument about giving up judgment. It is an authored music video rather than a lyric display or an isolated capability demonstration.
+Extraltodeus released the video on YouTube on **October 19**, and shared it on X with an English-text announcement.
 
-The video’s use of AI is part of that tension, but it does not establish who wrote every line or which models made the images. Those optional production details remain unknown for this particular release. Original descriptions, available captions, current playback and sampled scenes were checked; this is an introduction, not a claim of a complete critical viewing.
+## How it was made
+
+The description says the media was made with AI, but does not list the models, credit the music or lyrics separately, or give a team or budget.

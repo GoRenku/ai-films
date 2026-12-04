@@ -35,7 +35,7 @@ production:
     },
     {
       "label": "Production system",
-      "detail": "FlashBoards; the public case study offers prompts, stills and footage across 21 boards.",
+      "detail": "FlashBoards; the public boards offer the film's prompts, stills and footage across 21 boards.",
       "source": "https://flashboards.yaroflasher.com/",
     },
   ]
@@ -46,12 +46,10 @@ imageCredit: "Yaroflasher · official video thumbnail"
 imageSource: "https://www.youtube.com/watch?v=kvkPUeUnrgw"
 ---
 
-## Why this film matters
+## About the film
 
-An 82-minute story demands choices that an isolated generated shot can avoid: recurring identities, scene geography, pacing, and a reason to move from one sequence to the next. Dark Paradise is useful to study at that scale because its maker also exposes the material behind the finished work.
+A couple signs up to a system that promises emotional harmony, and discovers what its manufactured paradise costs. Iaroslav Kononov, who works as Yaroflasher, tells the story at feature length, across 82 minutes.
 
-## An inspectable process
+## How it was made
 
-Kononov says he wrote, directed and assembled the film alone over a month using Seedance 2.0 and FlashBoards. The publicly offered boards connect prompts and references to generated footage. Looking at a sequence alongside its source board is a practical way to investigate how a filmmaker arrives at an image, rather than treating the final image as a lucky result.
-
-The current FlashBoards model catalogue has changed since this film was made. Its latest advertised models are not evidence that they were used in Dark Paradise. Costs and the solo-production claim remain creator-reported.
+Kononov says he wrote, directed and assembled the film alone over a month, using Seedance 2.0 for video and FlashBoards to organise the production. He has shared the material behind it: the [FlashBoards site](https://flashboards.yaroflasher.com/) offers the film's prompts, stills and footage across 21 boards.

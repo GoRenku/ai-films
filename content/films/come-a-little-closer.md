@@ -16,16 +16,18 @@ imageSource: "https://www.youtube.com/watch?v=-oK8_B31v1M"
 discoveredAt: "2026-10-17"
 lastVerifiedAt: "2026-10-17"
 sources: [{"label": "Complete original release and production statement", "url": "https://www.youtube.com/watch?v=-oK8_B31v1M"}, {"label": "Original image, animation and lyric credits", "url": "https://x.com/kellyeld/status/2111084621618463105"}]
-production: [{"label": "Song and direction", "detail": "Boesch credits her own lyrics and says the music was created under her creative direction with Suno assistance. The official release identifies Kelly Boesch as the song artist; a human vocalist and Suno version are not separately disclosed.", "source": "https://www.youtube.com/watch?v=-oK8_B31v1M"}, {"label": "Visual method", "detail": "The original X post credits Midjourney images and Pika animation. The expanded video description specifically describes Pika keyframe transitions between images; it gives no exact model version or complete edit breakdown.", "source": "https://www.youtube.com/watch?v=-oK8_B31v1M"}, {"label": "Production support", "detail": "Boesch thanks Pika for supplied credits and explicitly says the video is not an advertisement. This is disclosed in-kind support, not proof of an independently funded production or an established paid fee.", "source": "https://www.youtube.com/watch?v=-oK8_B31v1M"}]
+production: [{"label": "Song and direction", "detail": "Boesch credits her own lyrics and says the music was created under her creative direction with Suno assistance. The official release identifies Kelly Boesch as the song artist; it does not name a vocalist or the Suno version.", "source": "https://www.youtube.com/watch?v=-oK8_B31v1M"}, {"label": "Visual method", "detail": "The original X post credits Midjourney images and Pika animation. The expanded video description describes Pika keyframe transitions between images; it does not give a model version or an edit breakdown.", "source": "https://www.youtube.com/watch?v=-oK8_B31v1M"}, {"label": "Production support", "detail": "Boesch thanks Pika for supplying credits and says the video is not an advertisement.", "source": "https://www.youtube.com/watch?v=-oK8_B31v1M"}]
 musician: "Kelly Boesch"
 ---
 
-The complete **October 16** release runs **2:57**. Boesch says she wrote about intimacy, trust and surrender, then sought music that matched the mood of her images. Its credited visual process differs from [Between Me and You](/films/between-me-and-you/): this release uses **Pika keyframe animation**, not that video’s Kling workflow.
+## About the video
 
-## Why it matters
+Kelly Boesch says she wrote Come a Little Closer about intimacy, trust and surrender, then looked for music that matched the mood of her images. The video holds that mood through symmetry, elaborate sculptural clothes and recurring artificial figures, with flowing transformations carrying one image into the next across the three-minute song.
 
-Symmetry, elaborate clothes and recurring artificial figures sustain a visual concept across the song. Flowing transitions make transformation itself the organising movement, rather than adding decorative motion to a repeating still. The creator’s stated goal connects that visual continuity to the song’s mood without requiring a conventional dramatic plot.
+Boesch released it on **October 16**, and describes the video as an appreciation of Pika rather than an advertisement.
 
-The full description credits original lyrics and human creative direction while naming Suno assistance. It also acknowledges Pika-supplied credits and describes the work as an appreciation rather than an advertisement. Both the tool’s role and the support relationship remain visible; promotional claims about uniqueness are not adopted as fact.
+## How it was made
 
-The full description, original release, current playback and sampled scenes were checked. Separate collaborators, exact model versions and a total budget remain unknown. No complete critical review is claimed.
+Boesch wrote the lyrics, and says the music was made under her creative direction with help from Suno; the release credits her as the song's artist. The images were made with Midjourney and animated in Pika, using keyframe transitions between images. That differs from the Kling workflow behind her earlier [Between Me and You](/films/between-me-and-you/).
+
+She thanks Pika for supplying credits for the project. The release does not list exact model versions, other collaborators or a budget.

@@ -17,8 +17,12 @@ sources: [{"label": "BIFAN programme and filmmaker credit", "url": "https://www.
 production: [{"label": "AI use", "detail": "BIFAN describes the short as co-created with AI.", "source": "https://www.bifan.kr/eng/bifan/history_program_view.asp?pk_seq=8022&sc_year=2025"}]
 ---
 
-## Why this film matters
+## About the film
 
-Jang places a humanoid in the recognisably human ritual of confession. The programme describes grief and faith as the means of testing how the character understands its own emotions.
+Jang Gun-ho's Confession places a humanoid inside the very human ritual of confession. Grieving, it comes to a church seeking absolution. In BIFAN's programme description, grief and faith are how the character comes to understand its own emotions.
 
-BIFAN screened the 13-minute film. Public full-film playback is unverified.
+The 13-minute film screened in BIFAN's Bucheon Choice AI Films programme in 2025 and received a Jury's Special Mention.
+
+## How it was made
+
+BIFAN describes the short as co-created with AI.

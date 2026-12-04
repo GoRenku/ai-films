@@ -20,12 +20,12 @@ imageCredit: "Léo Cannone & New Forest Film · artwork via AIF"
 imageSource: "https://aif.runwayml.com/"
 ---
 
-## Why this film matters
+## About the film
 
-The camera within the story makes selection and memory part of the subject. The useful question is which ordinary moments become significant when a child records them—and how synthetic imagery can support the feeling of a personal archive.
+A child's first camera records a summer with their grandparents in Corsica.
 
-AIF credits Léo Cannone and New Forest Film, and names the film a 2026 Honoree. The complete film premiered on NOWNESS on December 5, 2025 (see the November 2 note below).
+Runway's AI Festival credits Léo Cannone and New Forest Film, and named the film a 2026 Honoree.
 
-## November 2 — full film available
+## Where to watch
 
-The complete 11:35 film premiered on NOWNESS’s YouTube channel on December 5, 2025, as announced in New Forest Film Co’s teaser. Runway published the same-length film on its channel on June 19, 2026, credited to Léo Cannone & New Forest Film. The button opens the NOWNESS premiere.
+The complete film, about eleven and a half minutes long, premiered on NOWNESS's YouTube channel on December 5, 2025, as New Forest Film Co announced in a teaser. Runway published the same film on its own channel on June 19, 2026, credited to Léo Cannone & New Forest Film. The watch button opens the NOWNESS premiere.

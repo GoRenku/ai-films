@@ -16,16 +16,16 @@ imageSource: "https://claudia.gallery/clodyssey/"
 discoveredAt: "2026-10-13"
 lastVerifiedAt: "2026-11-26"
 sources: [{"label": "anabology — THE CLODYSSEY (SUPERPERSUASION), complete music video (YouTube)", "url": "https://www.youtube.com/watch?v=kkwXVExCjg4"}, {"label": "Original complete release and production summary", "url": "https://claudia.gallery/clodyssey/"}]
-production: [{"label": "Song, tools and continuity", "detail": "The gallery identifies Suno v6 with a Voice derived from Escape Velocity, Midjourney images and Seedance 2.5 video. It credits anabology’s direction and Claude production. Reports: 94 shots, 11 sections, 644 images, 101 video clips and 189 takes, about 41 hours and 68 director notes; these are maker-published counts.", "source": "https://claudia.gallery/clodyssey/"}]
+production: [{"label": "Song, tools and continuity", "detail": "The gallery identifies Suno v6 with a Voice derived from Escape Velocity, Midjourney images and Seedance 2.5 video. It credits anabology’s direction and Claude production. Reports: 94 shots, 11 sections, 644 images, 101 video clips and 189 takes, about 41 hours and 68 director notes.", "source": "https://claudia.gallery/clodyssey/"}]
 musician: "Claudia"
 ---
 
-The **3:11** complete video adapts the Sirens episode as an encounter with synthetic persuasion. Its creator’s synopsis describes a listener held at a mast and a final reversal that places the singer there instead.
+## About the video
 
-## Why this music video matters
+THE CLODYSSEY retells the Sirens episode of the Odyssey as an encounter with synthetic persuasion. In anabology's synopsis, a listener is held at the mast while the song plays, and a final reversal ties the singer there instead. Claudia sings throughout, moving through sea, phone-light and performance worlds across a little over three minutes.
 
-The myth gives attraction and restraint a dramatic relationship. Changing who is bound changes the meaning of the repeated song, while the same singer persists through sea, phone-light and performance worlds. The explicit voice continuity with Escape Velocity is also a useful production distinction: visual continuity and audio continuity are separate tasks.
+## How it was made
 
-## Viewing and credits
+The project's [gallery page](https://claudia.gallery/clodyssey/) credits anabology's direction and Claude production. The song was made with Suno v6, using a Voice derived from [Escape Velocity](/films/escape-velocity/), so Claudia's voice carries over from the earlier song; the images were made with Midjourney and the video with Seedance 2.5.
 
-The original release, available production sources, playback and credited artwork were checked. This entry introduces the work; it is not a complete critical review. Undisclosed collaborators, total crew and production facts are not inferred from other projects.
+The gallery counts 94 shots in 11 sections, 644 images, 101 video clips and 189 takes, made in about 41 hours with 68 director notes. It does not list other collaborators.

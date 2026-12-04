@@ -27,14 +27,12 @@ episodes:
     source: "https://www.youtube.com/watch?v=89FatWdr1ys"
 ---
 
-## Why this series matters
+## About the series
 
-The creator introduces this combined release through a conflict between former comrades and a choice between reclaiming and destroying. The opening moves from a populated city into a military corridor as reports of impacts arrive. Civilian vulnerability and organised response give the spectacle a dramatic context.
+In DROPFALL, former comrades become enemies, and the creator frames the story around a choice between reclaiming something and destroying it. The opening moves from a crowded city street into a military corridor as reports of impacts come in, setting the spectacle against civilians in danger and an organised response.
 
-The **Episodes 1–2** title and continuous **16:49** player establish an extended narrative cut. This is not two separately timed uploads, and no individual episode runtimes or split point are inferred. It is catalogued as a series compilation rather than a newly released feature.
+AAAAAIGC released the first two episodes together as one continuous cut of nearly seventeen minutes on **September 23, 2026**.
 
-## Release and production evidence
+## How it was made
 
-AAAAAIGC’s original upload is dated **September 23, 2026**. November 15 was its discovery-index addition date, not the premiere. The release carries an AI-production disclosure but its expanded description does not name generation tools, individual writing/directing credits, cast, team size or budget. AAAAAIGC is the identifiable publishing creator; no legal identity or solo-production claim is inferred.
-
-The original description, current playback and opening sequence were checked in an isolated, signed-out private browser. An attempted middle sample was interrupted by an advertisement and is not treated as evidence from the film. No full-cut critical review or complete-season viewing is claimed.
+The release carries an AI-production disclosure, but its description does not name the generation tools, writing or directing credits, cast, team size or budget.

@@ -19,18 +19,14 @@ watchUrl: "https://www.youtube.com/watch?v=GCsWCYTblpY"
 watchLabel: "Watch the full film"
 ---
 
-## Why this film matters
+## About the film
 
-Senior archivist **Pearl** works with memories stored as glowing phials. A difficult memory tests the institution’s separation of good experiences from painful ones. The setting turns an emotional question into a procedure that a character must reconsider.
+Senior archivist **Pearl** works in a department that keeps good memories in glowing phials. Then a memory arrives that will not sit neatly on either side of the line between good experiences and painful ones, and Pearl has to reconsider the procedure she lives by.
 
-## What the filmmaker disclosed
+Caroline Kiessling wrote and made the five-and-a-half-minute film, and posted it on [YouTube](https://www.youtube.com/watch?v=GCsWCYTblpY) on **April 21, 2026**. OPUS gave it **The Luminary Award**, presented by **She Builds with AI**.
 
-The production notebook above follows Kiessling’s own account. Restricting the setting let her spend attention on recurring props and emotional changes rather than continually introducing new locations.
+## How it was made
 
-## Festival and availability
+In her [production account](https://idlespace.ca/how-i-purposefully-shot-myself-in-the-foot-making-my-latest-short-film/), Kiessling describes keeping the film to one interior with three areas, so she could spend her attention on recurring props and emotional changes. She wrote the story herself, and used Claude for critique, prompt references and refining the dialogue. The stills were made with Nano Banana Pro, most of the motion with Veo 3.1 Fast, and selected emotional shots with Kling 3.0 Omni. She edited and composited in DaVinci Resolve, using reference grids to keep the space consistent.
 
-OPUS lists the completed **5:27** film and awards **The Luminary Award**, presented by **She Builds with AI**. The [original full upload](https://www.youtube.com/watch?v=GCsWCYTblpY), dated **April 21, 2026**, now plays at approximately **5:28**; the programme lists 5:27. Full description, current playback and sampled sequences were checked in signed-out private browsing. No complete critical viewing is claimed.
-
-## A physical mark within generated images
-
-Kiessling’s production account describes scanning her own handwritten signs, compositing them onto blank paper in generated stills, and using those composites as video references. She reports roughly two and a half weeks of production and fourteen story drafts. These are maker-reported figures, not an audited schedule or budget.
+The handwritten signs in the film are her own: she scanned them, composited them onto blank paper in the generated stills, and used those composites as references for video. She reports about two and a half weeks of production and fourteen drafts of the story.

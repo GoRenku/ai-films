@@ -20,10 +20,12 @@ musician: "antic"
 production: [{"label": "Planning and revision", "detail": "antic names Fable 5.2 and reports editing, correcting and replanning the shots.", "source": "https://x.com/antic/status/2121489461095837816"}, {"label": "Video clips", "detail": "antic credits Grok Imagine for the clips.", "source": "https://x.com/antic/status/2121493329905131705"}, {"label": "Which room changes to keep", "detail": "antic says the edit kept deliberate room changes between shots and reworked surreal details when they pulled attention away from the story.", "source": "https://x.com/antic/status/2121661474263408981"}]
 ---
 
-## Why this music video matters
+## About the video
 
-The cassette deck gives the dream premise a physical object. The title suggests a way to hold onto experiences that normally disappear on waking. antic links the complete video to the released song of the same name.
+Dream Tape is a song about dreaming, framed by a cassette deck with glowing green meters: a way to record experiences that usually fade on waking. The room around it shifts from shot to shot, as a dream would, while the edit keeps a thread for the viewer to follow.
 
-The maker says the initial plan with Fable 5.2 still required hands-on editing, corrections and new shot plans. The release credits Grok Imagine for clips. Crew, budget and per-shot tool assignments are unstated.
+antic released the three-minute video alongside the song of the same name, and Adam Eivy posted it on YouTube on November 14.
 
-In a [follow-up about the edit](https://x.com/antic/status/2121661474263408981), antic describes keeping some changes to the room between shots and reworking others when they distracted from the story. That decision lets the space behave like a dream while giving the viewer a thread to follow.
+## How it was made
+
+antic planned the video with Fable 5.2, and says the plan still needed hands-on editing, corrections and new shot plans. The clips were made with Grok Imagine. In a [follow-up about the edit](https://x.com/antic/status/2121661474263408981), antic describes keeping some changes to the room between shots on purpose and reworking surreal details when they pulled attention from the story. The release does not list a crew or budget.

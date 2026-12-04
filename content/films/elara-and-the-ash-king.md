@@ -18,6 +18,8 @@ imageAlt: "Elara and five creatures face a fiery figure in an illustrated forest
 imageSource: "https://www.youtube.com/watch?v=OPPgmryp7Lg"
 ---
 
-## Why this work matters
+## About the film
 
-The ensemble gives Elara’s adventure its sense of scale. Small creatures with distinct shapes share the frame with a towering antagonist, making the threat legible even in a crowded forest. Grip identifies the short as a CapCut CRE[AI]TE entry.
+Elara and a group of forest creatures face an ancient force that threatens their world. Marcus Grip's fantasy short runs a little under eleven minutes, and won Best Fantasy at the first London edition of the AI Movie Awards.
+
+Grip released the full film on YouTube and describes it as an entry to CapCut's CRE[AI]TE festival.

@@ -35,7 +35,7 @@ production:
     },
     {
       "label": "Continuity technique",
-      "detail": "Use a group reference to establish character positions and spatial relationships; check screen direction, set details and light across reverse angles.",
+      "detail": "A group reference image establishes character positions and spatial relationships; screen direction, set details and light are kept consistent across reverse angles.",
       "source": "https://www.magnific.com/es/blog/the-chronicles-of-bone-temporada-1-capitulo-3/",
     },
     {
@@ -125,7 +125,7 @@ episodes:
   - number: 3
     season: 1
     title: "The Nightmare Below"
-    synopsis: "A conversation aboard a moving ship tests whether direction, props and light hold across reverse angles."
+    synopsis: "A conversation unfolds aboard a moving ship."
     releasedOn: "2026-07-07"
     runtimeMinutes: 19.37
     status: "Watch now"
@@ -177,30 +177,24 @@ episodes:
     source: "https://www.youtube.com/watch?v=7HGw8O2J0eA"
 ---
 
-## Why this series matters
+## About the series
 
-A continuing series asks a filmmaker to keep promises: characters must remain recognizable, geography must survive reverse angles, and later episodes must develop earlier choices. That makes The Chronicles of Bone an important counterpart to Cardoza's Echo Hunter films.
+The Chronicles of Bone is Kavan Cardoza's dark-fantasy series, a shared world where prophecy and vengeance draw figures from public-domain stories, among them Robin Hood, Captain Hook, Captain Nemo and King Arthur, into conflict with the Mordane Empire. It runs alongside his [Echo Hunter](/films/echo-hunter/) films as a continuing story told across many episodes.
 
-## A specific continuity problem
-
-Magnific's July account of **The Nightmare Below**, season one's third chapter, describes a conversation aboard a moving ship. Reverse angles had to preserve the vessel's direction, props and lighting. These are ordinary directing concerns made newly difficult by generated images.
-
-For that episode, Cardoza used Nano Banana 2 for locations and character references and Seedance 2.0 for video. For group shots he supplied an image establishing positions, explicitly treating it as a spatial guide. That is a practical technique for protecting blocking across cuts.
-
-The breakdown also describes composing music prompts around dramatic timing. Tools evolve between episodes; these model names belong to episode three's disclosed workflow, not necessarily the whole series.
+Kavan's own YouTube channel carries the whole series so far. Six prologues, released between November 2025 and April 2026, each introduce one figure of the shared world (Peter Pan's lost boy, Varek Mordane, the Collector, Robin Hood, Captain Hook, King Arthur), and they grow from a 90-second opening to 17 minutes. Seven chapters of season one follow, each running about 19 to 28 minutes. The series starts here with Prologue One.
 
 ## Chapter Six: The Ghost of the Dawn Spawn
 
-Kavan released season one's sixth chapter on **October 6**. The complete [original X video](https://x.com/Kavanthekid/status/2107516926545281203) plays for approximately **24 minutes**; his own reply identifies the chapter title and provides a 4K release card. The Collector travels into the Northern Realm to rescue his wife, while the story redirects him toward Vaylos and a secret from Varek's past.
+Kavan released season one's sixth chapter on **October 6**, first as a complete [video on X](https://x.com/Kavanthekid/status/2107516926545281203) of about **24 minutes**, with the title and a 4K release card in his own reply. The Collector travels into the Northern Realm to rescue his wife, and is steered instead toward Vaylos and a secret from Varek's past. The maker says he made the chapter entirely with tools inside **Magnific**.
 
-The maker says this chapter was created entirely with tools inside **Magnific**. That is a platform disclosure, not confirmation that episode three's exact models were reused. Its longer dramatic arc extends the continuity test across an established ensemble; it is a substantive episode release, not a preview. No complete critical viewing or new crew total is claimed.
+## Chapter Seven: No More Kings
 
-## The creator interview
+**Chapter Seven**, released November 5 at about 28 minutes, picks up Hook and Anne stranded on Dead Man's Bay after the battle of Chapter Four, and sends them to the Mad Pirate King Crowe's Cannibal's Cove while Varek and the Shadow Knight move against Robin Hood.
+
+## How it was made
+
+Magnific's July account of **The Nightmare Below**, season one's third chapter, follows a conversation aboard a moving ship, where the reverse angles had to keep the vessel's direction, props and lighting consistent. For that episode, Cardoza used Nano Banana 2 for locations and character references and Seedance 2.0 for video. For group shots he supplied an image establishing where everyone stands, treating it as a spatial guide that holds the blocking across cuts. The breakdown also describes writing the music prompts around dramatic timing. These model names belong to episode three's workflow; Cardoza says Chapter Six was made entirely with tools inside Magnific.
 
 On November 20 Magnific published a four-minute [interview with Kavan](https://www.youtube.com/watch?v=Le631J6Ziv0) about building the series. Magnific's summary says it covers assembling a shared universe from public-domain characters, holding a dark tone across a large cast, and designing the clay creature models such as the Collector, as well as the details behind Chapter Six.
 
-## Chapter Seven and the full run on YouTube
-
-Kavan's own YouTube channel carries the whole series so far: six prologues, released between November 2025 and April 2026, each introducing one figure of the shared world (Peter Pan's lost boy, Varek Mordane, the Collector, Robin Hood, Captain Hook, King Arthur), and seven chapters of season one. The prologues grow from a 90-second opening to 17 minutes; the chapters run about 19 to 28 minutes. The series starts here with Prologue One.
-
-**Chapter Seven: No More Kings**, released November 5 at about 28 minutes, picks up Hook and Anne stranded on Dead Man's Bay after the battle of Chapter Four, and sends them to the Mad Pirate King Crowe's Cannibal's Cove while Varek and the Shadow Knight move against Robin Hood. The chapter descriptions bill the series as a Magnific Original; Prologues Four to Six were released as a Freepik Original Series, before Freepik renamed itself Magnific. Prologue Two's description credits Miguel Johnson as composer.
+The chapter descriptions bill the series as a Magnific Original; Prologues Four to Six were released as a Freepik Original Series, before Freepik renamed itself Magnific. Prologue Two's description credits Miguel Johnson as composer.
