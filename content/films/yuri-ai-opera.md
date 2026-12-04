@@ -19,8 +19,10 @@ runtimeMinutes: 2.8909666666666665
 production: [{"label": "Workflow and support", "detail": "Yuri describes extensive coding alongside generation, editing and visual effects, with platform support from Miora storyWeave.", "source": "https://x.com/yuri4gen/status/2119748235132862487"}]
 ---
 
-## Why this film matters
+## About the film
 
-The opening sets a sung performance against a close-up of a woman lying among flowers. Holding on her face gives the voice and the breath room to carry the scene. The bilingual subtitles help the viewer follow the sung language while keeping the performance central.
+Yuri's short sung drama opens on a close-up of a woman lying among flowers, set against a sung performance, with Chinese and English subtitles. Yuri released the film, about 2:53 long, on X on November 9 and describes it as a first AI opera film; the post gives it no separate formal title.
 
-Yuri released the roughly 2:53 short on November 9 and describes it as a first AI opera film. The maker reports combining coding, AI generation, editing and VFX, and credits Miora storyWeave for platform support. The post supplies no separate formal title or complete music and performer credits. Exact models and the tools behind individual voices remain undisclosed.
+## How it was made
+
+Yuri describes combining extensive coding with AI generation, editing and visual effects, and credits Miora storyWeave for platform support. The post does not name the models or the tools behind the voices, or give full music and performer credits.

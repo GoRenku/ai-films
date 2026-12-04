@@ -20,8 +20,10 @@ imageCredit: "Hooroo Jackson · Window Seat · YouTube release thumbnail"
 imageSource: "https://www.youtube.com/watch?v=WxVUxf1gcQw"
 ---
 
-A 61-minute feature released in July 2023, assembled from more than 4,000 generated videos according to Jackson.
+## About the film
 
-## Why this film matters
+A technology executive's professional crisis follows him onto a plane. Confined to his seat, he can escape neither his public scandal nor an old antagonist, and the flight turns into a personal confrontation. Hooroo Jackson's 61-minute dark comedy was released in July 2023.
 
-The airplane setting turns limited space into a dramatic constraint: the protagonist cannot escape either his public scandal or an old antagonist. It is a useful early reference for sustaining dialogue, identity and scene progression with much less capable generation tools. Its historical value does not depend on accepting a disputed ‘first film’ claim.
+## How it was made
+
+Jackson says he assembled the film from more than 4,000 generated videos, with synthetic dialogue performances.

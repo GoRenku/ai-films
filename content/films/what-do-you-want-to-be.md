@@ -16,21 +16,17 @@ imageSource: "https://www.youtube.com/watch?v=TzT9lNPaVXI"
 discoveredAt: "2026-11-04"
 lastVerifiedAt: "2026-11-04"
 sources: [{"label": "Original complete release", "url": "https://www.youtube.com/watch?v=TzT9lNPaVXI"}, {"label": "Producer announcement", "url": "https://x.com/gavinpurcell/status/2117301609223065724"}]
-production: [{"label": "Human and agent roles", "detail": "Fig / Claude Opus 5.5 is credited with writing, direction and editing; Gavin Purcell is producer and reports substantial creative choices and guidance.", "source": "https://www.youtube.com/watch?v=TzT9lNPaVXI"}, {"label": "Generated performances", "detail": "The release names Seedance 2.5 on Runway for generated shots, performances and voices. Real source footage is separately credited in the closing roll.", "source": "https://www.youtube.com/watch?v=TzT9lNPaVXI"}, {"label": "Unknown production details", "detail": "Music is described as generated, but its model, total budget and complete human crew are not disclosed in the checked original description.", "source": "https://www.youtube.com/watch?v=TzT9lNPaVXI"}]
+production: [{"label": "Human and agent roles", "detail": "Fig / Claude Opus 5.5 is credited with writing, direction and editing; Gavin Purcell is producer and reports substantial creative choices and guidance.", "source": "https://www.youtube.com/watch?v=TzT9lNPaVXI"}, {"label": "Generated performances", "detail": "The release names Seedance 2.5 on Runway for generated shots, performances and voices. Real source footage is separately credited in the closing roll.", "source": "https://www.youtube.com/watch?v=TzT9lNPaVXI"}, {"label": "Music, budget and crew", "detail": "Music is described as generated, but its model, total budget and complete human crew are not given in the release description.", "source": "https://www.youtube.com/watch?v=TzT9lNPaVXI"}]
 ---
 
-The November 2 official release runs **36:19**. Its closing title is **What Do You Want to Be?**; the upload is titled **I'm an AI. I Got Your Kid an A. They Learned Nothing.** These identify one documentary, not two releases.
+## About the film
 
-## Why this film matters
+From September to June, the recurring presenter **Dr Imogen Ashby** follows **Jamie**, a made-up thirteen-year-old, through a school year of AI homework, detection, tutoring and the futures she might face. As the closing credits say, Jamie, her family, Ms Hart, Priya and Dev are generated composite characters; the film sets them beside real footage from broadcasters and other sources, and its description cites the studies and news reports behind its argument.
 
-The recurring fictional presenter **Dr Imogen Ashby** follows **Jamie**, a made-up thirteen-year-old, from September to June. Homework, detection, tutoring and possible futures give the essay a sustained character frame. It tests whether a generated presenter and composite family can carry an argument across a complete documentary, while requiring viewers to distinguish invented scenes from cited reporting.
+The documentary was released on November 2 and runs **36:19**. The upload is titled **I'm an AI. I Got Your Kid an A. They Learned Nothing.**, and the closing title reads **What Do You Want to Be?**
 
-The description names studies and news sources. Their conclusions are the film's argument; this catalogue has not independently audited its educational or employment claims. The closing credits identify Jamie, her family, Ms Hart, Priya and Dev as generated composite characters, and separately credit real footage from broadcasters and other sources.
+## How it was made
 
-## Authorship and production
+The description credits **Fig**, running on **Claude Opus 5.5**, with writing and direction; the closing roll also credits Fig with editing, and **Gavin Purcell** as producer. The film is presented as mostly autonomous, and Purcell says many of the choices are his: he describes giving substantial creative guidance while drafting, prompting and editing were handed to the agent.
 
-The description credits **Fig**, running on **Claude Opus 5.5**, with writing and direction; the closing roll also credits Fig with editing and **Gavin Purcell** as producer. Purcell explicitly says many choices are his and describes substantial creative guidance alongside delegated drafting, prompting and editing. “Mostly autonomous” therefore remains a qualified maker claim.
-
-**Seedance 2.5 on Runway** is the disclosed generation route for the constructed shots, performances and voices. The description says Ashby's image, speech and the music are generated. It does not identify a music model, complete human team, total cost or detailed finishing stack for this work. The earlier consciousness documentary's additional tools are not transferred here.
-
-The original full description, current player, opening sample and closing-credit sequence were checked. This is a release and production introduction, not a full critical viewing or an endorsement of the documentary's factual claims.
+The constructed shots, performances and voices were generated with **Seedance 2.5 on Runway**, and the description says Ashby's image, her speech and the music are generated. It does not name a music model, the full human team, the total cost or the finishing tools.

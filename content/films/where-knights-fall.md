@@ -20,10 +20,8 @@ imageCredit: "Mathery · artwork via AIF"
 imageSource: "https://aif.runwayml.com/"
 ---
 
-Rescue attempts have left a grim accumulation below Rapunzel’s tower. The next arrival moves differently.
+## About the film
 
-## Why this film matters
+Rescue attempts have left a grim accumulation below Rapunzel's tower. The next arrival moves differently. Mathery's darkly comic fairy tale turns the familiar story around in under four minutes.
 
-The setup makes repeated action meaningful: each attempt builds an expectation that the next can interrupt. It is a compact test of physical comedy and narrative economy. A recognizable fairy tale gives viewers enough context for the filmmakers to spend their short runtime on the reversal.
-
-The full film is on Mathery's Vimeo and on Wonder TV; AIF awarded it Silver in 2026.
+AIF awarded it Silver in 2026. The full film is on Mathery's Vimeo and on Wonder TV.

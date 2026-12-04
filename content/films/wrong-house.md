@@ -16,13 +16,15 @@ imageSource: "https://www.youtube.com/watch?v=vXLCCcS5bWA"
 discoveredAt: "2026-10-18"
 lastVerifiedAt: "2026-10-18"
 sources: [{"label": "Original October 18 full short and synopsis", "url": "https://www.youtube.com/watch?v=vXLCCcS5bWA"}, {"label": "Maker’s full-film link and Dreamina credit", "url": "https://x.com/machina9000/status/2111540085770334274"}]
-production: [{"label": "Release and authorship", "detail": "The original description identifies a snowbound creature-feature short by Daniił Vołkaŭ. Its October 18 upload follows an October 17 creator announcement.", "source": "https://www.youtube.com/watch?v=vXLCCcS5bWA"}, {"label": "Named production platform", "detail": "The maker’s direct release reply names Dreamina. It supplies no exact model, version, voice/music credits, complete crew or budget; other films’ disclosures are not imported.", "source": "https://x.com/machina9000/status/2111540085770334274"}]
+production: [{"label": "Release and authorship", "detail": "The original description identifies a snowbound creature-feature short by Daniił Vołkaŭ. Its October 18 upload follows an October 17 creator announcement.", "source": "https://www.youtube.com/watch?v=vXLCCcS5bWA"}, {"label": "Platform", "detail": "The maker’s direct release reply names Dreamina. It gives no model, version, voice or music credits, crew or budget.", "source": "https://x.com/machina9000/status/2111540085770334274"}]
 ---
 
-The complete **1:47** short is available from the filmmaker’s original channel. Its public premise moves a burglary into a rescue, transformation and escape problem.
+## About the film
 
-## Why it matters
+A cat-masked burglar breaks into the wrong house. Inside are a captive woman and a monstrous change, and the burglary becomes a rescue, a transformation and an escape. The intruder who arrived as the threat becomes the vulnerable one, and a railway station that looks like a way out may be another trap. Daniił Vołkaŭ's description calls it a snowbound creature feature.
 
-A masked intruder is initially the threat, then becomes vulnerable inside the space they entered. The shift in power gives the creature imagery a dramatic purpose. The station extends that question: an apparent route out can be another trap. This is a concise authored story in an established horror catalogue, rather than a model test.
+The **1:47** short went up on the filmmaker's own channel on October 18, a day after he announced it.
 
-The expanded original description, complete player, maker’s production reply and real release artwork were checked. No full critical review is claimed.
+## How it was made
+
+In his release reply, Vołkaŭ names Dreamina as the platform. He gives no model, version, voice or music credits, crew or budget.

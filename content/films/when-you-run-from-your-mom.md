@@ -19,11 +19,16 @@ imageSource: "https://www.youtube.com/watch?v=zUzuLkmWDKE"
 production: [{"label": "Voice and sound mix", "detail": "Yang narrates and credits Ketil Schei for the sound mix.", "source": "https://www.youtube.com/watch?v=zUzuLkmWDKE"}]
 ---
 
-## Why this work matters
+## About the film
 
-The folded-paper world gives a physical form to the young narrator’s effort to blend in. Yang voices the adult looking back, leaving some of the film’s most personal details to the contrast between that voice and the child’s drawn mask. The London award announcement spells the title <em>When You Run From Your Mum</em>.
+An adult looks back on the day he was too embarrassed to walk home with his mother. Edmond Yang voices the grown narrator, and the film's folded-paper world gives physical form to the boy's effort to blend in, with the child shown behind a drawn mask.
 
+At the AI Movie Awards in London, where it was listed as <em>When You Run From Your Mum</em>, the film won Best Diversity & Inclusion.
 
-## November 19 — OPUS results
+## How it was made
 
-The [official OPUS results](https://opusfilmawards.com/winners) award **Best AI Documentary** to **When You Run From Your Mom / Edmond Yang**. The ceremony took place November 14. Its autobiographical subject and animated form remain distinct from the organiser’s award category; this adds recognition without changing the existing full-release link.
+Yang narrates the film himself and credits Ketil Schei for the sound mix.
+
+## November 19 — Best AI Documentary at OPUS
+
+The [official OPUS results](https://opusfilmawards.com/winners) award **Best AI Documentary** to **When You Run From Your Mom / Edmond Yang**. The ceremony took place on November 14.

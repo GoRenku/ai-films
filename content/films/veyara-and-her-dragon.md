@@ -19,10 +19,12 @@ sources: [{"label": "Original complete release and synopsis", "url": "https://ww
 production: [{"label": "Release and world", "detail": "LedertsWorld Studios published the short on November 22, 2026 and presents it as a prequel to its short film and Halloween special. The studio says it created the world of Elderwall and its characters.", "source": "https://www.youtube.com/watch?v=tHiEHL6OwnU"}, {"label": "Original song", "detail": "The sisters' confrontation in the nursery is scored with the studio's original song, Not Our Home.", "source": "https://www.youtube.com/watch?v=tHiEHL6OwnU"}, {"label": "Title", "detail": "The release description also refers to the story as One More Dragon.", "source": "https://www.youtube.com/watch?v=tHiEHL6OwnU"}]
 ---
 
+## About the film
+
 In the backstory of [The Last Nursery of Elderwall](/films/the-last-nursery-of-elderwall/), a showdown two hundred years ago between two sisters turned every dragon in Elderwall to stone. This short tells Veyara's side. It starts with Milos, the small dragon she carries inside her coat. When he begins to fade she borrows a little magic from another dragon, then steals it, and her hunt eventually leads to the last nursery, where her sister Brenna is waiting between her and the eggs.
 
-## Why this work matters
+Veyara's theft begins as care for a single creature, and the catastrophe behind the Halloween feature grows out of it. LedertsWorld Studios, which says it created Elderwall and its characters, has built the world across a feature, a proof-of-concept short and character pieces; this prequel links them through one choice. The sisters' confrontation is set to the studio's original song, Not Our Home.
 
-A prequel can explain how a world got its rules, but this one asks for sympathy first. Veyara's theft begins as care for a single creature, which gives the catastrophe behind the Halloween feature a personal cause instead of a villain's plan. LedertsWorld Studios builds Elderwall across a feature, a proof-of-concept short and character pieces; this release connects them with a story about one choice. The sisters' confrontation is set to the studio's original song, Not Our Home.
+## How it was made
 
-The release description also calls the story *One More Dragon*. The studio has not disclosed the tools, crew or cost.
+LedertsWorld Studios released the short on November 22, 2026. The release description also calls the story *One More Dragon*. The studio does not list the tools, crew or cost.

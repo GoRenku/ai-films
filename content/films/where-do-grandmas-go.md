@@ -20,10 +20,12 @@ imageCredit: "Léo Cannone · artwork via AIF"
 imageSource: "https://aif.runwayml.com/screening-room"
 ---
 
-## Why this film matters
+## About the film
 
-Its scale is intimate. The central device is a child’s interpretation of something difficult to understand, allowing imaginative imagery to serve an emotional perspective. It is worth examining how transitions connect that inner world to the question that starts the story.
+A child's question, where do grandmas go when they get lost, opens an imagined world around a grandmother's absence. Léo Cannone keeps the scale intimate, and the imagery follows the child's way of making sense of something hard to understand.
 
-The complete 2:19 short is in AIF’s screening room and on Aideate Films, a curated YouTube channel whose release credits Cannone and names Runway among the tools.
+The 2:19 short won Best AI Film in the first Bucheon Choice AI Films competition, according to [BIFAN's 2024 results](https://www.bifan.kr/eng/community/comm01_view.asp?actEvent=view&pk_seq=89332&sc_board_seq=13). It plays in AIF's screening room and on Aideate Films, a curated YouTube channel whose release credits Cannone.
 
-[BIFAN’s 2024 results](https://www.bifan.kr/eng/community/comm01_view.asp?actEvent=view&pk_seq=89332&sc_board_seq=13) confirm the short won Best AI Film in the first Bucheon Choice AI Films competition.
+## How it was made
+
+The Aideate Films release names Runway among the tools.

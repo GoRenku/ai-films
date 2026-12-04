@@ -16,18 +16,16 @@ imageAlt: "Astra Blue reaches toward the viewer beside the WAIT TILL YOU SEE IT 
 imageCredit: "Astra Blue AI · original complete-release artwork"
 imageSource: "https://www.youtube.com/watch?v=YZGLA_F_UGw"
 sources: [{"label": "Original full release and description", "url": "https://www.youtube.com/watch?v=YZGLA_F_UGw"}, {"label": "Creator release post", "url": "https://x.com/AstrablueAI/status/2112899772751475183"}]
-production: [{"label": "Maker workflow claim", "detail": "The original description describes prompting-led production and no human edits, without an exact tool/model inventory or audited labour account.", "source": "https://www.youtube.com/watch?v=YZGLA_F_UGw"}, {"label": "Unknown credits and totals", "detail": "Individual music/lyric roles, human performers, full team, budget and schedule are not supplied in the checked release.", "source": "https://www.youtube.com/watch?v=YZGLA_F_UGw"}]
+production: [{"label": "Workflow", "detail": "The release description describes a prompting-led production with no human edits. It does not list the tools or models.", "source": "https://www.youtube.com/watch?v=YZGLA_F_UGw"}, {"label": "Credits", "detail": "The release does not give individual music or lyric roles, human performers, the team, budget or schedule.", "source": "https://www.youtube.com/watch?v=YZGLA_F_UGw"}]
 musician: "Astra Blue AI"
 ---
 
-## Why this video matters
+## About the video
 
-A relationship supplies a human measure for an otherwise abstract technological future. The maker frames the song between a hospital in 2026 and a daughter showing her mother what follows in 2050. Sampled domestic scenes and the recurring singer keep the proposition attached to people and time, rather than only a collection of futuristic vistas.
+**WAIT TILL YOU SEE IT** is a ballad between a mother and her daughter. The maker frames the song between a hospital in 2026 and the daughter showing her mother what the world looks like in 2050. Domestic scenes and the recurring singer keep the imagined future close to the two of them.
 
-The **October 21** complete original release runs approximately **5:10**. Employment figures and future outcomes belong to its fictional premise; this entry does not present them as verified social or economic facts.
+Astra Blue AI released the full video on **October 21**; it runs about **5:10**. The employment figures and the future the song describes are part of its fiction.
 
-## Production boundary
+## How it was made
 
-The maker describes a prompting-led process without human edit intervention. That remains a self-report, not an audited absence of human authorship or evidence that a system chose the release independently. The expanded original description does not name exact models, separate lyric/music credits, human cast, total crew, cost or duration. The credited project identity is **Astra Blue AI**; no human vocalist is invented.
-
-The complete original release, expanded description, current playback, sampled scenes and official artwork were checked. This is not a full critical review.
+The maker describes a prompting-led process with no human editing. The release does not name the models, separate lyric and music credits, any human cast, the crew, the cost or how long it took. The credited project is **Astra Blue AI**, and no human vocalist is named.

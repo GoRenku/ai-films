@@ -50,14 +50,12 @@ episodes:
     source: "https://x.com/DiDi_OKK/status/2075554498064617627"
 ---
 
-## Why this film matters
+## About the series
 
-A waste plant is an unusually productive setting for a speculative series: every delivery can bring a new story while the workplace anchors the audience in a recurring world. Li frames the project around the question of who decides what counts as waste. That gives the imagery a social and narrative purpose.
+Every night, the last garbage delivery brings something strange to the waste plant, and the night-shift operator is the one who finds it. Jiaze Li, who posts as DiDi_OK, frames the series around the question of who decides what counts as waste. The plant gives the story a workplace to come back to, while each delivery can bring a new mystery.
 
-The July 10 original upload runs just under twelve minutes. Li calls it the first original series; this entry covers the released installment and does not imply that an entire season is finished.
+The first instalment, released on July 10, runs just under twelve minutes. Li calls it his first original series.
 
 ## How it was made
 
-Li discloses a combination of **Seedance, Kling AI and TapNow**, with TzuJung Lin editing and Zhetao Huang providing VFX support. He does not specify model versions or allocate every shot to a particular tool. The useful lesson is the division of creative labor: generation, editing and finishing remain distinct contributions, even within a small team.
-
-The credited names are a partial public record, not proof of an exact three-person crew.
+Li made the series with **Seedance, Kling AI and TapNow**, with TzuJung Lin editing and Zhetao Huang providing VFX support. He does not give model versions, say which tool made which shot, or give a full crew count.

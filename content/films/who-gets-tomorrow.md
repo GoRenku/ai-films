@@ -15,15 +15,17 @@ imageAlt: "Astra Blue holds a golden key beside the Who Gets Tomorrow title"
 imageCredit: "Astra Blue AI · original YouTube artwork"
 imageSource: "https://www.youtube.com/watch?v=W-HTU4Inzbg"
 sources: [{"label": "Complete original and full chaptered description", "url": "https://www.youtube.com/watch?v=W-HTU4Inzbg"}, {"label": "Original maker release", "url": "https://x.com/AstrablueAI/status/2115468888200884580"}]
-production: [{"label": "Authorship and disclosure limits", "detail": "The original identifies a music video by Astra Blue. Super Intelligence is the project’s framing, not an exact tool or model credit. Individual vocalist, music/image/video models, crew and budget are not disclosed in this release.", "source": "https://www.youtube.com/watch?v=W-HTU4Inzbg"}, {"label": "Structure", "detail": "The complete release is chaptered from an interview through restricted access and an imagined better future. Those chapter labels describe the song’s dramatic argument, not verified employment, economic or AI-system facts.", "source": "https://www.youtube.com/watch?v=W-HTU4Inzbg"}]
+production: [{"label": "Credits", "detail": "The release identifies a music video by Astra Blue. Its Super Intelligence wording does not name a specific tool or model. The release does not name an individual vocalist, the music, image or video models, the crew or the budget.", "source": "https://www.youtube.com/watch?v=W-HTU4Inzbg"}, {"label": "Structure", "detail": "The complete release is chaptered from an interview through restricted access and an imagined better future. The chapters follow the song’s dramatic argument.", "source": "https://www.youtube.com/watch?v=W-HTU4Inzbg"}]
 runtimeMinutes: 5.11235
 musician: "Astra Blue AI"
 ---
 
-## Why this video matters
+## About the video
 
-The recurring performer moves from losing a job to asking who holds the keys to the promised future. Interviews, barriers, guest lists and keys give a broad technological argument a repeated visual vocabulary. The contrast is between a future advertised as abundant and one experienced as an invitation-only space.
+After a machine takes her job, Astra Blue's recurring performer starts asking who holds the keys to the future promised to everyone. Interviews, barriers, guest lists and keys recur through the video, setting a future advertised as abundant against one that turns out to be invitation-only, before a late turn toward a better outcome.
 
-The **October 28** full original runs **5:07** and has a substantial chapter structure. A late turn toward a better outcome makes the work more than a single repeated image of doom. This continues Astra Blue's interest in the gap between what a synthetic persona is asked to provide and what people are offered in return.
+The full video, released on **October 28**, runs **5:07** and is divided into chapters, from an interview through restricted access to an imagined better future. Like [What Am I To You](/films/what-am-i-to-you/), it looks at the gap between what a synthetic persona is asked to provide and what people are offered in return.
 
-The original description supplies authorship and song structure but no exact model inventory. **Made by Super Intelligence** is not treated as a technical credit or proof of autonomous production. Earlier films' Claude or lyric-iteration accounts are not silently assigned to this one. Complete original description, native full playback, chapter structure, sampled imagery and artwork were checked; no full critical viewing is claimed. The song's political and economic propositions remain its fictional argument.
+## How it was made
+
+The release describes the video as **Made by Super Intelligence** without naming a tool or model. It does not name a vocalist, the music, image or video models, the crew or the budget.

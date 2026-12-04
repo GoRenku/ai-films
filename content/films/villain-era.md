@@ -20,10 +20,12 @@ watchUrl: "https://www.youtube.com/watch?v=L3_EfYsz8PI"
 watchLabel: "Watch the full music video"
 ---
 
-Extraltodeus’s October 14 full release runs **3:29**. **Volta** is the artist/persona named in the title; the release does not identify a separate human singer.
+## About the video
 
-## Why this video matters
+**Villain Era** gives Volta, Extraltodeus's recurring silver-haired synthetic performer, a confrontational new persona. The video moves through technological environments and plays with deliberately exaggerated bodily transformation, carrying on the creator's interest in synthetic self-presentation.
 
-A recurring performer connects the song to a sustained visual identity, including technological environments and deliberately exaggerated bodily transformation. It continues the creator’s interest in synthetic self-presentation, while giving Volta a distinct confrontational persona. This is a full song-length release, rather than an isolated character test.
+Extraltodeus released the full video on October 14; it runs **3:29**. Volta is the artist named in the title, and the release does not name a separate human singer.
 
-The original description credits Claude Opus 5.5 for coordination and lyrics, Suno for music, local Krea2 for reference images, local MinimaxH3 for video and ComfyUI as interface. These are the creator’s work-specific disclosures, not independently reproduced pipeline results. Suno version, budget and complete team are not given. Playback and sampled imagery checked; no complete critical review is claimed.
+## How it was made
+
+The release description credits **Claude Opus 5.5** for coordination and lyrics, **Suno** for the music, **Krea2** running locally for reference images, **MinimaxH3** running locally for video, and **ComfyUI** as the interface. It does not give the Suno version, the budget or the team.

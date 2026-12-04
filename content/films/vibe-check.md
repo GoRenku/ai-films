@@ -16,18 +16,18 @@ imageSource: "https://www.youtube.com/watch?v=irD-RQvOjUQ"
 discoveredAt: "2026-11-04"
 lastVerifiedAt: "2026-11-04"
 sources: [{"label": "Original complete release", "url": "https://www.youtube.com/watch?v=irD-RQvOjUQ"}, {"label": "Maker original release and iterations", "url": "https://x.com/Skyebrows/status/2117712466004328774"}, {"label": "Public editing-method description", "url": "https://x.com/Skyebrows/status/2117712755121586594"}]
-production: [{"label": "Tools and intervention", "detail": "Maker credits Grok and Claude, about 15 iterations, and revisions to beat reactivity, clip selection and cut landings; no exact versions are specified.", "source": "https://x.com/Skyebrows/status/2117712466004328774"}, {"label": "Cutting technique", "detail": "Public brief describes native-speed clips, musical analysis, start-point selection and short jump cuts to align motion; effects follow musical events. This is the maker’s stated method, not an audited implementation.", "source": "https://x.com/Skyebrows/status/2117712755121586594"}, {"label": "Corrected release", "detail": "Original description calls this a re-upload fixing a frame-rate problem introduced by an upscaler; that upscaler is not named.", "source": "https://www.youtube.com/watch?v=irD-RQvOjUQ"}]
+production: [{"label": "Tools and iterations", "detail": "Maker credits Grok and Claude, about 15 iterations, and revisions to beat reactivity, clip selection and cut landings; no exact versions are specified.", "source": "https://x.com/Skyebrows/status/2117712466004328774"}, {"label": "Cutting technique", "detail": "The maker's posted brief describes native-speed clips, musical analysis, start-point selection and short jump cuts to align motion; effects follow musical events.", "source": "https://x.com/Skyebrows/status/2117712755121586594"}, {"label": "Corrected release", "detail": "The release description calls this a re-upload fixing a frame-rate problem introduced by an upscaler; the upscaler is not named.", "source": "https://www.youtube.com/watch?v=irD-RQvOjUQ"}]
 musician: "Skyebrows"
 ---
 
-The November 3 full release is titled **Vibe Check — Skyebrows (Grok & Claude Vibe Edit) [Fixed Frame Rate]** and runs **2:11**. The original description identifies it as a re-upload after an upscaler damaged the frame rate. It is one corrected music-video release, not an additional song.
+## About the video
 
-## Why this video matters
+**Vibe Check** cuts animated dancers and DJ performances into a club video for Skyebrows's song of the same name, with split colour, repeated panels and glitch accents timed to the music. The clips come from the creator's earlier vertical posts, rearranged into a new song-length edit.
 
-Animated dancers and DJ performances are edited into a sustained club-video concept. Split colour, repeated panels and glitch accents make the relationship between movement and musical timing its main formal interest. The source clips came from the creator's earlier vertical posts, but the released song-length edit has an identifiable author and a new organising structure.
+The full release, posted on November 3, is titled **Vibe Check — Skyebrows (Grok & Claude Vibe Edit) [Fixed Frame Rate]** and runs **2:11**. It is a re-upload that fixes a frame-rate problem an upscaler had introduced.
 
-## Editing as iteration
+## How it was made
 
-Skye says the video was made with **Grok and Claude**, with about **15 iterations**. A reply identifies beat reactivity, changing clips and improving where cuts land as the main revisions. The posted editing brief describes analysing beats and stems, keeping clips at native speed, and aligning movement through clip start positions and short jump cuts. That is an attributed method, not code this journal executed or proof that every requested check passed.
+Skye says the video was made with **Grok and Claude**, over about **15 iterations**. In a reply, the maker names the main revisions: beat reactivity, changing clips and improving where the cuts land. The posted editing brief describes analysing the beats and stems, keeping clips at native speed, and lining up movement through clip start points and short jump cuts, with effects following musical events.
 
-The maker says this delegated shot order and timing is not their usual preference. Exact model versions, an identified upscaler, music-generation model, budget and complete crew remain unknown. The official artist-channel title credits the song identity as **Skyebrows**. Full description, current player, sampled imagery, maker replies and the original editing brief were checked without claiming a complete critical viewing.
+The maker says handing over shot order and timing in this way is not their usual preference. The release does not name the model versions, the upscaler, the music-generation model, the budget or the crew.

@@ -25,8 +25,12 @@ production:
     source: "https://www.youtube.com/watch?v=LHZanKHaiRA"
 ---
 
-## Why it matters
+## About the video
 
 Astra Blue's videos keep returning to the same performer and the same joke about AI. This one turns it on the audience. Its subject is a critic who swore he would never fall for artificial music, then watched the video seven times "for further verification". The thumbnail sets the tone: the singer leans over a lab bench beside a polygraph whose needle is spiking.
 
-After [AGI BEFORE GTA6](/films/agi-before-gta6/) borrowed a crime game's look for a parody, the project goes back to the clinical, test-and-measurement imagery of [KILL SWITCH](/films/kill-switch/), this time as a seduction rather than an escape. The release names no tools or human director.
+After [AGI BEFORE GTA6](/films/agi-before-gta6/) borrowed a crime game's look for a parody, the project goes back to the clinical, test-and-measurement imagery of [KILL SWITCH](/films/kill-switch/), this time as a seduction where that video was an escape.
+
+## How it was made
+
+The December 2 release calls it a cinematic Slopcore music video by Astra Blue. It names no tools, human director or collaborators.
