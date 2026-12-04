@@ -10,7 +10,7 @@ discoveredAt: "2026-09-17"
 lastVerifiedAt: "2026-09-17"
 order: 36
 sources: [{"label": "Official film / credits", "url": "https://shiniku-movie.com/"}]
-production: [{"label": "Principal credits", "detail": "Original manga: Hideshi Hino. Director: Takeshi Sone. Producer: Hiroki Terai. The official site credits ChatGPT for the screenplay.", "source": "https://shiniku-movie.com/"}, {"label": "Video tools", "detail": "Kling, Higgsfield, Darkflame, Hailuo, Runway, Grok, Seedance and Topaz Astra are named in the official credits. Versions and shot assignments are not supplied.", "source": "https://shiniku-movie.com/"}, {"label": "Image tools", "detail": "Nanobanana, Higgsfield, Comfy Cloud, Magnific, Lovart, Midjourney and Firefly.", "source": "https://shiniku-movie.com/"}, {"label": "Audio", "detail": "Minimax Audio, ElevenLabs and Fish Audio for the credited audio workflow; Suno for music.", "source": "https://shiniku-movie.com/"}, {"label": "Voice and AI collaborators", "detail": "Named voice contributors include Junji Ito, Shiro Sano, Hinako Saeki, Shigeru Saiki, Hiroshi Tamura and Go Riju. The source contains additional AI-creator credits; this is not a total crew count.", "source": "https://shiniku-movie.com/"}]
+production: [{"label": "Principal credits", "detail": "Original manga: Hideshi Hino. Director: Takeshi Sone. Producer: Hiroki Terai. The official site credits ChatGPT for the screenplay.", "source": "https://shiniku-movie.com/"}, {"label": "Video tools", "detail": "Kling, Higgsfield, Darkflame, Hailuo, Runway, Grok, Seedance and Topaz Astra are named in the official credits. Versions and shot assignments are not supplied.", "source": "https://shiniku-movie.com/"}, {"label": "Image tools", "detail": "Nanobanana, Higgsfield, Comfy Cloud, Magnific, Lovart, Midjourney and Firefly.", "source": "https://shiniku-movie.com/"}, {"label": "Audio", "detail": "Minimax Audio, ElevenLabs and Fish Audio for the credited audio workflow; Suno for music.", "source": "https://shiniku-movie.com/"}, {"label": "Voice and AI collaborators", "detail": "Named voice contributors include Junji Ito, Shiro Sano, Hinako Saeki, Shigeru Saiki, Hiroshi Tamura and Go Riju. The official credits also list further AI creators.", "source": "https://shiniku-movie.com/"}]
 runtimeMinutes: 68
 watchUrl: "https://shiniku-movie.com/"
 watchLabel: "Film details"
@@ -21,10 +21,12 @@ imageCredit: "The Living Corpse · official film artwork"
 imageSource: "https://shiniku-movie.com/"
 ---
 
-The official site records a July 24 opening at Cinema Rosa, subsequent September screenings and a 68-minute theatrical running time. OMNI’s festival listing uses 67 minutes; this entry follows the current theatrical source.
+## About the film
 
-## Why this film matters
+**The Living Corpse** adapts Hideshi Hino's horror manga as a 68-minute generated feature, directed by Takeshi Sone and produced by Hiroki Terai. It opened at Cinema Rosa on July 24, with further screenings in September, and is shown in cinemas rather than online.
 
-Adaptation and distribution make this more than a demonstration of frightening imagery. A source work imposes a visual identity, while a theatrical cut demands sustained pacing. The credits also show a mixture of specialized tools rather than a single-model production.
+## How it was made
 
-The film is listed for cinema screenings, not as a free online feature.
+The official site credits ChatGPT for the screenplay. For video, the credits name Kling, Higgsfield, Darkflame, Hailuo, Runway, Grok, Seedance and Topaz Astra; for images, Nanobanana, Higgsfield, Comfy Cloud, Magnific, Lovart, Midjourney and Firefly; for audio, Minimax Audio, ElevenLabs and Fish Audio, with Suno for the music. They do not give versions or say which tool made which shot.
+
+The voices include Junji Ito, Shiro Sano, Hinako Saeki, Shigeru Saiki, Hiroshi Tamura and Go Riju, and the credits list further AI creators alongside them.

@@ -20,10 +20,12 @@ imageSource: "https://www.aifilm.jp/nominations_en.html"
 imageFit: "contain"
 ---
 
-## Why this film matters
+## About the film
 
-The story sets its supernatural bargain inside a western, giving the hunt for treasure consequences beyond the object itself.
+In Sicily, a hidden treasure brings a bargain with the Devil back into force. Vincenzo Lo Re's 14-minute short sets that supernatural pact inside a western, so the hunt for the treasure carries consequences beyond the object itself.
 
-AI Film Festival Japan programmed the 13:50 short and awarded it **GRAND PRIX** at its 2026 edition.
+AI Film Festival Japan programmed the film and awarded it the **GRAND PRIX** at its 2026 edition. Lo Re's own upload plays in a web browser on DeoVR.
 
-Vincenzo Lo Re’s official DeoVR upload plays in a web browser and runs 14:00. The festival programme lists 13:50.
+## How it was made
+
+The festival programme describes the images and the music as AI-generated. It does not name the tools or models.

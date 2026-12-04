@@ -16,11 +16,13 @@ imageSource: "https://x.com/machina9000/status/2116262203388993833"
 discoveredAt: "2026-10-31"
 lastVerifiedAt: "2026-10-31"
 sources: [{"label":"Original release","url":"https://x.com/machina9000/status/2116262203388993833"},{"label":"Complete continuity and generation account","url":"https://x.com/machina9000/status/2116262368778871238"}]
-production: [{"label":"Generation and continuity","detail":"Vołkaŭ names Pika H3 Flex Reference-to-Video, a 768p draft and audio stems enabled. Three clay character sheets accompany every scene; the moustache’s handlebar shape, eyes and tiny legs act as continuity anchors.","source":"https://x.com/machina9000/status/2116262368778871238"},{"label":"Scope and unknowns","detail":"The complete maker upload runs 57 seconds. Claymation describes its appearance, not verified physical puppet photography. Separate voice/music credits, editor, total crew and budget are undisclosed.","source":"https://x.com/machina9000/status/2116262203388993833"}]
+production: [{"label":"Generation and continuity","detail":"Vołkaŭ names Pika H3 Flex Reference-to-Video, a 768p draft and audio stems enabled. Three clay character sheets accompany every scene; the moustache’s handlebar shape, eyes and tiny legs act as continuity anchors.","source":"https://x.com/machina9000/status/2116262368778871238"},{"label":"Scope and unknowns","detail":"The complete film runs 57 seconds in a clay style. The release does not name separate voice or music credits, an editor, the crew or the budget.","source":"https://x.com/machina9000/status/2116262203388993833"}]
 ---
 
-## Why this short matters
+## About the film
 
-A stolen moustache gives the miniature detective story an immediately legible object of pursuit. The potato investigator, culprit and alibi turn the joke into a connected five-scene caper. Sampled playback shows the detective examining a bedroom with a magnifying glass, preserving the crime-film vocabulary inside the absurd character design.
+Someone has stolen the mayor's moustache, and a potato detective is on the case. Daniił Vołkaŭ's clay-style caper runs under a minute across five scenes, with an investigator, a culprit and an alibi. The detective works the scene the old way, examining a bedroom with a magnifying glass.
 
-The production reply makes the small story useful as a craft example. Reattaching the same three reference sheets and maintaining the moustache’s recognisable features supply continuity across scenes. Its complete brief narrative is the reason for inclusion; the release is distinct from a vendor capability demonstration. Current playback and artwork were checked.
+## How it was made
+
+Vołkaŭ made the film with Pika H3 Flex Reference-to-Video, using a 768p draft with audio stems switched on. The same three clay character sheets go into every scene, and the moustache's handlebar shape, eyes and tiny legs keep it recognisable from shot to shot. The release does not name separate voice or music credits, an editor, the crew or the budget.

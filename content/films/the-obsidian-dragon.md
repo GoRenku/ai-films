@@ -41,7 +41,7 @@ production:
     source: "https://www.youtube.com/watch?v=FeHF6gw2VZA"
 ---
 
-## Why this film matters
+## About the film
 
 The Obsidian Dragon is a 22-minute fantasy set on Kalyra, an invented Bronze Age island modelled on Thera before its eruption. Phaia, a stone-cutter who lives alone by the harbour, carries home a warm black stone after a night of earthquakes. By morning a small dragon of volcanic glass is following her around the workshop. A foundry lord sends his twelve-metre bronze guardian to capture it, because one of its scales can melt bronze.
 
@@ -49,4 +49,4 @@ The director's note says the studio wanted the opposite of the usual dragon stor
 
 ## How it was made
 
-As with [The Dragon Midwife](/films/the-dragon-midwife/) and [Leave the Pup](/films/leave-the-pup/), the release separates sources from inventions: Thera's eruption and the bronze giant Talos are real history and myth, while every character and the island itself are new. Visuals and voices are AI-generated; story and screenplay are credited to Thousand Words FilmS. The models and the size of the team have not been disclosed.
+As with [The Dragon Midwife](/films/the-dragon-midwife/) and [Leave the Pup](/films/leave-the-pup/), the release separates sources from inventions: Thera's eruption and the bronze giant Talos are real history and myth, while every character and the island itself are new. Visuals and voices are AI-generated; story and screenplay are credited to Thousand Words FilmS. The release does not name the models or give the size of the team.

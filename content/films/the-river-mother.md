@@ -20,9 +20,12 @@ episodes: [{"number": 1, "title": "The River Mother", "status": "Watch now", "wa
 production: [{"label": "Generated visuals and voices", "detail": "Thousand Words FilmS discloses generated visuals and voices in the original film description.", "source": "https://www.youtube.com/watch?v=J_G18bb0Izs"}]
 ---
 
-## Why this work matters
+## About the series
 
+A ferrywoman takes an egg out of the water, and a private act of care comes into conflict with the needs of her village; her discovery binds the creatures of the river to the survival of the Reedlands. In the second film, The Other Child, the story jumps forward twenty years and follows Teva as she hides another creature. The landing, the Old Wall and the habits of people living with the river carry the aftermath of the first story into the second.
 
-A ferrywoman takes an egg out of the water and brings a private act of care into conflict with the needs of a village. The second film jumps forward twenty years and follows Teva as she hides another creature. The continuing setting gives the aftermath of the first story a place in the second, through the landing, the Old Wall and the habits of people living with the river.
+Thousand Words FilmS released the first part on September 19, 2026. The two films run about 27 and 29 minutes.
 
-The studio publishes Reedlands maps and creature concepts and discloses generated visuals and voices in the first release. Exact models, named crew and cost are undisclosed.
+## How it was made
+
+The studio publishes maps of the Reedlands and creature concepts on its website, and discloses generated visuals and voices in the first release. It does not name the models, the crew or the cost.

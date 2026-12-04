@@ -28,12 +28,12 @@ production:
     source: "https://www.youtube.com/watch?v=y2Y3QkuD2ew"
 ---
 
-## Why it matters
+## About the video
 
-Kelly Boesch calls this one a short film, and it sits between her music videos and her story pieces such as [The Toy Mender](/films/the-toy-mender/). An old woman keeps the small, intangible things that people lose along the way, stored in jars, tins and boxes in a crowded street of curios. The song carries the story as narration, and its final turn brings the collection back to the keeper herself.
-
-The release is open about how the piece grew. Boesch began with an instrumental, wrote the lyrics to it, and let the story drift as the words came and again once the images started. With music first and pictures last, the images follow the song's structure rather than a separate plot.
+Kelly Boesch calls this one a short film, and it sits between her music videos and story pieces such as [The Toy Mender](/films/the-toy-mender/). An old woman keeps the small, intangible things that people lose along the way, stored in jars, tins and boxes in a crowded street of curios. The song tells the story as narration, and its last turn brings the collection back to the keeper herself.
 
 ## How it was made
 
-Lyrics are Boesch's own and the music was made under her direction with Suno. The release is tagged Seedance; other tools and any collaborators are not named.
+Boesch began with an instrumental, wrote the lyrics to it and made the images last. She says the story changed as the words came and again once the images began, so the pictures follow the song's structure.
+
+The lyrics are her own, and the music was made under her direction with Suno. The release is tagged Seedance and does not name other tools or collaborators.

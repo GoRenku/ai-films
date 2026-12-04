@@ -30,12 +30,12 @@ episodes:
     source: "https://www.youtube.com/watch?v=qfuDGlnWzZc"
 ---
 
-**Episode 2** runs **21 minutes 43 seconds**. It follows Ea’s voyage from Nibiru, through the asteroid belt, to Earth as his civilisation seeks resources for survival.
+## About the episode
 
-## Why this episode matters
+**Episode 2** of Lucas M. Kern's Anunnaki saga follows Ea on a voyage from a dying Nibiru, through the asteroid belt, to Earth, as his civilisation looks for the resources it needs to survive. It runs 21 minutes 43 seconds.
 
-The voyage connects changing locations to a sustained objective and a political conflict. That gives the series a useful directing challenge: maintaining character motivation and a coherent world while moving through large changes in scale and setting.
+The journey moves through very different places and scales, held together by Ea's mission and a political conflict. Kern draws on the ancient-astronaut idea from mythology and presents the story as science fiction.
 
-The creator explicitly frames this mythology-inspired work as science fiction. The journal does not present its ancient-astronaut premise as archaeology or history. The runtime shown here is for this episode, not the entire series.
+## How it was made
 
-The original release page was checked on September 24. Playback could not be confirmed in the research browser; the link is provided without a verified “Watch now” label. This entry is not a full-film critical review.
+Kern is credited as creator and full editorial supervisor, and the release describes its AI tools as instruments of human direction. Lucas Cinematic Studio made the episode in partnership with Anunnaki Ancient Mystery. The description talks about designing original spacecraft and environments, and about a score that uses Sumerian, Akkadian and Hurrian as vocal textures. It does not name the tools, the individual crew roles or the size of the team.

@@ -18,9 +18,12 @@ sources: [{"label": "Original release", "url": "https://www.youtube.com/watch?v=
 runtimeMinutes: 64.33333
 ---
 
-## Why this work matters
+## About the film
 
+In this Halloween feature from LedertsWorld Studios, the keepers and dragons of Elderwall defend their nursery, the place that brings the recurring cast, their songs and their supernatural visitors together. It runs about 64 minutes.
 
-The Halloween feature uses a place its recurring cast can defend, the nursery, to give its dragons, songs and supernatural visitors a shared dramatic purpose. The original complete player runs about 64 minutes. The studio presents this special alongside a separate development short, *Origins*, and a proposed six-episode season.
+The studio presents the special alongside a separate development short, *Origins*, and a proposed six-episode season, which is a production of its own.
 
-The original upload carries an AI-use disclosure. The studio portfolio describes its wider workflow. The Halloween upload does not specify exact models or their roles, a complete team roster or a budget. The campaign’s proposed season is a separate production.
+## How it was made
+
+The upload carries an AI-use disclosure, and the studio's portfolio describes its wider workflow. The Halloween release does not name the models or their roles, the full team or the budget.

@@ -16,15 +16,17 @@ image: "/media/mothers-monster.jpg"
 imageAlt: "A woman stands beside a red-eyed dragon in The Mother’s Monster release artwork"
 imageCredit: "ZETOMATE / MYTHRA · original YouTube release thumbnail"
 imageSource: "https://www.youtube.com/watch?v=dqCGNrQ6N_o"
-production: [{"label": "Creative credits", "detail": "Story, screenplay and direction: Zahid Iqbal. Rights: ZETOMATE. The release discloses generated visuals and synthetic voices.", "source": "https://www.youtube.com/watch?v=dqCGNrQ6N_o"}, {"label": "Disclosed cost and schedule", "detail": "ZetoMate claims under $2,000 in direct production tool cost and under 72 hours from screenplay lock to final picture; these exclude a verified total labor budget and development period.", "source": "https://www.zetomate.com/"}]
+production: [{"label": "Creative credits", "detail": "Story, screenplay and direction: Zahid Iqbal. Rights: ZETOMATE. The release discloses generated visuals and synthetic voices.", "source": "https://www.youtube.com/watch?v=dqCGNrQ6N_o"}, {"label": "Disclosed cost and schedule", "detail": "ZetoMate claims under $2,000 in direct production tool cost and under 72 hours from screenplay lock to final picture; the figures do not cover labor or development time.", "source": "https://www.zetomate.com/"}]
 ---
 
-In a frozen mountain village, a woman gives birth to a dragon. The villagers see danger; she sees her son. The original release presents a complete **28-minute 29-second** film and calls the story original.
+## About the film
 
-## Why this film matters
+In a frozen mountain village, a woman gives birth to a dragon. The villagers see danger; she sees her son. Zahid Iqbal wrote and directed this 28-minute dark fantasy, which the release calls an original story.
 
-Its emotional disagreement is immediately legible, giving a longer fantasy narrative a stronger foundation than disconnected creature imagery. The viewing question is whether the relationship develops through choices and consequences, rather than spectacle alone. Inclusion recognizes a complete authored work; it does not imply a full critical review.
+When the film came out on MYTHRA, its release description announced Chapter Two for October 5 at 6 PM ET.
 
-## Release and production
+## How it was made
 
-ZetoMate reports more than 50 million views across its own channels in seven days. That is a studio claim with a different scope from a single full-film counter. Exact models, editing tools and total crew size are undisclosed. The current release description announces Chapter Two for October 5 at 6 PM ET; this is a future release, not a second completed film here.
+Story, screenplay and direction are credited to Iqbal, with rights held by ZETOMATE. The release discloses generated visuals and synthetic voices. ZetoMate says the direct tool cost was under $2,000 and that the film went from screenplay lock to final picture in under 72 hours; those figures do not cover labor or development time. The release does not name the models, the editing tools or the size of the crew.
+
+ZetoMate reports more than 50 million views across its own channels in the first seven days.

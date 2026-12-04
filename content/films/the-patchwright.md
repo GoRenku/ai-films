@@ -30,22 +30,22 @@ production:
     },
     {
       "label": "People and time",
-      "detail": "Around four months; human dialogue performers, a dedicated editor and human composers are described. A complete crew count is not disclosed.",
+      "detail": "Around four months; human dialogue performers, a dedicated editor and human composers are described. The interview does not give a full crew count.",
       "source": "https://pjace.beehiiv.com/p/gossip-goblin-s-crazy-workflow-for-building-original-worlds-200m-views",
     },
   ]
 ---
 
-Set in NiiroCradle, this cyberpunk short follows an android's search for a lost memory. Its recurring world gives the story a life beyond a single release.
+## About the film
 
-The full film is no longer public on Gossip Goblin's YouTube channel; the official trailer remains available. London's feature is also set on Niiro Cradle, and its public cast listings include a role named the Patchwright; see [Gods Don’t Give Gifts](/films/gods-dont-give-gifts/).
+In NiiroCradle, a fugitive android goes looking for a body mechanic who might recover a fragment of childhood memory. The Patchwright is a 22-minute cyberpunk short by Zack London, who works as Gossip Goblin.
 
-## Why this film matters
+London builds his characters and places across several works, so each film can draw on what came before. His feature [Gods Don’t Give Gifts](/films/gods-dont-give-gifts/) is also set on Niiro Cradle, and its public cast listings include a role named the Patchwright.
 
-The compelling production idea is accumulated authorship: characters and places are developed across works, so each film can draw on decisions already made. This changes what continuity means. The director is maintaining a fictional culture, not just matching one face between two shots.
+The full film is no longer public on Gossip Goblin's YouTube channel; the official trailer is still available.
 
-## Disclosed craft
+## How it was made
 
-In PJ Ace's interview, London describes establishing a few key images for each environment before filling in connecting shots. Character coverage is assembled from separate angles. Color and lighting are largely decided in the stills before animation; the final grade unifies discrepancies.
+In PJ Ace's interview, London describes using Midjourney for visual exploration, Nano Banana for compositing, Kling for animation and Sync for some lip-sync finishing. The film took around four months, with human dialogue performers, a dedicated editor and human composers.
 
-The same account describes aligning dialogue and clips before lip-sync finishing, and emphasizes an editor familiar with generated footage's failure modes. These are useful reminders that performance, timing and visual cohesion are made through repeated decisions. The linked interview contains the fuller process; its claims are attributed to the filmmaker.
+He sets a few key images for each environment before filling in the connecting shots, and builds character coverage from separate angles. Color and lighting are mostly decided in the stills before animation, and the final grade evens out the differences. Dialogue and clips are lined up before the lip-sync pass, and he stresses the value of an editor who knows how generated footage tends to go wrong. The [interview](https://pjace.beehiiv.com/p/gossip-goblin-s-crazy-workflow-for-building-original-worlds-200m-views) has his fuller account.

@@ -19,10 +19,8 @@ imageCredit: "NOWNESS official release thumbnail"
 imageSource: "https://www.youtube.com/watch?v=-7-bdjX8DOY"
 ---
 
-## Why this film matters
+## About the film
 
-Cannone’s short brings documentary observation into an experimental form. His portfolio links the release to NOWNESS, which presents the work in its Experiments series.
+Léo Cannone's **The Hidden Tremor** follows his travels through Indonesia, Thailand and Vietnam, bringing imagined presences into the landscapes he filmed. The short brings documentary observation into an experimental form.
 
-## Public release verified — November 19, 2026
-
-The complete **4:45 NOWNESS release** plays publicly. Its original September 19, 2025 description identifies Léo Cannone and his travel through Indonesia, Thailand and Vietnam, bringing imagined presences into documented landscapes. This is an availability correction, not a new premiere.
+NOWNESS presents the film in its Experiments series and released the complete 4:45 film on YouTube on September 19, 2025. Cannone's portfolio links to that release.

@@ -16,13 +16,15 @@ imageSource: "https://x.com/machina9000/status/2115863428824965203"
 discoveredAt: "2026-10-30"
 lastVerifiedAt: "2026-10-30"
 sources: [{"label":"Creator’s complete five-scene short","url":"https://x.com/machina9000/status/2115863428824965203"},{"label":"Original production-method reply","url":"https://x.com/machina9000/status/2115863905524445231"}]
-production: [{"label":"Work-specific model","detail":"Vołkaŭ identifies Pika H3 Flex for this five-scene, stop-motion-style horror short. The complete maker video runs 57 seconds; the separately quoted Pika launch demo is a different video.","source":"https://x.com/machina9000/status/2115863428824965203"},{"label":"Continuity and generation settings","detail":"The maker describes three clay character sheets, then Reference-to-Video for every scene, with 16:9 framing, a 768p draft and audio stems enabled. The grandmother’s silhouette, reflective round glasses and long fingers are specified as continuity anchors.","source":"https://x.com/machina9000/status/2115863905524445231"},{"label":"Commercial context and unknowns","detail":"The release quotes Pika’s model-launch post. No payment or sponsorship is disclosed, and none is inferred. Separate voices, music, total crew, budget and editing software remain unknown.","source":"https://x.com/machina9000/status/2115863428824965203"}]
+production: [{"label":"Work-specific model","detail":"Vołkaŭ names Pika H3 Flex for this five-scene, stop-motion-style horror short.","source":"https://x.com/machina9000/status/2115863428824965203"},{"label":"Continuity and generation settings","detail":"The maker describes three clay character sheets, then Reference-to-Video for every scene, with 16:9 framing, a 768p draft and audio stems enabled. The grandmother’s silhouette, reflective round glasses and long fingers are specified as continuity anchors.","source":"https://x.com/machina9000/status/2115863905524445231"},{"label":"Commercial context and unknowns","detail":"The release quotes Pika’s model-launch post and discloses no payment or sponsorship. It does not name separate voice or music tools, the crew, the budget or the editing software.","source":"https://x.com/machina9000/status/2115863428824965203"}]
 ---
 
-## Why this short matters
+## About the film
 
-The maker sets a small dramatic trap: a girl, a crooked house and a grandmother who never stops knitting. Sampled scenes move from the moonlit exterior into a bedroom surrounded by hanging knitted figures. The repeated shapes make the craft itself a source of unease.
+A girl walks up to a crooked house under a full moon, where a grandmother never stops knitting. Daniił Vołkaŭ's five-scene horror short runs under a minute, moving from the moonlit outside into a bedroom ringed with hanging knitted figures, as the endless knitting becomes a threat.
 
-The useful technique is specificity across a sequence. Three character sheets and a few recognisable features give the generated scenes common visual rules. “Stop-motion” describes the clay-like appearance; it does not establish that physical puppets were photographed.
+## How it was made
 
-The complete 57-second story and its production reply were checked separately from the vendor demonstration quoted beneath it. Its connected setting and threat justify a narrative-short entry despite the brief runtime. Sampled playback and artwork were inspected; no full critical review is claimed.
+Vołkaŭ made the film with Pika H3 Flex, in a stop-motion style with a clay look. He describes building three clay character sheets, then using Reference-to-Video for every scene, with 16:9 framing, a 768p draft and audio stems switched on. The grandmother's silhouette, reflective round glasses and long fingers were the features he set to carry from scene to scene.
+
+His release quotes Pika's model-launch post and discloses no payment or sponsorship. It does not name separate voice or music tools, the editing software, the crew or the budget.

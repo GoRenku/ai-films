@@ -29,12 +29,12 @@ production:
     source: "https://prtimes.jp/main/html/rd/p/000000313.000032396.html"
 ---
 
-## Why this film matters
+## About the film
 
-"Live" is the one word a mother leaves behind in a city of scrap iron and rain. THE IRON NEST follows what happens next: a former soldier who has lost a leg finds a baby in the wreckage. The poster states the pairing plainly, a man who has lost everything and a child who knows nothing yet, and calls it a story of a journey in search of hope.
+"Live" is the one word a mother leaves behind in a city of scrap iron and rain. THE IRON NEST follows what comes after: a former soldier who has lost a leg finds a baby in the wreckage. The poster sets them side by side, a man who has lost everything and a child who knows nothing yet, and calls it a story of a journey in search of hope.
 
-The film runs a little over four minutes in an anime style. At WFAIA 2026 in Tokyo, a competition that says it judges the thinking and workflow behind a film as well as the result, it won the AI Anime category and the jury's overall special award.
+AICO's four-minute anime won the AI Anime category and the jury's overall special award at WFAIA 2026 in Tokyo, a competition that says it judges the thinking and workflow behind a film as well as the result. It also received a sponsor award from ElevenLabs.
 
 ## How it was made
 
-AICO released the film on September 5, 2026, two days after the ceremony. WFAIA is organised around the Floyo AI platform, but AICO has not said which models or workflow the film used. The release is in Japanese.
+AICO released the film, in Japanese, on September 5, 2026, two days after the ceremony. WFAIA is organised around the Floyo AI platform; AICO has not published the models or the workflow behind the film.

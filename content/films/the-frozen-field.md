@@ -18,8 +18,6 @@ imageCredit: "Haodong Zhang · The Frozen Field · official trailer still"
 imageSource: "https://vimeo.com/1135004038"
 ---
 
-## Why this film matters
+## About the film
 
-Its length creates a useful continuity test: scenes need to accumulate into a story, rather than functioning as independent demonstrations. OMNI awarded it Silver in its long-form Storytellers category.
-
-The festival credits Haodong Zhang and lists Japan. A previously circulated Bilibili link could not be verified during this update, so there is no misleading ‘Watch now’ button. A synopsis, detailed crew and production workflow remain open research questions.
+The Frozen Field is a 37-minute narrative film by Haodong Zhang, listed by OMNI under Japan. The festival awarded it **Silver** in its long-form Storytellers category. A still from the official trailer shows oil infrastructure under snow.

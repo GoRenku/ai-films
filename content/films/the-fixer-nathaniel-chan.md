@@ -34,14 +34,14 @@ production:
     source: "https://www.youtube.com/watch?v=_X9JF7p83jg"
 ---
 
-## Why this film matters
+## About the film
 
-Nathaniel Chan’s earlier shorts, such as [Midnight Snack](/films/midnight-snack-nathaniel-chan/), run a minute or two and turn on a single withheld reaction. **The Fixer** is close to nine minutes and keeps the same interest in what people avoid saying, stretched across a whole character. Its premise is a man who repairs everything for everyone on his block so that he never has to stop and face the one thing he cannot repair.
+A man repairs everything for everyone on his block, so that he never has to stop and face the one thing he cannot repair. Nathaniel Chan opens the release with a first-person note about piling on extra work so as never to sit still with a hurt.
 
-Chan opens the release with a first-person note about piling on extra work so as never to sit still with a hurt. That frames the film as a portrait of avoidance rather than a plot about repairs. The busywork is the symptom; the drama is in what it keeps out of view.
+Chan's earlier shorts, such as [Midnight Snack](/films/midnight-snack-nathaniel-chan/), run a minute or two and turn on a single withheld reaction. **The Fixer** runs close to nine minutes and follows the same interest in what people avoid saying across a whole character.
 
 ## How it was made
 
-The release places The Fixer in **PLAYGROUND Season 1**, an anthology series produced by **Storybook Studios**, and says it was made on **Cuelist**. Chan thanks The Butcher’s Brain for believing in the film and quotes advice from Jordan Daniel Chesney, who also appears among the executive producers of an earlier Chan showcase film: show the work you want to make.
+The release places The Fixer in **PLAYGROUND Season 1**, an anthology series produced by **Storybook Studios**, and says it was made on **Cuelist**. Chan thanks The Butcher's Brain for believing in the film and quotes advice from Jordan Daniel Chesney, who also appears among the executive producers of an earlier Chan showcase film: show the work you want to make.
 
-The models, voices, cast and crew behind the short have not been disclosed, and the release does not name the anthology’s other stories.
+The release does not name the models, voices, cast or crew, or the anthology's other stories.

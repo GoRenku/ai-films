@@ -19,10 +19,12 @@ production: [{"label": "Release and music context", "detail": "The original iden
 runtimeMinutes: 41.90835
 ---
 
-## Why this film matters
+## About the film
 
-**Sho steals a letter belonging to his neighbour**, learns about **Rina** and starts writing to her. The resulting intimacy begins with a deception: feelings develop through words before the two young people can negotiate what those words mean in person. The 1980s setting gives correspondence a material form and makes distance part of the dramatic structure.
+**Sho steals a letter belonging to his neighbour**, learns about **Rina** and starts writing to her. Their closeness begins with a deception: feelings grow through words before the two eighteen-year-olds have to work out what those words mean in person. In 1980s Japan, letters are physical things, and distance becomes part of the story.
 
-The complete **August 6** original runs approximately **41:55**. This older release broadens Sho AI Studio’s profile beyond mechanical battles into coming-of-age romance, where pauses, written exchanges and returning character identities have to carry the story.
+Sho AI Studio released the 42-minute film on **August 6**. It is a coming-of-age romance from a studio whose other work includes the mechanical battles of [ATLAS](/films/atlas/) and [RAIDEN](/films/raiden/).
 
-The release distinguishes English and Japanese songs but does not name singers or exact tools. The studio’s ATLAS and RAIDEN inventories do not automatically become this film’s credits. Original description, complete current player, duration, sampled animation and real artwork were checked; no full critical viewing is claimed.
+## How it was made
+
+The film uses English songs with English vocals and lyrics, and Japanese songs with Japanese vocals and lyrics. It carries YouTube's AI disclosure; the description does not name the singers, the tools, the crew or the cost.

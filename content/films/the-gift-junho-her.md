@@ -18,6 +18,10 @@ imageAlt: "The Gift title beside a woman holding a small dog in a cable car"
 imageSource: "https://www.youtube.com/watch?v=MLIY-Iujslw"
 ---
 
-## Why this work matters
+## About the film
 
-Her builds the emotional stakes around an everyday bond between people and animals. The director’s studio describes the film as a 13-minute animation. The YouTube upload of the full cut that the studio linked is no longer available, so the film is listed by its festival screenings until an official release returns. It also documents a screening and Q&A at the Korean Film Council showcase.
+Junho Her's **The Gift** is a 13-minute animation built around a woman's everyday bond with a dog, in a story about care and loss. Warsaw Glitch credits Her with writing and directing it, and his studio, GRAB AI STUDIO, records a screening and Q&A at the Korean Film Council showcase.
+
+## Where to watch
+
+The studio's YouTube upload of the full film is no longer available. For now The Gift is seen at festival screenings, which the studio's page records.

@@ -18,9 +18,12 @@ sources: [{"label": "Original release", "url": "https://www.youtube.com/watch?v=
 production: [{"label": "Generated visuals and voices", "detail": "The original description identifies both as AI-generated and describes the people, creatures and places as fictional.", "source": "https://www.youtube.com/watch?v=jlBLEbGPM2E"}]
 ---
 
-## Why this work matters
+## About the film
 
+A shepherd raises a giant bird whose golden feathers put its return home at risk. The feathers make the bird valuable to other people, and an act of care becomes a long temptation: the shepherd has to keep it alive long enough for it to leave.
 
-The giant bird turns a simple act of care into a sustained temptation. Its feathers make it valuable to other people, and the shepherd’s obligation is to keep it alive long enough to leave. That gives the creature’s growth a dramatic purpose beyond scale.
+Thousand Words FilmS released the film on October 10.
 
-The original October 10 release describes a fictional story with generated visuals and voices. The maker does not name exact models, individual crew or cost.
+## How it was made
+
+The release describes the people, creatures and places as fictional and discloses AI-generated visuals and voices. It does not name the models, the individual crew or the cost.

@@ -18,6 +18,8 @@ imageAlt: "A security guard watches a surveillance monitor beside the film title
 imageSource: "https://www.youtube.com/watch?v=5k8WnUOf5rI"
 ---
 
-## Why this work matters
+## About the film
 
-Fernandes makes the security monitor part of the geography of an empty school. The guard must reconcile the spaces he walks through with the version of the same building shown on the cameras. The filmmaker identifies the short as an entry to the Higgsfield Global Film Festival.
+A school security guard sees a figure on a CCTV feed that he cannot find inside the classroom. Leighanne Fernandes makes the monitor part of the geography of an empty school: the guard has to square the rooms he walks through with the same building as the cameras show it.
+
+Fernandes made the seven-minute short as an entry to the Higgsfield Global Film Festival.

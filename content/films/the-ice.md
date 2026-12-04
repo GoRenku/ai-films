@@ -19,12 +19,14 @@ sources: [{"label": "Complete original, English version, August 2025 upload and 
 production: [{"label": "Credits", "detail": "Creative by BLUELABS, story by 21Studio. Directed by Choi Jeonghwan, produced by Jeon Woojin, written by Lee Hanjae, VFX by Han Eunbin, AI design by Lee Seungmin and sound design by Kim Sungjun. Jeon, Choi, Han and Lee Seungmin are credited as AI artists.", "source": "https://www.youtube.com/watch?v=CN_iJQWVlhg"}, {"label": "Declared tools", "detail": "The Chroma submission lists ElevenLabs, Freepik, Google's Veo/Flow/Gemini family, Kling AI, Luma Dream Machine and Hailuo AI. It does not say which tools produced which shots.", "source": "https://watch.chromaawards.com/submission/e93f1256-f973-407d-bfe4-b459e9bd2d9b"}, {"label": "Other result", "detail": "The Gyeonggi Content Agency's upload lists The Ice as third place in the narrative category of the 2025 Korea AI Content Awards, with a juror's programme note praising its image consistency and blue palette.", "source": "https://www.youtube.com/watch?v=FfaAiKHo5Gs"}]
 ---
 
-## Why this film matters
+## About the film
 
-The Ice sets a quiet, restrained animated drama inside a disaster premise: time has stopped, people have turned to ice, and a father whose hand is already frozen travels toward the home he shared with his daughter. The challenge for AI animation here is consistency, holding one character's design and a cold, coherent palette across a journey, rather than spectacle. The story resolves in sacrifice for the next generation.
+In The Ice, an unknown disaster has stopped time and turned people to ice. A father whose hand is already frozen travels toward the home he shared with his daughter, carrying the memory of the child he lost. The story resolves in a sacrifice for the next generation.
 
-The Chroma Awards gallery lists it as the **first-place winner in Film - Animation & Anime** in Season 1. It was also placed **third in the narrative category** of the 2025 Korea AI Content Awards.
+The Chroma Awards named it the **first-place winner in Film - Animation & Anime** in Season 1. It also placed **third in the narrative category** of the 2025 Korea AI Content Awards, where a juror's programme note praised its consistent images and blue palette.
 
-## Production evidence
+## How it was made
 
-The release names a small credited team with distinct direction, writing, VFX, AI design and sound roles. The tool list comes from the Chroma submission; exact model versions and budget are not disclosed. This entry relies on the release, the organiser's synopsis and the Korean awards programme note; the journal has not watched the complete film.
+BLUELABS made the film from a story by 21Studio. Choi Jeonghwan directed, Jeon Woojin produced, Lee Hanjae wrote, Han Eunbin did the VFX, Lee Seungmin the AI design and Kim Sungjun the sound design; Jeon, Choi, Han and Lee Seungmin are credited as AI artists.
+
+The Chroma submission lists ElevenLabs, Freepik, Google's Veo, Flow and Gemini, Kling AI, Luma Dream Machine and Hailuo AI, without saying which tools made which shots. The release does not give model versions or the budget.

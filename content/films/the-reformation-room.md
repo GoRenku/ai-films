@@ -15,7 +15,7 @@ imageAlt: "A solitary man in a dark, waterlogged warehouse in the official serie
 imageCredit: "Slophouse / Luke Mazey · official series key art"
 imageSource: "https://www.slophouse.co"
 sources: [{"label": "Official portfolio and fifteen episodes", "url": "https://www.slophouse.co"}, {"label": "Original Episode 1", "url": "https://www.youtube.com/watch?v=iKomGnI-gHE"}, {"label": "Original Season 1 finale", "url": "https://www.youtube.com/watch?v=YkhAsO6mS04"}, {"label": "Austin Series award", "url": "https://www.austinaifilmfestival.com/"}, {"label": "Filmmaker production practice", "url": "https://filmfreeway.com/slophouse"}]
-production: [{"label": "Direction and release", "detail": "Luke Mazey directs. The original first episode is dated July 4, 2026; Episode 15 is dated October 6 and explicitly ends Season 1. The portfolio links all fifteen instalments.", "source": "https://www.slophouse.co"}, {"label": "Language and production limits", "detail": "The portfolio lists Japanese with English subtitles. Exact models, individual voice/music credits, total crew and budget are not disclosed for this series. The maker’s general solo-studio biography is not a full work-specific credit roll.", "source": "https://filmfreeway.com/slophouse"}]
+production: [{"label": "Direction and release", "detail": "Luke Mazey directs. The original first episode is dated July 4, 2026; Episode 15 is dated October 6 and explicitly ends Season 1. The portfolio links all fifteen instalments.", "source": "https://www.slophouse.co"}, {"label": "Language and production limits", "detail": "The portfolio lists Japanese with English subtitles. Exact models, individual voice/music credits, total crew and budget are not disclosed for this series.", "source": "https://filmfreeway.com/slophouse"}]
 episodes:
   - number: 1
     season: 1
@@ -104,7 +104,7 @@ episodes:
     source: "https://www.slophouse.co"
   - number: 15
     season: 1
-    synopsis: "The finale explicitly closes the first season."
+    synopsis: "The finale closes the first season."
     releasedOn: "2026-10-06"
     runtimeMinutes: 1.27
     status: "Watch now"
@@ -112,10 +112,14 @@ episodes:
     source: "https://www.youtube.com/watch?v=YkhAsO6mS04"
 ---
 
-## Why this series matters
+## About the series
 
-Set in Japan after the economic bubble, **The Reformation Room / 回心部屋** follows a corporate fixer who persuades employees to surrender their jobs. Exile to the warehouse where unwanted workers are sent makes his own actions harder to keep at a distance. A tragedy and an act of kindness give the office procedures a moral weight.
+Set in Japan after the economic bubble, **The Reformation Room / 回心部屋** follows a corporate fixer who persuades employees to surrender their jobs. When he is exiled to the warehouse where unwanted workers are sent, his own actions become harder to keep at a distance. A tragedy and an act of kindness give the office procedures their moral weight.
 
-The vertical format is used for an accumulating psychological drama rather than an isolated workplace scene. The [official portfolio](https://www.slophouse.co) credits Luke Mazey and links **15 episodes**; the [October 6 finale](https://www.youtube.com/watch?v=YkhAsO6mS04) explicitly closes the first season. The watch button starts with the original July 4 first episode. Its **43-second** player and the finale’s **1:16** player have different lengths, so no single runtime is assigned to the whole series.
+Luke Mazey tells the story in **15 episodes** of vertical psychological drama, from the first on July 4 to the [October 6 finale](https://www.youtube.com/watch?v=YkhAsO6mS04) that closes the first season; his [official portfolio](https://www.slophouse.co) links them all. The [Austin AI Film Festival](https://www.austinaifilmfestival.com/) named it the 2026 **Series** winner, announced October 17.
 
-The [Austin AI Film Festival](https://www.austinaifilmfestival.com/) names it the 2026 **Series** winner, announced October 17. This is exhibition context, not this journal’s review of every instalment. Original episode descriptions, current players, the finale’s available captions and the creator’s catalogue were checked. The series addresses workplace abuse and suicide.
+The series deals with workplace abuse and suicide.
+
+## How it was made
+
+Mazey directs. The portfolio lists the series in Japanese with English subtitles, and does not name the models, the voice or music credits, the crew or the budget.

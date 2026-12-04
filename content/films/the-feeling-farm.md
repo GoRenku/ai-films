@@ -16,14 +16,16 @@ imageSource: "https://x.com/Gossip_Goblin/status/2115834999974834586"
 discoveredAt: "2026-10-30"
 lastVerifiedAt: "2026-11-26"
 sources: [{"label": "Gossip Goblin — complete short (YouTube)", "url": "https://www.youtube.com/watch?v=f53fmIWQN_s"}, {"label":"Original titled release","url":"https://x.com/Gossip_Goblin/status/2115834999974834586"}]
-production: [{"label":"Release and authorship","detail":"Gossip Goblin publishes the titled complete short on October 29. The checked original player runs approximately 2:59. Credit follows the established releasing creator; the post does not name separate performers or a complete crew.","source":"https://x.com/Gossip_Goblin/status/2115834999974834586"},{"label":"Disclosure limits","detail":"Exact video, image, voice and music models, editing tools, budget and schedule are not disclosed in the checked release thread. No connection to Gods Don’t Give Gifts is established.","source":"https://x.com/Gossip_Goblin/status/2115834999974834586"}]
+production: [{"label":"Release and authorship","detail":"Gossip Goblin released the complete short on October 29. The post does not name separate performers or a crew.","source":"https://x.com/Gossip_Goblin/status/2115834999974834586"},{"label":"Unknowns","detail":"The release thread does not name the video, image, voice or music models, the editing tools, the budget or the schedule.","source":"https://x.com/Gossip_Goblin/status/2115834999974834586"}]
 imageFit: "contain"
 ---
 
-## Why this short matters
+## About the film
 
-A woman’s insistence that her dreams belong to her gives an abstract ownership dispute a physical confrontation. The sampled exchange places her opposite an older man with mechanical hands, using faces, reactions and dialogue to make power visible. The vertical framing keeps that encounter close.
+In The Feeling Farm, a woman insists that her dreams belong to her. Gossip Goblin's three-minute short turns that claim into a face-to-face exchange with an older man with mechanical hands, carried by faces, reactions and dialogue and kept close in a vertical frame.
 
-This continues Gossip Goblin’s interest in economies that claim intimate parts of a person. The reason for inclusion is that dramatic situation and its sustained exchange, rather than a new character render or an assumed connection to the studio’s feature.
+The film returns to an idea that runs through Gossip Goblin's work: economies that lay claim to the most intimate parts of a person.
 
-The original October 29 post, current complete player, sampled scenes and real release artwork were checked. This is an introduction to the work, not a complete critical review. Optional production credits remain unknown.
+## How it was made
+
+Gossip Goblin released the complete short on October 29. The release does not name the performers, the crew or the tools.

@@ -19,16 +19,12 @@ sources: [{"label": "Complete original and synopsis", "url": "https://www.youtub
 production: [{"label":"Authorship","detail":"The release credits Raphaël Alistair as writer and director. It presents the film as the first installment of ANOMALIES, a fiction series about human behaviour through altered realities.","source":"https://www.youtube.com/watch?v=w5iglT54NDk"},{"label":"Release","detail":"The complete film was uploaded to the creator's channel on July 31, 2026 and runs 3:50. Embedding is disabled by the uploader, so it plays on YouTube rather than on this site.","source":"https://www.youtube.com/watch?v=w5iglT54NDk"},{"label":"Unknowns","detail":"The description says only that the film was created using AI. Models, tools, collaborators, budget and schedule are not disclosed.","source":"https://www.youtube.com/watch?v=w5iglT54NDk"}]
 ---
 
-## Why this film matters
+## About the film
 
-The premise turns a cartoon convention into a cost: every gag a rabbit character laughs off is absorbed, in secret, by a human actor. Set in 1930s Hollywood, the short makes physical comedy and its invisible labour the subject, and the official artwork stages that relationship in black and white with the actor dwarfed by the character's shadow. Telling it in under four minutes depends on editing that escalates the stunts clearly.
+In 1930s Hollywood, a struggling actor is paid to absorb, in secret, every injury a cartoon rabbit laughs off, until the gags become unbearable. Raphaël Alistair's four-minute short makes physical comedy and its hidden labour the subject. The official artwork, in black and white, shows the actor walking toward the rabbit's huge shadow on a studio wall.
 
-OMNI International AI Film Festival named it winner of **Best Editing** at OMNI 1.5 Hyperphantasia in Sydney on July 3, 2026. The maker presents it as the opening part of a planned anthology called ANOMALIES; later instalments are not listed here.
+OMNI International AI Film Festival named it winner of **Best Editing** at OMNI 1.5 Hyperphantasia in Sydney on July 3, 2026. Alistair released the complete film on his YouTube channel on July 31, 2026, as the first instalment of **ANOMALIES**, a fiction series about human behaviour through altered realities.
 
-## Production evidence
+## How it was made
 
-The release credits writing and direction to Raphaël Alistair and states only that AI was used, without naming tools or collaborators. Those details remain unknown. The journal checked the full-release listing, synopsis and festival result; it has not watched the complete film.
-
-## Public release verified — November 19, 2026
-
-The original **Raphaël Alistair** upload is playable and runs **3:50**. Its July 31, 2026 description credits writing and direction to Alistair and identifies the work as the first installment of **ANOMALIES**. Its existing source-player link is retained; this corrects the availability category rather than announcing a new film.
+Alistair is credited as writer and director. The release says only that the film was created using AI; it does not name the models, tools or collaborators.

@@ -13,8 +13,6 @@ production: []
 runtimeMinutes: 3
 ---
 
-## Why this film matters
+## About the film
 
-The screening programme frames the work as an inquiry into how generative imagery represents women’s sexuality. Cummings and Saint-Pierre approach that question through a progression of sensory images.
-
-Public full-film playback is unverified.
+Milla Cummings and Marie-Josée Saint-Pierre's three-minute experimental short represents desire through abstract natural imagery. The screening programme frames it as an inquiry into how generative imagery represents women's sexuality, and the filmmakers approach that question through a progression of sensory images.
