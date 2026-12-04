@@ -17,8 +17,8 @@ sources: [{"label": "BIFAN programme and filmmaker credit", "url": "https://www.
 production: []
 ---
 
-## Why this film matters
+## About the film
 
-The programme describes shifts through silent cinema, musicals and 1980s imagery as the character moves through simulated memories. The changing visual styles are part of the story’s experiment with emotion.
+During an energy crisis, a man tries out a device that turns amplified emotion into electricity. As he moves through simulated memories, BIFAN's programme says, the film shifts through silent cinema, musicals and 1980s imagery.
 
-BIFAN screened the 28-minute film. Public full-film playback is unverified.
+BIFAN screened the 28-minute film and gave it the TapNow New Wave Award.

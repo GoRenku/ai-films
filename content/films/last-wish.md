@@ -27,12 +27,12 @@ production:
     source: "https://www.youtube.com/watch?v=WLunxPngdJ4"
 ---
 
-## Why this film matters
+## About the film
 
-LAST WISH (『THE LAST WISH / 最後の願い』) takes a role-playing-game premise and turns its usual reward into the threat. A swordsman goes down into a cave that grants wishes, hoping to revive his wife. But the cave is a place where nobody can die, and each death and return makes a person more of a monster. The studio's synopsis ends on the question the whole film is built toward: at the deepest point, what is the one wish he chooses?
+**LAST WISH** (『THE LAST WISH / 最後の願い』) takes a role-playing-game premise and turns its usual reward into the threat. A swordsman goes down into a cave that grants wishes, hoping to revive his wife. But the cave is a place where nobody can die, and each death and return makes a person more of a monster. The studio's synopsis ends on a question: at the deepest point, what is the one wish he chooses?
 
-At eighteen minutes it sits beside the studio's twenty-minute [HALF FRAME](/films/half-frame/) as one of its long films, and it shares that film's interest in a world run by a rule with a cost attached. The film is in Japanese.
+At eighteen minutes it sits beside the studio's twenty-minute [HALF FRAME](/films/half-frame/) among its long films, and like that film it is set in a world run by a rule with a cost attached. The film is in Japanese.
 
 ## How it was made
 
-TechTalkNavigator's studio channel released the film in September 2026. It lists CapCut Video Studio, used only in Director Mode, with Seedance 2.0 and 2.5, and says the film was selected for a ByteDance / CapCut global programme, which it describes as its flagship AI short. No further breakdown has been published.
+TechTalkNavigator's studio channel released the film in September 2026. It lists CapCut Video Studio, used only in Director Mode, with Seedance 2.0 and 2.5, and says the film was selected for a ByteDance / CapCut global programme; the studio calls it its flagship AI short film. The release gives no further breakdown of the workflow or team.

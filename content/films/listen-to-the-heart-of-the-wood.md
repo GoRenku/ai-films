@@ -13,8 +13,10 @@ production: []
 runtimeMinutes: 22.05
 ---
 
-## Why this film matters
+## About the film
 
-Austin’s official screening room names all three makers and gives a running time of 22:03. The shared credit and running time make this a lead for following how the group approached a longer student production. The festival’s page gives no production breakdown.
+**Listen To The Heart Of The Wood** won the Student Film award at the 2026 Austin AI Film Festival. The festival's screening room credits its three makers, Yunqi Zha, Cao Xinrui and Wang Dong, and gives a running time of 22:03.
 
-Public full-film playback is unverified.
+## How it was made
+
+The festival's page gives no production breakdown.

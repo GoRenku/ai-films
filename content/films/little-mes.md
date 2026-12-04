@@ -16,15 +16,17 @@ imageAlt: "A carved-wood figure with round glasses and a red moustache sits faci
 imageCredit: "Lucas Levitan & Fabián Jiménez · official YouTube thumbnail"
 imageSource: "https://www.youtube.com/watch?v=wZKS5JKJNjA"
 sources: [{"label": "Complete original and synopsis", "url": "https://www.youtube.com/watch?v=wZKS5JKJNjA"}, {"label": "Official film page and full credits", "url": "https://www.lucaslevitan.com/littlemes/"}, {"label": "Salad Collective description", "url": "https://www.lucaslevitan.com/saladaiprojects/"}, {"label": "Runway AI Festival 2026 Merit", "url": "https://aif.runwayml.com/"}, {"label": "Runway festival upload", "url": "https://www.youtube.com/watch?v=L6ma6WSJ-t4"}]
-production: [{"label": "Credits", "detail": "Directed by Lucas Levitan and Fabián Jiménez; written and art-directed by Levitan; AI creative execution by Jiménez, Levitan and Zehh Castro; edited by Jiménez, Alejandro Tarraf and Zehh Castro; music and sound design by Carina Levitan. A SALAD Collective production.", "source": "https://www.lucaslevitan.com/littlemes/"}, {"label": "Collective", "detail": "Levitan's site describes Salad as a collective of five artists, filmmakers, sound designers and screenwriters exploring AI. That is a description of the group, not a crew count for this film.", "source": "https://www.lucaslevitan.com/saladaiprojects/"}, {"label": "Release", "detail": "Levitan's channel published the film on June 3, 2026 (4:18); Runway's festival upload of June 19 runs 4:19.", "source": "https://www.youtube.com/watch?v=wZKS5JKJNjA"}, {"label": "Unknown technical details", "detail": "The credits name roles but no specific image, video, voice or music models.", "source": "https://www.lucaslevitan.com/littlemes/"}]
+production: [{"label": "Credits", "detail": "Directed by Lucas Levitan and Fabián Jiménez; written and art-directed by Levitan; AI creative execution by Jiménez, Levitan and Zehh Castro; edited by Jiménez, Alejandro Tarraf and Zehh Castro; music and sound design by Carina Levitan. A SALAD Collective production.", "source": "https://www.lucaslevitan.com/littlemes/"}, {"label": "Collective", "detail": "Levitan's site describes Salad as a collective of five artists, filmmakers, sound designers and screenwriters exploring AI.", "source": "https://www.lucaslevitan.com/saladaiprojects/"}, {"label": "Release", "detail": "Levitan's channel published the film on June 3, 2026 (4:18); Runway's festival upload of June 19 runs 4:19.", "source": "https://www.youtube.com/watch?v=wZKS5JKJNjA"}, {"label": "Unknown technical details", "detail": "The credits name roles but no specific image, video, voice or music models.", "source": "https://www.lucaslevitan.com/littlemes/"}]
 ---
 
-## Why this film matters
+## About the film
 
-Little Mes turns a familiar question—who would you have become on another path?—into a visual rule: the alternative selves are present, quiet and peripheral rather than ghosts or flashbacks. The challenge is to show possibility without plot interruption, using a carved, tactile character design and a monologue to hold the film together.
+**Little Mes** is an internal monologue in which a man becomes aware of the other versions of himself he might have become. Those alternative selves stay present, quiet and peripheral, and a carved, tactile character design and the monologue carry the film.
 
-Runway's 2026 AI Festival gave it a **Merit**. The release separates writing, art direction, AI execution, editing and sound across named people, which is more specific than most festival AI shorts disclose.
+Runway's 2026 AI Festival gave it a **Merit**.
 
-## Production evidence
+## How it was made
 
-Credits come from the official film page and the release description. Exact models are not named. The journal has not watched the complete film.
+Lucas Levitan and Fabián Jiménez directed, and Levitan wrote and art-directed. Jiménez, Levitan and Zehh Castro handled the AI creative execution; Jiménez, Alejandro Tarraf and Zehh Castro edited; Carina Levitan made the music and sound design. It is a SALAD Collective production, and Levitan's site describes Salad as a collective of five artists, filmmakers, sound designers and screenwriters exploring AI.
+
+Levitan's channel published the film on June 3, 2026 (4:18), and Runway's festival upload followed on June 19. The credits do not name the models.

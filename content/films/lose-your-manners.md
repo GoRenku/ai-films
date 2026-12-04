@@ -16,14 +16,14 @@ imageSource: "https://x.com/voxellesound/status/2116017205599216043"
 discoveredAt: "2026-10-30"
 lastVerifiedAt: "2026-10-30"
 sources: [{"label":"Official October 30 video edit","url":"https://x.com/voxellesound/status/2116017205599216043"},{"label":"Creator’s matching song link","url":"https://x.com/voxellesound/status/2116017598752256284"},{"label":"Original credited Suno song","url":"https://suno.com/song/1d5b16fa-08bb-4e11-9afb-fa4db42943fb"}]
-production: [{"label":"Song and video dates","detail":"The matching VØXELLE song page displays V6 and October 10. The titled video edit was posted October 30. The song’s earlier date is not a claim that this video existed then.","source":"https://suno.com/song/1d5b16fa-08bb-4e11-9afb-fa4db42943fb"},{"label":"Distinct cuts","detail":"The current main video runs approximately 1:15; the Suno song runs 3:31. A separately quoted October 22 studio clip is approximately 16 seconds and is not the runtime of the new edit.","source":"https://x.com/voxellesound/status/2116017205599216043"},{"label":"Disclosure limits","detail":"V6 is disclosed for the song only. Individual human direction, visual models, editing tools, team size, schedule and costs remain undisclosed in the checked sources.","source":"https://x.com/voxellesound/status/2116017205599216043"}]
+production: [{"label":"Song and video dates","detail":"The matching VØXELLE song page displays V6 and October 10. The titled video edit was posted October 30.","source":"https://suno.com/song/1d5b16fa-08bb-4e11-9afb-fa4db42943fb"},{"label":"Running times","detail":"The video edit runs approximately 1:15; the Suno song runs 3:31.","source":"https://x.com/voxellesound/status/2116017205599216043"},{"label":"Unknowns","detail":"V6 is credited for the song. The release does not list the direction, visual models, editing tools, team size, schedule or costs.","source":"https://x.com/voxellesound/status/2116017205599216043"}]
 musician: "VØXELLE"
 ---
 
-## Why this music video matters
+## About the video
 
-A recurring performer and recognisable music equipment hold the concept together while gravity and setting change. The sampled sequence puts her at a console on a platform above the sea beneath an oversized disco ball; the release artwork reverses her orientation inside the studio. Performance identity provides continuity through the impossible space.
+**LØSE YOUR MANNERS** is a 1:15 video for a VØXELLE song, posted on October 30. VØXELLE, a recurring performer, and recognisable music equipment stay constant while gravity and setting change: she plays a console on a platform above the sea beneath an oversized disco ball, and the release artwork shows her hanging upside down inside the studio. The maker frames the piece around breaking physical rules.
 
-The maker explicitly frames the piece around breaking physical rules. That is a sustained visual idea edited to a released song, rather than a lyric-only video or an isolated model-capability test.
+## How it was made
 
-The October 30 titled video, creator-linked song, current main player, sampled scenes and original artwork were checked. The 1:15 video is a shorter edit of the 3:31 recording; the earlier quoted 16-second clip remains separate. No complete critical review is claimed.
+The video is a shorter edit of the 3:31 song, which VØXELLE released on Suno; the song page shows V6 and October 10. The release does not list the direction, visual models, editing tools, team or schedule.

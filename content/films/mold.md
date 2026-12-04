@@ -17,8 +17,12 @@ sources: [{"label": "BIFAN programme and filmmaker credit", "url": "https://www.
 production: [{"label": "Tools disclosed", "detail": "The programme lists ComfyUI, Midjourney, Kling, Runway and ElevenLabs.", "source": "https://www.bifan.kr/eng/bifan/history_program_view.asp?pk_seq=8026&sc_year=2025"}]
 ---
 
-## Why this film matters
+## About the film
 
-The programme describes a small organic detail that makes the film’s world legible and gives its sensory changes a narrative purpose.
+In a sterilised future, a speck of mold on a loaf of bread disturbs the order of things. In BIFAN's programme, that small organic detail opens up the film's world and gives its sensory changes their place in the story.
 
-BIFAN screened the 6-minute film. Public full-film playback is unverified.
+BIFAN screened the 6-minute film, and it won the festival's Audience Award.
+
+## How it was made
+
+The programme lists ComfyUI, Midjourney, Kling, Runway and ElevenLabs.

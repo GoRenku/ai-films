@@ -19,12 +19,12 @@ sources: [{"label": "Original complete release", "url": "https://x.com/aidenguoa
 production: []
 ---
 
-Guo’s October 13 post releases a **3:12** animated scene under the title **Expecto Patronum** and the Malfoid tag. The creator’s profile separately documents his directing and animation practice. This is distinct from schmede’s [I Wasn’t Joking](/films/malfoid-i-wasnt-joking/); the shared fan-fiction character is not a shared directing credit.
+## About the film
 
-## Why this short matters
+Aiden Guo released **Expecto Patronum**, a **3:12** animated scene, on October 13 under the Malfoid tag. The scene sets a lone character against an enveloping supernatural threat, with a spell and the creatures around her.
 
-The sampled scene alternates a lone character with an enveloping supernatural threat. Its interest is the demand for readable staging and emotional reactions within a familiar fantasy vocabulary. A spell and surrounding creatures need spatial and dramatic continuity across cuts; a convincing still alone cannot supply that.
+It is a fan film, separate from schmede's [I Wasn't Joking](/films/malfoid-i-wasnt-joking/); the two share a fan-fiction character, not a director.
 
-## Attribution and unknowns
+## How it was made
 
-Aiden Guo is the identifiable releasing filmmaker. The original post and visible maker replies do not establish exact generation tools, additional writers, source adaptation credits, performers or total crew. No official franchise association or permissions account is asserted. Playback, runtime, creator identity and sampled scenes were checked; a full critical viewing is not claimed.
+Guo's profile documents his directing and animation work. The release does not list the tools, writers, source credits, performers or crew.

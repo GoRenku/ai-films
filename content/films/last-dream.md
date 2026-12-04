@@ -17,8 +17,12 @@ sources: [{"label": "BIFAN programme and filmmaker credit", "url": "https://www.
 production: [{"label": "Generated media", "detail": "BIFAN’s programme says images, dialogue and music were AI-generated.", "source": "https://www.bifan.kr/eng/bifan/history_program_view.asp?pk_seq=8025&sc_year=2025"}]
 ---
 
-## Why this film matters
+## About the film
 
-The short gives planetary history a single witness, compressing the history of life into an astronaut’s encounter with a rock. The festival programme credits AI across image, dialogue and music.
+**Last Dream** gives planetary history a single witness. An astronaut stranded in orbit watches Earth's destruction and then meets a vision of its history, the story of life compressed into an encounter with a rock.
 
-BIFAN screened the 10-minute film. Public full-film playback is unverified.
+BIFAN screened the 10-minute film in 2025 and named it Best AI Film.
+
+## How it was made
+
+BIFAN's programme says the film's images, dialogue and music were AI-generated. It does not list the tools.

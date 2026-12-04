@@ -13,8 +13,6 @@ sources: [{"label": "AIFJ official programme", "url": "https://aifilm.jp/program
 production: []
 ---
 
-## Why this film matters
+## About the film
 
-The jury identified how voice performance builds the relationships between the film’s characters. The programme establishes the short’s runtime and screening.
-
-AI Film Festival Japan programmed the 8:57 short and awarded it **ElevenLabs Award** at its 2026 edition.
+**Little Sun** is an 8:57 American short by Liz Chen. AI Film Festival Japan programmed it at its 2026 edition and gave it the **ElevenLabs Award**, with the jury pointing to how voice performance builds the relationships between its characters.

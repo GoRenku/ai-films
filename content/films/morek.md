@@ -12,8 +12,8 @@ sources: [{"label":"Co-creator’s project notes","url":"https://tr.linkedin.com
 production: []
 ---
 
-## Why this film matters
+## About the film
 
-The competition describes a hand-painted world in which family ties and violence share the same setting. Kuşkapan identifies Erkılıç as her collaborator on the short.
+In **Morek**, a boy tries to prove himself in a war-torn world. The competition describes a hand-painted world in which family ties and violence share the same setting.
 
-Public full-film playback is unverified.
+Zeynep Zümre Kuşkapan made the short and, in her project notes, names Kaan Erkılıç as her collaborator. It received an honourable mention at the Higgsfield Global Film Festival.

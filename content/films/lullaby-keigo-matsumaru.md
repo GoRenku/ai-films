@@ -19,10 +19,12 @@ imageCredit: "Official project artwork via Higgsfield"
 imageSource: "https://higgsfield.ai/@keigo_matsumaru/projects/lullaby"
 ---
 
-## Why this film matters
+## About the film
 
-The maker frames the swords as living companions. Returning them turns a fantasy task into a farewell.
+In **Lullaby**, Iris has to return three living swords to the earth and say goodbye to her family. Keigo Matsumaru frames the swords as living companions, so returning them becomes a farewell.
 
-## Public release verified — November 19, 2026
+The film received an honourable mention at the Higgsfield Global Film Festival.
 
-The complete film plays publicly on the creator’s Higgsfield project page, without a sign-in requirement in the checked session. The player runs approximately **21:00**. Playback was sampled and paused; this establishes availability, not a whole-film critical review. Project asset counts and platform credits are not treated as a cash production budget.
+## Where to watch
+
+The complete film, about 21 minutes long, plays on the creator's Higgsfield project page.

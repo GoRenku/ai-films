@@ -27,19 +27,21 @@ production:
     detail: "A Native Foreign Original, presented by TCL Studios, the production arm of the TCLtv+ streaming service."
     source: "https://www.youtube.com/watch?v=drL4o8ZmtOc"
   - label: "Awards"
-    detail: "The release says it took first and second place in Project Odyssey's Lambda and ElevenLabs competitions (maker's claim). The HKUST AI Film Festival gave it its Best Film Award in April 2025."
+    detail: "The release says it took first and second place in Project Odyssey's Lambda and ElevenLabs competitions. The HKUST AI Film Festival gave it its Best Film Award in April 2025."
     source: "https://aiff.hkust.edu.hk/event/hkustfilm2025.html"
   - label: "Later version"
-    detail: "Wonder Studios released a 7:47 Memory Maker by Kleverov in November 2025 as the first episode of its Beyond the Loop anthology, describing a hybrid of generative AI, real performances and photorealistic CG. It is not established that this is the same cut; the festival award predates it."
+    detail: "Wonder Studios released a 7:47 Memory Maker by Kleverov in November 2025 as the first episode of its Beyond the Loop anthology, describing a hybrid of generative AI, real performances and photorealistic CG. The festival award predates it."
     source: "https://www.youtube.com/watch?v=PONmOnJnk1Y"
 ---
 
-## Why this film matters
+## About the film
 
-Memory Maker builds its premise on a craft. After the Great Wars, androids rule and humans hold a few respected jobs, among them the memory makers, who turn real experience into lifelike memories that androids can feel. Dr. Turner, the most celebrated of them, is summoned for a mysterious assignment. The idea gives a short film a clear question about authorship: what is a memory worth when it was made for someone else?
+After the Great Wars, androids rule and humans hold a few respected jobs, among them the memory makers, who turn real experience into lifelike memories that androids can feel. Dr. Turner, the most celebrated of them, is summoned for a mysterious assignment. **Memory Maker** builds its premise on that craft.
 
-The credits are unusually complete for an AI short. They separate the writer, the story team, the AI lead and the AI artists, and they use human voice actors, among them Claudia Christian. The first HKUST AI Film Festival gave it its Best Film Award in April 2025.
+The first HKUST AI Film Festival gave the film its Best Film Award in April 2025. The release also says it took first and second place in Project Odyssey's Lambda and ElevenLabs competitions.
 
 ## How it was made
 
-Native Foreign made the film as an original, presented by TCL Studios for its TCLtv+ service. The release credits a team of four AI artists under an AI lead but does not name the models. Wonder Studios later published a longer, 7:47 Memory Maker by Kleverov as the opening episode of its Beyond the Loop anthology, described as mixing generative AI with real performances and CG; the link is in the sources.
+Native Foreign made the film as an original, presented by TCL Studios, the production arm of the TCLtv+ streaming service. Nik Kleverov directed, and Jimmy Mosqueda wrote it from a story by Kleverov, Chris Regina and Daniel Smith. Rebecca Hamm and Kleverov produced. Syver Lauritzsen was AI lead, working with AI artists Alex Russek, Kleverov and August Kamp; Bechir Sylvain and Claudia Christian voice the characters, and Andrew Vernon did the sound design. The release does not name the models.
+
+Wonder Studios later published a longer, 7:47 Memory Maker by Kleverov in November 2025 as the opening episode of its Beyond the Loop anthology, described as mixing generative AI with real performances and photorealistic CG; the link is in the sources.

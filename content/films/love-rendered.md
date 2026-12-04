@@ -28,7 +28,7 @@ production:
     },
     {
       "label": "Named contributors",
-      "detail": "Liz Garbus — director/producer; Dan Cogan and Darren Aronofsky — producers; Michael Chang — technical lead. Google DeepMind and Primordial Soup collaborated. This is a partial credit list.",
+      "detail": "Liz Garbus — director/producer; Dan Cogan and Darren Aronofsky — producers; Michael Chang — technical lead. Google DeepMind and Primordial Soup collaborated.",
       "source": "https://blog.google/innovation-and-ai/technology/ai/love-rendered-film/",
     },
   ]
@@ -39,12 +39,14 @@ imageCredit: "Google / Primordial Soup · official video thumbnail"
 imageSource: "https://youtu.be/TYlsVEtKe-8"
 ---
 
-## Why this film matters
+## About the film
 
-The filmmaking question is unusually specific: how can a generated image preserve something of a real person's behavior while depicting an event that was never filmed? The project locates its emotional stakes in Burt and Ethelle Shatz's relationship, rather than in the novelty of artificial imagery.
+**Love, Rendered** is a 37-minute hybrid documentary about Burt and Ethelle Shatz. Nobody recorded the couple's first meeting, so the film reconstructs it visually, under careful guidance. Its focus is their relationship.
 
-## How the reconstruction works
+Liz Garbus directed and produced, with Dan Cogan and Darren Aronofsky as producers. Google DeepMind and Primordial Soup collaborated on the film.
 
-Technical lead Michael Chang describes restoring photographs of the couple when young, then mapping present-day mannerisms onto younger likenesses using performance-capture models. Ethelle helped correct details in the reconstructed setting. The disclosed process therefore combines visual references, embodied behavior and a subject's judgment.
+## How it was made
 
-These are newly made interpretations of memory, not recovered archival images. The source does not name exact model versions or establish a complete team count.
+Technical lead Michael Chang describes restoring photographs of the couple when young, then using performance-capture models to map their present-day mannerisms onto the younger likenesses. Ethelle helped correct details in the reconstructed setting. The process combines visual references, the couple's own behavior and a subject's judgment.
+
+The resulting scenes are newly made interpretations of memory. Chang's account does not name the model versions or the full team.

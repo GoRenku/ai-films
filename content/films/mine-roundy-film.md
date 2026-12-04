@@ -33,16 +33,16 @@ production:
     detail: "Korean, with English subtitles. Released on November 16, 2026, four months after the studio's 11-minute mecha short MACHINE."
     source: "https://www.youtube.com/watch?v=eGqNwn3rhgI"
   - label: "Unknowns"
-    detail: "Team size, schedule and budget have not been disclosed."
+    detail: "The release does not give the team size, schedule or budget."
     source: "https://www.youtube.com/watch?v=eGqNwn3rhgI"
 ---
 
-## Why this film matters
+## About the film
 
-MINE is a military thriller first and a mecha film second. The setting is a village in South Sudan where a gold mine is cover for smuggled machine parts. When villagers witness a deal, they become targets, and the people behind it try to pin the killings on rebels. Captain Kang So-yeon of the Korean army goes after the truth to protect them.
+**MINE** is a military thriller first and a mecha film second. The setting is a village in South Sudan where a gold mine is cover for smuggled machine parts. When villagers witness a deal, they become targets, and the people behind it try to pin the killings on rebels. Captain Kang So-yeon of the Korean army goes after the truth to protect them.
 
-That premise gives the robots a job in a story about witnesses and a cover-up rather than making them the point. At almost eighteen minutes, and with a title that promises the ending is included, it is one of the longer self-contained Korean AI shorts in the collection.
+The robots serve a story about witnesses and a cover-up. The film runs almost eighteen minutes, in Korean with English subtitles, and its release title promises that the ending is included. It came out on November 16, 2026.
 
 ## How it was made
 
-The Korean studio ROUNDY FILM directed and edited it, and the release tags Higgsfield. Beyond that, the tools and the team have not been disclosed. The channel shows a studio working steadily in the same territory: an 11-minute mecha short, MACHINE, in July, a kaiju short set on Seoul's Gangnam-daero and a two-episode isekai drama about soldiers on a DMZ patrol.
+The Korean studio ROUNDY FILM directed and edited it, and the release tags Higgsfield. It does not name the models or the team. The channel shows a studio working steadily in the same territory: the 11-minute mecha short [MACHINE](/films/machine-roundy-film/) in July, a kaiju short set on Seoul's Gangnam-daero and a two-episode isekai drama about soldiers on a DMZ patrol.

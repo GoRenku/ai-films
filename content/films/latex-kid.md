@@ -17,8 +17,12 @@ sources: [{"label": "BIFAN programme and filmmaker credit", "url": "https://www.
 production: [{"label": "AI imagery", "detail": "Gas reports that all of the film’s images were generated with AI.", "source": "https://www.bifan.kr/eng/program/program_view.asp?actEvent=view&pk_seq=6840&sc_category_seq=7017&sc_num=1"}]
 ---
 
-## Why this film matters
+## About the film
 
-Gas uses the musician’s artificial skin as the premise of a short about surviving an image-driven world. His programme notes credit AI for the film’s imagery.
+**Latex Kid** follows a rock star with latex skin trying to survive in a decadent society. Fran Gas builds the short around the musician's artificial skin and a world driven by images.
 
-BIFAN screened the 10-minute film. Public full-film playback is unverified.
+BIFAN screened the 10-minute film and gave it the Jury's Special Mention.
+
+## How it was made
+
+In his programme notes, Gas says all of the film's images were generated with AI. The programme does not list the tools.

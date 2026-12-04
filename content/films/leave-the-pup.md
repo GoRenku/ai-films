@@ -34,18 +34,18 @@ production:
     detail: "The description draws on the old Connemara belief that some families descend from seals, as recorded by Roderic O'Flaherty in his 1684 description of West Connaught, and on Seal Rescue Ireland's public guidance that grey seal mothers leave pups alone while they feed and can be kept away by people standing close."
     source: "https://www.youtube.com/watch?v=RLs7lmWbVqY"
   - label: "Unknowns"
-    detail: "Individual credits, exact models, crew size and budget are not disclosed."
+    detail: "The release does not list individual credits, exact models, crew size or budget."
     source: "https://www.youtube.com/watch?v=RLs7lmWbVqY"
 ---
 
-## Why this film matters
+## About the film
 
 Connemara, autumn 1902. Nora Folan, a widow who gathers seaweed below her cottage, finds a grey seal pup alone on a flat rock. The village rallies with blankets, milk and lamps, and a naturalist from Galway gives the mother three nights before he takes the pup to the city. Nora is convinced the mother never left and that all the watching is what keeps her out at sea. On the third night she asks everyone to put out every light and do nothing.
 
-Many of the studio's recent films build toward hunts, chases or expeditions. This one turns on restraint: the drama is whether a community can be persuaded not to act. Around that, the studio sets the pressures on Nora herself, a son who has come from Galway with papers to sell her house and a fisherman who blames the seals for his torn nets.
+Many of the studio's recent films build toward hunts, chases or expeditions. This one turns on restraint: whether a community can be persuaded not to act. Around that, the studio sets the pressures on Nora herself, a son who has come from Galway with papers to sell her house and a fisherman who blames the seals for his torn nets.
 
 ## How it was made
 
-Thousand Words FilmS wrote the story and screenplay and discloses AI-generated visuals and voices. The release describes the film as having no music score at all, only natural sound and voices, an unusual choice for a half-hour generated drama, where a score often does the emotional work.
+Thousand Words FilmS wrote the story and screenplay and discloses AI-generated visuals and voices. The release says the film has no music score, only natural sound and voices.
 
-As with [The Dragon Midwife](/films/the-dragon-midwife/) and [Journey to the Center of the Earth](/films/journey-to-the-center-of-the-earth/), the description separates fact from invention. It grounds the premise in real grey seal behaviour, citing Seal Rescue Ireland's advice to stay back from a lone pup, and in the Connemara belief, recorded by Roderic O'Flaherty in 1684, that some families came from the seals.
+As with [The Dragon Midwife](/films/the-dragon-midwife/) and [Journey to the Center of the Earth](/films/journey-to-the-center-of-the-earth/), the description separates fact from invention. It grounds the premise in real grey seal behaviour, citing Seal Rescue Ireland's advice to stay back from a lone pup, and in the Connemara belief, recorded by Roderic O'Flaherty in 1684, that some families came from the seals. The release does not list individual credits, models, crew size or budget.

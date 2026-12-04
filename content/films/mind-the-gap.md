@@ -16,14 +16,16 @@ imageSource: "https://x.com/machina9000/status/2110696009143648663"
 discoveredAt: "2026-10-16"
 lastVerifiedAt: "2026-10-16"
 sources: [{"label": "Complete original horror short", "url": "https://x.com/machina9000/status/2110696009143648663"}, {"label": "Creator’s Dreamina credit", "url": "https://x.com/machina9000/status/2110696183496609796"}]
-production: [{"label": "Authorship and tools", "detail": "The original post identifies a horror short by machina9000; the creator’s reply credits Dreamina. Exact models, sound credits, team and budget remain undisclosed.", "source": "https://x.com/machina9000/status/2110696183496609796"}]
+production: [{"label": "Authorship and tools", "detail": "The original post identifies a horror short by machina9000; the creator’s reply credits Dreamina. The release does not name the models, sound credits, team or budget.", "source": "https://x.com/machina9000/status/2110696183496609796"}]
 imageFit: "contain"
 ---
 
-Vołkaŭ’s original **October 15** post carries the complete **1:49** short. Its premise is direct: something swallows an old woman, then follows the witnesses to a station.
+## About the film
 
-## Why it matters
+Something swallows an old woman, then follows the witnesses to a station. Daniił Vołkaŭ posted the complete **1:49** short on **October 15**. The threat crosses from a shocking encounter into an everyday place of transit, and the creature is wet and tangible.
 
-The threat crosses from a shocking encounter into an everyday place of transit. That movement gives a short running time a dramatic structure: witnessing the impossible does not end when the witnesses leave. Sampled footage establishes a tangible, wet creature and a station environment, rather than presenting the upload as a model test.
+**MIND THE GAP** adds a compact horror story to the filmmaker's longer serial worlds.
 
-It broadens the filmmaker’s catalogue with a concentrated horror form alongside his longer serial worlds. The creator names Dreamina, without establishing a particular generation model, a separate sound pipeline or a complete crew. The original post, production reply, complete player and sampled footage were checked; no full critical review is claimed.
+## How it was made
+
+In a reply to the post, the creator credits Dreamina. The release does not name the models, sound credits, team or budget.

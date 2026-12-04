@@ -19,8 +19,12 @@ sources: [{"label":"Filmmaker’s release page","url":"https://herinarivorakotom
 production: []
 ---
 
-## Why this film matters
+## About the film
 
-Rakotomanana frames memory as a collection of fleeting impressions. The film’s short form lets the juxtaposition of past and present carry the idea. The filmmaker identifies it as an AI film. The linked release page does not specify model versions or a complete crew.
+**More Tears Than Harm** sets childhood memories of Madagascar alongside impressions of the present. Herinarivo Rakotomanana frames memory as a collection of fleeting impressions, and the short collage lets past and present sit side by side.
 
-The Runway screening room lists a 3:14 cut and recognises it as a 2025 Honoree. At BIFAN the film won the TimeTree Best Technical Achievement award.
+Runway's screening room lists a 3:14 cut and named it a 2025 Honoree. At BIFAN the film won the TimeTree Best Technical Achievement award.
+
+## How it was made
+
+The filmmaker identifies it as an AI film. The release page does not give model versions or the full crew.

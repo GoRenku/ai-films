@@ -25,18 +25,16 @@ production:
     detail: "The official player credits Nathaniel Chan as director and labels the short August 2026, with a 1:06 running time. The portfolio hosts the film directly; select Midnight Snack from its film grid."
     source: "https://xdeconstructed.com/"
   - label: "Separate series development"
-    detail: "Chan describes a 100-minute series in development with Dreamina Originals. This is not the runtime or release status of the short, and does not establish its exact generation tools, cast or full crew."
+    detail: "Chan describes a separate 100-minute series in development with Dreamina Originals."
     source: "https://xdeconstructed.com/"
 ---
 
-## Why this work matters
+## About the film
 
-The film’s official synopsis makes a small social decision its dramatic centre: a person who seems to be hurting has asked not to be questioned, and the other person respects that request. Silence becomes a choice with consequences, rather than an absence of story.
+The official synopsis puts a small social decision at the centre of **Midnight Snack**: a person who seems to be hurting has asked not to be questioned, and the other person respects that request. Silence becomes a choice with consequences.
 
-The checked portfolio playback and release image use close faces, visible grain and opposing red and blue-green light. That restricted scale gives the encounter a particular intimacy. It offers a useful counterpoint to AI shorts built around constant changes of setting or spectacular transformation. The synopsis and sampled playback support this description; a full critical review is not claimed.
+The portfolio player and release image show close faces, visible grain and opposing red and blue-green light. Nathaniel Chan presents the 1:06 short as an August 2026 release; it is on his own YouTube channel, uploaded on August 27, and in the film grid of his portfolio.
 
-## Release and production limits
+## How it was made
 
-The filmmaker presents the **1:06 short as an August 2026 release**. It is also on Chan's own YouTube channel, uploaded August 27, and the watch link now points there; the portfolio player remains a second official source. The YouTube release is tagged for Dreamina's creator programme, which is the only tool it names.
-
-The separately announced **100-minute series remains in development**. Named performers, voice production, exact models, budget and a complete crew for this short are not disclosed in the checked portfolio. Credits from Chan’s other collaborations are not assigned to it.
+The YouTube release is tagged for Dreamina's creator programme, the only tool it names. Chan also describes a 100-minute series in development with Dreamina Originals. The release does not name the performers, voice production, models, budget or crew.

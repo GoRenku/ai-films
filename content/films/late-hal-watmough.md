@@ -18,7 +18,12 @@ imageCredit: "Edit9 · original release thumbnail"
 imageSource: "https://www.youtube.com/watch?v=LoahOtY6R30"
 ---
 
-## Why this work matters
+## About the film
 
+**LATE** is a five-minute animated short by Hal Watmough. Curious Refuge singled it out as an emotional narrative and gave it first place in its 2025 animation competition. Edit9 released it on YouTube.
 
-Curious Refuge singled out the short as an emotional narrative and awarded it first place. It supplies an earlier point of comparison for Watmough’s animation before the longer science-fiction production *The Trials*. The award verifies the finished short. The original Edit9 player runs five minutes. Exact production tools remain undisclosed in the checked release.
+It came before Watmough's longer science-fiction production *The Trials*.
+
+## How it was made
+
+The release does not list the tools.
