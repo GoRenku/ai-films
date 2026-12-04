@@ -18,8 +18,8 @@ discoveredAt: "2026-09-17"
 lastVerifiedAt: "2026-09-17"
 ---
 
-Li Dongshen directs **Beyond Wukong**, a Mango TV series set after the events of _Journey to the West_.
+## About the artist
 
-## Why follow this artist
+Li Dongshen directs [Beyond Wukong](/films/beyond-wukong/), a Mango TV series set after the events of _Journey to the West_, in which a new stone monkey sets out on a journey west. It premiered on Mango TV and Hunan Satellite TV on August 31, 2026, and is planned to run to 30 episodes of about 40 minutes.
 
-Serial storytelling brings a different creative challenge: carrying characters, environments and visual decisions across successive episodes. This is a studio-scale production, distinct from the solo and small-team films elsewhere in the collection.
+It is a studio-scale production. Li describes characters, settings and visual decisions designed once and carried from episode to episode, with people keeping control of the writing, the characters and the emotion.

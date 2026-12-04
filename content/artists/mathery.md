@@ -1,6 +1,6 @@
 ---
 title: "Mathery"
-description: "A creative studio bringing an irreverent design sensibility to a familiar fairy tale."
+description: "A creative studio that turns a familiar fairy tale into dark comedy."
 focus: "Surreal design & narrative animation"
 website: "https://tv.wonderstudios.com/creator/mathery-studio"
 discoveredAt: "2026-09-17"
@@ -8,8 +8,8 @@ lastVerifiedAt: "2026-09-17"
 sources: [{"label": "Official artist / studio", "url": "https://tv.wonderstudios.com/creator/mathery-studio"}]
 ---
 
-## Why follow this studio
+## About the studio
 
-[Where Knights Fall](/films/where-knights-fall/) uses a familiar story as a structure to overturn. The opportunity is comic authorship: expectations created through a tower, a rescuer and repeated failure can be redirected through movement and timing.
+Mathery is a creative studio. Its darkly comic fairy tale [Where Knights Fall](/films/where-knights-fall/) is set below Rapunzel's tower, where failed rescue attempts have left a grim accumulation, until the next arrival moves differently. The film runs under four minutes and won Silver at AIF in 2026.
 
-Wonder TV provides a complete film, giving the work a stronger entry point than a reel of disconnected images.
+The complete film plays on Wonder TV and on Mathery's Vimeo.

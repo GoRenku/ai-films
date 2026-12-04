@@ -1,6 +1,6 @@
 ---
 title: "Léo Cannone"
-description: "A filmmaker using a child’s perspective to connect fantasy with memory."
+description: "A filmmaker who connects fantasy with memory through a child's point of view."
 focus: "Childhood, memory & imagined worlds"
 website: "https://kaiserschnitt-film.com/thought/ainterview-leo-cannone"
 discoveredAt: "2026-09-17"
@@ -8,8 +8,8 @@ lastVerifiedAt: "2026-09-17"
 sources: [{"label": "Filmmaker interview", "url": "https://kaiserschnitt-film.com/thought/ainterview-leo-cannone"}, {"label": "AIF screening room", "url": "https://aif.runwayml.com/screening-room"}, {"label": "AIF 2026", "url": "https://aif.runwayml.com/"}]
 ---
 
-## Why follow this artist
+## About the artist
 
-[Where Do Grandmas Go When They Get Lost?](/films/where-do-grandmas-go/) and [Costa Verde](/films/costa-verde/) share an interest in childhood perception. The appeal is a coherent point of view: images are organized around how someone remembers or misunderstands the world.
+Léo Cannone makes films about childhood and memory. In [Where Do Grandmas Go When They Get Lost?](/films/where-do-grandmas-go/), a child's question opens an imagined world around a grandmother's absence; it won Best AI Film in the first Bucheon Choice AI Films competition. [Costa Verde](/films/costa-verde/), made with New Forest Film, follows a child's first camera through a summer with their grandparents in Corsica, and was named a 2026 Honoree at Runway's AI Festival.
 
-Following both films helps separate a director’s recurring concerns from any one generation model. His published interview is a useful companion to the festival selections.
+Cannone talks about his work in a published [interview](https://kaiserschnitt-film.com/thought/ainterview-leo-cannone).

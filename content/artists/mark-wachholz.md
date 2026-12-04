@@ -10,8 +10,10 @@ lastVerifiedAt: "2026-11-02"
 sources: [{"label": "Particle Panic channel and linked profiles", "url": "https://www.youtube.com/@particlepanic/about"}, {"label": "AIFJ 2025 nominations and director credit", "url": "https://aifilm.jp/?page_id=2207"}, {"label": "AI Film Festival Japan 2025 results", "url": "https://aifilm.jp/index.php?page_id=2529"}, {"label": "Complete original The Cinema That Never Was", "url": "https://www.youtube.com/watch?v=dfludfofQGw"}]
 ---
 
-## Why follow this filmmaker
+## About the artist
 
-Mark Wachholz publishes as **Particle Panic**; the channel links his own LinkedIn, Facebook and X profiles. Its catalogue runs from AI short films and concept trailers to video essays, with a recurring interest in cinema itself. [The Cinema That Never Was](/films/the-cinema-that-never-was/) imagines the films history never produced and won AI Film Festival Japan's 2025 **Best AI Documentary Award**.
+Mark Wachholz is a German AI filmmaker who publishes as **Particle Panic**; the channel links his LinkedIn, Facebook and X profiles. His work runs from short films and concept trailers to video essays, and keeps returning to cinema itself.
 
-He is unusually specific about method: the release of that film names each generation, music and voice tool and discloses creator-programme support. Those are the maker's statements about one film, not a general account of his practice; team sizes and budgets remain unknown.
+[The Cinema That Never Was](/films/the-cinema-that-never-was/) is a video essay that pictures an alternative history of cinema made of films that were never written or imagined. It won AI Film Festival Japan's 2025 **Best AI Documentary Award**.
+
+The film's release names each tool he used for the images, music and voice, and credits creator-programme support.

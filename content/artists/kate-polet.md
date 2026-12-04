@@ -12,6 +12,8 @@ sources:
     url: "https://capcut.creaite26.com/"
 ---
 
-## Why follow this artist
+## About the artist
 
-Kate Polet publishes as Polet Production. Her series [ChildFree](/films/childfree/) follows four friends from a college vow never to have children to a reunion ten years later, and won the Student Vision Award at CapCut's CRE[AI]TE festival in 2026. She writes about ordinary adult choices, friendship, marriage and children, in a cartoon form more often used for fantasy, and structures the story across years rather than scenes.
+Kate Polet publishes as Polet Production. Her animated series [ChildFree](/films/childfree/) follows four friends from a college vow never to have children to a reunion ten years later, and won the Student Vision Award at CapCut's CRE[AI]TE festival in 2026.
+
+Her subject is ordinary adult life: friendship, marriage and the choice of whether to have children, told across a decade.

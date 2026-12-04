@@ -1,7 +1,7 @@
 ---
 title: "Liz Garbus"
 alias: "Story Syndicate"
-description: "Documentary direction asking what generated images can—and cannot—recover from personal memory."
+description: "A documentary director who reconstructs a couple's unrecorded first meeting in the hybrid documentary Love, Rendered."
 focus: "Documentary & performance"
 website: "https://www.storysyndicate.com/team"
 featured: true
@@ -26,10 +26,8 @@ x:
   }
 ---
 
-## Why follow this artist
+## About the artist
 
-Garbus brings documentary questions to generated images: whose memory is being represented, who shapes the reconstruction, and what relationship does an image have to a real person?
+Liz Garbus is a documentary director and producer at Story Syndicate. Her film **[Love, Rendered](/films/love-rendered/)** is a 37-minute hybrid documentary about Burt and Ethelle Shatz. Nobody recorded the couple's first meeting, so the film reconstructs it, guided by the couple themselves and built from their photographs and present-day mannerisms.
 
-**Love, Rendered** is a hybrid documentary. Its recreated past is guided by its subjects and built from their photographs and present-day mannerisms. It is worth following because the technology serves a specific human relationship. The reconstruction should be understood as interpretation, rather than recovered historical footage.
-
-Garbus produced the film with Dan Cogan and Darren Aronofsky. The project's collaboration with Google DeepMind and Primordial Soup also makes it a different production model from the independent, small-team genre films in the collection.
+Garbus directed and produced the film with Dan Cogan and Darren Aronofsky as producers, in collaboration with Google DeepMind and Primordial Soup.

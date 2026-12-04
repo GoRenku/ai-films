@@ -8,10 +8,8 @@ lastVerifiedAt: "2026-09-24"
 sources: [{"label": "The First Anunnaki — creator and partnership credits", "url": "https://www.youtube.com/watch?v=qfuDGlnWzZc"}]
 ---
 
-Kern is credited as creator and editorial supervisor of **The First Anunnaki**, the second episode of Lucas Cinematic Studio’s Anunnaki Movie Series, produced in partnership with **Anunnaki Ancient Mystery**.
+## About the artist
 
-## Why follow this filmmaker
+Lucas M. Kern runs Lucas Cinematic Studio, which makes the Anunnaki Movie Series, myth-inspired science fiction told across episodes. He is credited as creator and editorial supervisor of the second episode, [The First Anunnaki](/films/the-first-anunnaki/), produced in partnership with **Anunnaki Ancient Mystery**. It follows Ea on a voyage from a dying Nibiru, through the asteroid belt, to Earth, as his civilisation looks for the resources it needs to survive.
 
-The series asks more of world design than a standalone spectacle: characters, political conflicts, ships and places must remain meaningful across episodes. That continuing dramatic context is the reason to follow Kern’s work. His release notes describe substantial attention to environments and spacecraft design.
-
-The films are presented by their creator as fiction inspired by mythology, not historical or scientific evidence. Specific AI models, budget, full team credits and a verified X profile remain open research questions.
+The series carries characters, political conflicts, ships and places from episode to episode. Kern's release notes describe close attention to the design of its environments and spacecraft, and he presents the films as fiction inspired by mythology.

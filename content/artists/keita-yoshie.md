@@ -8,8 +8,8 @@ lastVerifiedAt: "2026-11-09"
 sources: [{"label": "AIFJ official programme", "url": "https://aifilm.jp/program_en.html"}, {"label": "AIFJ finalist and selection catalogue", "url": "https://www.aifilm.jp/nominations_en.html"}, {"label": "AIFJ official awards", "url": "https://www.aifilm.jp/#award-winners-2026"}]
 ---
 
-## Why follow this artist
+## About the artist
 
-Yoshie’s Abyss Siren uses a rescue to introduce its world through the choices of a character already at work inside it.
+Keita Yoshie is a Japanese digital creator working in science-fiction animation. In [Abyss Siren](/films/abyss-siren/), a salvager deep under the sea retrieves a girl from a crystal formation, and the discovery pulls Kyra and her companions farther from safety as other interests close in.
 
-[Film in the catalogue](/films/abyss-siren/).
+AI Film Festival Japan programmed the 8:47 short at its 2026 edition and gave it the **BEST ANIMATION** award.

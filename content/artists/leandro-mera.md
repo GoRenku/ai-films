@@ -8,8 +8,8 @@ lastVerifiedAt: "2026-11-23"
 sources: [{"label": "Seven Domes — original release (Cráneo Films)", "url": "https://www.youtube.com/watch?v=77yu7dFamFw"}, {"label": "El día que me quieras — official trailer and credits (Cráneo Films)", "url": "https://www.youtube.com/watch?v=SEI39T2ASE0"}]
 ---
 
-Leandro Mera is credited with [Seven Domes (7 Cúpulas)](/films/seven-domes/), released on the channel of the Argentine studio Cráneo Films. The credits of Cráneo Films' earlier [El día que me quieras](/films/el-dia-que-me-quieras/), directed by [Matías Mera](/artists/matias-mera/), list a Leandro Mera among the voice cast, as Ceferino Namuncurá. No X profile or further biography is assigned here.
+## About the artist
 
-## Why follow this filmmaker
+Leandro Mera made [Seven Domes (7 Cúpulas)](/films/seven-domes/), released on the channel of the Argentine studio Cráneo Films. Set in early seventeenth-century La Rioja, it follows a Spanish expedition into the desert in search of a legendary city with seven golden domes, led by an Indigenous elder who is bargaining for his granddaughter's life with the promise of treasure. As heat and suspicion build, greed and mirage become hard to tell apart. It was made for the Higgsfield Talent Contest.
 
-Seven Domes takes a conquest legend, the lost city of gold, and tells it as a fever: a Spanish expedition, an Indigenous elder bargaining for his granddaughter, and a desert where greed and mirage merge. It was made for the Higgsfield Talent Contest.
+The credits of Cráneo Films' earlier [El día que me quieras](/films/el-dia-que-me-quieras/), directed by [Matías Mera](/artists/matias-mera/), list a Leandro Mera among the voice cast, as Ceferino Namuncurá.

@@ -14,6 +14,8 @@ sources:
     url: "https://capcut.creaite26.com/"
 ---
 
-## Why follow this artist
+## About the artist
 
-Marcelo Pinto Coelho signs his work as Cello. CapCut describes [CLOSET](/films/closet/) as his debut short: a nearly wordless, stop-motion-style story told in two mirrored rooms, which won the Grand Prix at CapCut's CRE[AI]TE festival in 2026. Its strength is restraint: one look held across every scene and a structure that does the explaining instead of dialogue.
+Marcelo Pinto Coelho signs his work as Cello. According to CapCut, [CLOSET](/films/closet/) is his debut short: a nearly wordless story told in two mirrored rooms, in which a boy's new wardrobe opens onto another world where a small monster is living the same fear. It won the Grand Prix at CapCut's CRE[AI]TE festival in 2026.
+
+Both characters are made to look like handmade puppets, and CapCut says Coelho fixed that look in a single base prompt that he reused across every scene.

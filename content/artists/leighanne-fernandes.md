@@ -8,6 +8,6 @@ lastVerifiedAt: "2026-11-16"
 sources: [{"label": "SHAIKE filmmaker and film credit", "url": "https://shaike.ai/the-one-who-watches/"}, {"label": "Original full film", "url": "https://www.youtube.com/watch?v=5k8WnUOf5rI"}]
 ---
 
-## Why follow this artist
+## About the artist
 
-Fernandes builds a school guard’s night shift around what a person sees and what a camera shows. The security monitors give her a second point of view inside the same location.
+Leighanne Fernandes directed [The One Who Watches](/films/the-one-who-watches/), a Korean-language horror short made for the Higgsfield Global Film Festival. A school security guard sees a figure on a CCTV feed that he cannot find inside the classroom. Fernandes builds the guard's night shift around the difference between what he sees in the rooms and what the monitors show of the same building.

@@ -10,19 +10,18 @@ lastVerifiedAt: "2026-11-19"
 sources: [{"label": "Official portfolio, films and direction credits", "url": "https://www.slophouse.co"}, {"label": "Filmmaker biography and linked profiles", "url": "https://filmfreeway.com/slophouse"}, {"label": "Austin official results", "url": "https://www.austinaifilmfestival.com/"}, {"label": "Complete original Ato de", "url": "https://www.youtube.com/watch?v=MqhZ9Gqg_zQ"}, {"label": "Official Lumara results", "url": "https://lumarafilmfestival.com/"}, {"label": "Maker award and scope", "url": "https://x.com/slophouseco/status/2114720217418830080"}, {"label": "OPUS official results", "url": "https://opusfilmawards.com/winners"}]
 ---
 
-## Why follow this filmmaker
+## About the artist
 
-Luke Mazey directs under **Slophouse**, with an official portfolio spanning short films, series and music videos. [The Reformation Room](/films/the-reformation-room/) gives repeated workplace procedures a moral consequence across a fifteen-part first season. [Solo Reign](/films/solo-reign/) instead turns choreography into a contest for power. Those different forms share an interest in readable actions and sustained character situations.
+Luke Mazey is an independent director who works under the name **Slophouse**. His portfolio spans short films, series and music videos.
 
-His filmmaker biography describes a one-person operation covering writing, directing, character documentation, shot planning, sound and editing. That is the maker’s account of his practice, not a verified complete crew list for every release. The work-specific sources do not disclose exact generation models or budgets.
+[The Reformation Room](/films/the-reformation-room/) is a fifteen-part vertical psychological drama about a corporate fixer in post-bubble Japan who persuades employees to surrender their jobs, until he is exiled to the warehouse where unwanted workers are sent. The Austin AI Film Festival named it the 2026 **Series** winner. [Solo Reign](/films/solo-reign/), a music video for the virtual K-pop idol BIA, turns choreography into a contest for power as BIA's own dancers become her pursuers.
 
-The official Austin AI Film Festival results name **The Reformation Room** as the 2026 Series winner. The portfolio also lists forthcoming projects separately from its released work; those plans are not treated here as completed films.
+His filmmaker biography describes a one-person operation covering writing, directing, character documentation, shot planning, sound and editing. The portfolio also lists projects in development.
 
 ## October 27 — Ato de wins Get Shorty
 
-[Ato de — Later](/films/ato-de/) adds a complete first-person animated short, originally uploaded July 31. Lumara's official results confirm **Luke Mazey / Ato de [Later]** as the **Get Shorty** winner after the October 26 event. The maker's writing/direction/production-solo account is attributed; exact models and a complete budget remain unknown.
+[Ato de — Later](/films/ato-de/), first uploaded on July 31, is a two-minute first-person short about an ordinary Friday and the small word *ato de*, "later". Lumara named **Luke Mazey / Ato de [Later]** the **Get Shorty** winner after its October 26 event. Mazey says he wrote, directed and produced it on his own.
 
+## November 19 — OPUS People's Choice Award
 
-## November 19 — OPUS results
-
-[Kakehashi (The Bridge)](/films/kakehashi-the-bridge/) received the **OPUS People’s Choice Award** on November 14. Mazey’s portfolio supplies the Tokyo time-loop premise and 2:03 runtime; the new record currently establishes the completed festival film, with full-release playback still to verify.
+[Kakehashi (The Bridge)](/films/kakehashi-the-bridge/) received the **OPUS People's Choice Award** on November 14. In Mazey's synopsis, a salaryman crossing a bridge over the Sumida in 1999 Tokyo passes a woman, then finds himself returned to the same encounter until he stops. The film runs 2:03.

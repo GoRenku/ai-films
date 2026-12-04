@@ -8,8 +8,8 @@ lastVerifiedAt: "2026-09-17"
 sources: [{"label": "Official artist / studio", "url": "https://www.lucassabean.com/about-1"}]
 ---
 
-## Why follow this artist
+## About the artist
 
-[Haydon](/films/haydon/) extends Sabean’s practice into an imagined historical world. [Founder Mode](/films/founder-mode/) and [Nothing Gold Can Stay](/films/nothing-gold-can-stay/) provide shorter entry points into satire and literary adaptation.
+Lucas Sabean is a director and editor with a background in documentary. His feature [Haydon](/films/haydon/) revisits the artistic ambition and decline of the painter Benjamin Robert Haydon through generated imagery, and won OMNI's long-form documentary award.
 
-The range matters: a consistent editorial intelligence can be more revealing than a consistent visual preset. These works ask generated imagery to perform different jobs—reconstruction, parody and emotional reinterpretation.
+His shorter films move between satire and literary adaptation. [Founder Mode](/films/founder-mode/) is a fictional podcast retrospective in which self-mythologising founders look back on a season that never existed, and [Nothing Gold Can Stay](/films/nothing-gold-can-stay/) sets words from Shakespeare's Richard II in a contemporary story of addiction.

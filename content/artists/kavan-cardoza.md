@@ -26,12 +26,10 @@ x:
   }
 ---
 
-Kavan Cardoza writes and directs as Kavan the Kid. **Echo Hunter** places professional performers inside a generated science-fiction world; **The Chronicles of Bone** carries a recurring ensemble through a continuing fantasy series.
+## About the artist
 
-## Why follow this artist
+Kavan Cardoza writes and directs science fiction and fantasy as Kavan the Kid. [Echo Hunter](/films/echo-hunter/) places professional actors inside a generated science-fiction world, following a clone hunter who starts to question his mission when a forgotten past breaks through. [The Chronicles of Bone](/films/chronicles-of-bone/) carries a recurring ensemble through a continuing dark-fantasy series where prophecy and vengeance cross.
 
-These projects test two complementary filmmaking problems. Echo Hunter asks how an actor's contribution survives translation into synthetic imagery. Chronicles of Bone asks whether characters, spaces and dramatic relationships can hold together across episodes.
-
-That second question is particularly revealing. A series must preserve yesterday's decisions while making room for new scenes. Cardoza's published episode-three breakdown describes the mundane but essential work of matching a moving ship's direction, props and lighting across cuts. The significance lies in this continuity of direction, not simply in the volume of footage produced.
+For the series, Cardoza has published a breakdown of episode three. It describes the work of keeping a moving ship's direction, its props and its lighting consistent from cut to cut.
 
 [Read the episode-three production account](https://www.magnific.com/es/blog/the-chronicles-of-bone-temporada-1-capitulo-3/).
