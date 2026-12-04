@@ -6,8 +6,20 @@ const host = 'https://eu.i.posthog.com';
 
 <script is:inline define:vars={{ token, host }}>
   (function () {
+    // Consent: no answer yet -> page views only, cookieless (a daily server-side
+    // code, nothing stored), cut down to COUNT_PROPS; Yes -> browser identifier and
+    // every event; No -> nothing is sent at all.
     var consentKey = 'latent_matinee_analytics_consent';
     var started = false;
+    // The only properties a page view keeps before a Yes. PostHog computes its daily
+    // code from $raw_user_agent and does not store it; without it the event is dropped.
+    var COUNT_PROPS = [
+      'token', 'distinct_id', '$device_id', '$session_id', '$window_id', '$pageview_id',
+      '$cookieless_mode', '$process_person_profile', '$is_identified', '$config_defaults',
+      '$lib', '$lib_version', '$insert_id', '$time', '$sent_at', '$raw_user_agent',
+      '$current_url', '$host', '$pathname', '$referring_domain', 'title',
+      'utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'surface',
+    ];
 
     function storedChoice() {
       try {
@@ -36,8 +48,24 @@ const host = 'https://eu.i.posthog.com';
         persistence: 'localStorage',
         person_profiles: 'identified_only',
         cookieless_mode: 'on_reject',
+        // Before an answer PostHog counts cookieless (its "declined" state); Yes switches it.
+        opt_out_capturing_by_default: true,
         before_send: function (event) {
-          if (event) event.properties.surface = 'matinee';
+          if (!event) return null;
+          var choice = storedChoice();
+          if (choice === 'no') return null;
+          if (choice !== 'yes') {
+            if (event.event !== '$pageview') return null;
+            var kept = {};
+            for (var k in event.properties) {
+              if (COUNT_PROPS.indexOf(k) !== -1) kept[k] = event.properties[k];
+            }
+            kept.$geoip_disable = true;
+            event.properties = kept;
+            delete event.$set;
+            delete event.$set_once;
+          }
+          event.properties.surface = 'matinee';
           return event;
         },
       });
@@ -47,17 +75,27 @@ const host = 'https://eu.i.posthog.com';
       window.posthog.capture('$pageview');
     }
 
-    // PostHog switches between its browser identifier and its daily server-side code
-    // at each answer, so the page view is sent again under the new state.
-    function syncConsent(choice, answeredNow) {
-      if (choice !== 'yes' && choice !== 'no') return;
+    // At load: count the visit unless the answer was No.
+    var current = storedChoice();
+    if (current !== 'no') {
       start();
+      if (current === 'yes') window.posthog.opt_in_capturing({ captureEventName: false });
+      trackPage();
+    }
+
+    // An answer from the banner. The page in view was already counted, so it is
+    // sent again only when a Yes follows a No (nothing was sent for it then).
+    function answer(choice) {
+      var before = current;
+      current = choice;
       if (choice === 'yes') {
-        window.posthog.opt_in_capturing(answeredNow ? undefined : { captureEventName: false });
-      } else {
+        start();
+        window.posthog.opt_in_capturing();
+        if (before === 'no') trackPage();
+      } else if (choice === 'no' && started) {
+        // Removes PostHog's browser identifier; before_send drops everything from now on.
         window.posthog.opt_out_capturing();
       }
-      trackPage();
     }
 
     window.addEventListener('matinee:feature-analytics', function (event) {
@@ -65,9 +103,8 @@ const host = 'https://eu.i.posthog.com';
       window.posthog.capture('matinee_feature_interaction', event.detail, { transport: 'sendBeacon' });
     });
 
-    syncConsent(storedChoice(), false);
     window.addEventListener('matinee:analytics-consent', function (event) {
-      syncConsent(event.detail, true);
+      answer(event.detail);
     });
   })();
 </script>

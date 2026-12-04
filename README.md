@@ -69,7 +69,7 @@ Every page is derived from the content collections; no section is hand-curated. 
 
 ## Analytics and privacy
 
-The site asks visitors before storing an analytics identifier. PostHog (EU) loads only after a Yes or No answer: Yes visitors send page views and page-leave times; No visitors are counted by page views and page-leave times only, with nothing stored in the browser except the choice. The footer's Analytics choice reopens the banner, and /privacy/ is the visitor-facing notice. The event list, consent states, UTM convention and PostHog configuration are documented in [Web analytics and attribution](https://github.com/GoRenku/studio/blob/main/docs/operations/web-analytics-and-attribution.md).
+The site asks visitors before storing an analytics identifier. Until they answer, PostHog (EU) counts page views only, cookieless, with browser, device and location details removed and nothing stored in the browser. Yes visitors send page views, page-leave times and feature events with a browser identifier; No sends nothing at all. The footer's Analytics choice reopens the banner, and /privacy/ is the visitor-facing notice. The event list, consent states, UTM convention and PostHog configuration are documented in [Web analytics and attribution](https://github.com/GoRenku/studio/blob/main/docs/operations/web-analytics-and-attribution.md).
 
 ## Source and publication workflow
 
