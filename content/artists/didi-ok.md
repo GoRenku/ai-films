@@ -16,27 +16,26 @@ x:
   }
 ---
 
-## Why follow this artist
+## About the artist
 
-Didi OK, also known as Jiaze Li, builds films around rules with consequences. In **Website**, watching news can change reality; in **Candy**, harming someone can turn the perpetrator into sweets. The attraction is the dramatic question those rules create: what happens when familiar human impulses acquire unfamiliar consequences?
+Didi OK, also known as Jiaze Li, builds films around rules with consequences. In **Website**, watching the news can change reality; in **Candy**, harming someone can turn the perpetrator into sweets. Familiar human impulses meet unfamiliar consequences.
 
-This is a developing body of work, rather than a single visual stunt. **Waste to Energy** extends his speculative storytelling into a series built around a night-shift worker and the objects arriving at a waste plant. Its recurring workplace gives the strange events a stable dramatic setting.
+**Waste to Energy** carries his speculative storytelling into a series about a night-shift worker and the objects arriving at a waste plant, where the recurring workplace gives the strange events a stable setting.
 
 ## Craft and collaborators
 
-Li credits editor **TzuJung Lin** and VFX collaborator **Zhetao Huang** on Waste to Energy, and names both as collaborators on Website. Those credits matter: a strongly authored film need not be a one-person production. His published tool choices are recorded on the individual film pages; a tool used on one project should not be assumed to have been used on every other film.
+Li credits editor **TzuJung Lin** and VFX collaborator **Zhetao Huang** on Waste to Energy, and names both as collaborators on Website. The tools he names for each project are listed on the individual film pages.
 
-Website received the Reply AI Studios Grand Prix and WeShort Community Award in 2026. These are **Reply AI Film Festival awards**, not awards in the Venice Film Festival's main competition. The films' conceptual premises and sustained output are our reasons for following Li; the prizes are additional context.
+Website received the Reply AI Studios Grand Prix and the WeShort Community Award at the 2026 **Reply AI Film Festival**.
 
-## Candy — Lumara finalist
+## October 16 — Candy among the Lumara finalists
 
-MoonPay’s [October 16 official announcement](https://x.com/moonpay/status/2111099892504678861) names **Candy**, directed by DiDi_OK, among the Lumara Film Festival finalists. The organiser says the winner will be revealed October 26 in New York. This is finalist status, not a win or evidence that a new cut has been released.
+MoonPay’s [October 16 announcement](https://x.com/moonpay/status/2111099892504678861) named **Candy**, directed by DiDi_OK, among the Lumara Film Festival finalists, with the winner to be revealed on October 26 in New York.
 
-## October 27 — Candy's Lumara result
+## October 27 — the Lumara Grand Prize for Candy
 
-The October 27 note originally identified Candy as Jury Selection / runner-up. That account is superseded: the [current official results](https://lumarafilmfestival.com/), rechecked November 19, name **Candy / Jiaze Li as Grand Prize** and Mianmian as Jury Selection. This brings the artist’s prose into agreement with the existing film and festival records.
+The [official Lumara results](https://lumarafilmfestival.com/) name **Candy / Jiaze Li** as Grand Prize winner, with Mianmian as Jury Selection.
 
+## November 19 — OPUS Best AI Feature Film
 
-## November 19 — OPUS results
-
-OPUS names **Jiaze Li / Candy** as its **Best AI Feature Film** winner at the November 14 ceremony. The catalogue retains the film’s short-film format and existing release evidence.
+OPUS named **Jiaze Li / Candy** its **Best AI Feature Film** winner at its November 14 ceremony.

@@ -9,8 +9,8 @@ lastVerifiedAt: "2026-11-02"
 sources: [{"label": "Maker post linking The Sultana Disaster of 1865", "url": "https://www.skool.com/ai-filmmaking-crew-7139/check-out-my-new-historical-cinematic-documentary"}, {"label": "Generative History channel", "url": "https://www.youtube.com/@GenerativeHistoryTV"}, {"label": "Austin AI Film Festival official results", "url": "https://www.austinaifilmfestival.com/"}]
 ---
 
-## Why follow this filmmaker
+## About the artist
 
-Austin credits **Gavin Carlton** with [The Sultana Disaster of 1865](/films/the-sultana-disaster-of-1865/), its 2026 Documentary winner, and Carlton's own post links that film's upload on the **Generative History** channel. The channel describes itself as telling forgotten history through cinematic investigations; a second upload concerns German spies landed in America in 1944.
+Gavin Carlton makes documentaries on the **Generative History** channel, which describes itself as telling forgotten history through cinematic investigations. [The Sultana Disaster of 1865](/films/the-sultana-disaster-of-1865/) won the Documentary category at the 2026 Austin AI Film Festival, and Carlton's own post links its upload on the channel. A second upload concerns German spies landed in America in 1944.
 
-The work is worth following for the problem it takes on: using generated recreation for events that left no footage, while citing books and archives in the release itself. Carlton's personal site, X account, collaborators and exact tools have not been established; the channel itself does not name him.
+His films recreate events that left no footage, and cite the books and archives they draw on in the release itself.

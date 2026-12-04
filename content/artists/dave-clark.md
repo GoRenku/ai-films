@@ -9,14 +9,12 @@ sources: [{"label":"Battalion — director’s release","url":"https://x.com/Die
 x: {"url": "https://x.com/Diesol", "label": "Dave Clark on X", "source": "https://x.com/Diesol/status/1839351148412825605"}
 ---
 
-## Why follow this artist
+## About the artist
 
-[Borrowing Time](/films/borrowing-time/) and [Battalion](/films/battalion/) connect generated imagery to family history. [My Friend, Zeph](/films/my-friend-zeph/) extends the practice into a hybrid production with live action and virtual environments.
+Dave Clark connects generated imagery to family history in [Borrowing Time](/films/borrowing-time/) and [Battalion](/films/battalion/). [My Friend, Zeph](/films/my-friend-zeph/) takes his work into a hybrid production that combines live action and virtual environments.
 
-That trajectory matters because it offers several ways of using the tools in service of a story. His original release threads disclose film-specific tools; they also help distinguish the original films from later tests and revised clips.
-
-Clark’s announced **Touch Grass** feature remains a development project. It should not be confused with an available full film.
+His release threads name the tools used on each film. He has also announced a feature, **Touch Grass**, which is in development.
 
 ## October 30 — an older horror short returns
 
-[Boo Hag](/films/boo-hag/) joins through Clark’s Halloween reshare of his June 9 complete short. Its Seedance 2.0 disclosure belongs to this film. The reshare supplies current playback and authorship without changing the original release date or borrowing credits from his other work.
+[Boo Hag](/films/boo-hag/), a complete short Clark first released on June 9, came back with his Halloween reshare. He made it with Seedance 2.0.

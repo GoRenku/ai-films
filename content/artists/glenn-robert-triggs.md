@@ -8,8 +8,8 @@ lastVerifiedAt: "2026-09-17"
 sources: [{"label": "OMNI — animation award", "url": "https://www.omnifilmfestival.com/hyperphantasia"}, {"label": "The Short Film Show — programme", "url": "https://channel.theshortfilmshow.com/schedule?day=2026-09-19"}]
 ---
 
-## Why follow this artist
+## About the artist
 
-[Papernaught](/films/papernaught/) ties a handmade-looking universe to a parent’s search for a child. The appeal is the connection between material design and emotional stakes.
+Glenn Robert Triggs publishes his films on his Dark Epic Films YouTube channel. [Papernaught](/films/papernaught/) is an 11-minute animated short about a father who ventures into a fragile, handmade-looking universe to find his abducted son, a world whose material design carries a parent's fear of loss.
 
-A miniature or paper-like world can make fragility part of the drama. The useful question is whether movement and editing preserve that quality across the journey.
+OMNI lists Papernaught as its long-form animation winner, and The Short Film Show scheduled it for broadcast in September.

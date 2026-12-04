@@ -9,60 +9,60 @@ sources: [{"label": "Original Chromatique release and tool credits", "url": "htt
 website: "https://www.youtube.com/@extraltodeus"
 ---
 
-Extraltodeus is the public creator/channel identity behind **Chromatique** and **C’est de l’IA**. The same X account links the original YouTube releases. No legal name or separate human vocalist is established by those sources.
+## About the artist
 
-## Why follow this creator
+Extraltodeus is a French music-video creator whose channel releases songs performed by recurring synthetic personas, among them Astra, Volta and ClaudiaGI. The same X account links the original YouTube releases.
 
-[C’est de l’IA](/films/cest-de-lia/) gives a synthetic singer an identity problem: every attempt to appear human invites more suspicion. [Chromatique](/films/chromatique/) instead centres an expansive, changing world of reflective architecture and colour. Both establish song-length visual concepts rather than presenting an isolated model test.
+[C’est de l’IA](/films/cest-de-lia/) gives a synthetic singer an identity problem: every attempt to appear human invites more suspicion. [Chromatique](/films/chromatique/) centres an expansive, changing world of reflective architecture and colour.
 
-The creator also discloses local image/video tools and distinguishes them from the language models coordinating production. Claims of overnight or unsupervised production remain attributed accounts, not proof that artistic intent or human release decisions disappeared.
+The creator names the local image and video tools behind the work and distinguishes them from the language models that coordinate production. He has also described production running overnight and unsupervised.
 
-## October 13 releases
+## October 13 — Sur mesure and Le ciel sous la peau
 
-[Sur mesure](/films/sur-mesure/) and [Le ciel sous la peau](/films/le-ciel-sous-la-peau/) extend Astra’s recurring identity into tailoring and bodily/architectural transformation. Their original complete-release descriptions separately credit local Krea2 reference images, local MinimaxH3 video, ComfyUI and Suno. Lyric credits differ: GPT-6.1 for Sur mesure, Codex for Le ciel sous la peau. These are work-specific maker claims.
+[Sur mesure](/films/sur-mesure/) and [Le ciel sous la peau](/films/le-ciel-sous-la-peau/) carry Astra’s recurring identity into tailoring and into bodily and architectural transformation. Their release descriptions credit local Krea2 reference images, local MinimaxH3 video, ComfyUI and Suno, with lyrics by GPT-6.1 for Sur mesure and by Codex for Le ciel sous la peau.
 
 ## October 14 — Volta
 
-[Villain Era](/films/villain-era/) introduces another credited performer identity, Volta, in a full 3:29 release. Its original description supplies work-specific coordination, lyric, music, reference-image and video credits. Those disclosures are recorded on the film page; the title does not establish a separate human vocalist.
+[Villain Era](/films/villain-era/) introduces another performer identity, Volta, in a full 3:29 release. Its description credits the coordination, lyrics, music, reference images and video; those credits are on the film page.
 
 ## October 17 — Coming Home on Fire
 
-[Volta — Coming Home on Fire](/films/coming-home-on-fire/) is the complete 3:24 release behind the [X caption “Innovation is conquest”](https://x.com/Extraltodeus/status/2111383907715154312). The original channel resolves the title and performer identity. Its sparse description does not repeat Villain Era’s model list, so that earlier stack is not assumed for the new work.
+[Volta — Coming Home on Fire](/films/coming-home-on-fire/) is the complete 3:24 release behind the [X caption “Innovation is conquest”](https://x.com/Extraltodeus/status/2111383907715154312), released on the original channel.
 
-## October 19 — another song and an accessible cut
+## October 19 — La musique ne s’arrête pas and an English-subtitled cut
 
-[La musique ne s’arrête pas](/films/la-musique-ne-sarrete-pas/) adds an earlier complete ClaudiaGI release, with its own Suno V6 mini credit and locally run visual-tool account. Its two opposed visions of the same world differ from C’est de l’IA’s authenticity satire.
+[La musique ne s’arrête pas](/films/la-musique-ne-sarrete-pas/) is an earlier complete ClaudiaGI release, with Suno V6 mini credited for the music and visuals made with locally run tools. It sets two opposed visions of the same world against each other.
 
-The [English-subtitled C’est de l’IA release](https://x.com/Extraltodeus/status/2111872584338018562) makes that existing song’s argument easier to follow. This is a translated alternate cut, not another directing identity or a new dub. The newly teased French clip is still a preview, not a completed release.
+An [English-subtitled release of C’est de l’IA](https://x.com/Extraltodeus/status/2111872584338018562) opens the song’s argument to English-speaking viewers.
 
 ## October 19 — asking the assistant
 
-[Demande à l’IA!](/films/demande-a-lia/) gives ClaudiaGI a satire about surrendering judgment in ordinary life. The full 4:07 release connects navigation, conversation and interpretation through a recurring performer. Its production description is sparse; earlier videos’ exact tool and lyric credits are not silently transferred to it.
+[Demande à l’IA!](/films/demande-a-lia/) gives ClaudiaGI a satire about surrendering judgment in ordinary life. The full 4:07 release connects navigation, conversation and interpretation through a recurring performer.
 
 ## October 22 — Sky Beneath the Skin
 
-The [English-titled 4:42 post](https://x.com/Extraltodeus/status/2113082169509753290) is linked from [Le ciel sous la peau](/films/le-ciel-sous-la-peau/). The matching work is retained under one canonical entry; a separate vocal dub or new production stack is not inferred from its English title.
+An [English-titled 4:42 post](https://x.com/Extraltodeus/status/2113082169509753290) shares [Le ciel sous la peau](/films/le-ciel-sous-la-peau/) as Sky Beneath the Skin.
 
-## October 24 — Accélère! and alternate access
+## October 24 — Accélère! and new cuts
 
-**[Accélère!](/films/accelere/)** gives ClaudiaGI a new train-driven satire about the pressure to keep up. The maker describes local generation and one human’s involvement, but does not repeat a precise model stack. Those unknowns are kept separate from earlier work-specific disclosures.
+**[Accélère!](/films/accelere/)** gives ClaudiaGI a train-driven satire about the pressure to keep up. The maker describes local generation and the involvement of one human.
 
-[Chromatique](/films/chromatique/) adds its maker-linked restyled, English-subtitled cut; [C’est de l’IA](/films/cest-de-lia/) gains English-subtitled YouTube access; [La musique ne s’arrête pas](/films/la-musique-ne-sarrete-pas/) links the complete English-titled share. Alternate cuts and reissues remain attached to their existing entries.
+[Chromatique](/films/chromatique/) has a restyled, English-subtitled cut from the maker; [C’est de l’IA](/films/cest-de-lia/) is on YouTube with English subtitles; and [La musique ne s’arrête pas](/films/la-musique-ne-sarrete-pas/) links the complete English-titled share.
 
 ## October 26 — Make Love, Not Prompts
 
-[Faîtes l'amour, pas des prompts!](/films/faites-lamour-pas-des-prompts/) sends ClaudiaGI toward the contradiction between virtual intimacy and human contact. The complete **3:25** French song has English-subtitled access. The maker names Claude coordination and H3 lip sync, with occasional later checks; exact versions and music tools remain unknown. The sub-€2 claim concerns electricity, not a complete production budget. Alizée / 1990s French television are acknowledged inspiration, not collaborators.
+[Faîtes l'amour, pas des prompts!](/films/faites-lamour-pas-des-prompts/) sends ClaudiaGI toward the contradiction between virtual intimacy and human contact. The complete **3:25** French song has English subtitles. The maker names Claude for coordination and H3 for lip sync, with occasional checks along the way, and puts the electricity cost at under €2. He acknowledges Alizée and 1990s French television as inspiration.
 
-## October 28 — a new complete release
+## October 28 — Volta — Omnia
 
-[Volta — Omnia](/films/omnia/) extends the recurring performance project with a complete multilingual release. The maker names YuE2, Krea2 and MinimaxH3, ChatGPT lyrics and Claude coordination; local generation and the language counts remain attributed claims. Volta is a project persona, not a verified human vocalist.
+[Volta — Omnia](/films/omnia/) continues the Volta performance project with a complete multilingual release. The maker names YuE2, Krea2 and MinimaxH3, ChatGPT for the lyrics and Claude for coordination, and says it was generated locally.
 
-## October 29 — selecting anchors without accumulating drift
+## October 29 — choosing anchor frames
 
-In a [specific 17-second local-video example](https://x.com/Extraltodeus/status/2115584533626343445), the maker reports three hours of manual prompting before extracting first/last frame anchors. Continuously recycling the previous last frame degraded quality, while direct Krea2 image anchors could break character consistency. The [reply identifies MinimaxH3](https://x.com/Extraltodeus/status/2115585048242004429) for the demonstrated generation.
+In a [17-second local-video example](https://x.com/Extraltodeus/status/2115584533626343445), the maker says he spent three hours prompting by hand before extracting first and last frames as anchors. Recycling the previous last frame again and again degraded quality, he found, while direct Krea2 image anchors could break character consistency. In a [reply he names MinimaxH3](https://x.com/Extraltodeus/status/2115585048242004429) as the model behind the clip.
 
-This is an account of failed alternatives and manually selected anchors, not proof of an automatic four-minute workflow. The clip does not name its parent film, so it is not silently assigned to every shot of Omnia. The complete English-captioned **Tailored** release is separately linked on [Sur mesure](/films/sur-mesure/).
+The complete English-captioned **Tailored** release is linked on [Sur mesure](/films/sur-mesure/).
 
 ## November 3 — Good Riddance!
 
-[Bon débarras (Good Riddance!)](/films/bon-debarras/) adds a complete 3:11 ClaudiaGI release. Everyday urban obligations and literal elephant imagery give the recurring synthetic performer another song-length setting. English captions are visible in the original X release. Work-specific generation and audio credits remain unknown; the profile's general tool statement does not replace a production disclosure for this song.
+[Bon débarras (Good Riddance!)](/films/bon-debarras/) is a complete 3:11 ClaudiaGI release. Everyday urban obligations and literal elephant imagery give the recurring performer another song-length setting. The original X release carries English captions.

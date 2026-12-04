@@ -1,6 +1,6 @@
 ---
 title: "Damien Steck & Julien Petit"
-description: "The French filmmaking duo creating and directing Kira."
+description: "The French duo who created and direct Kira, a series set on a living planet."
 focus: "Living worlds, cinematography and serial fantasy"
 website: "https://www.k5international.com/about-us"
 discoveredAt: "2026-10-15"
@@ -8,10 +8,8 @@ lastVerifiedAt: "2026-10-15"
 sources: [{"label": "Distributor slate", "url": "https://www.k5international.com/about-us"}, {"label": "Original announcement and filmmaker statement", "url": "https://malaysia.news.yahoo.com/ai-sci-fi-series-kira-100109625.html"}, {"label": "Completed-pilot report", "url": "https://malaysia.news.yahoo.com/ai-produced-series-space-nation-060000217.html"}]
 ---
 
-Damien Steck and Julien Petit are the creators and directors of [Kira](/films/kira/). The original announcement connects their prior practice to cinematography, documentaries and **Cherry**; it identifies Steck’s cinematography role rather than assigning both directors identical credits on that film.
+## About the filmmakers
 
-## Why follow these filmmakers
+Damien Steck and Julien Petit created and direct [Kira](/films/kira/), a series about a young girl searching for her missing father across Djena, a living planet that changes around her. Kira is represented by K5 International.
 
-Kira’s living planet makes environment more than background: the world changes while its young protagonist searches for her father. Following how that idea is sustained through an episode is more useful than treating a concept image as a finished production.
-
-This profile links the verified distributor slate. Personal X accounts and a complete production team are not yet established by the checked sources.
+The original announcement connects their earlier work to cinematography, documentaries and **Cherry**, on which Steck is credited for cinematography.

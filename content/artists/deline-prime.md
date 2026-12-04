@@ -8,8 +8,8 @@ lastVerifiedAt: "2026-11-23"
 sources: [{"label": "DELINE PRIME — 星の唄が聞こえる with credits", "url": "https://www.youtube.com/watch?v=_kvNkp1KiUk"}, {"label": "アニメ！アニメ！ — release report", "url": "https://animeanime.jp/article/2026/10/22/104090.html"}]
 ---
 
-DELINE PRIME, a label of 株式会社SPEED EFFECT, produced [星の唄が聞こえる](/films/hoshi-no-uta-ga-kikoeru/), a 117-minute anime feature released free on YouTube on October 22, 2026. Its director, 結野弘崇, an entrepreneur in his first directing job, wrote, scored and designed the film.
+## About the studio
 
-## Why follow this studio
+DELINE PRIME, a label of 株式会社SPEED EFFECT, produced [星の唄が聞こえる](/films/hoshi-no-uta-ga-kikoeru/), a 117-minute anime feature released free on YouTube on October 22, 2026. Its director, 結野弘崇, an entrepreneur directing for the first time, wrote, scored and designed the film.
 
-Most generated anime is a few minutes long. This is a full feature with a life-spanning story, human lead voice actors and, by the makers' account, a three-person team working for about three months. Whether the studio can repeat it is the thing to watch.
+The feature tells a story that spans a life, with human actors voicing the leads. By the makers' account, a team of three made it in about three months.

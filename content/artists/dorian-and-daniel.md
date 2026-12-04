@@ -8,8 +8,8 @@ lastVerifiedAt: "2026-09-17"
 sources: [{"label": "Official artist / studio", "url": "https://aif.runwayml.com/"}]
 ---
 
-## Why follow this duo
+## About the filmmakers
 
-[The Well](/films/the-well/) puts a familiar animal-fable vocabulary inside a murder investigation. That combination offers a concrete filmmaking problem: making stylized characters carry suspicion, social hierarchy and withheld information.
+Dorian & Daniel are a directing duo whose YouTube channel carries their commercial work alongside their films. [The Well](/films/the-well/) is an animated mystery that sets animal-fable characters inside a murder investigation: a wolf has died, and a hare is drawn into the case in a snowbound trailer park.
 
-The work belongs here as a complete narrative with festival recognition. Model names and a full crew count have not yet been confirmed.
+The Well won Gold at AIF in 2026.
