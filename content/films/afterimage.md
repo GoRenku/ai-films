@@ -17,13 +17,15 @@ imageAlt: "The foxbat persona and AFTERIMAGE title in the original music-video a
 imageCredit: "Teally / Teallyz · original YouTube release artwork"
 imageSource: "https://www.youtube.com/watch?v=gsRYIwc35wk"
 sources: [{"label": "Complete original release and description", "url": "https://www.youtube.com/watch?v=gsRYIwc35wk"}, {"label": "Creator profile linking the original channel", "url": "https://x.com/Teallyz"}, {"label": "Creator-linked song release and musician credit", "url": "https://open.spotify.com/track/4KW9QxJuZnJbXbjZD51fLE"}]
-production: [{"label": "Authorship and music identity", "detail": "Teally releases the video through the teallyplus channel, linked by the Teallyz profile. The linked Spotify track credits Teallyz. These are public creator/music identities, not a verified legal name or separate human vocalist.", "source": "https://open.spotify.com/track/4KW9QxJuZnJbXbjZD51fLE"}, {"label": "Disclosed tools", "detail": "The full description calls this the maker’s first AMV and says it is all ChatGPT/Grok made. No exact versions or image, video, lyric and voice allocation are disclosed. A more specific model stack is not inferred.", "source": "https://www.youtube.com/watch?v=gsRYIwc35wk"}, {"label": "Featured identities versus crew", "detail": "The description lists featured community identities including Skyebrows, LouieVerse, NightwayFantasy and OcNo. Being featured does not establish a department credit or a 25-person production crew; team size, schedule and budget remain undisclosed.", "source": "https://www.youtube.com/watch?v=gsRYIwc35wk"}]
+production: [{"label": "Authorship and music identity", "detail": "Teally releases the video through the teallyplus channel, linked by the Teallyz profile. The linked Spotify track credits Teallyz.", "source": "https://open.spotify.com/track/4KW9QxJuZnJbXbjZD51fLE"}, {"label": "Disclosed tools", "detail": "The full description calls this the maker’s first AMV and says it is all ChatGPT/Grok made. It does not give versions or say which tool made the images, video, lyrics or voice.", "source": "https://www.youtube.com/watch?v=gsRYIwc35wk"}, {"label": "Featured personas", "detail": "The description lists featured community identities including Skyebrows, LouieVerse, NightwayFantasy and OcNo. Team size, schedule and budget are not given.", "source": "https://www.youtube.com/watch?v=gsRYIwc35wk"}]
 ---
 
-## Why this video matters
+## About the video
 
-**AFTERIMAGE** gives a recurring foxbat persona a stage, rooms and an ensemble that can carry a song about lingering presence. Red interiors and a shared character world make the images feel connected to the same performance, rather than a collection of unrelated effects. Its interest lies in that sustained visual concept and the way a community of public personas is brought into it.
+**AFTERIMAGE** gives a recurring foxbat persona a stage, rooms and an ensemble for a song about the presence someone leaves behind. Red interiors and a shared character world hold the images together around one performance, and the video brings in a community of public personas, among them Skyebrows, LouieVerse, NightwayFantasy and OcNo.
 
-The complete **3:28** YouTube release is dated **October 20**. The creator-linked Spotify single is credited to **Teallyz** and dated October 21; those are different publication dates, not two video premieres. The full description’s broad ChatGPT/Grok statement does not establish precise model versions or which system performed each task.
+The complete **3:28** video came out on YouTube on **October 20**. The song followed on Spotify the next day, credited to **Teallyz**.
 
-Original expanded description, available English captions, current player, sampled scenes, linked music credit and creator/channel connection were checked. Featured names are not presented as a human cast or audited crew, and no full critical viewing is claimed.
+## How it was made
+
+Teally released the video on the teallyplus channel and calls it a first AMV, made entirely with ChatGPT and Grok. The description does not give versions or say which tool did what.

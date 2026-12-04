@@ -17,17 +17,15 @@ imageFit: "contain"
 discoveredAt: "2026-09-23"
 lastVerifiedAt: "2026-09-23"
 sources: [{"label": "Full film and writing/directing credit", "url": "https://www.youtube.com/watch?v=9dssOJbHK7I"}, {"label": "Creator production disclosure", "url": "https://x.com/A_B_E_L_A_R_T/status/2058988340741812273"}, {"label": "BIAIFF 2026 award results", "url": "https://www.biaiff.pl/"}]
-production: [{"label": "Writing and direction", "detail": "The original release credits Abelart as writer and director. This does not establish the total crew size.", "source": "https://www.youtube.com/watch?v=9dssOJbHK7I"}, {"label": "Tools disclosed", "detail": "The creator names Runway and Dreamina AI, and calls the animation experiment “SD2.” Exact versions and the division of work between tools are not explained in that post.", "source": "https://x.com/A_B_E_L_A_R_T/status/2058988340741812273"}, {"label": "Story development", "detail": "Abel says he wrote a small story and developed it while making the film, starting from an interest in testing an animation style.", "source": "https://x.com/A_B_E_L_A_R_T/status/2058988340741812273"}]
+production: [{"label": "Writing and direction", "detail": "The original release credits Abelart as writer and director.", "source": "https://www.youtube.com/watch?v=9dssOJbHK7I"}, {"label": "Tools disclosed", "detail": "The creator names Runway and Dreamina AI, and describes trying an animation style with “SD2.” The post does not give versions or say which tool did what.", "source": "https://x.com/A_B_E_L_A_R_T/status/2058988340741812273"}, {"label": "Story development", "detail": "Abel says he wrote a small story and developed it while making the film, starting from an interest in trying out an animation style.", "source": "https://x.com/A_B_E_L_A_R_T/status/2058988340741812273"}]
 ---
 
-The original release runs about **eight minutes ten seconds**. Its synopsis follows a traditional artist seeking work and shelter after creative labour has been automated. An administrative system offers him a one-way journey to Mars.
+## About the film
 
-## Why this film matters
+An unemployed artist tries to survive in a city that has automated creativity and treats him as obsolete. The synopsis follows him as he looks for work and shelter, until an administrative system offers him a one-way journey to Mars. Abel turns a broad debate about automation into one man's question: who is he once his skills no longer earn him a place?
 
-The premise turns a broad debate about automation into a personal dramatic problem: what happens to someone's identity when their skills no longer secure a place in society? Making that story with generative tools creates a productive contradiction for the viewer to consider.
+The film runs about **eight minutes ten seconds**. **BIAIFF awarded it third place at its 2026 edition.**
 
-This is a complete authored short with identifiable writing and directing credits, rather than a style demonstration alone. **BIAIFF awarded it third place in its 2026 edition.** The award establishes festival recognition; inclusion here is based on the documented premise, authorship and accessible release, not a claim of a completed critical viewing.
+## How it was made
 
-## What the maker has disclosed
-
-The release post names **Runway** and **Dreamina AI** and describes trying an animation style with “SD2.” It does not define that shorthand precisely enough to assign a model version or a detailed pipeline. Budget, full crew, voice credits and finishing tools remain unverified. The earlier portfolio's Unreal Engine/Gen-1 workflow belongs to **The Dinner** and should not be transferred to this film.
+The release credits Abelart as writer and director. In his release post, Abel names **Runway** and **Dreamina AI** and describes trying an animation style with “SD2”. He says he started from an interest in that style, wrote a small story and developed it as he made the film. The post does not give versions, and the budget, crew, voices and finishing tools are not listed.

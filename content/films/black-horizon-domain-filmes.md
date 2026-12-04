@@ -18,8 +18,12 @@ lastVerifiedAt: "2026-11-12"
 sources: [{"label": "Studio full release", "url": "https://www.youtube.com/watch?v=dBYspFKwo6U"}, {"label": "Domain Filmes A.I channel", "url": "https://www.youtube.com/@DomainfilmsA.I"}]
 ---
 
-## Why this film matters
+## About the film
 
-The studio’s June 9 release gathers the *Black Horizon* story into a remastered feature-length cut with previously unreleased material. The published chapter sequence starts with a crash and moves through a series of encounters. Changing the terrain and threats from chapter to chapter gives the survival story a way to build tension beyond the opening crash. The feature cut is listed at approximately 1:12:47.
+A crash on an alien planet leaves the crew of a human mission among hostile creatures. Domain Filmes A.I's June 9 release gathers the **Black Horizon** story into a remastered feature-length cut of about 1:12:47, with previously unreleased material.
 
-The original channel credits the work to Domain Filmes A.I. Exact models, individual credits and production budget are undisclosed in the checked release.
+The published chapters start with the crash and move through a series of encounters, each with new terrain and new threats. The studio returned to this world in [Black Horizon Ancestral](/films/black-horizon-ancestral/).
+
+## How it was made
+
+The channel credits the work to Domain Filmes A.I. The release does not list the models, individual credits or budget.

@@ -20,10 +20,12 @@ imageSource: "https://www.youtube.com/watch?v=4QExa2NarZ4"
 imageFit: "contain"
 ---
 
-## Why this film matters
+## About the film
 
-Hou and Wachholz use a speculative question to organise the film: what might a memory become if it reached someone after its owner was gone?
+What might a memory become if it reached someone after its owner was gone? Zuxin Hou and Mark Wachholz build their film around that question, as fragments of memory pass through changing bodies and imagined futures.
 
-AI Film Festival Japan programmed the 8:08 short and awarded it **BEST CREATIVE** at its 2026 edition.
+AI Film Festival Japan programmed the 8:08 short and gave it the **BEST CREATIVE** award at its 2026 edition.
 
-Particle Panic’s official YouTube release runs 8:08, matching the festival programme.
+## How it was made
+
+Hou and Wachholz made the film together as Bicycle Kids in the Shanghai International Film Festival’s AI Backlot. According to zero1cine, the production took four weeks with support from Minimax Hailuo. Keyframes came from Midjourney V7 and V8.1 and GPT Image 2, animation from Seedance 2.0 and Kling 3.0, voice from ElevenLabs V2 and music from Suno 5.5; Seedance 2.0 also produced the effects, and Dehancer Pro gave it its film look.

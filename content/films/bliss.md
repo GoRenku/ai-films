@@ -20,12 +20,12 @@ production: [{"label": "Tools and form", "detail": "The creator gallery credits 
 musician: "Claudia"
 ---
 
-The complete **3:01** work treats a familiar desktop as a character’s physical environment. Windows, the taskbar and a cursor become obstacles and partners rather than decorative nostalgia.
+## About the video
 
-## Why this music video matters
+In **Bliss (Windows XP)**, anabology's synthetic singer Claudia lives inside a Windows XP desktop. Windows, the taskbar and the cursor are her obstacles and her partners; she struggles with the cursor and points the viewer toward the world beyond the familiar Bliss wallpaper.
 
-Its interface constrains the action: a singer can appear inside the wallpaper world but cannot simply enter the viewer’s physical landscape. That limitation gives the song an emotional destination. The code-drawn desktop and photographic character have distinct jobs, making this a sustained concept rather than a loop beneath lyrics.
+She can appear inside the wallpaper's landscape but cannot step out into the viewer's, and that limit gives the 3:01 song its emotional destination. The code-drawn desktop and the photographic singer each have their own part to play.
 
-## Viewing and credits
+## How it was made
 
-The original release, available production sources, playback and credited artwork were checked. This entry introduces the work; it is not a complete critical review. Undisclosed collaborators, total crew and production facts are not inferred from other projects.
+The Claudia gallery credits anabology with direction and Claude with production. Suno v6 made the song, and Midjourney images and Animate and Seedance 2.5 supplied the moving material. The XP desktop is drawn in code, with XP sounds placed in key with the music. The gallery counts 44 shots in nine chapters, 315 images, 50 Seedance clips, about 19 hours of work and 21 director notes.

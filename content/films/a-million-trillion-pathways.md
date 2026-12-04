@@ -20,8 +20,12 @@ imageCredit: "RŌHKI · A Million Trillion Pathways · YouTube release thumbnail
 imageSource: "https://www.youtube.com/watch?v=3p8F-Iyu9j8"
 ---
 
-## Why this film matters
+## About the film
 
-Dense world-building can become empty exposition. This short is a useful study in selecting a few emotional anchors—memory, family and conflict—to carry an expansive imagined history. Pay attention to how music helps distinguish a shift of time from a shift of mood.
+A swordsman’s struggle moves across intertwined lives and timelines. RŌHKI's short carries an expansive imagined history through a few anchors: memory, family and conflict.
 
-AIF’s 2025 screening room credits Hachi and IO, gives a runtime of 5:38 and records a Merit award. RŌHKI's own upload of the same 5:39 cut presents it as the first half of the second episode of its anime, entered into festivals while the rest was in progress. The release credits RŌHKI for animation and music, Paul Jenkins and RŌHKI for the writing, and Ko Mori as the voice of Mitra.
+RŌHKI's own upload presents the 5:39 cut as the first half of the second episode of its anime, entered into festivals while the rest was in progress. AIF's 2025 screening room records it with a Merit award.
+
+## How it was made
+
+The release credits RŌHKI for animation and music, Paul Jenkins and RŌHKI for the writing, and Ko Mori as the voice of Mitra. AIF's screening room credits Hachi and IO. The tools are not listed.

@@ -15,7 +15,7 @@ imageSource: "https://www.youtube.com/watch?v=eH5BBM7bPTA"
 discoveredAt: "2026-10-14"
 lastVerifiedAt: "2026-10-14"
 sources: [{"label": "Original complete release", "url": "https://www.youtube.com/watch?v=eH5BBM7bPTA"}, {"label": "Maker full-film link and platform", "url": "https://x.com/machina9000/status/2110305807934071258"}, {"label": "Maker episode share", "url": "https://x.com/machina9000/status/2110305721623388335"}]
-production: [{"label": "Authorship", "detail": "The original full upload credits writing and direction to Daniił Vołkaŭ and labels the work Beurre Noir Episode 2.", "source": "https://www.youtube.com/watch?v=eH5BBM7bPTA"}, {"label": "Platform and model uncertainty", "detail": "The October 14 maker link names Dreamina. The preceding share uses a Seedance hashtag; the exact version and complete image/audio/video pipeline are not established.", "source": "https://x.com/machina9000/status/2110305807934071258"}]
+production: [{"label": "Authorship", "detail": "The original full upload credits writing and direction to Daniił Vołkaŭ and labels the work Beurre Noir Episode 2.", "source": "https://www.youtube.com/watch?v=eH5BBM7bPTA"}, {"label": "Platform", "detail": "The October 14 maker link names Dreamina. The preceding share uses a Seedance hashtag; the release does not name the model version or the other image, audio and video tools.", "source": "https://x.com/machina9000/status/2110305807934071258"}]
 episodes:
   - number: 2
     title: "Rum Baba"
@@ -31,12 +31,12 @@ episodes:
     source: "https://www.youtube.com/watch?v=eH5BBM7bPTA"
 ---
 
-**Rum Baba**, Episode 2 of **Beurre Noir**, runs **6:24** in the original full player. The YouTube upload is dated **September 5**; the maker shared it on X on October 14. Today is its discovery here, not a claimed new premiere. The watch button opens Episode 2.
+## About the series
 
-The original description pits a municipal food stall and a grandmother’s recipe against the mafia, while an official writes a ticket amid an attempted stabbing. Vołkaŭ is directly credited with writing and direction.
+In **Rum Baba**, Episode 2 of Daniił Vołkaŭ's **Beurre Noir**, a municipal food stall defends a grandmother's rum-baba recipe against the mafia, while an official carries on writing a ticket through an attempted stabbing. Even a violent confrontation does not suspend the rules of the queue or the bakery.
 
-## Why this episode matters
+The 6:24 episode carries Vołkaŭ's interest in institutional absurdity into a compact action comedy, alongside his science-fiction projects in the collection. He wrote and directed it. The episode went up on YouTube on **September 5**, and he shared it on X on October 14.
 
-The collision between action and administrative procedure makes the premise specific: even a violent confrontation cannot suspend the rules of the queue or the bakery. It extends the creator’s interest in institutional absurdity into a compact action-comedy form, beyond the science-fiction projects already collected here.
+## How it was made
 
-The October 14 maker link says the work was made with **Dreamina**. Seedance appears as a hashtag on the accompanying share, but neither fact establishes an exact model version or every production tool. The description’s playful character and music labels are not a full cast or composer credit list. Crew size and budget remain undisclosed. Original description, playback, runtime and artwork were checked, without claiming a full critical review.
+Vołkaŭ's October 14 post says the episode was made with **Dreamina**, and the accompanying share uses a Seedance hashtag. The release does not name the model version or the other tools, and does not give a crew size or budget.

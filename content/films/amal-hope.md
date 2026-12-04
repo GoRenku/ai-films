@@ -12,8 +12,6 @@ sources: [{"label": "Official film or programme", "url": "https://www.omnifilmfe
 production: []
 ---
 
-## Why this film matters
+## About the film
 
-OMNI places Ajhir’s work in its animation programme and awarded it in the under-ten-minute category. The programme verifies the format and credit.
-
-Public full-film playback is unverified.
+Ridouan Ajhir's Amal (Hope) is a Moroccan short animation. OMNI placed it in the animation programme of its Hyperphantasia festival and gave it an award in the under-ten-minute category.

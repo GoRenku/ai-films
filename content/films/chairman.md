@@ -18,8 +18,6 @@ imageSource: "https://www.staffordfilmfestival.com/films/2026/chairman/"
 imageFit: "contain"
 ---
 
-## Why this film matters
+## About the film
 
-Studio 011 builds an existential comedy around one physical transformation. The Stafford programme describes how the meeting with the cat pushes the character back into the world.
-
-Public full-film playback is unverified.
+A man who can turn into a chair gives up on his human life, until a stray cat finds him. Studio 011 builds a six-minute existential comedy around that one transformation, and the Stafford Film Festival programme describes how meeting the cat pushes him back into the world.

@@ -15,7 +15,7 @@ imageSource: "https://www.youtube.com/watch?v=lvWgWMYYiPo"
 discoveredAt: "2026-10-09"
 lastVerifiedAt: "2026-11-14"
 sources: [{"label": "Creator’s full Episode 5 release", "url": "https://x.com/machina9000/status/2121288923074666631"}, {"label": "Original full episode and expanded description", "url": "https://www.youtube.com/watch?v=lvWgWMYYiPo"}, {"label": "Creator — original public release link", "url": "https://x.com/machina9000/status/2108461562231243255"}]
-production: [{"label": "Authorship and disclosure scope", "detail": "The original release identifies Daniił Vołkaŭ. Exact models, human performers, total crew, editing software and budget are not disclosed in the checked description.", "source": "https://www.youtube.com/watch?v=lvWgWMYYiPo"}]
+production: [{"label": "Credits", "detail": "The original release identifies Daniił Vołkaŭ. The description does not list the models, human performers, crew, editing software or budget.", "source": "https://www.youtube.com/watch?v=lvWgWMYYiPo"}]
 episodes:
   - number: 1
     title: "Terms and Conditions"
@@ -39,20 +39,16 @@ episodes:
     source: "https://x.com/machina9000/status/2121288923074666631"
 ---
 
-**Terms and Conditions**, the first episode, was uploaded September 8. The creator shared it again on October 9; that share is not a new premiere. The original full player runs **9:57**, slightly longer than the description’s rounded nine-minute account. Playback and the complete description were checked October 9.
+## About the series
 
-A living treaty disappears from a secured reliquary aboard the Perpetual, an inter-world railway. Investigator Beatrice Mord faces a mystery in which ordinary evidence has limits: the rules of reality themselves can change. The original channel also lists Episodes 2 and 3; this entry’s watch link and runtime describe Episode 1, without claiming a completed season.
+A living treaty disappears from a secured reliquary aboard the Perpetual, an inter-world railway. Investigator Beatrice Mord takes the case in a world where ordinary evidence has limits, because the rules of reality themselves can change. The missing object is itself a living party to the agreement, which turns the locked-room puzzle into a question of agency.
 
-## Why this series matters
+The first episode, **Terms and Conditions**, came out on September 8 and runs **9:57**. Its ensemble includes Beatrice Mord, Tomas Grey, Pikk, Article Thirteen and Conductor-General Noll, and the creator's channel also lists Episodes 2 and 3. The series continues Vołkaŭ’s interest in institutions, evidence and worlds with difficult rules.
 
-The premise gives fantasy a procedural structure. A locked-room investigation needs clear constraints, while magic threatens the reliability of those constraints. Making the missing object a living participant turns a puzzle into a question of agency, rather than simply offering another spectacular location.
+## How it was made
 
-This connects to Vołkaŭ’s recurring interest in institutions, evidence and worlds with difficult rules. It extends the catalogue beyond a single striking pilot: the creator has a continuing series and a defined investigative ensemble. The journal checked the release and opening footage, not a full critical viewing of all episodes.
+Daniił Vołkaŭ is credited with the series. The description does not name the models, editing software, voice cast or crew.
 
-## Production evidence
+## November 13 — Episode 5, the missing seconds
 
-The expanded description names fictional characters and their story roles. Its “CAST / SERIES” heading is not a performer credit list: Beatrice Mord, Tomas Grey, Pikk, Article Thirteen and Conductor-General Noll are characters. No generation models, editing software, human cast, complete crew, budget or episode-specific production recipe are disclosed there. Claims from the creator’s other projects are not transferred to this series.
-
-## Episode 5 — the missing seconds
-
-In the [9:34 release](https://x.com/machina9000/status/2121288923074666631), a porter dies in a gorge while his fragile cargo survives. Beatrice follows the missing time to an institution where someone else pays for every gift of time. The intact cargo gives the investigation a physical clue before it reaches the institution’s rules. The creator mentions $100,000 without defining the scope of that figure. The guide links verified Episodes 1 and 5 and leaves the intervening numbers open.
+In the [9:34 release](https://x.com/machina9000/status/2121288923074666631), a porter dies in a snowbound gorge while his fragile cargo survives. Beatrice follows the missing time to an institution where someone else pays for every gift of time, with the intact cargo as her first physical clue. The creator mentions $100,000 without saying what the figure covers.

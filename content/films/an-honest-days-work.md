@@ -17,17 +17,15 @@ imageSource: "https://x.com/Gossip_Goblin/status/2109301986189324775"
 discoveredAt: "2026-10-12"
 lastVerifiedAt: "2026-10-12"
 sources: [{"label": "Gossip Goblin — original October 11 release", "url": "https://x.com/Gossip_Goblin/status/2109301986189324775"}, {"label": "Official storytelling studio", "url": "https://www.gossipgoblin.studio/"}]
-production: [{"label": "Release and credits", "detail": "Gossip Goblin posted the titled video on October 11, 2026. Its complete X player runs approximately 2:59. The releasing studio is identifiable; the checked release does not provide film-specific individual credits, team size, tools, model versions, schedule or budget.", "source": "https://x.com/Gossip_Goblin/status/2109301986189324775"}]
+production: [{"label": "Release and credits", "detail": "Gossip Goblin posted the titled video on October 11, 2026. Its complete X player runs approximately 2:59. The release does not list individual credits, team size, tools, model versions, schedule or budget.", "source": "https://x.com/Gossip_Goblin/status/2109301986189324775"}]
 ---
 
-Gossip Goblin’s October 11 release stages a discussion of business, jobs and money inside an extravagantly furnished science-fiction interior. An older man in an enormous green chair and a woman with a mechanical body turn an apparently domestic conversation into a question about economic power.
+## About the film
 
-## Why this film matters
+In an extravagantly furnished science-fiction interior, an older man in an enormous green chair and a woman with a mechanical body turn an apparently domestic conversation about business, jobs and money into a question about economic power. Sumptuous, old-fashioned privilege houses a dispute about a technologically altered economy, and the characters’ reactions carry the joke as much as the room’s ornament.
 
-The setting and the dialogue work against one another: sumptuous, old-fashioned privilege houses a dispute about a technologically altered economy. This is a compact example of speculative world-building serving a social joke, rather than asking the audience to admire machinery alone. The characters’ conversational reactions matter as much as the room’s ornament.
+Gossip Goblin released the three-minute short on X on October 11.
 
-The original titled release and approximately three-minute complete player were checked, including sampled scenes and captions. This is not a full critical review. No relationship to the forthcoming feature **Gods Don’t Give Gifts** is asserted by the checked release, so it is treated as a separate short.
+## How it was made
 
-## Watch and disclosures
-
-The complete release is linked on the original Gossip Goblin X post. Availability may depend on X access. Its post does not supply a film-specific credit roll or making-of breakdown; the studio’s general human-authorship statement is not a substitute for those missing details.
+The post names no individual credits, tools or schedule. The [studio's site](https://www.gossipgoblin.studio/) makes a general statement about human authorship of its work.

@@ -36,7 +36,7 @@ production:
     },
     {
       "label": "People and economics",
-      "detail": "Mango’s account describes nearly 100 people. Li reports roughly RMB 900,000 per 40-minute episode; this is a production claim, not an audited comparison.",
+      "detail": "Mango’s account describes nearly 100 people. Li reports roughly RMB 900,000 per 40-minute episode.",
       "source": "https://finance.sina.com.cn/jjxw/2026-09-11/doc-inirnnxu8872119.shtml",
     },
   ]
@@ -99,14 +99,14 @@ episodes:
     addedAt: "2026-11-23"
 ---
 
-Beyond Wukong premiered on Mango TV and Hunan Satellite TV on August 31, 2026. The first five episodes of about 40 minutes arrived in its opening week. Mango TV's official YouTube channel now carries ten full, captioned episodes, the sixth to tenth uploaded on October 7 and 8. A planned 30-episode run is not the same as thirty released episodes.
+## About the series
 
-## Why this series matters
+A new stone monkey sets out on a journey west in **Beyond Wukong**, a mythological fantasy series made for television. It premiered on Mango TV and Hunan Satellite TV on August 31, 2026, with the first five episodes of about 40 minutes arriving in its opening week. The series is planned to run to 30 episodes.
 
-The demanding part of a series is keeping a world available for the next story. Li Dongshen's interview emphasizes that characters, settings and visual decisions can be reused, lowering the cost of later episodes. That is a more useful production observation than a generic claim that AI is cheap.
+Mango TV's official YouTube channel carries ten full, captioned episodes; the sixth to tenth went up on October 7 and 8. Availability and subtitles vary by region.
 
-The reported 109 characters and 143 environments make continuity a substantial creative responsibility. This is also a nearly hundred-person production: the evidence supports a changing studio workflow, not a claim that professional roles have disappeared.
+## How it was made
 
-## The human layer
+In his [interview](https://finance.sina.com.cn/jjxw/2026-09-11/doc-inirnnxu8872119.shtml), director Li Dongshen describes a production built on reuse: characters, settings and visual decisions are designed once and carried from episode to episode, which he says lowers the cost of each new one. The series has 109 characters and 143 environments. Mango's account describes a team of nearly 100 people, and Li puts the cost at roughly RMB 900,000 per 40-minute episode.
 
-The director describes human control over writing, character and emotion, together with human dubbing. Generated imagery is one part of the production. The [director interview](https://finance.sina.com.cn/jjxw/2026-09-11/doc-inirnnxu8872119.shtml) is the source for the asset-reuse argument and reported economics. Availability and subtitles vary by region.
+The director describes human control over the writing, the characters and the emotion, and the dialogue is dubbed by people. The generated imagery is one part of a larger studio workflow.

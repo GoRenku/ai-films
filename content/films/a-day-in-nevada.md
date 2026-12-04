@@ -19,8 +19,10 @@ imageCredit: "Andrei Sava · thumbnail via WAIFF–Studio Laffitte"
 imageSource: "https://vimeo.com/1139661834"
 ---
 
-## Why this film matters
+## About the film
 
-A road comedy depends on escalation: an encounter creates a problem, and a solution creates the next complication. That makes it a useful addition beside Sava’s crime work, broadening the question from visual continuity to comic cause and effect.
+An ordinary journey through Nevada goes sideways in Andrei Sava's road comedy, as one unexpected encounter leads to the next and the journey turns into an offbeat story. It is a lighter turn beside Sava's crime films.
 
-WAIFF–Studio Laffitte hosts the full film and credits Andrei Sava in the submission title. Film-specific tools and a complete crew list have not been verified.
+## How it was made
+
+WAIFF–Studio Laffitte hosts the full film and credits Andrei Sava in the submission title. The tools and the full crew are not listed.

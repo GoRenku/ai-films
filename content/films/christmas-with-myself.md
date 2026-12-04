@@ -19,8 +19,12 @@ runtimeMinutes: 3.87385
 musician: "Kelly Boesch"
 ---
 
-## Why this music video matters
+## About the video
 
-Boesch’s release frames a solitary holiday through the familiar look of a snowy village, with lights, decorated houses and a church spire. The setting gives the song’s title a point of tension: the surroundings look communal even as the premise is spending Christmas alone.
+Kelly Boesch sets a song about spending Christmas alone in the familiar look of a snowy village: lights, decorated houses and a church spire. The surroundings look communal, while the song keeps to one person.
 
-The original player runs about 3:52. Boesch introduces the piece as one of several holiday songs for which she made videos. Work-specific model versions, music-production tools and additional credits are undisclosed in the release.
+Boesch introduces it as one of several holiday songs she has made videos for, alongside [Before I Knew](/films/before-i-knew-kelly-boesch/).
+
+## How it was made
+
+The release does not name the models, the music tools or any other credits.

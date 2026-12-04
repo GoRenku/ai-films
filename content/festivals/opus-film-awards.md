@@ -19,8 +19,8 @@ OPUS brings several forms of AI filmmaking into one screened, juried London prog
 
 ## First-edition results
 
-[PRAY TO GACHA](/films/pray-to-gacha/) received the Grand Prix. Nine awarded works link to canonical film or music-video records, including the existing [Candy](/films/candy/) and [When You Run From Your Mom](/films/when-you-run-from-your-mom/). Candy remains a short film in this catalogue; **Best AI Feature Film** is the organiser’s award label.
+[PRAY TO GACHA](/films/pray-to-gacha/) received the Grand Prix. Nine of the awarded works are in the collection, among them [Candy](/films/candy/), which won the organiser’s **Best AI Feature Film** award, and [When You Run From Your Mom](/films/when-you-run-from-your-mom/).
 
-[The Siesta Job](/films/the-siesta-job/) has a verified full 2:45 release in CLOWD’s screening room. Its co-creator [Miguel Picazo](/artists/miguel-picazo/) is credited alongside Tamara Llorens in the film record, while the award preserves OPUS’s Tamara Llorens credit. Six other newly catalogued works currently have festival-screening records with playback checks still open. Advertising winner Chicken Rider and the winning trailer remain award-only entries.
+[The Siesta Job](/films/the-siesta-job/), by Tamara Llorens and her co-creator [Miguel Picazo](/artists/miguel-picazo/), can be watched in full (2:45) in CLOWD’s screening room; OPUS credits the award to Tamara Llorens. The advertising winner, Chicken Rider, and the winning trailer are listed with the results.
 
 The Luminary Award is presented by **She Builds with AI**. **SHAIKE** is listed as a festival partner.

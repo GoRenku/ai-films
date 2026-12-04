@@ -18,8 +18,10 @@ lastVerifiedAt: "2026-11-12"
 sources: [{"label": "Studio full release", "url": "https://www.youtube.com/watch?v=6k0XMzo2RIU"}, {"label": "Domain Filmes A.I channel", "url": "https://www.youtube.com/@DomainfilmsA.I"}]
 ---
 
-## Why this film matters
+## About the film
 
-The studio’s September 3 full cut brings the *Ancestral* installments together. The individual release titles follow a lone survivor and then the arrival of another human ship. The change in the size of the surviving group gives the return to this world a different dramatic question. The full player shows 49:15.
+**Black Horizon Ancestral** returns to Domain Filmes A.I's alien-world survival story, after [Black Horizon](/films/black-horizon-domain-filmes/). The studio's September 3 full cut brings the *Ancestral* installments together in one 49-minute film. The individual release titles follow a lone survivor and then the arrival of another human ship, so the story moves from one person alone to a larger group.
 
-The original channel credits the work to Domain Filmes A.I. Exact models, individual credits and production budget are undisclosed in the checked release.
+## How it was made
+
+The channel credits the work to Domain Filmes A.I. The release does not list the models, individual credits or budget.

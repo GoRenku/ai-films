@@ -20,17 +20,21 @@ sources:
     url: "https://www.youtube.com/watch?v=fqYCum03BN0"
 production:
   - label: "Release and context"
-    detail: "Released on the Tell me Songs channel on December 2, the five-minute short is labelled for the 2026 Artefact AI Film Festival and its theme, (Dis)Connection. The description does not say whether it has been selected."
+    detail: "Released on the Tell me Songs channel on December 2, the five-minute short is labelled for the 2026 Artefact AI Film Festival and its theme, (Dis)Connection."
     source: "https://www.youtube.com/watch?v=fqYCum03BN0"
   - label: "Unknowns"
     detail: "The description names no tools, cast, voices or collaborators."
     source: "https://www.youtube.com/watch?v=fqYCum03BN0"
 ---
 
-## Why it matters
+## About the film
 
 Maya is a painter whose art depends on noticing. José, the man she loves, builds AI systems late into the night, for her and for them, and time keeps slipping past him. The release frames it as a love story about two ways of seeing the world, and about what it takes to see through someone else's eyes.
 
-The title is a French idiom for something changing so fast you can watch it happen. That fits a film made for a festival theme of (Dis)Connection, and it makes the subject unusually close to home: a generated film about whether a world of machine-made images leaves room for the human habit of looking closely.
+The title is a French idiom for something changing so fast you can watch it happen. The film was made for the 2026 Artefact AI Film Festival and its theme, (Dis)Connection.
 
-It is a change of scale for [Loïc Ramboanasolo](/artists/loic-ramboanasolo/), whose Chroma-winning [Remember Me](/films/remember-me/) was a two-minute vertical micro-drama. À vue d'œil is horizontal, five minutes long and built around a couple rather than a single premise. The release does not name its tools or collaborators.
+It is a change of scale for [Loïc Ramboanasolo](/artists/loic-ramboanasolo/), whose Chroma-winning [Remember Me](/films/remember-me/) was a two-minute vertical micro-drama. À vue d'œil is horizontal, five minutes long and built around a couple.
+
+## How it was made
+
+Ramboanasolo released the short on his Tell me Songs channel on December 2. The description does not name the tools, cast, voices or collaborators.

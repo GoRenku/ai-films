@@ -22,8 +22,12 @@ sources:
     url: "https://x.com/Gossip_Goblin/status/2122005491794722988"
 ---
 
-## Why this work matters
+## About the film
 
-Gossip Goblin tells this story in tight portraits of elaborately dressed figures. The ceremonial surfaces and mechanical adornments make the society’s confidence immediately visible. As the dialogue moves from a grand account of humanity to an admission of loneliness, the same close framing makes the social ideal feel personal and claustrophobic.
+In an ornate future society, the end of human reproduction is celebrated as a triumph, until a conversation turns to loneliness. Gossip Goblin tells the story in tight portraits of elaborately dressed figures, whose ceremonial surfaces and mechanical adornments wear the society’s confidence openly.
 
-The November 15 upload on Gossip Goblin’s official channel runs 2:57. The release carries no description or individual production credits. The tools, voice performers, crew size and any connection to the upcoming feature remain unconfirmed.
+As the dialogue moves from a grand account of humanity to an admission of loneliness, the same close framing makes the social ideal feel personal and claustrophobic. The three-minute short went up on Gossip Goblin’s channel on November 15.
+
+## How it was made
+
+The release carries no description or credits, and does not name the tools, voices or crew.

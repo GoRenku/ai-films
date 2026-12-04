@@ -20,8 +20,12 @@ imageCredit: "Dikenga Films · thumbnail of the official full-film upload"
 imageSource: "https://www.youtube.com/watch?v=iHqAc3pXELo"
 ---
 
-## Why this film matters
+## About the film
 
-A 137-minute film asks for more than a convincing isolated exchange. It needs escalation, changing relationships and enough variation in rhythm to sustain attention. This is a useful case for examining the editorial work required around synthetic performances.
+**BRAINSTARE** is a 137-minute psychological thriller in which human consciousness and machine intelligence collide. Steve Balderson directed it from a script by Dr. Joseph Suglia, and Dikenga Films produced it.
 
-The official site supplies free YouTube viewing and a Vimeo option. Writing, direction and editing are attributed to people; no complete model inventory is published on the checked page.
+The official site offers the full film free on YouTube, with a Vimeo option too.
+
+## How it was made
+
+Balderson and Jimmy Cohen edited the film. The official page does not list the models.

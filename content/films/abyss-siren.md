@@ -18,8 +18,8 @@ imageSource: "https://www.aifilm.jp/nominations_en.html"
 imageFit: "contain"
 ---
 
-## Why this film matters
+## About the film
 
-The rescue gives the underwater setting a dramatic function. The discovery pulls Kyra and her companions farther from safety as other interests close in.
+Deep under the sea, a salvager retrieves a girl from a crystal formation. The discovery pulls Kyra and her companions farther from safety as other interests close in.
 
-AI Film Festival Japan programmed the 8:47 short and awarded it **BEST ANIMATION** at its 2026 edition.
+AI Film Festival Japan programmed the 8:47 short and gave it the **BEST ANIMATION** award at its 2026 edition.

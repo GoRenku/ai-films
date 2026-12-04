@@ -17,8 +17,8 @@ sources: [{"label": "BIFAN programme and filmmaker credit", "url": "https://www.
 production: []
 ---
 
-## Why this film matters
+## About the film
 
-Lee builds a feature around a recurring interview setup and a succession of worlds. The format connects the changes in setting to the participant’s memories and fears. BIFAN calls the film a hybrid psychological thriller.
+An interview throws a numbered participant into a succession of worlds shaped by fear. Lee Yong-seuk builds the feature around that recurring interview, and each change of setting connects to the participant’s memories and fears. BIFAN calls the film a hybrid psychological thriller.
 
-BIFAN screened the 75-minute film. Public full-film playback is unverified.
+BIFAN screened the 75-minute film.

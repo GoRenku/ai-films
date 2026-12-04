@@ -19,10 +19,12 @@ imageCredit: "Dave Clark · official YouTube thumbnail"
 imageSource: "https://www.youtube.com/watch?v=WCIsHNQHcKQ"
 ---
 
-Clark says the short draws on an event from his father’s life in the 1960s.
+## About the film
 
-## Why this film matters
+Dave Clark says **Borrowing Time** draws on an event from his father’s life in the 1960s. The short turns a father’s experience of racial injustice into a personal speculative story, and its imagery carries vulnerability, circumstance and the connection between generations.
 
-The speculative premise is anchored in a particular family history. That changes what the imagery has to do: convey vulnerability, circumstance and the connection between generations. It is a useful early example to compare with Clark’s later, larger productions.
+It is one of Clark’s earlier films, released in 2024.
 
-The original release includes a separate reply listing the tools, preserved below.
+## How it was made
+
+In a reply to the release, Clark points readers to the film’s credits for the tools: Runway, Pika, Magnific, ElevenLabs, HeyGen, D-ID, Topaz, Epidemic Sound and Midjourney.

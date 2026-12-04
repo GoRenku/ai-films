@@ -18,8 +18,10 @@ lastVerifiedAt: "2026-11-12"
 sources: [{"label": "Studio full release", "url": "https://www.youtube.com/watch?v=SGwCJQU4mcE"}, {"label": "Domain Filmes A.I channel", "url": "https://www.youtube.com/@DomainfilmsA.I"}]
 ---
 
-## Why this film matters
+## About the film
 
-The story sets survival on a hostile Earth against the possibility of escape to orbit. In the studio’s full cut, the different survival situations carry a shared premise through a longer edit. The catalogue links the studio’s August 17 compilation, whose player shows 38:31.
+After Impact sets survival on a hostile Earth against the hope of escape to orbit. Domain Filmes A.I gathered its After Impact instalments into a full cut, released on August 17 and running about 38 minutes, which carries one premise through a series of survival situations.
 
-The original channel credits the work to Domain Filmes A.I. Exact models, individual credits and production budget are undisclosed in the checked release.
+## How it was made
+
+The channel credits the work to Domain Filmes A.I. It does not list the models, individual credits or budget.

@@ -19,10 +19,12 @@ runtimeMinutes: 1.6333
 production: [{"label": "Tools", "detail": "Selina Schneider’s release says the video was created with Suno and Seedance. Versions and the workflow are not disclosed.", "source": "https://www.youtube.com/watch?v=5V2jwZ6wY2U"}]
 ---
 
-## Why this video matters
+## About the video
 
-Chess gives this video a sustained visual idea: power can be staged through pieces, poses and the space between characters. AI LIVE’s November 17 episode describes the chess imagery and marble interiors while discussing Schneider’s video. That account supports its directorial concept without implying an independently completed full viewing here.
+Selina Schneider’s **Checkmate** builds a music video around chess: power staged through pieces, poses and the space between characters, set among marble interiors. AI LIVE discussed its chess imagery and marble interiors in its November 17 episode.
 
-## Credits and availability
+OPUS named it **Best AI Music Video**. The 1:38 video is released as a single, and Schneider published it on her YouTube channel on November 17.
 
-OPUS lists **Selina Schneider**, **1:38**, and **Best AI Music Video**. The supplied artwork identifies Checkmate as a single. The separately credited song artist has not been established, so no singer or performer is inferred from its synthetic protagonist. Schneider released the complete video on her YouTube channel on November 17. Its description says it was made with Suno and Seedance; model versions and the workflow are not described.
+## How it was made
+
+The description says the video was made with Suno and Seedance. It does not give versions, describe the workflow or credit a singer.

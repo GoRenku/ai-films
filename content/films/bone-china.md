@@ -15,7 +15,7 @@ imageSource: "https://www.youtube.com/watch?v=OYqKe0do8uQ"
 discoveredAt: "2026-10-16"
 lastVerifiedAt: "2026-11-28"
 sources: [{"label": "Complete original Episode 1 and synopsis", "url": "https://www.youtube.com/watch?v=kYShS_-n_9I"}, {"label": "Creator’s October 15 release share", "url": "https://x.com/machina9000/status/2110786873270440212"}, {"label": "Creator’s Dreamina disclosure", "url": "https://x.com/machina9000/status/2110786974600540583"}, {"label": "Episode 2 complete original, synopsis and authorship", "url": "https://www.youtube.com/watch?v=OYqKe0do8uQ"}, {"label": "Episode 3 complete original and synopsis", "url": "https://www.youtube.com/watch?v=hQUb6XBNRWw"}]
-production: [{"label": "Author and episode", "detail": "The original release names Daniił Vołkaŭ and Episode 1, The Other Half. Its first upload is October 2; the later X share is not its premiere.", "source": "https://www.youtube.com/watch?v=kYShS_-n_9I"}, {"label": "Tools", "detail": "The creator’s release reply names Dreamina. Exact image/video models, versions, audio roles, collaborators, team size and budget are not disclosed by these sources.", "source": "https://x.com/machina9000/status/2110786974600540583"}]
+production: [{"label": "Author and episode", "detail": "The original release names Daniił Vołkaŭ and Episode 1, The Other Half. It was first uploaded on October 2.", "source": "https://www.youtube.com/watch?v=kYShS_-n_9I"}, {"label": "Tools", "detail": "The creator’s release reply names Dreamina. The release does not name the image and video models, audio tools, collaborators, team size or budget.", "source": "https://x.com/machina9000/status/2110786974600540583"}]
 episodes:
   - number: 1
     title: "The Other Half"
@@ -53,28 +53,22 @@ episodes:
     source: "https://www.youtube.com/watch?v=hQUb6XBNRWw"
 ---
 
-**Episode 1 — The Other Half** was uploaded on **October 2**, before its October 15 share. The complete player runs about **6:58**. The series begins in an alternate October 1917, after two centuries of war.
+## About the series
 
-At night, Angels test soldiers’ bones with silver hammers and carry selected people to the Spire, a porcelain city occupied by an apparently deathless aristocracy. Trench runner **Klara Brandt** has received notice that her brother Emil has ascended. Unlike the others, she wants to be taken.
+**Bone China** begins in an alternate October 1917, after two centuries of war. At night, Angels test soldiers’ bones with silver hammers and carry the chosen to the Spire, a porcelain city held by an apparently deathless aristocracy. Trench runner **Klara Brandt** has been told that her brother Emil has ascended. Unlike everyone else, she wants to be taken.
 
-## Why it matters
+The thing everyone fears may be her way back to someone she loves. Porcelain ties together bodies, privilege and the cost of escape, and the series carries Daniił Vołkaŭ’s recurring interest in institutions that sort people and decide who may cross into another world. Episode 1, [The Other Half](https://www.youtube.com/watch?v=kYShS_-n_9I), went up on **October 2** and runs about seven minutes.
 
-The fantasy rule creates the motive and the danger at once. A soldier’s longing reverses an ordinary survival story: the thing everyone fears may be her route to someone she loves. Porcelain is therefore more than an attractive surface treatment; it links bodies, privilege and the cost of escape.
+## How it was made
 
-This extends Vołkaŭ’s recurring interest in institutions that classify people and regulate access to another world. It remains distinct from his comic municipal stories and does not inherit their production claims. Dreamina is named in the maker’s reply, with exact models and a full crew still unknown.
-
-The original expanded description, chapter structure, playback, sampled scenes and release artwork were checked. No complete critical viewing or independently verified historical reconstruction is claimed.
+Vołkaŭ’s reply to his October 15 share of Episode 1 names Dreamina. The releases do not list the models, crew or budget; the Episode 3 description says the visuals and voices are AI-generated, without naming the tools.
 
 ## October 26 — Episode 2: Newsreel
 
-The complete **[Newsreel](https://www.youtube.com/watch?v=OYqKe0do8uQ)** was uploaded **October 25** and runs **9:28**. It now supplies this series entry's artwork, while [The Other Half](https://www.youtube.com/watch?v=kYShS_-n_9I) remains linked as Episode 1 at 6:58. These are separate episode lengths, not a season total.
-
-The Spire makes Klara the heroine of a silent propaganda film. Her spoken warning can be removed, but blinking offers another route to the trenches. The porcelain rule now becomes a filmmaking problem inside the story: an image can be staged and captioned by those in power, yet still carry a signal they fail to recognise.
-
-The full original description credits **Daniił Vołkaŭ** and identifies Episode 2. It supplies no new exact model, voice, crew or cost inventory. Episode 1's Dreamina reply remains scoped to that earlier release. Full description, available automatic captions, current playback and sampled scenes were checked; no full critical viewing is claimed.
+The complete **[Newsreel](https://www.youtube.com/watch?v=OYqKe0do8uQ)** went up on **October 25** and runs **9:28**. The Spire casts Klara as the heroine of a silent propaganda film. Her spoken warning can be cut, but blinking offers another way to reach the trenches: an image staged and captioned by those in power may still carry a signal they fail to recognise. The description credits **Daniił Vołkaŭ**.
 
 ## November 28 — Episode 3: Ambrosia
 
-**[Ambrosia](https://www.youtube.com/watch?v=hQUb6XBNRWw)**, uploaded **November 27**, runs about **8:06**. It moves Klara from the trenches into the Spire itself. At the October Ball every porcelain guest must empty a glass of Ambrosia, the drink that keeps them whole. Klara cannot refuse it, and it helps her, which is worse.
+**[Ambrosia](https://www.youtube.com/watch?v=hQUb6XBNRWw)**, uploaded **November 27**, runs about **8:06** and takes Klara from the trenches into the Spire itself. At the October Ball every porcelain guest must empty a glass of Ambrosia, the drink that keeps them whole. Klara cannot refuse it, and it helps her, which is worse.
 
-A stranger's sacrifice hides the crack in her face long enough for her to learn what Ambrosia is made from: the men of her own sector, entered in a ledger before they die. The series' founding rule now turns inward. Porcelain survival is no longer something done to soldiers by Angels in the night; it is something Klara must take part in to stay whole. The full description credits Daniił Vołkaŭ and discloses AI-generated visuals and voices, without naming the tools for this episode.
+A stranger’s sacrifice hides the crack in her face long enough for her to learn what Ambrosia is made from: the men of her own sector, entered in a ledger before they die. Porcelain survival is no longer something the Angels do to soldiers in the night; it is something Klara must take part in to stay whole.

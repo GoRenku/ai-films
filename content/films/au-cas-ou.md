@@ -19,8 +19,10 @@ runtimeMinutes: 3.45277
 musician: "ClaudiaGI"
 ---
 
-## Why this music video matters
+## About the video
 
-A many-eyed creature in trainers and a server rack taking a waiter’s place turn familiar human gestures into visual jokes. The recurring ClaudiaGI persona gives those substitutions a recognisable centre, from the smiley face on the artwork to the French song and the deliberately corrupted lettering in the release title. The creator translates the title as “Just in case.”
+A many-eyed creature in white trainers, a server rack standing in for a waiter: **Au cas où** gives machines and monsters a place in familiar everyday rituals and turns human gestures into visual jokes. The recurring ClaudiaGI persona sits at the centre of it, from the smiley face on the artwork to the French song and the deliberately corrupted lettering of the release title. The creator translates the title as “Just in case.”
 
-Extraltodeus released the complete 3:27 video on November 6 under the ClaudiaGI music credit. The release and replies checked leave the track’s production tools, exact models, individual collaborators and budget unspecified.
+## How it was made
+
+Extraltodeus released the complete 3:27 video on November 6 under the ClaudiaGI music credit. The release does not list the tools, models, collaborators or budget.

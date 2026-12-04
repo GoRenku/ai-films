@@ -20,8 +20,12 @@ imageCredit: "Dave Clark · Another · official still via BIFAN"
 imageSource: "https://www.bifan.kr/eng/program/program_view.asp?actEvent=view&pk_seq=6834&sc_category_seq=7017&sc_num=1"
 ---
 
-## Why this film matters
+## About the film
 
-A recurring body and a recognizable space give visual transformation a baseline. The filmmaking problem is deciding when to preserve that baseline and when to break it.
+In Dave Clark's *Another*, a doppelgänger encounter turns an ordinary stairwell into an unstable reality. Mellissa Browne, Diana Levan and Colleen Rourke play the three roles, and a familiar space and a recurring figure anchor the film as that reality starts to shift.
 
-BIFAN screened the film in its AI programme. Curious Refuge gave it its online premiere on March 11, 2024; the release credits Clark as writer and director and list a small live-action crew, three actors and three AI and diffusion artists working with VFX supervisor Robert Nederhorst.
+BIFAN screened the film in its AI programme, and Curious Refuge gave it its online premiere on March 11, 2024.
+
+## How it was made
+
+Clark wrote and directed *Another*, combining live-action footage with AI-generated VFX supervised by Robert Nederhorst, who co-produced with him. Robert Espiritu and Clark shot it. Clark's director's statement names Midjourney, Stable Diffusion and ComfyUI as part of the process. Jukka Seppäen, Christ Vespaziani and Afraid2Sleep are credited as AI and diffusion artists, with Afraid2Sleep also editing; Matt Pavolaitis composed the score and did the rerecording mix, and Greg Enright graded the film.

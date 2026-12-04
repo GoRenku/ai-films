@@ -19,10 +19,8 @@ imageCredit: "Creator’s official video thumbnail"
 imageSource: "https://www.youtube.com/watch?v=ygRuZTa6O8k"
 ---
 
-## Why this film matters
+## About the film
 
-The festival describes an animal fable in which discarded materials become the means for a small creature to change its place in the world. The crab’s attempt to build wings gives the animation a clear physical task.
+A hermit crab gathers the litter that washes up on its shore and builds itself a pair of wings, hoping to join the seabirds. The Higgsfield Global Film Festival describes **BALLAST** as an animal fable in which discarded materials give a small creature the means to change its place in the world.
 
-## Full public player verified — November 20
-
-The creator’s original full upload plays in a separate signed-out session. Its current player runs approximately **7:06**. This replaces the earlier unconfirmed catalogue timing with the measured public cut; it does not establish a new premiere or a complete critical viewing. The earlier advertising interruption was resolved.
+The full film, about seven minutes long, is on the creator's YouTube channel.

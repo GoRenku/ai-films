@@ -16,24 +16,20 @@ imageSource: "https://www.youtube.com/watch?v=D-VaEIHanQA"
 discoveredAt: "2026-10-13"
 lastVerifiedAt: "2026-10-24"
 sources: [{"label": "Original full release and credits", "url": "https://www.youtube.com/watch?v=D-VaEIHanQA"}, {"label": "Creator’s October 7 release share", "url": "https://x.com/Extraltodeus/status/2107814109773275354"}, {"label": "Creator’s English-subtitled complete version", "url": "https://x.com/Extraltodeus/status/2111872584338018562"}, {"label": "Complete English-subtitled YouTube version", "url": "https://www.youtube.com/watch?v=vyqWAF3s69E"}]
-production: [{"label": "Disclosed stack", "detail": "Creator credits: Claude Opus 5.5 for coordination, lyrics and the Claudia chat persona; Suno for music; Krea2 reference images, Qwen2.1 image editing, MinimaxH3 video and Depth Anything 3 depth maps, described as local; ComfyUI interface. Spellings follow the release.", "source": "https://www.youtube.com/watch?v=D-VaEIHanQA"}, {"label": "Authorship and limits", "detail": "The creator reports one human involved and no real-person images used. The cost description refers informally to electricity and a Claude subscription; it is not a reconciled cash budget. ClaudiaGI is a project/persona credit, not a verified human performer.", "source": "https://www.youtube.com/watch?v=D-VaEIHanQA"}]
+production: [{"label": "Disclosed stack", "detail": "Creator credits: Claude Opus 5.5 for coordination, lyrics and the Claudia chat persona; Suno for music; Krea2 reference images, Qwen2.1 image editing, MinimaxH3 video and Depth Anything 3 depth maps, described as local; ComfyUI interface.", "source": "https://www.youtube.com/watch?v=D-VaEIHanQA"}, {"label": "Authorship and cost", "detail": "The creator reports one human involved and no real-person images used, and describes the cost informally as electricity and a Claude subscription. ClaudiaGI is a project persona, not a human performer.", "source": "https://www.youtube.com/watch?v=D-VaEIHanQA"}]
 musician: "ClaudiaGI"
 ---
 
-The **2:55** original release premiered October 7. The October 12 X upload is a later share. The song presents a singer whose ordinary expressions of humanity are repeatedly treated as signs of generation.
+## About the video
 
-## Why this music video matters
+In **C’est de l’IA**, the synthetic singer ClaudiaGI tries to prove she is human, and every ordinary expression of humanity is taken as a sign that she was generated. The harder she tries, the more her audience distrusts her: a French song about suspicion and authenticity online.
 
-Its dramatic joke comes from a reversal: the more the character tries to establish authenticity, the more her audience distrusts her. That is a specific idea about online perception, carried through a song and recurring persona. The original description cites anabology’s **Bliss** as an inspiration; it does not establish a shared directing team.
+The **2:55** video premiered on October 7. Its description cites anabology’s [Bliss](/films/bliss/) as an inspiration.
 
-## Viewing and credits
+## How it was made
 
-The original release, available production sources, playback and credited artwork were checked. This entry introduces the work; it is not a complete critical review. Undisclosed collaborators, total crew and production facts are not inferred from other projects.
+Extraltodeus credits Claude Opus 5.5 with coordination, the lyrics and the Claudia chat persona, and Suno with the music. The pictures come from Krea2 reference images, Qwen2.1 image editing, MinimaxH3 video and Depth Anything 3 depth maps, described as running locally through a ComfyUI interface. The creator reports one person involved and no images of real people, and describes the costs informally as electricity and a Claude subscription.
 
-## October 18 — English-subtitled release
+## English subtitles
 
-The creator has released an [English-subtitled version on X](https://x.com/Extraltodeus/status/2111872584338018562). The complete 2:55 upload matches this song’s opening and recurring persona; sampled frames show the English translation on the image. It is an alternate accessible version of the October 7 work, not a new film or an English-language dub. The original YouTube release remains the main watch link.
-
-## October 24 — English-subtitled YouTube access
-
-The creator now also supplies the complete **[English-subtitled 2:55 version on YouTube](https://www.youtube.com/watch?v=vyqWAF3s69E)**. It extends access to the existing work rather than creating a new film, dub or directing credit. Its expanded description repeats the earlier disclosed production stack; those repeated credits are not presented as a newly discovered pipeline.
+The creator released an [English-subtitled version on X](https://x.com/Extraltodeus/status/2111872584338018562) on October 18, followed on October 24 by the complete **[English-subtitled version on YouTube](https://www.youtube.com/watch?v=vyqWAF3s69E)**. The song is still sung in French, with the translation on screen.

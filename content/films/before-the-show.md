@@ -26,12 +26,14 @@ episodes:
     source: "https://www.youtube.com/watch?v=_Fi8fZi7d-0"
 ---
 
-Episode 1 follows Nora; the series is planned to retell the same day from four more characters' points of view.
+## About the series
 
-## Why this series matters
+Nora Bennett has been cast as Tree Number Three, without a line, in a school play her older sister once starred in. When her best friend Hugo freezes under the pressure of the lead role, two days before the show, she finds she has a bigger part than she thought.
 
-Nora Bennett has been cast as Tree Number Three, without a line, in a school play her older sister once starred in. When her best friend Hugo freezes under the pressure of the lead role, she finds she has a bigger part than she thought. It is a small, warm premise, and the structure is the interesting part: one ordinary Brooklyn day, told episode by episode from five different points of view, so later episodes can reframe what Nora saw.
+**Before the Show** is an animated family comedy set over one ordinary Brooklyn day, told episode by episode from five points of view. Episode 1 follows Nora; four more characters are due to retell the same day.
 
 ## How it was made
 
-Magnific credits the full team, which is unusual: Cristina Polo wrote and directed, six artists including Polo are credited for the AI visuals, and Myriam Mira edited and did the sound and music. The tools are listed too: Seedance 2.0 for video, Nano Banana 2 for images, ElevenLabs voices and Suno music, all inside Magnific. It is a Magnific Original, made and released by the tool company itself, like [Candela](/films/candela/) and [Roots](/films/roots/).
+Magnific credits the full team. Cristina Polo came up with the idea, wrote and directed; Carmen Callejón and Cristina Cortés produced. Polo and Ana Valdés led the art direction, six artists including Polo are credited for the AI visuals, and Myriam Mira edited the episode and did the sound design and music. It was made inside Magnific with Seedance 2.0 for video, Nano Banana 2 for images, ElevenLabs for the character voices and Suno for music.
+
+It is a Magnific Original, made and released by the tool company itself, like [Candela](/films/candela/) and [Roots](/films/roots/).

@@ -48,12 +48,12 @@ production:
     source: "https://www.youtube.com/watch?v=68LI0rNYggk"
 ---
 
-## Why this series matters
+## About the series
 
-ChildFree starts where most stories about parenthood end up: with a promise not to. Four friends meet in college, one of them convinced she has already won at life, and after a night in a hospital they seal a vow over the bed to stay childfree for good. The second episode then jumps a decade. Polet's own summary of what happens in between is the series' argument: nobody here decides to have a child when they are ready; they decide when they are running from something else.
+**ChildFree** begins with a promise. Four friends meet in college, one of them convinced she has already won at life, and after a night in a hospital they seal a vow over the bed to stay childfree for good. The second episode jumps a decade, to a picnic where three of them have children. In Polet’s own summary of the years in between, nobody decides to have a child when they are ready; they decide when they are running from something else.
 
-The two episodes, about ten minutes together, put material closer to adult comedy-drama into a rounded cartoon style, and the long time jump gives the friendship a before and an after rather than a single situation.
+The two episodes, about ten minutes together, set adult comedy-drama in a rounded cartoon style, and the long time jump gives the friendship a before and an after.
 
 ## How it was made
 
-Kate Polet released both episodes on her Polet Production channel in August 2026 as her entry to CapCut's CRE[AI]TE festival, where the series won the Student Vision Award. The festival's rules required CapCut Video Studio to play a primary role in every entry; Polet has not published her own tool list or workflow. Her descriptions use both ChildFree and Child Busy as the title.
+Kate Polet released both episodes on her Polet Production channel in August 2026 as her entry to CapCut’s CRE[AI]TE festival, where the series won the Student Vision Award. The festival’s rules required CapCut Video Studio to play a primary role in every entry; Polet’s releases do not list her tools or workflow. Her descriptions use both ChildFree and Child Busy as the title.

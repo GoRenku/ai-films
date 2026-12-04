@@ -17,15 +17,15 @@ imageFit: "contain"
 discoveredAt: "2026-09-24"
 lastVerifiedAt: "2026-09-24"
 sources: [{"label": "Original full release and creator disclosures", "url": "https://www.youtube.com/watch?v=gwJfa9-AMx4"}]
-production: [{"label": "Core team and schedule", "detail": "OVIS AI reports two core creators and approximately 20 days, covering concept through delivery. These are creator-reported figures.", "source": "https://www.youtube.com/watch?v=gwJfa9-AMx4"}, {"label": "Budget", "detail": "The team reports more than $5,000 of self-funding; the release does not provide itemised costs or an independent audit.", "source": "https://www.youtube.com/watch?v=gwJfa9-AMx4"}, {"label": "Development", "detail": "The makers say a planned 5–10 minute festival short expanded during production, with characters and locations developed along the way and thousands of generations.", "source": "https://www.youtube.com/watch?v=gwJfa9-AMx4"}, {"label": "Festival and commercial context", "detail": "The release describes a Higgsfield Global Film Festival entry and discloses a referral link. Entry is not a selection or award; specific generation models are not listed.", "source": "https://www.youtube.com/watch?v=gwJfa9-AMx4"}]
+production: [{"label": "Core team and schedule", "detail": "OVIS AI reports two core creators and approximately 20 days, covering concept through delivery.", "source": "https://www.youtube.com/watch?v=gwJfa9-AMx4"}, {"label": "Budget", "detail": "The team reports more than $5,000 of self-funding; the release does not itemise the costs.", "source": "https://www.youtube.com/watch?v=gwJfa9-AMx4"}, {"label": "Development", "detail": "The makers say a planned 5–10 minute festival short expanded during production, with characters and locations developed along the way and thousands of generations.", "source": "https://www.youtube.com/watch?v=gwJfa9-AMx4"}, {"label": "Festival and commercial context", "detail": "The release describes a Higgsfield Global Film Festival entry and discloses a referral link. The release does not list the generation models.", "source": "https://www.youtube.com/watch?v=gwJfa9-AMx4"}]
 ---
 
-The full upload runs **67 minutes 50 seconds**. Its premise places three police officers in a world of magic and unfamiliar allegiances.
+## About the film
 
-## Why this film matters
+Three police officers are transported into a fantasy world of magic, danger and unexpected allegiances. OVIS AI's feature runs **67 minutes 50 seconds**, and the makers call it the start of a larger fictional universe.
 
-An ensemble crossing between worlds gives the filmmakers a continuity problem with dramatic consequences: relationships and choices must remain legible as the setting changes. The completed feature is a useful case for examining what a very small team can attempt, without treating production speed as a measure of artistic success.
+It began as something much smaller. The makers say they planned a 5–10 minute short for the Higgsfield Global Film Festival, and that it grew during production as they developed characters and locations along the way.
 
-OVIS calls this the start of a larger fictional universe. Future chapters remain an intention, not verified releases. The reported schedule and budget describe this project and should not be generalized into a reliable cost formula for AI features.
+## How it was made
 
-The original release page was checked on September 24. Playback could not be confirmed in the research browser; the link is provided without a verified “Watch now” label. This entry is not a full-film critical review.
+OVIS AI reports two core creators and about 20 days from concept to delivery, with thousands of generations and more than $5,000 of their own money. The release does not list the generation models.

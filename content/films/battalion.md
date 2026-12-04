@@ -20,10 +20,12 @@ imageCredit: "Dave Clark · official YouTube thumbnail"
 imageSource: "https://www.youtube.com/watch?v=5NZubOOeeV0"
 ---
 
-Clark’s original release describes the Black soldiers of the 320th Barrage Balloon Battalion and their protection of troops and ships during D-Day. His later making-of announcement connects the project to his father and grandfather.
+## About the film
 
-## Why this film matters
+**Battalion** tells the story of the 320th Barrage Balloon Battalion, the Black soldiers who protected troops and ships during D-Day. In a later making-of announcement, Dave Clark connects the project to his own family: his father and his grandfather.
 
-Historical reconstruction gives generated imagery a specific responsibility: place people inside an event and make their experience legible. The personal connection is a stronger reason to examine this short than the scale of its battle imagery alone.
+The five-minute film is the original version. Clark later made a separate 43-second piece, Battalion Redux.
 
-The five-minute original is distinct from the later 43-second Battalion Redux experiment.
+## How it was made
+
+Clark says he made the original over a few weeks on his own, using image-to-video and text-to-video. He lists Kling, Runway, Luma, Hailuo, Midjourney, Magnific, ElevenLabs, OpenAI, Stability AI, Udio, FilmConvert, Premiere Pro, Photoshop, Grok, ComfyUI and LivePortrait, without saying which was used for which shot.

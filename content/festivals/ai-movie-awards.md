@@ -19,7 +19,7 @@ AIMA began with a public screening and jury in Mallorca and has expanded to Lond
 
 ## Editions
 
-The first Mallorca edition took place April 24–25. James Drake Media says it presented a documentary award there. The complete official Mallorca prize list remains unverified.
+The first Mallorca edition took place April 24–25. James Drake Media says it presented a documentary award there.
 
 In London, Robert Gaudette’s [A Face Only a Mother Could Love](/films/a-face-only-a-mother-could-love/) won Best Short. The Best Feature award went to Hal Watmough’s [The Trials](/films/the-trials-hal-watmough/), a 32-minute film from Wonder Studios’ <em>Beyond the Loop</em> anthology. The festival’s release credits Alex Marco on the Best Thriller award for [María, María](/films/maria-maria-alex-marco-tomas-bucetto/). Its London partner also credits co-director [Tomas Bucetto](/artists/tomas-bucetto/).
 

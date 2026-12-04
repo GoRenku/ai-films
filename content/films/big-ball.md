@@ -17,8 +17,8 @@ sources: [{"label": "BIFAN programme and filmmaker credit", "url": "https://www.
 production: [{"label": "Development", "detail": "BIFAN lists the film as a completed work from the Fantastic Film School Creator Course.", "source": "https://plus.bifan.kr/eng/workshop/creator_course_info.asp"}]
 ---
 
-## Why this film matters
+## About the film
 
-The programme describes a film within a film. The audience learns that an AI is creating the trader’s world while the character has to work out why it feels wrong. Lim developed the work through BIFAN’s Fantastic Film School Creator Course.
+A Wall Street trader finds cracks in his reality after a neighbour dies. BIFAN's programme describes **Big Ball** as a film within a film: the audience learns that an AI is creating the trader's world, while he has to work out why it feels wrong.
 
-BIFAN screened the 32-minute film. Public full-film playback is unverified.
+Lim Ye-jun developed the 32-minute black comedy through BIFAN's Fantastic Film School Creator Course, and BIFAN screened it in its Bucheon Choice AI Films programme.

@@ -19,6 +19,10 @@ runtimeMinutes: 3.75
 musician: "Kelly Boesch"
 ---
 
-## Why this music video matters
+## About the video
 
-Boesch makes the holiday setting feel built at toy scale. The release image puts little boats and pastel towers into a winter tableau, giving the song’s longing for childhood a visual point of view. The original release credits Boesch. Work-specific models, production costs and any additional credits are unstated.
+**Before I Knew** is a holiday song about wanting to get back the feeling Christmas had in childhood. Kelly Boesch builds its world at something like toy scale: the release image sets little boats and pastel towers in a festive waterside town, a winter tableau for the song's longing.
+
+## How it was made
+
+The release credits Boesch. It does not list the models, costs or any other credits.

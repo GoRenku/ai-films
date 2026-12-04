@@ -20,10 +20,12 @@ imageCredit: "Hooroo Jackson · official film artwork"
 imageSource: "https://hooroojackson.com/portfolio-item/a-very-long-carriage-ride/"
 ---
 
-Jackson released the story in two aesthetic treatments: a stop-motion look and a classic animation look. Both retain the same story and performances.
+## About the film
 
-## Why this film matters
+An accusation against a powerful man travels toward a high-society wedding in Hooroo Jackson's feature-length animated period adventure.
 
-This is a particularly useful comparison for filmmakers: does material read differently when its surface changes? Staging, rhythm and voice can be assessed across two versions instead of mistaking a new look for a new dramatic idea.
+Jackson released the story in two looks, one in the style of stop-motion and one in classic 2D animation, with the same story and performances in both. The watch button opens the stop-motion edition, in its October 2025 revision; the official page links both.
 
-The official page links both streaming editions and extensive making-of recordings.
+## How it was made
+
+Jackson reports making the film on his own for $2,000 across the two versions, about $1,000 per edition. He describes writing the screenplay and workshopping it with AI, and his page links more than 40 hours of production recordings.

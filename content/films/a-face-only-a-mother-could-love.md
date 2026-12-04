@@ -20,18 +20,20 @@ imageCredit: "Robert Gaudette · artwork via AIF"
 imageSource: "https://aif.runwayml.com/"
 ---
 
-## Why this film matters
+## About the film
 
-A small social encounter can be a demanding test of generated performance. Watch the relationship between a character’s self-image and other people’s reactions: does the editing let us understand both?
+Robert Gaudette's short is an unlikely encounter in Paris, built around loneliness and confidence. It runs just under eight minutes.
 
-AIF lists the film as its 2026 Grand Prix winner. The complete film is on the creator’s own channel (see the November 2 note below).
+AIF lists the film as its 2026 Grand Prix winner.
 
-## Further festival circulation
+## How it was made
 
-The [Bochnia International AI Film Festival’s official 2026 archive](https://www.biaiff.pl/) lists the film in its official selection and cinema screening programme at Kino Regis on September 17, 2026. This is a screening credit, not a BIAIFF award: that festival names Siping Song’s *Far Away Home* as its Grand Prix winner.
+Gaudette's upload description credits him with conceiving, writing and producing the film. It does not list the tools.
 
-A further curated screening gives the film another context in which its character work can be encountered beyond a social feed. It does not establish public on-demand availability or substitute for an assessment of the finished film.
+## Where to watch
 
-## November 2 — full film available
+Gaudette published the complete 7:50 film on his own YouTube channel, Robert Gaudette AI, on April 23, 2026. A remastered upload of the same length followed on August 21, 2026. The watch button opens the original upload.
 
-Robert Gaudette published the complete 7:50 film on his own YouTube channel, Robert Gaudette AI, on April 23, 2026; the upload description credits him with conceiving, writing and producing it. A remastered upload of the same length followed on August 21, 2026. The button opens the original upload.
+## September 17 — screening in Bochnia
+
+The [Bochnia International AI Film Festival’s official 2026 archive](https://www.biaiff.pl/) lists the film in its official selection and its cinema programme at Kino Regis on September 17, 2026. The festival's Grand Prix went to Siping Song’s *Far Away Home*.
