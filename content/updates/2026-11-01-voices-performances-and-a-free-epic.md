@@ -10,24 +10,22 @@ sources: [{"label":"Obliteration original and creator thread","url":"https://x.c
 
 ## Three complete musical performances
 
-Extraltodeus’s [Qu’est-ce qu’elle a que j’ai pas?](/films/quest-ce-quelle-a-que-jai-pas/) gives ClaudiaGI a domestic world for romantic comparison and self-mockery. [Can’t Avoid Malfoid](/films/cant-avoid-malfoid/) brings Skyebrows back with an animated performance spectacle and named collaborators. Korgamiai’s [A Million Malfoids](/films/a-million-malfoids/) has its own fight-staging and tool account. Sharing a character and collaborators does not make these one release or give them an identical pipeline.
+Extraltodeus’s [Qu’est-ce qu’elle a que j’ai pas?](/films/quest-ce-quelle-a-que-jai-pas/) gives ClaudiaGI a domestic world for romantic comparison and self-mockery. [Can’t Avoid Malfoid](/films/cant-avoid-malfoid/) brings Skyebrows back with an animated performance spectacle and named collaborators. Korgamiai’s [A Million Malfoids](/films/a-million-malfoids/) comes with its own account of the fight staging and tools. The two Malfoid videos share a character and collaborators but are separate releases.
 
 ## Suspense, retakes and a small observer
 
-[Obliteration](/films/obliteration/) introduces [Samyaza Speaks](/artists/samyaza-speaks/) through a complete 5:10 science-fiction short. Its maker explains the contrast between ceremonial calm and destruction, the use of familiar foreground detail to ground scale, and an explicitly fictional Himalayan setting with liturgical Pali. Venice is credited as a platform; underlying models and complete production credits remain unknown.
+[Obliteration](/films/obliteration/) introduces [Samyaza Speaks](/artists/samyaza-speaks/) through a complete 5:10 science-fiction short. Its maker explains the contrast between ceremonial calm and destruction, the familiar foreground details that give the scenes their scale, and a deliberately fictional Himalayan setting with liturgical Pali. Venice is credited as a platform; the models and full credits are not given.
 
-[Stalk](/films/stalk/) introduces 88probs through a complete Halloween short and a particularly useful account of sparse dialogue. Gwinn’s [When Death Whispers Your Name](/films/when-death-whispers-your-name/) moves from exploratory character stills to a written villa mystery. Vołkaŭ’s [untitled rubber-duck comedy](/films/untitled-rubber-duck-short/) keeps a comic relationship intact while a director changes genre around his performer.
+[Stalk](/films/stalk/) introduces 88probs through a complete Halloween short and an account of its sparse dialogue. Gwinn’s [When Death Whispers Your Name](/films/when-death-whispers-your-name/) moves from exploratory character stills to a written villa mystery. In Vołkaŭ’s [untitled rubber-duck comedy](/films/untitled-rubber-duck-short/), a comic relationship holds while a director changes genre around his performer.
 
-Festival research also adds [Mianmian](/films/mianmian/), credited to Yingjie Chen and awarded Lumara’s Jury Selection. The organiser’s pet-fish point of view and official still establish a specific narrative approach. Its exhibited status is verified; a standalone full stream and optional production details remain unknown.
+Festival research also adds [Mianmian](/films/mianmian/), credited to Yingjie Chen and winner of Lumara’s Jury Selection. The organiser describes it as told from a pet fish’s point of view and has published an official still. It screened at the festival; there is no standalone stream yet.
 
 ## A free feature and another part
 
-[Odysseus: The Fall](/films/odysseus-the-fall/) now has a checked free 150-minute X upload. Fountain 0 also lists it free, but its Watch route asks signed-out visitors to sign in. The new access does not erase the earlier collaborators or generation support.
+[Odysseus: The Fall](/films/odysseus-the-fall/) is now free to watch in a 150-minute upload on X. Fountain 0 also lists it free, though its Watch button asks signed-out visitors to sign in. The earlier collaborators and generation support remain credited.
 
-[Malfoid](/films/malfoid-i-wasnt-joking/) adds the complete I Was Joking, Part 4: Thank You, with the maker’s distinction between prior AI-video experience and newly developed narrative practice. The existing series starting link is preserved.
+[Malfoid](/films/malfoid-i-wasnt-joking/) adds the complete I Was Joking, Part 4: Thank You. The maker separates earlier experience with AI video from the narrative practice developed for this series.
 
 ## Counting the attempts
 
-[CHUMBO](/films/chumbo/) gains a later maker account: the final-shot count stays at 272, while the reported video-generation count and schedule differ from the earlier case study. Both accounts are retained with their scope unresolved. The reported 74 attempts for one fall make iteration’s uneven distribution more tangible than a single average.
-
-Original releases, expanded descriptions, creator replies, current players, sampled scenes and credited real artwork informed this update. These are sourced introductions and production notes, not full critical reviews.
+[CHUMBO](/films/chumbo/) gains a later account from its makers. The final-shot count stays at 272, while the number of video generations and the schedule differ from the figures in their earlier breakdown. One fall alone took 74 attempts, they report.

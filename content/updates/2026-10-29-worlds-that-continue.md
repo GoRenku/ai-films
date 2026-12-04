@@ -9,20 +9,16 @@ sources: [{"label": "ATLAS original first part", "url": "https://www.youtube.com
 
 ## Returning characters, continuing obligations
 
-[Sho AI Studio](/artists/sho-ai-studio/) joins with three complete serial projects: [ATLAS](/films/atlas/), [ATLAS — NEXT](/films/atlas-next/) and [RAIDEN](/films/raiden/). Their guides preserve six, six and four original releases respectively, with each finale’s actual title and a first-episode starting link. NEXT explicitly names Seedance 2.0 / 2.5 and preparation through character design, boards and visual references.
+[Sho AI Studio](/artists/sho-ai-studio/) joins with three complete serial projects: [ATLAS](/films/atlas/), [ATLAS — NEXT](/films/atlas-next/) and [RAIDEN](/films/raiden/), with six, six and four original releases respectively. Each guide gives the finale’s title and starts from the first episode. NEXT names Seedance 2.0 / 2.5 and preparation through character design, boards and visual references.
 
-[A. Cole / Urban Novel Studios](/artists/urban-novel-studios/) brings another kind of continuity: the family, school and civic relationships of [The Way It Is](/films/the-way-it-is/). Nine full originals are verified. The opening credits name the author and the 2004 unpublished novel behind the modern adaptation; unknown models and total crew do not erase those credits.
+[A. Cole / Urban Novel Studios](/artists/urban-novel-studios/) brings another kind of continuity: the family, school and civic relationships of [The Way It Is](/films/the-way-it-is/), in nine full episodes. The opening credits name the author and the unpublished 2004 novel behind the modern adaptation.
 
-The older [The Sea Breeze Between Us](/films/the-sea-breeze-between-us/) moves Sho AI Studio toward letters, deception and first love. Its full 41-minute release broadens the studio’s profile without transferring every mecha production credit onto the romance.
+Sho AI Studio’s older [The Sea Breeze Between Us](/films/the-sea-breeze-between-us/) turns to letters, deception and first love, in a full 41-minute release.
 
 ## Three complete songs
 
-[We Fight On!](/films/we-fight-on/) uses the ATLAS cast and machines in a sustained moving montage. [Claudia × a16z](/films/claudia-a16z/) gives a familiar synthetic performer a retro road-and-newsprint setting; the maker’s brand reference does not establish a commission. [JeffTriesThings’ untitled music video](/films/jeff-untitled-music-video/) builds a small emotional world around a recurring performer and recognisable rooms. Its new creator profile preserves the unusually specific account of keeping the same café, street and bedroom coherent.
+[We Fight On!](/films/we-fight-on/) uses the ATLAS cast and machines in a moving montage. [Claudia × a16z](/films/claudia-a16z/) gives a familiar synthetic performer a retro road-and-newsprint setting; the release does not say it was commissioned. [JeffTriesThings’ untitled music video](/films/jeff-untitled-music-video/) builds a small emotional world around a recurring performer and recognisable rooms. His new creator profile includes his account of keeping the same café, street and bedroom consistent.
 
-These releases qualify through performed or edited visual ideas. Soundtrack lyric videos and visualizer loops do not become extra film entries merely because their music belongs to a collected series.
+## Smaller additions
 
-## Small additions with clear scope
-
-Fryant’s **You Have to See** joins the [Circadian Stories episode guide](/films/life-lines/) as a brief Halloween release. **[Sur mesure](/films/sur-mesure/)** gains an English-captioned Tailored version without a duplicate card. Extraltodeus’s [artist notebook](/artists/extraltodeus/) adds a concrete account of choosing frame anchors while avoiding accumulated drift. [Sanxingdui: Future Past](/films/sanxingdui-future-past/) also has a new dated exhibition-source note.
-
-Original releases and descriptions, native full playback, dates, measured durations and real imagery were checked. Missing song titles, performers, exact versions, complete teams and costs stay explicit. No full critical viewing of the newly introduced series is claimed.
+Fryant’s **You Have to See** joins the [Circadian Stories episode guide](/films/life-lines/) as a brief Halloween release. **[Sur mesure](/films/sur-mesure/)** gains an English-captioned version, Tailored. Extraltodeus’s [artist notebook](/artists/extraltodeus/) adds an account of choosing frame anchors to avoid accumulated drift. [Sanxingdui: Future Past](/films/sanxingdui-future-past/) has a new dated note on its exhibition.

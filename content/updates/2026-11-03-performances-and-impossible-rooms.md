@@ -9,18 +9,16 @@ sources: [{"label": "Jekyll complete studio release", "url": "https://x.com/with
 
 ## Keep the performance, rebuild the room
 
-**[Daniella Raphael](/artists/daniella-raphael/)** joins with the complete first episode of **[Dr. Jekyll and Mr. Hyde](/films/dr-jekyll-and-mr-hyde/)**, released by [Absurd](/artists/absurd/). Filmed actors anchor the generated gothic setting. The original production record and studio-linked thread make the sequence of decisions useful: plan the shoot, edit the performances, then transform backgrounds and makeup. The reported $15,324 remains an attributed figure awaiting a detailed allocation.
+**[Daniella Raphael](/artists/daniella-raphael/)** joins with the complete first episode of **[Dr. Jekyll and Mr. Hyde](/films/dr-jekyll-and-mr-hyde/)**, released by [Absurd](/artists/absurd/). Filmed actors anchor the generated gothic setting. The original production record and a thread linked by the studio set out the order of work: plan the shoot, edit the performances, then transform the backgrounds and makeup. The makers report a cost of $15,324, without a breakdown.
 
 ## A song with room for an elephant
 
-**[Bon débarras (Good Riddance!)](/films/bon-debarras/)** gives [Extraltodeus](/artists/extraltodeus/)'s ClaudiaGI a complete new French song-video. The performer, city scenes and domestic absurdity sustain its edited visual concept. English captions are visible in the original X release; older songs' exact tool credits are not transferred to it.
+**[Bon débarras (Good Riddance!)](/films/bon-debarras/)** gives [Extraltodeus](/artists/extraltodeus/)'s ClaudiaGI a complete new French song video, built from the performer, city scenes and domestic absurdity. The original X release has English captions.
 
 ## Another life in Gossip Goblin's world
 
-**[The Rise of Zobo Zanzada](/films/the-rise-of-zobo-zanzada/)** adds a complete 2:26 tale to [Zack London / Gossip Goblin](/artists/zack-london/)'s catalogue. The painter and mechanical figures make identity a matter of faces, bodies and dress. The sparse release does not establish that this is a scene from the announced feature, and this note does not invent that connection.
+**[The Rise of Zobo Zanzada](/films/the-rise-of-zobo-zanzada/)** adds a complete 2:26 tale to [Zack London / Gossip Goblin](/artists/zack-london/)'s catalogue. The painter and mechanical figures make identity a matter of faces, bodies and dress. The release does not say whether it is a scene from the announced feature.
 
 ## Guide the mouth with the voice
 
-[anabology's updated notebook](/artists/anabology/) preserves a specific **Seedance 2.5** recommendation: guide lip sync with an isolated vocal rather than the full instrumental mix. Its reported reliability is the creator's observation, not a benchmark. The note does not establish another complete song release.
-
-Original releases, current X players, sampled scenes, credited artwork and production sources informed these additions. They are introductions and craft notes, not full critical reviews. The previous festival report and catalogue references remain intact.
+[anabology's updated notebook](/artists/anabology/) recommends guiding **Seedance 2.5** lip sync with an isolated vocal instead of the full instrumental mix, which the creator has found more reliable.

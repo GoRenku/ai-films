@@ -13,8 +13,8 @@ sources: [{"label": "Earth Fall Chapter 4", "url": "https://www.youtube.com/watc
 
 ## Four ways to tell a creature story
 
-[The River Mother](/films/the-river-mother/) follows two generations through the Reedlands. [The Samruk Keeper](/films/the-samruk-keeper/) builds its conflict around the value of a bird’s feathers. [The Tall Beasts](/films/the-tall-beasts/) moves from a hidden valley to a migration route in its sequel, and [The Wulver’s Gift](/films/the-wulvers-gift/) makes a creature’s generosity a threat to a merchant’s power. The entries distinguish the studio’s world-building disclosures from film-specific tool credits.
+[The River Mother](/films/the-river-mother/) follows two generations through the Reedlands. [The Samruk Keeper](/films/the-samruk-keeper/) builds its conflict around the value of a bird’s feathers. [The Tall Beasts](/films/the-tall-beasts/) moves from a hidden valley to a migration route in its sequel, and [The Wulver’s Gift](/films/the-wulvers-gift/) makes a creature’s generosity a threat to a merchant’s power. Each entry lists the tools credited for that film alongside the studio’s notes on building the world.
 
 ## A nursery with a world around it
 
-[The Last Nursery of Elderwall](/films/the-last-nursery-of-elderwall/) is the studio’s feature-length Halloween special. Its original release is distinct from the earlier *Origins* development short and the six proposed episodes described in the creator’s campaign.
+[The Last Nursery of Elderwall](/films/the-last-nursery-of-elderwall/) is the studio’s feature-length Halloween special. It follows the earlier *Origins* development short, and the creator’s campaign describes six proposed episodes.

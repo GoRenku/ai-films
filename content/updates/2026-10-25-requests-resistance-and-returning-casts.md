@@ -9,18 +9,18 @@ sources: [{"label": "What Am I To You complete original", "url": "https://www.yo
 
 ## Two songs, two shared worlds
 
-**[What Am I To You](/films/what-am-i-to-you/)** gives Astra Blue's assistant incompatible demands: intimate care, ordinary errands and military tasks. One synthetic persona and a stream of requests carry the complete 4:16 song. The maker's replies explicitly retain human concepts, direction and lyric revisions. General working-day and prompt-volume statements remain attributed rather than being converted into a per-film budget or crew total.
+**[What Am I To You](/films/what-am-i-to-you/)** gives Astra Blue's assistant incompatible demands: intimate care, ordinary errands and military tasks. One synthetic persona and a stream of requests carry the complete 4:16 song. In replies, the maker says the concepts, direction and lyric revisions were human, and talks more generally about working days and the volume of prompts.
 
-**[Seal The World — The Azure Sprawl Part 1](/films/seal-the-world/)** introduces **[DotPocket / DotPockett](/artists/dotpockett/)** with a complete 4:06 song-led action world. Its large ordered cameo list identifies featured personas, not production departments. Exact tools and a separately named music artist remain unknown; those gaps do not prevent inclusion of a verified authored release.
+**[Seal The World — The Azure Sprawl Part 1](/films/seal-the-world/)** introduces **[DotPocket / DotPockett](/artists/dotpockett/)** with a complete 4:06 song-led action world. Its long, ordered cameo list names the featured personas. The tools and the music artist are not named.
 
 ## A narrative release and a combined cut
 
-**[WRATH: Adventus — The Coming](/films/wrath-adventus/)** is a complete 2:55 September narrative release, now newly catalogued after its Italian-subtitled version. Winged forces establish a beachhead in a ruined world. This is separate from schmede's soundtrack uploads and from earlier remake previews. Vidu partner context is visible, while the maker's BreveMente finalist statement is kept separate from an independently verified festival result.
+**[WRATH: Adventus — The Coming](/films/wrath-adventus/)** is a complete 2:55 narrative released in September, added after its Italian-subtitled version appeared. Winged forces establish a beachhead in a ruined world. It is separate from schmede's soundtrack uploads and from earlier remake previews. The release mentions a Vidu partnership, and schmede says it was a BreveMente finalist.
 
-**[I Wasn't Joking & Don't Wait for Me](/films/malfoid-i-wasnt-joking/)** now has a complete **9:50 combined short**, replacing the earlier main watch link at the same canonical URL. The full description preserves the source comic/story and writing credits specifically for I Wasn't Joking. Eleven caption language/region variants remain captions, and earlier individual parts remain linked as release history.
+**[I Wasn't Joking & Don't Wait for Me](/films/malfoid-i-wasnt-joking/)** is now complete as a **9:50 combined short**. Its full description credits the source comic/story and the writing for I Wasn't Joking specifically. Captions come in eleven language and region variants, and the earlier individual parts stay linked as release history.
 
 ## A stowaway and an opening teaser
 
-**[Foka's Planet](/films/fokas-planet/)** returns with complete **Episode 2 at 5:14**. Hiding a seal from a walrus harbourmaster makes a game into a practical survival problem, while a rule about homesickness adds responsibility to the children's adventure. The first episode remains available separately; the runtimes are not summed into a fictional season length.
+**[Foka's Planet](/films/fokas-planet/)** returns with its complete **Episode 2, 5:14**. Hiding a seal from a walrus harbourmaster turns a game into a practical survival problem, and a rule about homesickness adds responsibility to the children's adventure. The first episode is available separately.
 
-**[Treasure of the Himalayas project news](/artists/christopher-gwinn/)** now resolves yesterday's premiere announcement to the public **1:26 opening**. Its original description names Midjourney images and Seedance 2.5 video through Dreamina. Gwinn identifies **Peter Hyoguchi** as writer, director and executive producer, then calls this opening a teaser for longer episodes and an intended feature. Those plans remain distinct from completed-film status.
+**[Treasure of the Himalayas](/artists/christopher-gwinn/)**, announced yesterday, has premiered as a public **1:26 opening**. Its original description names Midjourney images and Seedance 2.5 video through Dreamina. Gwinn identifies **Peter Hyoguchi** as writer, director and executive producer, and calls this opening a teaser for longer episodes and a planned feature.

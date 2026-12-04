@@ -8,7 +8,7 @@ festivals: ["ai-film-festival-japan"]
 sources: [{"label": "Organiser results", "url": "https://www.aifilm.jp/#award-winners-2026"}, {"label": "Screening programme", "url": "https://aifilm.jp/program_en.html"}, {"label": "Finalists, credits and artwork", "url": "https://www.aifilm.jp/nominations_en.html"}]
 ---
 
-[AI Film Festival Japan](/festivals/ai-film-festival-japan/) published 18 prizes from its November 1 ceremony. The films below have documented festival screenings.
+[AI Film Festival Japan](/festivals/ai-film-festival-japan/) published 18 prizes from its November 1 ceremony. All the films below screened at the festival.
 
 ## The Grand Prix and AI Movie awards
 
@@ -30,4 +30,4 @@ sources: [{"label": "Organiser results", "url": "https://www.aifilm.jp/#award-wi
 - [TOKYO ECHO](/films/tokyo-echo/) received **SPECIAL MENTION**. Young people’s online accounts of Tokyo become the basis for fictional figures on screen.
 - [Little Sun](/films/little-sun-liz-chen/) received **ElevenLabs Award**. An American short recognised by AIFJ for its use of AI voice performance.
 
-The organiser also awarded three film scores, three vocal tracks and the CapCut prize for TechTalkNavigator’s *EISENRITTER Confronting the World*. The awarded cut of the ongoing series has its own result row.
+The organiser also awarded three film scores and three vocal tracks, and gave the CapCut prize to a cut of TechTalkNavigator’s ongoing series *EISENRITTER Confronting the World*.

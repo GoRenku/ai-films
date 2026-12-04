@@ -13,7 +13,7 @@ sources: [{"label": "Extraltodeus’s original release", "url": "https://x.com/E
 
 ## The Keepers before the feature
 
-[The Last Nursery of Elderwall: Origins](/films/elderwall-origins/) adds the studio’s completed short. TJ Lederer credits himself with writing, direction and editing. The entry distinguishes the public preview from the full account-gated release and preserves the project’s disclosed tools.
+[The Last Nursery of Elderwall: Origins](/films/elderwall-origins/) adds the studio’s completed short. TJ Lederer credits himself with writing, direction and editing. A preview is public, and the full release requires an account. The film page lists the tools the project disclosed.
 
 ## A festival date in Ankara
 

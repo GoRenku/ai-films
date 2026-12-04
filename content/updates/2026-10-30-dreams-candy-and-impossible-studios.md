@@ -9,16 +9,14 @@ sources: [{"label":"Mirror9 official feature","url":"https://www.youtube.com/wat
 
 ## A feature ensemble and three short stories
 
-[Mirror9: The Hollowing](/films/mirror9-the-hollowing/) adds an 83:44 superhero action-comedy and a new [Higginswerx profile](/artists/higginswerx/). Its named creation and screenplay credits sit alongside the maker’s later, explicitly scoped production-cost account. “Around 3k” is not presented as an audited dollar budget.
+[Mirror9: The Hollowing](/films/mirror9-the-hollowing/) adds an 83:44 superhero action-comedy and a new [Higginswerx profile](/artists/higginswerx/). It credits its creation and screenplay by name, and the maker later put the production cost at “around 3k”, by their own account.
 
-Three shorts use small rules to create danger: ownership of dreams in [The Feeling Farm](/films/the-feeling-farm/), a grandmother’s craft in [The Knitting](/films/the-knitting/), and a domestic night visitor in [Boo Hag](/films/boo-hag/). The Knitting’s reference sheets and exact disclosed generation settings are preserved; Boo Hag’s June release is distinguished from its Halloween reshare.
+Three shorts use small rules to create danger: ownership of dreams in [The Feeling Farm](/films/the-feeling-farm/), a grandmother’s craft in [The Knitting](/films/the-knitting/), and a domestic night visitor in [Boo Hag](/films/boo-hag/). The Knitting’s makers share reference sheets and their exact generation settings. Boo Hag came out in June and was reshared for Halloween.
 
 ## Memory and impossible performance spaces
 
-VØXELLE’s [I REMEMBER TOMORROW](/films/i-remember-tomorrow/) and [LØSE YOUR MANNERS](/films/lose-your-manners/) extend the music-video collection through memory imagery and impossible performance spaces. Their published video edits are shorter than the linked songs; Suno V6 is credited for the songs only.
+VØXELLE’s [I REMEMBER TOMORROW](/films/i-remember-tomorrow/) and [LØSE YOUR MANNERS](/films/lose-your-manners/) join the music videos, built on memory imagery and impossible performance spaces. The video edits are shorter than the linked songs, and Suno V6 is credited for the songs.
 
-## New disclosures on existing works
+## News on earlier entries
 
-Existing entries also gain substantive context. [KARMA](/films/karma/) now records Monzoni’s CapCut Video Studio and Halloween campaign disclosure without becoming a duplicate. [Cracked Chimes](/films/cracked-chimes/) records a maker-reported CSFCCA selection, with no award or screening date inferred. [DOWNFORCE](/films/downforce/) adds its maker’s song-platform announcement.
-
-Original releases, descriptions, current players, sampled scenes and credited real artwork informed these additions. They are introductions and production notes, not complete critical reviews.
+[KARMA](/films/karma/) adds Monzoni’s note that it was made with CapCut Video Studio for a Halloween campaign. [Cracked Chimes](/films/cracked-chimes/) has been selected for CSFCCA, its maker reports. [DOWNFORCE](/films/downforce/) adds its maker’s announcement of the song on music platforms.

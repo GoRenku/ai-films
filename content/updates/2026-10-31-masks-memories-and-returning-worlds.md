@@ -10,20 +10,18 @@ sources: [{"label":"ClaudiaGI original","url":"https://x.com/Extraltodeus/status
 
 ## Three songs, three kinds of identity
 
-Extraltodeus’s [On a le temps](/films/on-a-le-temps/) gives ClaudiaGI a song-length sequence of doubled identities. anabology’s [The Cake Is Not a Lie](/films/the-cake-is-not-a-lie/) brings Claudia into Portal’s testing world, with an unusually detailed notebook separating generated shots, game footage, voice treatment and editing. Kelly Boesch’s [Everything Blue](/films/everything-blue/) makes colour and sculptural costume the organising rule for a complete music video.
+Extraltodeus’s [On a le temps](/films/on-a-le-temps/) gives ClaudiaGI a song-length sequence of doubled identities. anabology’s [The Cake Is Not a Lie](/films/the-cake-is-not-a-lie/) brings Claudia into Portal’s testing world, with a detailed notebook that separates generated shots, game footage, voice treatment and editing. Kelly Boesch’s [Everything Blue](/films/everything-blue/) makes colour and sculptural costume the organising rule of a complete music video.
 
 ## Small capers and returning worlds
 
-Daniił Vołkaŭ’s [The Moustache Job](/films/the-moustache-job/) turns three recurring clay-like characters into a brief detective story. [Dino Demolition Squad](/films/dino-demolition-squad/) joins [Nexus](/films/nexus/) with direction by Chris Capel, story by PJ Ace and Dan Weller, and a practical account of separating staging from performance generation.
+Daniił Vołkaŭ’s [The Moustache Job](/films/the-moustache-job/) turns three recurring clay-like characters into a brief detective story. [Dino Demolition Squad](/films/dino-demolition-squad/) joins [Nexus](/films/nexus/), directed by Chris Capel from a story by PJ Ace and Dan Weller, with an account of how staging was separated from performance generation.
 
-[Treasure of the Himalayas](/films/treasure-of-the-himalayas/) now supplies a complete released Part Two. The joint project retains Peter Hyoguchi’s named writing, directing and executive-producing credit. [The Yellow Knight](/films/the-yellow-knight/) introduces Brian James Gage’s continuing feature practice through a studio-documented release; its official upload is playable at 1:12:46, with the studio’s differing 77-minute listing preserved as a scoped source fact.
+[Treasure of the Himalayas](/films/treasure-of-the-himalayas/) releases its complete Part Two. Peter Hyoguchi remains credited as writer, director and executive producer of the joint project. [The Yellow Knight](/films/the-yellow-knight/) introduces Brian James Gage’s continuing feature work, in a release documented by his studio. The official upload runs 1:12:46.
 
 ## Continuity after a change
 
-[Malfoid](/films/malfoid-i-wasnt-joking/) adds I Was Joking, Part 3 and the maker’s account of recasting Harry and Hermione. A recap bridges the new designs; a later revised compilation remains a plan. Separately, [JeffTriesThings](/artists/jeff-tries-things/) describes tracking and aligning a face patch through a moving shot, while [Higginswerx](/artists/higginswerx/) compares prompting with Blender-assisted blocking. These new demonstrations are kept separate from earlier films’ production credits.
+[Malfoid](/films/malfoid-i-wasnt-joking/) adds I Was Joking, Part 3 and the maker’s account of recasting Harry and Hermione. A recap bridges the new designs, and a revised compilation is planned. Separately, [JeffTriesThings](/artists/jeff-tries-things/) describes tracking and aligning a face patch through a moving shot, and [Higginswerx](/artists/higginswerx/) compares prompting with Blender-assisted blocking.
 
-## Correcting and qualifying awards
+## Awards for Candy and The Offsite
 
-[Candy](/films/candy/) receives a corrected award record: the current Lumara website and dated organiser announcement agree on its Grand Prize. The earlier Jury Selection note is superseded. [The Offsite](/films/the-offsite/) gains a maker-reported shared Dreamina Spooktacular contest win, supported by a juror’s congratulations; no sole-prize rank is inferred.
-
-Original X releases, current players, sampled scenes, public production records and credited real artwork informed this update. The difference between the feature’s producer-listed runtime and current full-upload duration remains explicit. These are introductions and scoped production notes, not complete critical reviews.
+[Candy](/films/candy/) won Lumara’s Grand Prize: the current Lumara website and a dated announcement from the organiser agree. This replaces the Jury Selection result reported on October 27. [The Offsite](/films/the-offsite/)’s maker reports a shared win in the Dreamina Spooktacular contest, and a juror has posted congratulations.

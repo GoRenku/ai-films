@@ -9,8 +9,8 @@ sources: [{"label": "Ça tourne ! complete release", "url": "https://x.com/Extra
 
 ## A song that picks up speed
 
-[Ça tourne !](/films/ca-tourne/) uses the shifting meanings of a French verb and a rising tempo to give ClaudiaGI’s latest video a consistent idea. Extraltodeus credits a Claude pass informed by accumulated notes. The original player runs about 2:42.
+[Ça tourne !](/films/ca-tourne/) builds ClaudiaGI’s latest video on the shifting meanings of a French verb and a rising tempo. Extraltodeus credits a Claude pass informed by accumulated notes. The video runs about 2:42.
 
 ## A recurring performer becomes castable
 
-Anabology announced that Claudia could be cast through Glif, which presented a trailer alongside the announcement. The announcement establishes a new way to cast the character. It gives no terms or completed commission.
+Anabology announced that Claudia can now be cast through Glif, which presented a trailer alongside the announcement. No terms or commissions have been announced.

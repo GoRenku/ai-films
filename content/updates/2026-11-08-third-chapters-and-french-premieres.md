@@ -13,4 +13,4 @@ sources: [{"label": "Complete Part Three release", "url": "https://x.com/ChrisGw
 
 ## An opening slot in Paris
 
-[A Woman Asleep](/films/a-woman-asleep/) is scheduled to open the Paris edition of Signes de Nuit on November 9. The festival lists it as the French premiere and places it in a programme about life in a technological world. The entry now also gives the two dates listed for Cottbus.
+[A Woman Asleep](/films/a-woman-asleep/) is scheduled to open the Paris edition of Signes de Nuit on November 9. The festival lists it as the French premiere and places it in a programme about life in a technological world. Two screening dates are also listed for Cottbus.
