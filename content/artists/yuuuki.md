@@ -8,8 +8,8 @@ lastVerifiedAt: "2026-11-02"
 sources: [{"label": "Runway AI Festival 2026 Merit and credit", "url": "https://aif.runwayml.com/"}, {"label": "Complete film", "url": "https://www.youtube.com/watch?v=0eiwtCpNo2c"}]
 ---
 
-## Why follow this filmmaker
+## About the artist
 
-Runway credits **YUUUKI** with [POSTMAN](/films/postman/), a seven-minute animation that received a Merit at its 2026 AI Festival. The film carries a gentle, analogue premise through a character whose face is a television screen.
+Runway credits **YUUUKI** with [POSTMAN](/films/postman/), a seven-minute animation set in a near future where letters have vanished: its protagonist finds an old letter and sets out to deliver it by hand. Runway’s artwork shows a robot with an old television for a head, holding a glowing envelope in a scrapyard.
 
-The festival page is the verified credit source. Runway gives only the single-name credit, and no portfolio, real name or social handle was confirmed.
+POSTMAN received a Merit at Runway’s 2026 AI Festival, and Runway hosts the complete film on its channel.

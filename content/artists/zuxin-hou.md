@@ -8,6 +8,8 @@ lastVerifiedAt: "2026-11-09"
 sources: [{"label": "AIFJ finalist profiles", "url": "https://www.aifilm.jp/nominations_en.html"}, {"label": "Film and collaboration credits", "url": "https://zero1cine.com/film/a-message-for-the-butterfly"}]
 ---
 
-## Why follow this artist
+## About the artist
 
-Hou and Mark Wachholz worked as Bicycle Kids on [A Message for the Butterfly](/films/a-message-for-the-butterfly/). The collaboration brings a director with a documentary background into a film that treats memory as something that can travel across imagined bodies and futures.
+Zuxin Hou is a director and screenwriter based in Beijing, with a background in documentary. With Mark Wachholz, working together as Bicycle Kids, Hou made [A Message for the Butterfly](/films/a-message-for-the-butterfly/), in which fragments of memory pass through changing bodies and imagined futures.
+
+The film won the BEST CREATIVE award at AI Film Festival Japan 2026.
