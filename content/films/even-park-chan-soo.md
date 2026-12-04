@@ -35,19 +35,19 @@ production:
     detail: "Released on July 8, 2026 in two uploads, one with Korean and English subtitles. The channel also carries the original score as a separate track and a 43-second trailer."
     source: "https://www.youtube.com/@filmlike-ai"
   - label: "Awards listed by the maker"
-    detail: "The release lists awards from several online award programmes, among them a best AI film award from the Cannes World Film Festival (an online awards programme, not the Festival de Cannes). None of them is among the festivals tracked here."
+    detail: "The release lists awards from several online award programmes, among them a best AI film award from the Cannes World Film Festival (an online awards programme, not the Festival de Cannes)."
     source: "https://www.youtube.com/watch?v=LA266VjsYNU"
   - label: "Unknowns"
-    detail: "Team size, schedule and budget have not been disclosed."
+    detail: "The release does not give team size, schedule or budget."
     source: "https://www.youtube.com/watch?v=LA266VjsYNU"
 ---
 
-## Why this film matters
+## About the film
 
-EVEN is a chase thriller built on a moral imbalance. Its Korean tagline sets one man who simply walked past against one who went much too far, and the English description quotes the line about reaping what you sow. The poster puts its frightened lead in an underground car park, a confined space where a pursuer has the advantage.
+EVEN is a Korean chase thriller built on a moral imbalance. Its tagline sets one man who simply walked past against one who went much too far, and the English description quotes the line about reaping what you sow. The poster puts its frightened lead in a dim underground car park, between a white saloon and a black SUV.
 
-At under six minutes it has to establish the wrong, the pursuit and the reckoning quickly, which makes it a useful example of how much plot a short can carry when it commits to a single genre engine.
+Park Chan-soo released the six-minute film on July 8, 2026, in two uploads, one with Korean and English subtitles. The release lists awards from several online award programmes, among them a best AI film award from the Cannes World Film Festival, an online awards programme separate from the Festival de Cannes.
 
 ## How it was made
 
-Park Chan-soo credits the tools by role: Nano Banana Pro for images, Seedance 2 for video, Suno 5.5 for the score, ElevenLabs for sound effects and Premiere Pro for the edit. The FILMLIKE channel was set up for this film, with the score released separately and a trailer two weeks after the film.
+Park credits the tools by role: Nano Banana Pro for images, Seedance 2 for video, Suno 5.5 for the score, ElevenLabs for sound effects and Premiere Pro for the edit. The FILMLIKE channel was set up for this film, with the score released as a separate track and a 43-second trailer two weeks after the film. The release does not give the team size, schedule or budget.

@@ -19,10 +19,10 @@ imageCredit: "Official project artwork via Higgsfield"
 imageSource: "https://higgsfield.ai/@tambv/projects/girls-demons"
 ---
 
-## Why this film matters
+## About the film
 
-The creator uses romance and horror in the same animated story. Its 1990s visual reference is part of how the project positions that shift in tone.
+GIRLS / DEMONS is an animated short by tambv that brings romance and horror into the same story. Drawing on 1990s anime, it explores trust and desire against a neon nightlife backdrop.
 
-## Public release verified — November 19, 2026
+## Where to watch
 
-The complete film plays publicly on the creator’s Higgsfield project page, without a sign-in requirement in the checked session. The player runs approximately **7:46**. Playback was sampled and paused; this establishes availability, not a whole-film critical review. Project asset counts and platform credits are not treated as a cash production budget.
+The complete film, almost eight minutes long, plays on the creator’s [Higgsfield project page](https://higgsfield.ai/@tambv/projects/girls-demons) without a sign-in.

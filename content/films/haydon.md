@@ -10,7 +10,7 @@ discoveredAt: "2026-09-17"
 lastVerifiedAt: "2026-10-04"
 order: 48
 sources: [{"label": "BAIFF 2026 official screening programme", "url": "https://programme.baiff.eu/"}, {"label": "Official film / credits", "url": "https://www.haydonfilm.com/"}, {"label": "OMNI — documentary award", "url": "https://www.omnifilmfestival.com/hyperphantasia"}]
-production: [{"label": "Image and score", "detail": "The official film site describes AI-generated imagery and an original AI-composed score. Its checked page does not provide a versioned model list.", "source": "https://www.haydonfilm.com/"}]
+production: [{"label": "Image and score", "detail": "The official film site describes AI-generated imagery and an original AI-composed score. It does not list model versions.", "source": "https://www.haydonfilm.com/"}]
 runtimeMinutes: 79
 image: "/media/haydon.jpg"
 imageAlt: "Official artwork for Haydon: Patron Saint of the Obsessed"
@@ -18,12 +18,14 @@ imageCredit: "Lucas Sabean · official Haydon poster"
 imageSource: "https://www.haydonfilm.com/"
 ---
 
-## Why this film matters
+## About the film
 
-A film about an artist’s obsession can use reconstruction to enter a subjective world that archival evidence alone cannot show. The important distinction is between a documented life and the images invented to interpret it.
+Haydon: Patron Saint of the Obsessed revisits the artistic ambition and decline of Benjamin Robert Haydon through generated imagery. Lucas Sabean's 79-minute documentary won OMNI's long-form documentary award, and the [official film site](https://www.haydonfilm.com/) offers a trailer.
 
-The official site identifies generated imagery and an AI-composed score, and offers a trailer. OMNI records a 79-minute documentary and its long-form award. A public full-film stream has not been verified.
+## How it was made
 
-## Next listed screening
+The official site describes AI-generated imagery and an original AI-composed score. It does not list the models.
 
-BAIFF's official 2026 programme lists **HAYDON** in the **October 13 afternoon session, 15:00–17:30**, at **Fondazione Querini Stampalia, Venice**. This is the session window, not an individual-film start time. The programme credits Lucas Sabean and lists a 79:21 cut. Its notice says the schedule is being updated; check the [current festival programme](https://programme.baiff.eu/) before arranging attendance. This is a prospective festival listing, not confirmation that the screening has taken place.
+## October 13 — a screening in Venice
+
+BAIFF's official 2026 programme lists **HAYDON** in the **October 13 afternoon session, 15:00–17:30**, at **Fondazione Querini Stampalia, Venice**. The [festival programme](https://programme.baiff.eu/) credits Lucas Sabean and lists a 79:21 cut.

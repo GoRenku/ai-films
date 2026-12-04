@@ -19,8 +19,8 @@ imageCredit: "Lucas Sabean · official Vimeo thumbnail"
 imageSource: "https://vimeo.com/1072890294"
 ---
 
-## Why this film matters
+## About the film
 
-The format creates its own target: self-mythologizing founders looking back on a season that never existed. Deadpan delivery and editorial juxtaposition have to carry the joke. It is a useful study in how an artificial archive can serve satire.
+Founder Mode: The Podcast is a fictional podcast retrospective: self-mythologizing founders look back on a season that never existed. Lucas Sabean aims the satire at the rhetoric of startup culture.
 
-The creator hosts the complete festival cut on Vimeo.
+Sabean hosts the complete festival cut on Vimeo.

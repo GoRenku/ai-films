@@ -16,14 +16,15 @@ imageSource: "https://www.youtube.com/watch?v=L890ZFLxJOE"
 discoveredAt: "2026-11-27"
 lastVerifiedAt: "2026-11-27"
 sources: [{"label": "Original full release", "url": "https://www.youtube.com/watch?v=L890ZFLxJOE"}, {"label": "Director's YouTube channel", "url": "https://www.youtube.com/@IbraheemDiab-uj6su"}]
-production: [{"label": "Director", "detail": "Released by Ibraheem Diab on his own channel as an AI short film.", "source": "https://www.youtube.com/watch?v=L890ZFLxJOE"}, {"label": "Style", "detail": "Described by the release as a wordless short in a clay stop-motion style. The tools have not been disclosed.", "source": "https://www.youtube.com/watch?v=L890ZFLxJOE"}]
+production: [{"label": "Director", "detail": "Released by Ibraheem Diab on his own channel as an AI short film.", "source": "https://www.youtube.com/watch?v=L890ZFLxJOE"}, {"label": "Style", "detail": "Described by the release as a wordless short in a clay stop-motion style. The release does not list the tools.", "source": "https://www.youtube.com/watch?v=L890ZFLxJOE"}]
 ---
-## Why this film matters
 
-On his 80th birthday, a grandfather sits at the head of a laid table, and each time someone in his family looks at a phone, he loses some of his colour. The release image shows the whole problem from above: a red cardigan at one end, a ring of bowed heads around the cake.
+## About the film
 
-The idea is made for a silent film. Without dialogue, the only measure of what is happening is the colour draining from one figure, so the story is told by the image itself. Ibraheem Diab's [The Beginning](/films/the-beginning/) won WAIFF's 2026 Best AI Emotion Film; Grey turns from a journey of refugees to a single room and a quieter loss.
+On his 80th birthday, a grandfather sits at the head of a laid table, and each time someone in his family looks at a phone, he loses some of his colour. The release image shows the scene from above: a red cardigan at one end, a ring of bowed heads around the cake.
+
+The film has no dialogue. Ibraheem Diab's earlier [The Beginning](/films/the-beginning/), which won WAIFF's 2026 Best AI Emotion Film, followed a journey of refugees; Grey stays in a single room.
 
 ## How it was made
 
-Diab describes the three-and-a-half-minute film as wordless, in a clay stop-motion style, and released it with an English and Arabic title. The tools have not been disclosed.
+Diab released the three-and-a-half-minute film on his own channel, describing it as a wordless AI short in a clay stop-motion style, with its title in English and Arabic. The release does not list the tools.

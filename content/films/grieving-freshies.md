@@ -19,9 +19,12 @@ watchUrl: "https://www.youtube.com/watch?v=u-ed_FuqUQc"
 watchLabel: "Watch the film on YouTube"
 ---
 
-## Why this work matters
+## About the film
 
+Grieving Freshies opens on a distressed woman between two white-suited figures, in a narrow vertical frame. Its worn equipment and costumes carry the industrial texture of Gossip Goblin’s short-form work.
 
-The opening frames a distressed woman between two white-suited figures. The narrow vertical composition keeps the focus on her reaction and the figures on either side of her. Its worn equipment and costumes carry the unsettling industrial texture familiar from Gossip Goblin’s short-form work.
+Gossip Goblin published the 2:45 short on November 11.
 
-Gossip Goblin published the 2:45 cut on November 11. The release gives no individual cast credits, production models or feature-film connection.
+## How it was made
+
+The release gives no cast credits and does not name the models.

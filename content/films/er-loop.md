@@ -20,16 +20,14 @@ sources: [{"label": "Full film and premise", "url": "https://www.youtube.com/wat
 production: [{"label": "Authorship", "detail": "Magario credits himself with writing, directing, producing and scoring.", "source": "https://x.com/MarcoMagarioAI/status/2100266932616249393"}, {"label": "References", "detail": "The interview description reports four character references for 83 scenes; his own sheet used phone photographs assembled in Photoshop.", "source": "https://www.youtube.com/watch?v=jyq5YfPssd0"}, {"label": "Voice workflow", "detail": "Seedance native voices, delivery metatags and 480p rerolls are described; the description does not specify the Seedance version.", "source": "https://www.youtube.com/watch?v=jyq5YfPssd0"}, {"label": "Music and finishing", "detail": "The breakdown names Suno for music, Claude Code for production assistance and Topaz HDR ProRes in finishing.", "source": "https://www.youtube.com/watch?v=jyq5YfPssd0"}]
 ---
 
-The creator’s full release runs approximately **19 minutes 38 seconds**. Its premise follows a man who dies on his couch and must choose a new life.
+## About the film
 
-## Why this film matters
+A man dies on his couch and is offered every possible life. In Marco Magario's dark comedy after Plato's Myth of Er, he struggles to choose one: each imagined life is another decision he has to face.
 
-Unlimited possibility can be an obstacle rather than a reward. That gives the film a comic engine: each imagined life is another decision the protagonist must confront, connecting changing imagery to a recurring character problem.
+Magario wrote, directed, produced and scored the film himself. It runs almost 20 minutes.
 
-The extended short is also a concrete example of an independent filmmaker controlling story and music together. Inclusion rests on that authored premise and available release; this is not a claim of a completed critical viewing.
+## How it was made
 
-## A process worth examining
+In a Creator Sessions interview, Magario describes making **83 scenes, each with a different set**, from only four character reference images. He assembled his own likeness from phone photographs in Photoshop. According to the interview's description, he developed the scenes in order without a prewritten screenplay, and used Seedance's native voices, with delivery metatags and 480p rerolls, to find the right delivery. The breakdown names Suno for the music, Claude Code for production assistance and Topaz HDR ProRes in finishing.
 
-The creator-linked interview describes an unusual constraint: **83 scenes with a different set each time**, using only four character reference images. Magario assembled his own likeness from phone photographs in Photoshop. The description says he developed scenes sequentially without a prewritten screenplay, and used Seedance’s native voices with low-resolution rerolls to find suitable delivery.
-
-These are the interview’s reported choices, not controlled comparisons proving that storyboards or image references are unnecessary. [Watch the production discussion](https://www.youtube.com/watch?v=jyq5YfPssd0), particularly the sections beginning at 49:26, 58:52 and 1:07:01. Exact model versions, a scoped budget and total crew size remain unverified.
+The [full production discussion](https://www.youtube.com/watch?v=jyq5YfPssd0) goes through the process, with sections beginning at 49:26, 58:52 and 1:07:01. The release does not give the Seedance version, a budget or the crew size.

@@ -19,12 +19,12 @@ sources: [{"label": "The Last Nursery of Elderwall — complete short (YouTube, 
 production: [{"label": "Authorship and tools", "detail": "TJ Lederer wrote, directed and edited. The creator’s project lists Runway, Seedance, ElevenLabs, Google Lyria and ChatGPT without exact versions or tool-by-tool assignments.", "source": "https://diffuse.runway.com/project/98681411-7e34-4aac-920d-69c86ebf49c9"}]
 ---
 
-## Why this film matters
+## About the film
 
-A dragon sanctuary gives the Keepers a place to defend and a reason for their choices to matter. TJ Lederer describes building an emotional line through shot selection, pacing and sound. The short establishes characters and a setting that can carry another story, including the separate [Halloween feature](/films/the-last-nursery-of-elderwall/).
+A dragon sanctuary sits at the heart of Elderwall, and the Keepers who defend it are the people this fantasy short introduces. TJ Lederer describes shaping its emotional line through shot selection, pacing and sound. The characters and setting return in the separate [Halloween feature](/films/the-last-nursery-of-elderwall/).
 
-The studio describes this as a completed, independently funded proof of concept. The complete 25-minute short plays on the studio’s own YouTube channel; the studio also hosts it on its [Cinematics page](https://thelastnursery.com/cinematics) for viewers with a free Keeper account.
+The studio describes the 25-minute short as a completed, independently funded proof of concept. It plays in full on the studio's own YouTube channel, and the studio also hosts it on its [Cinematics page](https://thelastnursery.com/cinematics) for viewers with a free Keeper account.
 
-## Production
+## How it was made
 
-Lederer credits himself as writer, director and editor. The project lists Runway, Seedance, ElevenLabs, Google Lyria and ChatGPT and describes AI-assisted imagery, animation, voices and music. Exact versions, shot-level assignments, complete supporting credits and cost are undisclosed.
+Lederer credits himself as writer, director and editor. The project lists Runway, Seedance, ElevenLabs, Google Lyria and ChatGPT, and describes AI-assisted imagery, animation, voices and music. It does not give versions, which tool made which shots, full supporting credits or the cost.

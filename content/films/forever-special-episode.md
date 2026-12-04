@@ -19,8 +19,12 @@ runtimeMinutes: 4.922300000000001
 production: [{"label": "Historical perspective", "detail": "The opening card attributes the account to Salih Bozok, Atatürk’s childhood friend and aide. The release links its historical references.", "source": "https://x.com/diaryoffather/status/2119792132676260235"}, {"label": "Creator partnership", "detail": "The releasing project identifies Higgsfield as a creator partner.", "source": "https://x.com/diaryoffather/status/2119914664171598008"}]
 ---
 
-## Why this film matters
+## About the film
 
-The special frames the last days of a public figure through a man who knew him personally. Its opening card identifies Salih Bozok as the perspective behind the account. The sampled scene places that account in an outdoor conversation, giving the historical material an intimate point of view.
+The Diary of Father tells the last days of Atatürk, in November 1938, through a man who knew him personally: its opening card attributes the account to Salih Bozok, Atatürk's childhood friend and aide. One scene places the account in a conversation outdoors.
 
-The project released the roughly 4:55 special on November 9. Its post links historical references and its follow-up identifies Higgsfield as a creator partner. Individual cast and crew credits, specific models, and the financial terms of that partnership remain undisclosed in the sources checked.
+The project released the five-minute special on November 9, with links to the historical references behind it.
+
+## How it was made
+
+A follow-up post from the project identifies Higgsfield as a creator partner. The release does not give individual cast or crew credits, the models or the terms of the partnership.

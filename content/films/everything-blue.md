@@ -17,11 +17,15 @@ imageSource: "https://x.com/kellyeld/status/2116180981992558997"
 discoveredAt: "2026-10-31"
 lastVerifiedAt: "2026-11-26"
 sources: [{"label": "Kelly Boesch — official music video (YouTube)", "url": "https://www.youtube.com/watch?v=XrYrYZv1gKM"}, {"label":"Original release","url":"https://x.com/kellyeld/status/2116180981992558997"}]
-production: [{"label":"Work-specific credits","detail":"Boesch credits her own lyrics, Suno for the song, Midjourney for images and VEO for animation. No exact versions are disclosed, and the generated voice is not assigned to an invented human singer.","source":"https://x.com/kellyeld/status/2116180981992558997"},{"label":"Unknown scope","detail":"Additional collaborators, complete crew, budget and detailed edit settings remain undisclosed.","source":"https://x.com/kellyeld/status/2116180981992558997"}]
+production: [{"label":"Work-specific credits","detail":"Boesch credits her own lyrics, Suno for the song, Midjourney for images and VEO for animation. No exact versions are given.","source":"https://x.com/kellyeld/status/2116180981992558997"},{"label":"Unknown scope","detail":"The release does not name other collaborators, crew, budget or edit settings.","source":"https://x.com/kellyeld/status/2116180981992558997"}]
 ---
 
-## Why this music video matters
+## About the video
 
-Blue operates as a rule for the whole performance world. In sampled playback, exaggerated sleeves and a small gold ornament stand against blue portrait paintings. Costume, objects and background imagery organise the song’s changing tableaux without requiring a conventional short-film plot.
+Blue runs through every part of Kelly Boesch's video for her original song: sculptural blue costume, portraiture and surreal performance spaces, with exaggerated sleeves and a small gold ornament set against blue portrait paintings.
 
-The complete 2:59 release extends Boesch’s practice of joining original lyrics to surreal fashion and movement. Its sustained concept qualifies it as a music video; the distinct Suno, Midjourney and VEO roles are preserved rather than replaced with the pipeline of another release. Original post, current playback and credited artwork were checked.
+The three-minute video continues Boesch's practice of joining her own lyrics to surreal fashion and movement.
+
+## How it was made
+
+Boesch wrote the lyrics and credits Suno for the song, Midjourney for the images and VEO for the animation. She does not give versions, other collaborators, a budget or edit settings.

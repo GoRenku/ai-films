@@ -20,14 +20,12 @@ sources: [{"label": "Joss Monzoni — original release", "url": "https://x.com/J
 production: [{"label": "Animation and introduction", "detail": "Monzoni says he used Director with Seedance in CapCut. The model version is not specified.", "source": "https://x.com/JossMonzoni/status/2100743750716653919"}]
 ---
 
-Monzoni introduces a comic pair: one reasonable mouse and one decidedly less reasonable companion. The original posted short runs approximately **1 minute 38 seconds**.
+## About the film
 
-## Why include this short
+Joss Monzoni introduces a comic pair: one reasonable mouse and one decidedly less reasonable companion. In just over a minute and a half, the comedy comes from the friction between their temperaments.
 
-It adds a different register to the filmmaker behind [The Fall](/films/the-fall/): a compact character comedy rather than an extended fantasy fable. The creative premise is the friction between personalities, giving viewers a specific dramatic relationship to follow.
+After the fantasy fable of [The Fall](/films/the-fall/), Monzoni turns here to compact character comedy.
 
-That makes it relevant to an artist’s developing body of work even at a modest length. The useful craft questions are how contrasting performances, pauses and reactions establish the pair, rather than how much spectacle fits into a short clip.
+## How it was made
 
-## Disclosed process
-
-The filmmaker’s reply identifies the animation and introduction workflow. It does not establish a complete toolchain, crew count, budget, voice credits or commercial-support arrangement. The Seedance version should remain unspecified unless Monzoni supplies it.
+In a reply to the release, Monzoni says he made the animation and the introduction with Director and Seedance in CapCut. He does not give the Seedance version, voice credits, crew or budget.

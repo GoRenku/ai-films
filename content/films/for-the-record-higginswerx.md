@@ -19,9 +19,12 @@ episodes: [{"number": 1, "title": "No Body, No Crime Scene: The Vilet Torrez Cas
 production: [{"label": "Documentary reconstruction", "detail": "The creator says the episode draws on trial and sentencing records and a 2020 appellate decision. The generated performers’ appearances are invented.", "source": "https://submit.chromaawards.com/watch/f5ff56e9-9732-4131-b4a8-e0679b5ce7d5"}, {"label": "Disclosed audio tool", "detail": "The creator names ElevenLabs without disclosing the exact model.", "source": "https://x.com/higginswerx/status/2120599387185586508"}]
 ---
 
-## Why this work matters
+## About the series
 
+For The Record is a true-crime documentary series by Higginswerx that reconstructs cases from court records. Its first episode, **No Body, No Crime Scene**, is built around the evidence and testimony in the Vilet Torrez case; the creator says it draws on trial and sentencing records and a 2020 appellate decision.
 
-Higginswerx builds the first episode around evidence and testimony in the Vilet Torrez case. The creator states that the visuals are a dramatization and that the generated performers’ appearances are invented. The distinction lets viewers separate the evidence being discussed from the pictures created to represent it.
+The creator states that the visuals are a dramatization and that the generated performers' appearances are invented.
 
-The Chroma entry credits Cherie Higgins and lists a running time of 33:53. Higginswerx names ElevenLabs without specifying an exact model or assigning it to individual voices.
+## How it was made
+
+The Chroma entry credits Cherie Higgins and lists a running time of 33:53. Higginswerx names ElevenLabs for the audio, without the exact model or which voices it made.

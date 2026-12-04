@@ -19,8 +19,12 @@ sources: [{"label": "DISRUPT AI Film Festival — complete film", "url": "https:
 production: [{"label": "Credits and tools", "detail": "The festival credits Jamin Tasker. It has not published other credits, the tools used or a production account. DISRUPT required generative AI to create the core creative elements, with conventional editing allowed for the final cut.", "source": "https://daiff.com.au/about"}]
 ---
 
-## Why this film matters
+## About the film
 
-Everything Soft won the Grand Prix, the top award of the second DISRUPT AI Film Festival in Melbourne, chosen from 487 submissions and 45 shortlisted films. In the festival's report, juror Tessa Conrad of TBWA\Worldwide picks it out as a hopeful film in a field drawn to dystopia, with gorgeous cinematography and art direction, blending a sense of reality with humanity.
+Everything Soft won the Grand Prix, the top award of the second DISRUPT AI Film Festival in Melbourne, chosen from 487 submissions and 45 shortlisted films. In the festival's report, juror Tessa Conrad of TBWA\Worldwide picks it out as a hopeful film in a field drawn to dystopia, praising its cinematography and art direction and the way it blends a sense of reality with humanity.
 
-The festival published the complete 4:20 film on its YouTube channel on the night of the awards. It has not published a synopsis, credits or a production account, and the tools Tasker used are not disclosed. DISRUPT is open only to filmmakers based in Australia.
+The festival published the complete four-minute film on its YouTube channel on the night of the awards. DISRUPT is open only to filmmakers based in Australia.
+
+## How it was made
+
+The festival credits Jamin Tasker and has not published a synopsis, other credits or the tools used. DISRUPT required generative AI for the core creative elements and allowed conventional editing for the final cut.

@@ -18,12 +18,13 @@ lastVerifiedAt: "2026-11-27"
 sources: [{"label": "Production Pi full release, chapters and credits", "url": "https://www.youtube.com/watch?v=4bfs8yqO9As"}, {"label": "Production Pi YouTube channel", "url": "https://www.youtube.com/@pipiecom"}]
 production: [{"label": "Writers and directors", "detail": "Written and directed by 이은하, 이소라 and 이학훈.", "source": "https://www.youtube.com/watch?v=4bfs8yqO9As"}, {"label": "Studio", "detail": "Produced by Production Pi (프로덕션 파이), a Korean video production company.", "source": "https://www.youtube.com/watch?v=4bfs8yqO9As"}, {"label": "Platform", "detail": "Described as an AI short film made with Higgsfield. The release does not name the models.", "source": "https://www.youtube.com/watch?v=4bfs8yqO9As"}, {"label": "Release", "detail": "Released with Korean, English and French subtitles and seven titled chapters.", "source": "https://www.youtube.com/watch?v=4bfs8yqO9As"}]
 ---
-## Why this film matters
+
+## About the film
 
 Jessica, a French backpacker heading for Cairns, escapes a suspicious man on an empty Australian highway and gets into the first car that stops. The kind family in the front seats are not human. Production Pi calls it a strange road trip between two kinds of stranger far from home, set in 2000s Australia, and asks who the real danger on that road turned out to be.
 
-Comedy built on a reveal needs the ordinary to look ordinary first. The release's chapter list moves from a phone call from her mother to the suspicious driver, the friendly family, an accident on the highway, a repair shop, the reveal and the way home, a clear seven-part structure for a seven-minute short.
+The release's seven chapters run from a phone call from her mother to the suspicious driver, the friendly family, an accident on the highway, a repair shop, the reveal and the way home.
 
 ## How it was made
 
-Three writer-directors share the credit, and the studio's first film, the paper-craft school comedy [FIX](/films/fix/), won awards at Lumara and Higgsfield. The release says Hitchhiking was made with Higgsfield and subtitled in Korean, English and French; the models have not been named. The studio also says it has won eight AI advertising competitions.
+Three writer-directors share the credit: 이은하, 이소라 and 이학훈. Production Pi, a Korean video production company, says the film was made with Higgsfield, and released it with Korean, English and French subtitles. The studio's first film, the paper-craft school comedy [FIX](/films/fix/), won awards at Lumara and Higgsfield, and the studio says it has won eight AI advertising competitions. The release does not name the models.
