@@ -8,8 +8,8 @@ lastVerifiedAt: "2026-09-17"
 sources: [{"label": "Official artist / studio", "url": "https://shiniku-movie.com/"}]
 ---
 
-## Why follow this artist
+## About the artist
 
-[The Living Corpse](/films/the-living-corpse/) connects an established horror source to a generated feature and a real theatrical release. Its unusually detailed official tool and voice credits make it a useful production reference.
+Takeshi Sone directed [The Living Corpse](/films/the-living-corpse/), a 68-minute generated feature adapted from Hideshi Hino's horror manga and produced by Hiroki Terai. It opened at Cinema Rosa in Japan on July 24, and won the Narrative Ultra Long Form (over 30 minutes) award at OMNI 1.5 Hyperphantasia.
 
-The important question is adaptation: how does the film translate a distinctive drawn world into movement, duration and voices without reducing that identity to a generic horror look?
+The official site credits the tools in detail, from ChatGPT for the screenplay to the video, image and audio tools behind each stage, and a voice cast that includes Junji Ito and Shiro Sano.

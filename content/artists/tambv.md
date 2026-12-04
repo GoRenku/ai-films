@@ -1,6 +1,6 @@
 ---
 title: "TAMBV"
-description: "Credited maker of GIRLS / DEMONS."
+description: "The maker of GIRLS / DEMONS, an animated short that brings romance and horror into one story."
 focus: "Animated horror"
 website: "https://linktr.ee/tambv"
 discoveredAt: "2026-11-06"
@@ -8,6 +8,8 @@ lastVerifiedAt: "2026-11-06"
 sources: [{"label": "Official film or programme", "url": "https://higgsfield.ai/@tambv/projects/girls-demons"}, {"label": "Official festival award", "url": "https://higgsfield.ai/contests/higgsfield-global-film-festival"}]
 ---
 
-## Why follow this work
+## About the artist
 
-[GIRLS / DEMONS](/films/girls-demons/) is a starting point for following TAMBV’s filmmaking. The creator uses romance and horror in the same animated story. Its 1990s visual reference is part of how the project positions that shift in tone.
+TAMBV made [GIRLS / DEMONS](/films/girls-demons/), an animated short of almost eight minutes that brings romance and horror into the same story. Drawing on 1990s anime, it explores trust and desire against a neon nightlife backdrop.
+
+GIRLS / DEMONS received an Honorable Mention at the Higgsfield Global Film Festival. The complete film plays on the creator's Higgsfield project page.

@@ -8,8 +8,8 @@ lastVerifiedAt: "2026-11-23"
 sources: [{"label": "Kling AI — REDLINE credits", "url": "https://www.youtube.com/watch?v=S-1kzYWAQ6c"}, {"label": "Kling AI — REDLINE behind the scenes", "url": "https://www.youtube.com/watch?v=DFdnCgdZUaE"}]
 ---
 
-Stephane Benini wrote and directed [REDLINE](/films/redline-stephane-benini/), a Kling AI Original made with Kling 4.0. He was also one of the credited image and animation artists on PJ Ace's [Sky Line Heist](/films/sky-line-heist/), alongside REDLINE's post and VFX lead Bruno Detante.
+## About the artist
 
-## Why follow this artist
+Stephane Benini wrote and directed [REDLINE](/films/redline-stephane-benini/), an 11-minute street-racing drama made with Kling 4.0 as a Kling AI Original. Kling's release says the aim was to keep the human reason people race at the centre of the film, alongside the speed and the risk. In Kling's behind-the-scenes video, Benini describes using Kling 4.0 for the high-speed racing sequences.
 
-Racing is a demanding test for generated video: speed, consistent cars and readable geography. REDLINE is his first credited film as writer-director in the catalogue. His own channel and portfolio have not yet been identified.
+He was also one of the credited image and animation artists on PJ Ace's [Sky Line Heist](/films/sky-line-heist/), alongside REDLINE's post and VFX lead Bruno Detante.

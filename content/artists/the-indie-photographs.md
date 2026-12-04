@@ -10,8 +10,8 @@ lastVerifiedAt: "2026-11-02"
 sources: [{"label": "Complete AMRIT release, credits and linked profiles", "url": "https://www.youtube.com/watch?v=Eaw6e0amc_E"}, {"label": "Chroma Awards submission and credits", "url": "https://watch.chromaawards.com/submission/61e60806-bb7d-48f9-961d-f13a8e4e3314"}]
 ---
 
-## Why follow this filmmaker
+## About the studio
 
-[AMRIT](/films/amrit/) won first place in Chroma Awards Season 1's Horror & Thriller category. It is a Hindi-language horror short built on a reversal of fear and laughter. The Chroma submission presents it as an Indie Cut production in association with XSNRG, directed, photographed and edited by Bharat, with Bharat Parmar, Nimish Choubey and Aashish Bansal credited as AI artists.
+The Indie Photographs is an Indian YouTube channel and production label, also known as The Indie Cut. [AMRIT](/films/amrit/) is a Hindi-language horror short built around a reversal: an evil that feeds on fear meets people who answer it with laughter. The Chroma submission presents it as an Indie Cut production in association with XSNRG, directed, photographed and edited by Bharat, with Bharat Parmar, Nimish Choubey and Aashish Bansal credited as AI artists.
 
-The film's release lists an extensive set of tools and says it was made in seven days; both are the makers' own statements. The X profile is the one linked from that release description. No broader filmography was verified.
+AMRIT won first place in Film - Horror & Thriller at Chroma Awards Season 1. The release lists the tools used, and the makers say they made the film in seven days.

@@ -10,8 +10,8 @@ lastVerifiedAt: "2026-10-24"
 sources: [{"label": "Original AFTERIMAGE release and full description", "url": "https://www.youtube.com/watch?v=gsRYIwc35wk"}, {"label": "Creator profile linking teallyplus", "url": "https://x.com/Teallyz"}, {"label": "Released song and musician credit", "url": "https://open.spotify.com/track/4KW9QxJuZnJbXbjZD51fLE"}]
 ---
 
-## Why follow this creator
+## About the project
 
-Teally’s public foxbat persona provides a recognisable centre for **[AFTERIMAGE](/films/afterimage/)**. A recurring performer, a shared red-lit world and featured community identities give the song a setting that can sustain attention across its full length. The work is included for that complete authored concept, rather than because a particular generator was used.
+Teally is a foxbat persona and music project. The **Teallyz** profile on X links the **teallyplus** YouTube channel, and the songs are credited to Teallyz.
 
-The **Teallyz** profile links the **teallyplus** YouTube channel; the creator-linked song is credited to **Teallyz**. These identities establish a public authorship chain without inventing a legal name or human vocalist. The maker calls AFTERIMAGE a first AMV and names ChatGPT/Grok broadly. Exact versions, production departments and total crew are unknown; featured personas are not automatically collaborators making the film.
+[AFTERIMAGE](/films/afterimage/) gives the foxbat persona a stage, rooms and an ensemble for a song about the presence someone leaves behind, set in a shared red-lit world. The video brings in a community of public personas, among them Skyebrows, LouieVerse, NightwayFantasy and OcNo. Teally calls it a first AMV, made with ChatGPT and Grok.

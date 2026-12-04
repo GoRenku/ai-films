@@ -8,8 +8,8 @@ lastVerifiedAt: "2026-11-02"
 sources: [{"label": "AI for Good 2026 winner announcement", "url": "https://aiforgood.itu.int/plastic-erosion-wins-the-ai-for-good-film-festival-2026-with-utility-and-the-homo-sapiens-family-taking-second-and-third/"}, {"label": "Official festival credits", "url": "https://aiforgood.itu.int/ai-for-good-film-festival/"}]
 ---
 
-## Why follow these filmmakers
+## About the filmmakers
 
-ITU credits **Yifei Li and Zheng Bao**, working in China, as directors of [PLASTIC EROSION](/films/plastic-erosion/), the winner of the AI for Good Film Festival 2026. Their film puts an environmental argument into one image, plastic fish passing through the food chain to the plate.
+**Yifei Li and Zheng Bao**, working in China, directed [PLASTIC EROSION](/films/plastic-erosion/), in which a fish made of plastic travels the same route as food: caught by a fisherman, sold at market, prepared in a kitchen and served on a plate. They told the festival they started from a question: where does discarded plastic eventually go?
 
-The festival page is the verified credit source. A 2025 Korean award for a work of the same title credited to Li Yifei is noted on the film page; no personal portfolio or social handle was confirmed.
+The film was the overall winner of ITU's AI for Good Film Festival 2026, chosen from more than 1,300 submissions.

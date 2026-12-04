@@ -8,8 +8,8 @@ lastVerifiedAt: "2026-11-09"
 sources: [{"label": "AIFJ official programme", "url": "https://aifilm.jp/program_en.html"}, {"label": "AIFJ finalist and selection catalogue", "url": "https://www.aifilm.jp/nominations_en.html"}, {"label": "AIFJ official awards", "url": "https://www.aifilm.jp/#award-winners-2026"}]
 ---
 
-## Why follow this artist
+## About the artist
 
-Lo Re’s first generative narrative adapts a local folk belief. His choice to work in the western gives it a familiar structure while retaining the story’s Sicilian setting.
+Vincenzo Lo Re is a Sicilian director and the founder of Neolithic Evolution. [The Finding](/films/the-finding/), his first generative narrative, adapts a local folk belief: in Sicily, a hidden treasure brings a bargain with the Devil back into force. Lo Re tells the story as a western while keeping its Sicilian setting.
 
-[Film in the catalogue](/films/the-finding/).
+The Finding won the GRAND PRIX at AI Film Festival Japan 2026.

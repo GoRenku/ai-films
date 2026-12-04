@@ -8,9 +8,11 @@ lastVerifiedAt: "2026-12-02"
 sources: [{"label": "Original studio channel", "url": "https://www.youtube.com/@ThousandWordsFilmS"}, {"label": "Studio world and creature catalogue", "url": "https://thousandwordsfilms.com/"}, {"label": "The River Mother original", "url": "https://www.youtube.com/watch?v=J_G18bb0Izs"}, {"label": "The Clay Legion Episode 1 original release", "url": "https://www.youtube.com/watch?v=lD-m_MHcokA"}, {"label": "The Red Wolf original release", "url": "https://www.youtube.com/watch?v=iwbPRja7wyQ"}, {"label": "The King's Wolf original release", "url": "https://www.youtube.com/watch?v=aRoyUZaHWdE"}, {"label": "The Obsidian Dragon original release", "url": "https://www.youtube.com/watch?v=FeHF6gw2VZA"}, {"label": "The Arena Calf original release", "url": "https://www.youtube.com/watch?v=cOvTTAaAKOA"}]
 ---
 
-Thousand Words FilmS builds stories around people whose livelihoods depend on how they treat unfamiliar creatures. [The River Mother](/films/the-river-mother/) ties that question to a ferry crossing, while [The Samruk Keeper](/films/the-samruk-keeper/) tests it through a bird whose feathers have monetary value. [The Tall Beasts](/films/the-tall-beasts/) and [The Wulver’s Gift](/films/the-wulvers-gift/) explore protection and exploitation in different settings.
+## About the studio
 
-The studio’s published catalogue describes designing creatures before making scenes and presents the Reedlands through maps and creature concepts. Its original releases identify generated visuals and voices. Individual creative credits, exact tools, crew size and budget remain undisclosed.
+Thousand Words FilmS builds stories around people whose livelihoods depend on how they treat unfamiliar creatures. [The River Mother](/films/the-river-mother/) is set around a ferry crossing, and [The Samruk Keeper](/films/the-samruk-keeper/) around a bird whose feathers have monetary value. [The Tall Beasts](/films/the-tall-beasts/) and [The Wulver’s Gift](/films/the-wulvers-gift/) explore protection and exploitation in different settings.
+
+The studio's published catalogue describes designing creatures before making scenes, and presents the Reedlands through maps and creature concepts. Its original releases say the visuals and voices are generated.
 
 ## The Clay Legion
 
@@ -18,7 +20,7 @@ The studio’s published catalogue describes designing creatures before making s
 
 ## The Red Wolf
 
-[The Red Wolf](/films/the-red-wolf/), released November 22, is the studio's longest film in the catalogue at just under 43 minutes: a 1909 adventure on a Brazilian plateau built around a giant version of the maned wolf. Its description separates the real animal from the film's invention and cites a scientific study of the species.
+[The Red Wolf](/films/the-red-wolf/), released November 22, runs just under 43 minutes: a 1909 adventure on a Brazilian plateau built around a giant version of the maned wolf. Its description separates the real animal from the film's invention and cites a scientific study of the species.
 
 ## The King's Wolf
 
@@ -30,7 +32,7 @@ The studio’s published catalogue describes designing creatures before making s
 
 ## Leave the Pup
 
-[Leave the Pup](/films/leave-the-pup/), released November 29, is a quieter 31-minute drama set in Connemara in 1902, about a widow who asks her village to stop helping a stranded seal pup so its mother can return. The studio describes it as having no music score, only natural sound and voices, and grounds the premise in real grey seal behaviour and a local seal-ancestry belief recorded in 1684.
+[Leave the Pup](/films/leave-the-pup/), released November 29, is a 31-minute drama set in Connemara in 1902, about a widow who asks her village to stop helping a stranded seal pup so its mother can return. The studio describes it as having no music score, only natural sound and voices, and grounds the premise in real grey seal behaviour and a local seal-ancestry belief recorded in 1684.
 
 ## The Obsidian Dragon
 

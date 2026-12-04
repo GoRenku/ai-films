@@ -9,8 +9,8 @@ lastVerifiedAt: "2026-11-02"
 sources: [{"label": "Complete Devoured and credits", "url": "https://www.youtube.com/watch?v=MAO8iAid3PI"}, {"label": "WAIFF 2026 prize list", "url": "https://worldaifilmfestival.com/prize-list/"}, {"label": "Profile of Heui Song Son and the project", "url": "https://brunch.co.kr/@jisungmin/166"}]
 ---
 
-## Why follow this filmmaker
+## About the filmmakers
 
-Summer Pause (여름방학) is the production credit on [Devoured](/films/devoured/), directed, written and edited by Eun Young Lee and Heui Song Son. The omnibus turns everyday Korean city spaces into body horror and won the AI micro-series category at WAIFF Seoul and at the 2026 Cannes finale.
+Summer Pause (여름방학) is the production banner of Eun Young Lee and Heui Song Son, who directed, wrote and edited [Devoured](/films/devoured/). The omnibus of four very short pieces turns everyday Korean city spaces, a dental clinic, a butcher's, a laundromat and a fish market, into body horror. It won the AI micro-series category at WAIFF Seoul and Best AI Micro-Series at the World AI Film Festival's 2026 finale in Cannes.
 
-Son has described the project as an attempt to bring body horror to AI and to replace effects work that would usually need a large crew; those are his own claims. Further work by the pair is not covered here, and no social accounts are guessed.
+Son has described the project as a way to bring body horror to AI, and says AI let the two of them do effects work that would usually need a large crew.

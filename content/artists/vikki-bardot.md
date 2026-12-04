@@ -9,10 +9,8 @@ website: "https://mubi.com/en/us/films/dreamt-by-another"
 sources: [{"label": "Film credits and director account", "url": "https://www.milliyetsanat.com/haberler/diger/yapay-zekanin-gordugu-insanin-unuttugu-dunya/59741"}, {"label": "Dreamt by Another — MUBI", "url": "https://mubi.com/en/us/films/dreamt-by-another"}, {"label": "Post Truth — official credits", "url": "https://antalyaff.com/en/page/movies_new?movie=gercek-otesi"}]
 ---
 
-**Vikki Bardot**, also known as Gizem Avcıoğlu, directs **A Woman Asleep** and is a credited co-writer of [Post Truth](/films/post-truth/). Her earlier **Dreamt by Another** has a MUBI listing describing an allegory about becoming real, identity and memory.
+## About the artist
 
-## Why follow this filmmaker
+**Vikki Bardot**, also known as Gizem Avcıoğlu, is an artist and filmmaker. She directs **A Woman Asleep**, and co-wrote [Post Truth](/films/post-truth/), a feature-length essay documentary about information overload and how unstable truth has become, with its director Alkan Avcıoğlu. Her earlier **Dreamt by Another** has a MUBI listing describing an allegory about becoming real, identity and memory.
 
-These works make synthetic imagery part of their subject: what it means to see, remember and exist. That is a distinctive direction for AI filmmaking, where the production medium can shape an argument or a subjective experience.
-
-Her film page records credited collaborators and attributed production disclosures. A personal X profile and current region-specific playback for the MUBI short were not verified.
+In these works synthetic imagery is part of the subject: what it means to see, remember and exist.

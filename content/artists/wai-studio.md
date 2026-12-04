@@ -8,8 +8,8 @@ lastVerifiedAt: "2026-11-02"
 sources: [{"label": "Chroma Awards submission and credits", "url": "https://watch.chromaawards.com/submission/9788c894-2e28-41ef-a330-8557bccd6e93"}, {"label": "Complete Garden of Kin release", "url": "https://www.youtube.com/watch?v=d_MuOuxTaMU"}]
 ---
 
-## Why follow this studio
+## About the studio
 
-WAI Studio produced [Garden of Kin](/films/garden-of-kin/), a Lunar New Year's Eve comedy in which a family drinking game turns into an airing of grievances. It won first place in Chroma Awards Season 1's Comedy & Mockumentary category. The credits name director Yang Xuan, screenwriter Li Yinqian and art directors Li Ting and Huang Chao, with a four-person voice cast and pingtan music. Much of the film's comedy rests on dialogue and dialect, an unusual emphasis for AI shorts.
+WAI Studio is a Chinese AIGC studio. It produced [Garden of Kin](/films/garden-of-kin/), a comedy set on the first Lunar New Year's Eve after a mother's death, in which a family drinking game during a power cut turns small talk into old grievances. Much of its comedy rests on dialogue and dialect. The credits name director Yang Xuan, screenwriter Li Yinqian and art directors Li Ting and Huang Chao, with a four-person voice cast and pingtan music.
 
-The film is available on the Richin YouTube channel, which also hosts WAI Studio-branded commissions; that channel is used here as the public release source. Who runs it and the studio's wider portfolio were not verified.
+Garden of Kin won first place in Film - Comedy & Mockumentary at Chroma Awards Season 1. It is on the Richin YouTube channel, which also carries WAI Studio-branded commissions.

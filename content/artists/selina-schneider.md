@@ -8,8 +8,8 @@ lastVerifiedAt: "2026-11-19"
 sources: [{"label": "Official film and director credit", "url": "https://opusfilmawards.com/invite/checkmate"}, {"label": "AI LIVE’s discussion of Checkmate", "url": "https://theailiveshow.com/episodes/137-we-watched-the-450k-winning-ai-film-where-lies-show-on-your-face/"}, {"label": "OPUS official results", "url": "https://opusfilmawards.com/winners"}]
 ---
 
-## Why follow this filmmaker
+## About the artist
 
-Selina Schneider’s [Checkmate](/films/checkmate-selina-schneider/) turns chess into a sustained music-video motif. AI LIVE’s November 17 programme discusses its power games, marble interiors and recurring visual scheme, giving a concrete account of its directorial concept.
+Selina Schneider directed [Checkmate](/films/checkmate-selina-schneider/), a 1:38 music video built around chess: power staged through pieces, poses and the space between characters, set among marble interiors. AI LIVE discussed its power games, marble interiors and recurring visual scheme in its November 17 programme.
 
-The OPUS programme credits Schneider and a 1:38 runtime; its official results award Best AI Music Video. A separate song-artist credit and detailed production stack have not been established from these sources. No similarly named professional profile has been assumed to be this director.
+Checkmate won Best AI Music Video at the 2026 OPUS Film Awards. Schneider's release says the video was made with Suno and Seedance.

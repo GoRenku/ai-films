@@ -17,12 +17,10 @@ discoveredAt: "2026-09-17"
 lastVerifiedAt: "2026-10-22"
 ---
 
-Seol Woo-in, also credited in English as Wooin Seol, directed **Steelay** with Ainos Studio. The film was presented to the press in Seoul in September 2026.
+## About the artist
 
-## Why follow this artist
+Seol Woo-in, also credited in English as Wooin Seol, directed **Steelay** with Ainos Studio, a feature-length South Korean science-fiction action film made with generative AI. It was presented to the press in Seoul in September 2026.
 
-The project brings the demands of feature-length action into an AI production workflow. Its production account is worth following alongside the eventual public release; reported methods do not establish the finished film’s quality.
+## October 21 — in cinemas
 
-## October 22 — theatrical access
-
-[Steelay](/films/steelay/) now has an official Megabox opening date of **October 21** and a 90-minute listing. The producer’s early-2027 sequel target in a direct Chosun interview remains an announced plan, not another completed release.
+[Steelay](/films/steelay/) opened at Megabox on **October 21**, listed at 90 minutes. In an interview with Chosun, the producer said a sequel is planned for early 2027.

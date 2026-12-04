@@ -1,6 +1,6 @@
 ---
 title: "Skye Freeman / Skyebrows"
-description: "A creator revisiting an animated frontier world through a complete released song and action-driven imagery."
+description: "A musician and creator making animated music videos, from the frontier world of Stellorado to the dance edit Vibe Check."
 focus: "Animated music videos and recurring worlds"
 x: {"url": "https://x.com/Skyebrows", "label": "Skye Freeman / Skyebrows on X", "source": "https://www.youtube.com/watch?v=s9f9oa3Ae6c"}
 discoveredAt: "2026-10-13"
@@ -9,18 +9,14 @@ sources: [{"label": "Stellorado — official artist-channel release", "url": "ht
 website: "https://www.youtube.com/@skyebrows"
 ---
 
-The original X release identifies **Skye Freeman / Skyebrows** and links the same **Stellorado** video published on the official artist channel. A pinned creator comment describes returning to an earlier anime concept, rather than announcing a completed television series.
+## About the artist
 
-## Why follow this creator
-
-[Stellorado](/films/stellorado/) combines an animated frontier world with a released song and tightly staged action. Reusing an existing world gives the musical work a visual identity beyond an interchangeable sequence of generated shots.
-
-The checked release identifies Skyebrows as the music artist and releasing creator. It does not provide a reconciled individual crew list or exact model inventory, so none is borrowed from unrelated uploads.
+**Skye Freeman** releases music and videos as **Skyebrows**. [Stellorado](/films/stellorado/), published on the official artist channel and shared on X, sets a Skyebrows song in an animated frontier world with staged action. A pinned comment describes it as a return to an earlier anime concept.
 
 ## November 1 — Can’t Avoid Malfoid
 
-[Can’t Avoid Malfoid](/films/cant-avoid-malfoid/) adds a complete Halloween fan music video, with EustaceTheEuseful and Korgamiai acknowledged as collaborators. Its recurring character and performance staging extend the catalogue’s music-video coverage. Individual task assignments and exact models remain unknown for this work; Korgamiai’s separate fight-generation account is not a substitute.
+[Can’t Avoid Malfoid](/films/cant-avoid-malfoid/) is a Halloween fan music video starring the returning Malfoid character. Skyebrows thanks EustaceTheEuseful and Korgamiai for their help on it.
 
 ## November 4 — Vibe Check
 
-[Vibe Check](/films/vibe-check/) is a complete 2:11 dance/DJ music-video edit, re-uploaded to correct a frame-rate issue. Skye credits Grok and Claude, around fifteen iterations and human revisions to musical landings. The public brief preserves native clip speed while coordinating cuts and effects with the song; exact versions and the upscaler remain unknown.
+[Vibe Check](/films/vibe-check/) is a 2:11 dance and DJ music video. Skye credits Grok and Claude, about fifteen iterations and revisions by hand to where the music lands. The brief kept each clip at its native speed and timed the cuts and effects to the song.
