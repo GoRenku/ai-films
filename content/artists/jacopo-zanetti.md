@@ -9,8 +9,8 @@ lastVerifiedAt: "2026-10-28"
 sources: [{"label": "Official filmmaker portfolio", "url": "https://jaiostudios.com/"}, {"label": "Explicit directing and identity credit", "url": "https://x.com/jaiostds/status/2115146370713550873"}, {"label": "What’s the Job complete original", "url": "https://www.youtube.com/watch?v=h4vhk7bvnnM"}, {"label": "The Twin Earth complete original", "url": "https://www.youtube.com/watch?v=rxEnjG6GjfM"}, {"label": "Official AAIFF result", "url": "https://www.aaiff.ai/"}]
 ---
 
-**Jacopo Zanetti** publishes as **Jaio / Jaiostudios**. His official portfolio, original directing credit and linked channel establish those aliases without relying on a similar account name.
+**Jacopo Zanetti** is a filmmaker and visual designer who also publishes as **Jaio / Jaiostudios**.
 
-[What’s the Job?](/films/whats-the-job/) and [The Twin Earth](/films/the-twin-earth/) share an interest in people living under rules they did not choose. One uses a surreal comic fable of assigned roles; the other makes a duplicate planet a test of a society's capacity to accept an alternative. The connection is thematic, rather than a claim that the films share every model or collaborator.
+[What’s the Job?](/films/whats-the-job/) and [The Twin Earth](/films/the-twin-earth/) share an interest in people living under rules they did not choose. The first is a surreal comic fable about a world that keeps people waiting for a role; in the second, a perfect twin of Earth appears in the sky and holds up a mirror to the society that finds it.
 
-AAIFF's original results confirm What’s the Job as its Best Visual winner. The older Twin Earth supplies a clearly divided generation and finishing inventory, while the newer release names finishing and music sources without exact generation models. Preserving that difference makes the body of work useful to follow without inventing a fixed house pipeline.
+The Astana AI Film Festival named What’s the Job its Best Visual winner. For The Twin Earth, Zanetti set out each tool by its part in the work, from Midjourney frames and Kling clips to the DaVinci Resolve edit; for What’s the Job he names the finishing and music sources.

@@ -8,8 +8,6 @@ lastVerifiedAt: "2026-11-23"
 sources: [{"label": "DISRUPT 2026 winners", "url": "https://daiff.com.au/2026-winners"}, {"label": "QWERTY — festival upload", "url": "https://www.youtube.com/watch?v=Nz3eRKj5QdI"}]
 ---
 
-Jonathan Heath made [QWERTY](/films/qwerty-jonathan-heath/), which won Best Short Film at the second DISRUPT AI Film Festival in Melbourne in November 2026. The festival is open only to filmmakers based in Australia.
+## About the artist
 
-## Why follow this artist
-
-This is the first of Jonathan Heath's work to reach the catalogue. Their own channel, portfolio and other films have not yet been identified, and the festival has not published a biography.
+Jonathan Heath made [QWERTY](/films/qwerty-jonathan-heath/), which won Best Short Film at the second DISRUPT AI Film Festival in Melbourne in November 2026. The festival, which is open only to filmmakers based in Australia, published the complete three-minute film on its YouTube channel.

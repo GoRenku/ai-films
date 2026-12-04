@@ -8,6 +8,8 @@ lastVerifiedAt: "2026-11-16"
 sources: [{"label": "GRAB AI STUDIO", "url": "https://www.grabaistudio.com/"}, {"label": "Warsaw Glitch director and writing credit", "url": "https://warsawglitch.com/press/winner-the-gift"}]
 ---
 
-## Why follow this artist
+## About the artist
 
-Her writes and directs animated shorts through GRAB AI STUDIO. <em>The Gift</em> uses the relationship between a woman and a dog to carry a story about attachment and loss.
+Junho Her is a Seoul filmmaker who writes and directs animated shorts through his studio, GRAB AI STUDIO, often about people and their animals. [The Gift](/films/the-gift-junho-her/) follows a woman's everyday bond with a dog in a story about care and loss, and won at Warsaw Glitch.
+
+[WARM](/films/warm-junho-her/), made for the Higgsfield Talent Contest, follows a grandmother, her little dog and the bark of the dog behind the fence, a sound that comes to mean being held.

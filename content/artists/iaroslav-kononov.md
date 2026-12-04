@@ -26,12 +26,8 @@ x:
   }
 ---
 
-## Why follow this artist
+## About the artist
 
-Kononov's **Dark Paradise** is worth studying for the connection between finished film and working process. The project provides an 82-minute narrative alongside publicly offered production boards. That makes questions about references, iteration and shot construction more concrete than a list of favorite models.
+Iaroslav Kononov, who works as Yaroflasher, made **[Dark Paradise](/films/dark-paradise/)**, an 82-minute feature about a couple who sign up to a system promising emotional harmony and discover what its manufactured paradise costs. He describes it as a solo production made in a month.
 
-The creator describes the film as a solo production made in a month. Treat that as his account of the work, not an independently audited productivity benchmark. Feature length establishes sustained production; it does not by itself establish successful storytelling.
-
-## What to look for
-
-The useful question is whether the underlying references and decisions remain legible across a scene and across the film. The FlashBoards case study lists 21 boards and 2,085 items, including prompts, stills and footage. Item counts are not equivalent to finished shots. The linked X account is the **production tool's account**, not a verified personal account for Kononov.
+He has opened up the work behind it. His FlashBoards site offers the film's production boards: 21 boards and 2,085 items, including prompts, stills and footage, so readers can follow the references and iterations behind its scenes. The X link below belongs to FlashBoards, the production tool.

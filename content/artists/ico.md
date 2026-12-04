@@ -8,8 +8,8 @@ lastVerifiedAt: "2026-11-19"
 sources: [{"label": "Unplug’s project announcement and ICO credit", "url": "https://prtimes.jp/main/html/rd/p/000000013.000126202.html"}, {"label": "OPUS official results", "url": "https://opusfilmawards.com/winners"}]
 ---
 
-## Why follow this filmmaker
+## About the artist
 
-ICO develops a character-led fantasy in [PRAY TO GACHA](/films/pray-to-gacha/). The capsule-toy collector ALO gives its surreal world an emotional starting point: attachment to objects and a desire for connection. Unplug describes the project as a joint development with ICO.
+ICO is the Japanese filmmaker behind [PRAY TO GACHA](/films/pray-to-gacha/), a character-led fantasy developed jointly with the studio Unplug. Its hero, ALO, collects capsule toys, and his attachment to his figurines opens a strange world about loneliness and the wish for connection.
 
-The completed 22:48 film received the OPUS Grand Prix on November 14. That award establishes the festival result; the earlier project announcement does not by itself establish playback of the completed cut.
+The completed 22:48 film received the OPUS Grand Prix on November 14.

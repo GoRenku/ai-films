@@ -17,14 +17,12 @@ sources:
   ]
 ---
 
-## Why follow this artist
+## About the artist
 
-Olivos describes his direction of **The Black Box** as a continuous responsibility: narrative, characters, environments, atmosphere, light and composition. The interesting standard is that each shot should belong to the same world and contribute to the story.
+John Olivos directs [The Black Box](/films/the-black-box/), a miniseries made with Magnific, which backs and promotes the production. Its hero, Kendrick Robinson, enters a lethal fighting league to pay for his sister's treatment.
 
-The released ten-minute installment provides a more substantial test of that standard than a trailer. Its five credited creative roles also make the collaboration visible. Magnific backs and promotes the production, so it belongs here as a studio-supported narrative experiment, not as evidence of an unaided solo director.
+Olivos describes his direction as one continuous responsibility, covering narrative, characters, environments, atmosphere, light and composition, so that every shot belongs to the same world and moves the story on. The ten-minute first episode credits five people in creative roles, and Magnific reports a three-day turnaround.
 
-Our reason for following Olivos is that declared relationship between story and visual continuity. The film's production speed is a maker claim; further episodes will provide a better test of sustained authorship.
+## November 24 — Episode 2, The Favor
 
-## Episode 2
-
-The second episode, **The Favor**, was released on November 24. Its credits give Olivos the original idea and art direction and list him as one of three AI visual artists. Iván Jiménez, previously the generative editor, takes over direction, editing, score and sound design, and Laura Posada is credited as writer. The series now credits a director other than Olivos, while he keeps responsibility for its look.
+The second episode, **The Favor**, was released on November 24. Its credits give Olivos the original idea and art direction and list him as one of three AI visual artists. Iván Jiménez, previously the generative editor, takes over direction, editing, score and sound design, and Laura Posada is credited as writer. Olivos now shapes the series' look while a new director takes the helm.

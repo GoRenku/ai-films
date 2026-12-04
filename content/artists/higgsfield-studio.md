@@ -9,10 +9,8 @@ lastVerifiedAt: "2026-09-26"
 sources: [{"label": "Higgsfield — original full release", "url": "https://x.com/higgsfield/status/2103565160610972101"}, {"label": "Studio project brief and production breakdown", "url": "https://higgsfield.ai/ja/@higgsfield.studio/projects/passport-rush"}, {"label": "Studio — eight production lessons", "url": "https://x.com/higgsfield_ai/status/2103570077325095208"}]
 ---
 
-Higgsfield Studio is the releasing studio behind **Passport Rush**. This profile credits the studio account, not an unidentified individual director. Its own project brief describes animators, an in-house color artist, a composer and manually finished sound; individual names and the total team size were not established from the sources reviewed.
+## About the studio
 
-## Why follow this studio
+Higgsfield Studio is the in-house studio of the Higgsfield platform, and the team behind [Passport Rush](/films/passport-rush/): a young woman reaches the airport without her passport and races across town to fetch it, through police pursuits, ninjas and ever less likely obstacles.
 
-The useful evidence is the relationship between a complete story and the decisions behind it. Passport Rush uses a missed-flight deadline to organize escalating action, while its published breakdown explains where human animation and editing were needed to control movement and comic timing. It also documents failures rather than presenting every generated shot as a success.
-
-Higgsfield sells the production platform used for the film. The breakdown is therefore a commercially interested first-party account, not an independent performance benchmark.
+The studio's project brief describes a team of animators, an in-house color artist, a composer and sound finished by hand. Its published breakdown explains where human animation and editing shaped the movement and comic timing, and it is open about the shots that failed along the way. Higgsfield also makes the platform the film was produced on.

@@ -8,6 +8,6 @@ lastVerifiedAt: "2026-10-27"
 sources: [{"label": "Explicit song and video authorship", "url": "https://www.youtube.com/watch?v=ANC1u4df9q4"}, {"label": "Maker channel explains The_Bloooop connection", "url": "https://www.youtube.com/@HydeSynister"}]
 ---
 
-**HydeSynister** is the credited song and video creator of [One Foot Out](/films/one-foot-out/). His personal channel explicitly directs larger projects to **The_Bloooop**, connecting the maker to the release without treating those two identities as a separately verified human cast.
+**HydeSynister** wrote the song and made the video for [One Foot Out](/films/one-foot-out/). His personal channel points to **The_Bloooop** for his larger projects, and the video premiered there.
 
-The work uses a returning performer and a named cameo ensemble to sustain an emotional song rather than presenting an isolated generation. Its Seedance 2.5 disclosure is specific to the release. Music models, individual vocal performers, complete crew and total costs remain unknown. No X handle is assigned merely because the same name appears as a YouTube mention.
+The video follows a man caught between two lives, with a returning performer and an ensemble of cameos from community personas carrying the song. He made it with Seedance 2.5.

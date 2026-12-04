@@ -13,22 +13,20 @@ x:
 sources: [{"label": "Wonder TV — filmmaker profile", "url": "https://tv.wonderstudios.com/creator/joss-monzon"}, {"label": "Joss Monzoni — The Fall release and credits", "url": "https://x.com/JossMonzoni/status/2083529712475771000"}, {"label": "KARMA — original release", "url": "https://x.com/JossMonzoni/status/2108719172582826207"}, {"label": "Official OPUS nomination", "url": "https://opusfilmawards.com/invite/the-fall"}]
 ---
 
-Joss Monzoni, also credited as Joss Monzon, is a Canada-based creative director and AI producer. Wonder TV describes a career spanning more than 30 years in advertising, brand storytelling and visual production.
+## About the artist
 
-## Why follow this artist
+Joss Monzoni, also credited as Joss Monzon, is a Canada-based creative director and AI producer. Wonder TV describes a career of more than 30 years in advertising, brand storytelling and visual production.
 
-[**The Fall**](/films/the-fall/) gives his work a clear narrative entry point: an animated fable with an inherited duty, a catastrophic loss and a quest to repair it. That dramatic structure makes it a useful addition to a collection concerned with authored films.
+[**The Fall**](/films/the-fall/) is an animated fable about an inherited duty, a catastrophic loss and a quest to put it right: when the keeper of a valley's protective flame loses it, his son sets out to recover it. Monzoni credits himself for the writing, direction and art, and names his tools publicly.
 
-The craft question is how one creative voice connects writing, art direction, narration and music. Monzoni credits himself for writing, direction and art, and publicly identifies his tools. Those disclosures make the work worth following beyond its release; they do not establish that every production task was performed alone.
+## Grimble & Wobbles
 
-## A comic counterpart
+[Grimble & Wobbles](/films/grimble-and-wobbles/) introduces two mice with contrasting temperaments in a compact animated comedy. Monzoni [names Director with Seedance in CapCut](https://x.com/JossMonzoni/status/2100743750716653919) as the workflow for its animation and introduction.
 
-[Grimble & Wobbles](/films/grimble-and-wobbles/) introduces two mice with contrasting temperaments in a compact animated comedy. Monzoni [identifies Director with Seedance in CapCut](https://x.com/JossMonzoni/status/2100743750716653919) as the workflow for its animation and introduction; he does not specify a model version.
+## October 10 — KARMA
 
-## A turn towards horror
-
-[**KARMA**](/films/karma/) was released on October 10, 2026. The complete short uses a two-button choice as its horror premise. Its competition context and currently undisclosed production details are recorded separately from his earlier films.
+[**KARMA**](/films/karma/), released on October 10, 2026, turns to horror with a spare premise: two buttons, and one wrong choice. Monzoni says he made it for the AI Horror Film Competition run by Curious Refuge and Epidemic Sound.
 
 ## October 26 — The Fall nominated at OPUS
 
-[The Fall](/films/the-fall/) is an **official Best AI Animation nominee** at the 2026 OPUS Film Awards. The [festival's own page](https://opusfilmawards.com/invite/the-fall) confirms the film, creator and category. Its solo-project biography is attributed to that listing, and the November 14 London ceremony remains forthcoming. No award win is claimed.
+[The Fall](/films/the-fall/) is an **official Best AI Animation nominee** at the 2026 OPUS Film Awards, ahead of the November 14 ceremony in London. The [festival's page](https://opusfilmawards.com/invite/the-fall) describes it as a solo project.

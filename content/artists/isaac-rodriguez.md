@@ -8,10 +8,8 @@ lastVerifiedAt: "2026-12-02"
 sources: [{"label": "Original filmmaker portfolio", "url": "https://isaacrodriguez.ai/"}, {"label": "Original series release list", "url": "https://www.youtube.com/@isaacrodriguez88/videos"}, {"label": "Writing, direction and production credit", "url": "https://www.youtube.com/watch?v=fm2R-urixM8"}, {"label": "Reign of Atlantis Episode 1", "url": "https://www.youtube.com/watch?v=BlZg0rDNvFU"}]
 ---
 
-## Why follow this filmmaker
+## About the artist
 
-[The House of Amun](/films/house-of-amun/) develops Tutankhamun’s reign across ten released chapters, moving between the royal household, priesthood and army. Rodriguez’s original portfolio identifies him as an AI video director and lists commercial work separately from this narrative project.
-
-The feature trailer credits writing, direction and production to Rodriguez. That identifies creative responsibility without assuming he performed every production task. Individual voice actors, exact models and the total crew remain undisclosed in the checked series releases. The announced November 25 feature version is a milestone to verify, not a completed release claim.
+Isaac Rodriguez is an AI video director who makes long-form drama series alongside his commercial work, which his portfolio lists separately. [The House of Amun](/films/house-of-amun/) follows Tutankhamun's reign across ten chapters, moving between the royal household, the priesthood and the army. The feature trailer credits the writing, direction and production to Rodriguez, and on November 25 he published the season as a single feature-length film.
 
 On December 1 he began a second series, [Reign of Atlantis](/films/reign-of-atlantis/), an invented epic about a kingdom whose power rests on a crystal of forgotten origin. Its 24-minute first episode is the longest single chapter he has released.

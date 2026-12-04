@@ -10,10 +10,8 @@ lastVerifiedAt: "2026-10-22"
 sources: [{"label": "Original creator and collaborator biographies", "url": "https://www.10xcinema.com/about"}, {"label": "Original release catalogue", "url": "https://www.youtube.com/@JeffSynthesized/videos"}, {"label": "Official festival results", "url": "https://www.austinaifilmfestival.com/"}]
 ---
 
-## Why follow this filmmaker
+## About the artist
 
-[Blurred Horizon](/films/blurred-horizon/) establishes a sustained anthology rather than a collection of isolated experiments. Jeff Synthesized writes across its different worlds, and the releases identify other directors where applicable. Keeping Eike Swoboda’s and Lion El Aton’s credits visible makes the project’s authorship more useful to follow than treating a channel name as every crew role.
+Jeff Synthesized, who also goes by Jeff T. Thomas, is a writer and filmmaker whose site describes a practice spanning writing, editing and finishing. His main project is [Blurred Horizon](/films/blurred-horizon/), a six-episode science-fiction anthology about the bargains people make with technology. He writes across its different worlds, and other directors, including Eike Swoboda and Lion El Aton, take on individual episodes. His site names Y3RT as a writer and producer collaborator.
 
-The original site describes a filmmaking practice spanning writing, editing and finishing. It also identifies Y3RT as a writer/producer collaborator, without establishing a per-episode credit for every release. The public profile uses Jeff T. Thomas as an alias.
-
-His earlier standalone short [Newton's Cradle](/films/newtons-cradle/), released on January 1, 2025, won the Frontier Award at the first HKUST AI Film Festival in Hong Kong. MindPods’ October 17 Austin AI Film Festival award adds exhibition context; it is not this journal’s judgment of the complete film. [The Gifted’s earlier Future Vision result](/journal/2026-09-28-future-vision-results/) is already covered. The October 20 Roadster chase upload is an isolated action scene with no complete narrative established by its sparse description, so it does not become another film card.
+The anthology's episode MindPods won Feature Film at the Austin AI Film Festival, announced on October 17. His earlier standalone short [Newton's Cradle](/films/newtons-cradle/), released on January 1, 2025, won the Frontier Award at the first HKUST AI Film Festival in Hong Kong, and [The Gifted won the Future Vision XPRIZE](/journal/2026-09-28-future-vision-results/), with backing towards a feature.

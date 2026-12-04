@@ -1,6 +1,6 @@
 ---
 title: "Jacques Edouard"
-description: "Credited maker of Napoléon III, le prix de l'audace."
+description: "Maker of Napoléon III, le prix de l'audace, a historical documentary that won WAIFF’s Best AI Feature Film."
 focus: "Historical documentary"
 website: "https://bonnepioche.fr/fr/productions/2040-napoleon-iii-le-prix-de-laudace/"
 discoveredAt: "2026-11-06"
@@ -8,6 +8,6 @@ lastVerifiedAt: "2026-11-06"
 sources: [{"label": "Official film or programme", "url": "https://bonnepioche.fr/fr/productions/2040-napoleon-iii-le-prix-de-laudace/"}, {"label": "Official festival award", "url": "https://worldaifilmfestival.com/prize-list/"}]
 ---
 
-## Why follow this work
+## About the artist
 
-[Napoléon III, le prix de l'audace](/films/napoleon-iii-le-prix-de-laudace/) is a starting point for following Jacques Edouard’s filmmaking. The festival’s Best AI Feature Film award brings historical reconstruction into the same programme as synthetic fiction. Bonne Pioche lists the production as a documentary series. The film link points to the cut published by WAIFF.
+Jacques Edouard made [Napoléon III, le prix de l'audace](/films/napoleon-iii-le-prix-de-laudace/), a historical documentary about Napoléon III from the French production company Bonne Pioche, which lists the production as a documentary series. A 53-minute cut won Best AI Feature Film at the World AI Film Festival, which has published it in full.

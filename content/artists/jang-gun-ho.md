@@ -8,6 +8,8 @@ lastVerifiedAt: "2026-11-06"
 sources: [{"label": "BIFAN programme and filmmaker credit", "url": "https://www.bifan.kr/eng/bifan/history_program_view.asp?pk_seq=8022&sc_year=2025"}, {"label": "BIFAN official awards", "url": "https://www.bifan.kr/eng/community/comm01_view.asp?actEvent=view&pk_seq=90841&sc_board_seq=1"}]
 ---
 
-## Why follow this artist
+## About the artist
 
-[Confession](/films/confession/) is a starting point for following Jang Gun-ho’s work with AI in narrative filmmaking. Jang places a humanoid in the recognisably human ritual of confession. The programme describes grief and faith as the means of testing how the character understands its own emotions.
+Jang Gun-ho made [Confession](/films/confession/), which places a humanoid inside the very human ritual of confession: grieving, it comes to a church seeking absolution. In BIFAN's programme description, grief and faith are how the character comes to understand its own emotions.
+
+The 13-minute film screened in BIFAN's Bucheon Choice AI Films programme in 2025 and received a Jury's Special Mention.

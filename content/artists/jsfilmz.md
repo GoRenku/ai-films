@@ -15,6 +15,8 @@ sources:
     url: "https://www.youtube.com/watch?v=nKiaMMDbObI"
 ---
 
-## Why follow this artist
+## About the artist
 
-Solina’s portfolio spans real-time animation, virtual cinematography and genre shorts. In [DEADRISE](/films/deadrise/), his interest in lighting becomes a storytelling constraint. He sets the rescue aboard a shadowy ship, where how much the audience can see is part of how the horror works. His release notes make the move from virtual production to generative video legible by identifying the model, the production window and the sound editor.
+Jae Solina makes virtual shorts as JSFILMZ, and his portfolio spans real-time animation, virtual cinematography and genre films. He also documents the tools and production decisions behind them.
+
+[DEADRISE](/films/deadrise/) turns a rescue at sea into horror: a ship's crew pulls a woman from the water, then begins to lose control of the vessel as crewmates disappear. Solina sets it aboard a shadowy ship, where how much the audience can see is part of how the fear works. His release notes trace his move from virtual production to generative video: he reports making the film in five days with Seedance 2.5, and credits Johan Sugarev for sound editing.

@@ -9,16 +9,16 @@ lastVerifiedAt: "2026-10-11"
 sources: [{"label": "Javi Lopez — release and making-of", "url": "https://x.com/javilopen/status/2100962091565760617"}, {"label": "Nemoris — official pilot and credits", "url": "https://www.youtube.com/watch?v=I5gQXbhkdpk"}, {"label": "Theoretically Media — direct production interview", "url": "https://www.youtube.com/watch?v=OxxRcagqbHU"}]
 ---
 
-Javi Lopez created [**Backrooms Nemoris: It Eats Light**](/films/backrooms-nemoris/), the pilot of a planned ten-episode anthology produced by Magnific. The official release credits him as creator; his accompanying account identifies his writing and DaVinci Resolve editing.
+## About the artist
 
-## Why follow this artist
+Javi Lopez created [**Backrooms Nemoris: It Eats Light**](/films/backrooms-nemoris/), the pilot of a planned ten-episode anthology produced by Magnific. The official release credits him as creator, and his own account of the film describes writing it and editing it in DaVinci Resolve.
 
-Lopez’s account gives sound unusual prominence in a field often discussed through images alone. He describes shaping reverberation, placement and layers of sound to make spaces feel coherent and unsettling. That makes the pilot a useful entry point for examining how an authored world is established across both picture and sound.
+Sound is at the heart of how he talks about the work. He describes shaping reverberation, placement and layers of sound so that the spaces feel coherent and unsettling, building the world through picture and sound together.
 
-His plan to recruit voice performers, a colorist, VFX artists and a sound designer for future episodes is also worth tracking. These are intended collaborators, not verified credits for the released pilot. The question for the series is how its visual and acoustic identity develops as production expands.
+For future episodes he plans to bring in voice performers, a colorist, VFX artists and a sound designer.
 
-## The work between generation and a finished episode
+## October 8 — from generation to a finished episode
 
-In the [October 8 Theoretically Media interview](https://www.youtube.com/watch?v=OxxRcagqbHU), Lopez distinguishes manual prompt construction from agentic automation, and explains why continuous handheld sequences are harder to salvage than coverage assembled from separate cuts. He confirms his own grading and layered DaVinci Resolve sound work. The [film’s expanded process notes](/films/backrooms-nemoris/) link the relevant sections.
+In an [October 8 Theoretically Media interview](https://www.youtube.com/watch?v=OxxRcagqbHU), sponsored by Magnific, Lopez compares building prompts by hand with agentic automation, and explains why continuous handheld sequences are harder to salvage than coverage assembled from separate cuts. He describes grading the film himself and building its layered sound in DaVinci Resolve. The [film's page](/films/backrooms-nemoris/) links the relevant sections.
 
-His account makes an editorial point concrete: selecting, cutting and rebuilding sound are substantial parts of the film, even when the pictures originate in generation. Magnific sponsors the interview; its promotional product tour is kept separate from verified pilot tools.
+In his telling, selecting, cutting and rebuilding the sound are a large part of the film, even when the pictures begin as generations.

@@ -8,8 +8,8 @@ lastVerifiedAt: "2026-11-09"
 sources: [{"label": "AIFJ official programme", "url": "https://aifilm.jp/program_en.html"}, {"label": "AIFJ finalist and selection catalogue", "url": "https://www.aifilm.jp/nominations_en.html"}, {"label": "AIFJ official awards", "url": "https://www.aifilm.jp/#award-winners-2026"}]
 ---
 
-## Why follow this artist
+## About the artist
 
-Int.Lab works across composition and editing. In Rain, dance and an incidental meeting make movement and timing part of the drama.
+Int.Lab works across film and music, composing and editing as well as directing. Its ten-minute [TOKYO STORIES『TOKYO 雨/RAIN』](/films/tokyo-stories-rain/), part of the Tokyo Stories series, brings together a visitor sheltering from the rain and a ballet student in a Tokyo café, and lets dance and a small chance encounter carry the drama.
 
-[Film in the catalogue](/films/tokyo-stories-rain/).
+AI Film Festival Japan awarded it BEST AI MOVIE at its 2026 edition.

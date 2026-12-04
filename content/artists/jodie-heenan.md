@@ -8,8 +8,8 @@ lastVerifiedAt: "2026-11-02"
 sources: [{"label":"Filmmaker website and portfolio","url":"https://jodieheenan.com/"},{"label":"Creator channel","url":"https://www.youtube.com/@jodieheenan"},{"label":"Guardians of the Burrow — current full upload","url":"https://www.youtube.com/watch?v=--YF2APF_Oc"},{"label":"Official OMNI 1.5 Hyperphantasia results","url":"https://www.omnifilmfestival.com/hyperphantasia"}]
 ---
 
-## Why follow this filmmaker
+## About the artist
 
-OMNI credits **Jodie Heenan (Australia)** with [Guardians of the Burrow](/films/guardians-of-the-burrow/), its short-form documentary winner at OMNI 1.5 Hyperphantasia. Her release notes are unusually specific about method: documentary framing rules, hundreds of generated images corrected against reference photography, and an open acknowledgement of remaining glitches.
+Jodie Heenan is an Australian art director and motion designer. Her website describes more than two decades across animation, feature-film VFX, broadcast design and graphics, now applied to commercial campaigns and narrative films made with generative AI, and much of her channel is commercial work.
 
-Her website describes more than two decades across animation, feature-film VFX, broadcast design and graphics, now applied to commercial campaigns and narrative films made with generative AI; much of her channel is commercial work. Her channel also cites wins at the AI International Film Festival, which have not been checked here. No X profile is linked from her site, so none is listed.
+[Guardians of the Burrow](/films/guardians-of-the-burrow/) is a wildlife documentary about a tarantula and a tiny frog that share a burrow, with every animal generated. Her release notes are specific about method: documentary framing rules, hundreds of generated images corrected against reference photography, and an open account of the glitches that remain. OMNI named it the short-form documentary winner at OMNI 1.5 Hyperphantasia, and her channel lists further wins she reports at the AI International Film Festival.

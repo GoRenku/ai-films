@@ -10,32 +10,26 @@ lastVerifiedAt: "2026-10-27"
 sources: [{"label": "Original music-video release", "url": "https://www.youtube.com/watch?v=40kUdtNVLyE"}, {"label": "Creator announcement", "url": "https://x.com/javif4_/status/2109314007899259255"}, {"label": "Creator project and credits", "url": "https://javiexmachina.com/"}, {"label": "Public process and development versions", "url": "https://javiexmachina.com/process/"}, {"label": "a 1959 reimagining original release", "url": "https://www.youtube.com/watch?v=QrYwaNhsGwE"}, {"label": "Complete FREE MONDAY", "url": "https://www.youtube.com/watch?v=peCHJBtkeKU"}, {"label": "Making-of and credits", "url": "https://javiexmachina.com/freemonday?v=2"}, {"label": "PUT THE CHIP IN original release", "url": "https://www.youtube.com/watch?v=YdibWsjsT5E"}]
 ---
 
-Publishing as **javiexmachina**, Javier Fan presents a connected music-video practice rather than an isolated generation test. His project site credits **javier** for direction and editing and **slopdiva** for the song on **I’M YOUR SLOP (I’M YOUR ART)**. The original channel’s October 11 release runs **4:07**. Slopdiva is a credited project identity; the checked sources do not establish a separate human performer.
+## About the artist
 
-## Why follow this artist
+Javier Fan publishes as **javiexmachina** and makes music videos that share characters, songs and worlds. His project site credits **javier** for direction and editing and **slopdiva** for the song on [I’M YOUR SLOP (I’M YOUR ART)](/films/im-your-slop/), released on his [original channel](https://www.youtube.com/watch?v=40kUdtNVLyE) on October 11 and running **4:07**.
 
-The interesting decision is selection. His public process compares musical versions at specific timestamps, plans pictures against the song and reuses characters from **ANYDAY NOW** and **PERMANENT UNDERCLASS**. A domestic image—a woman washing dishes beside a television—is connected to a synthetic diva wearing a mask of her own face. That gives the work an authored relationship between ordinary labour, performance and artificial identity.
+Much of his process is about choosing. He compares versions of a song at specific timestamps, plans pictures against the music and brings back characters from **ANYDAY NOW** and **PERMANENT UNDERCLASS**. In I’M YOUR SLOP, a woman washing dishes beside a television is linked to a synthetic diva wearing a mask of her own face, setting ordinary labour against performance and artificial identity.
 
-The site also shows practical interfaces for a shot sheet, a used/unused clip library, version comparison and frame-accurate edit decisions. These are concrete ways to organize judgment. They are not evidence that code independently supplied the final artistic choices.
+His site also shows the tools he built to organise those choices: a shot sheet, a library of used and unused clips, version comparison and frame-accurate edit decisions.
 
-## Disclosed tools, with version boundaries
+## Tools and process
 
-The [public process page](https://javiexmachina.com/process/) names **Suno** for songs and **Claude** for cutting and mixing tests, then presenting versions on a web page for the creator to listen and decide. It names **Midjourney** for images and describes AI motion without identifying a specific video model. Exact tool versions and the complete final-release tool inventory remain unknown.
-
-That page documents an earlier **3:23 development edit**, while the released video is 4:07. The release announcement and current project site also give different counts of generated and selected clips. Their scopes are not reconciled, so neither set is presented as an audited final production total. Development-page counters are not final-film credits or measured efficiency gains.
-
-## Watch the work
-
-[I’M YOUR SLOP](/films/im-your-slop/) is now listed in the collection as a music video ([original channel release](https://www.youtube.com/watch?v=40kUdtNVLyE)), rather than labeled a completed narrative short. The expanded release description and linked process were checked; this profile does not claim complete critical viewing or a verified total crew.
+The [public process page](https://javiexmachina.com/process/) names **Suno** for songs and **Claude** for cutting and mixing trial versions and presenting them on a web page, where he listens and decides. It names **Midjourney** for images and describes AI motion without naming a video model or tool versions. The page follows an earlier **3:23 development edit** of the video.
 
 ## October 22 — a 1959 reimagining
 
-[ANY DAY NOW — The Robots in 1959](/films/any-day-now-1959/) is a complete 4:20 recasting of the automation song in a retrofuturist blues world. The original channel and creator thread establish a new version, rather than the short excerpt seen in earlier updates. Its slop.cc contest context is disclosed, while the September version’s clip counts and models stay attached to that earlier cut.
+[ANY DAY NOW — The Robots in 1959](/films/any-day-now-1959/) recasts his automation song as retrofuturist blues, in a complete 4:20 version made as a contest entry. It is a new version of the song's September video.
 
-## October 27 — FREE MONDAY completed
+## October 27 — FREE MONDAY (FOREVER)
 
-[FREE MONDAY (FOREVER)](/films/free-monday/) now has a complete original release, superseding the earlier previews. The detailed making-of keeps human direction, musical selection and frame alignment visible: **Claude, Suno, Midjourney and CapCut** have stated roles, while the video model remains unspecified. The page's 3:06 / four-or-five-day figures are distinguished from the current approximately 3:13 player and are not presented as audited totals.
+[FREE MONDAY (FOREVER)](/films/free-monday/) now has a complete release, after shorter previews. His detailed making-of keeps the human decisions in view: direction, choosing between song takes and aligning frames. He gives **Claude, Suno, Midjourney and CapCut** each a stated role, and describes four to five days of work. The video model is not named.
 
 ## November 22 — PUT THE CHIP IN
 
-[PUT THE CHIP IN (TELEPATHY)](/films/put-the-chip-in/) turns brain-chip telepathy into a retro-futurist pop number. The announcement credits Suno and slopcannontv without stating their roles.
+[PUT THE CHIP IN (TELEPATHY)](/films/put-the-chip-in/) turns brain-chip telepathy into a retro-futurist pop number. The announcement credits Suno and slopcannontv.
