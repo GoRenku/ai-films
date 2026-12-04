@@ -8,6 +8,6 @@ festivals: ["future-vision-xprize"]
 sources: [{"label": "Lopez — narrative planning", "url": "https://x.com/javilopen/status/2102194031241412678"}, {"label": "XPRIZE — official finalists", "url": "https://fvxp.moonshots.com/"}, {"label": "Puhm — credited trailer", "url": "https://www.youtube.com/watch?v=spQleIK5dLI"}]
 ---
 
-**Backrooms Nemoris** now includes Lopez’s explanation of how its mysteries are planned across episodes. He intends details in the pilot to connect to later events, with viewers discovering the answers through clues. The remaining series is still a plan.
+Javi Lopez has explained how the mysteries of **Backrooms Nemoris** are planned across episodes. He intends details in the pilot to connect to later events, with viewers finding the answers through clues. The rest of the series is still to come.
 
-**Verena Puhm** joins the filmmaker collection. Her **Nobody Dies on Mars** is an official Future Vision XPRIZE top-five finalist scheduled for September 25, with a publicly available, named-team trailer. We link that trailer from her profile without presenting it as a completed film.
+**Verena Puhm** joins the collection. Her **Nobody Dies on Mars** is one of the five official finalists of the Future Vision XPRIZE, which screens on September 25, and its trailer is public and credits the full team. Her profile links to it.

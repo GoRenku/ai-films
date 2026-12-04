@@ -13,6 +13,6 @@ sources:
   ]
 ---
 
-Fountain 0 announced the September 16 rental release of **Odysseus: The Fall**. The collection now marks it as available to watch and uses the release announcement’s 150-minute runtime.
+Fountain 0 announced the September 16 rental release of **Odysseus: The Fall**, a 150-minute feature according to the announcement. It is now available to watch.
 
-For Ash Koosha, it follows _Dreams of Violets_. The useful development is repeat feature production across different subjects. The artistic result remains a separate question for audiences and critics.
+It is Ash Koosha’s second feature, after _Dreams of Violets_, on a different subject.

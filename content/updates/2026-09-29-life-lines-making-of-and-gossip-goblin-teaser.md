@@ -7,6 +7,6 @@ artists: ["christopher-fryant", "zack-london"]
 sources: [{"label": "Life Lines — making-of", "url": "https://x.com/cfryant/status/2104622387194896635"}, {"label": "Gods Don’t Give Gifts — first teaser", "url": "https://x.com/Gossip_Goblin/status/2104599338471374983"}]
 ---
 
-[Life Lines](/films/life-lines/) now has a fuller production record, including Cate Bligh’s editing and sound work and Fryant’s reference-building process. The disclosures explain how the team connected generated shots through consistent characters, set information, color and sound.
+Christopher Fryant has shared how [Life Lines](/films/life-lines/) was made, including Cate Bligh’s editing and sound work and his own process for building references. The team kept generated shots connected through consistent characters, set information, color and sound.
 
-[Gods Don’t Give Gifts](/films/gods-dont-give-gifts/) has its first official teaser. The feature remains forthcoming; the preview does not establish a completed public release or bookable screenings.
+[Gods Don’t Give Gifts](/films/gods-dont-give-gifts/) has its first official teaser. The feature itself is still to come.

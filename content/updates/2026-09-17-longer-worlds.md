@@ -17,6 +17,4 @@ sources:
   ]
 ---
 
-Two projects put longer-form production in view. **Beyond Wukong** is available as an episodic series; **Steelay** has reached a press screening ahead of its planned theatrical release.
-
-Their release stages differ, so the collection labels them separately. Neither a planned season nor a future theatrical date is counted as a completed public release.
+Two projects bring longer-form work into the collection. **Beyond Wukong** is available as an episodic series. **Steelay** has had a press screening ahead of its planned theatrical release.

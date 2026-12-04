@@ -1,14 +1,14 @@
 ---
 title: "BOSS joins the journal; HAYDON heads to Venice"
-description: "A documented independent feature and an official October festival screening listing."
+description: "An independent feature with a production diary, and an October festival screening in Venice."
 date: "2026-10-04"
 films: ["boss", "haydon"]
 artists: ["jenny-krakovsky", "lucas-sabean"]
 sources: [{"label": "Krakovsky original film overview", "url": "https://jennykrakovsky.com/"}, {"label": "BOSS original announcement", "url": "https://x.com/jennykrakovsky/status/2103106925495832587"}, {"label": "BAIFF official programme", "url": "https://programme.baiff.eu/"}]
 ---
 
-**BOSS** and **Jenny Krakovsky** join the collection with the creator's poster, verified X profile and original production diary. The record distinguishes the initial 30-day goal from the longer finishing schedule and separates a theatrical announcement from verified cinema bookings. Missing optional production details do not prevent inclusion.
+**BOSS** and **Jenny Krakovsky** join the collection with her poster, her X profile and her original production diary. She set out to make the feature in 30 days, and finishing it took longer. She has also announced a theatrical release.
 
-**HAYDON: Patron Saint of the Obsessed** has a new audience-facing milestone: BAIFF lists Lucas Sabean's feature in its October 13 afternoon programme in Venice. The film page links the official schedule and notes that it remains subject to updates.
+**HAYDON: Patron Saint of the Obsessed**, Lucas Sabean’s feature, is listed by BAIFF for the afternoon of October 13 in Venice. The film page links the official schedule, which may still change.
 
-Both developments concern sustained filmmaking beyond a standalone clip: bringing a feature through finishing and presenting long-form work to a festival audience. Neither announcement substitutes for a critical review of the complete film.
+Both stories are about features: one brought through to its finish, the other reaching a festival audience.

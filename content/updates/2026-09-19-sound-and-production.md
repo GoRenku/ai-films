@@ -7,6 +7,6 @@ artists: ["javi-lopez", "ash-koosha"]
 sources: [{"label": "Lopez — production account", "url": "https://x.com/javilopen/status/2100962091565760617"}, {"label": "Nemoris — official release", "url": "https://www.youtube.com/watch?v=I5gQXbhkdpk"}, {"label": "Koosha — new disclosure", "url": "https://x.com/AshKoosha/status/2100897090884747697"}]
 ---
 
-**Backrooms Nemoris: It Eats Light** adds a complete 17-minute pilot and a new filmmaker to the collection. Javi Lopez’s breakdown emphasizes sound placement, mixing and editing alongside the generation process. The entry includes official artwork, a full-film link and the scope of his reported costs.
+**Backrooms Nemoris: It Eats Light** is a complete 17-minute pilot, and Javi Lopez joins the collection with it. His breakdown gives as much attention to sound placement, mixing and editing as to the generation itself. The film’s page has the official artwork, a link to the full film and the costs he reported.
 
-**Odysseus: The Fall** now includes Ash Koosha’s latest cost and likeness figures. The differing contributor counts and earlier funding disclosure remain visible, so an update does not erase unresolved distinctions in the production record.
+Ash Koosha has shared new figures on cost and likeness for **Odysseus: The Fall**. The film’s page also keeps his earlier funding disclosure and the different contributor counts given over time.
