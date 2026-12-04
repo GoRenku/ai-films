@@ -8,8 +8,6 @@ lastVerifiedAt: "2026-09-17"
 sources: [{"label": "Official artist / studio", "url": "https://aif.runwayml.com/"}]
 ---
 
-[A Face Only a Mother Could Love](/films/a-face-only-a-mother-could-love/) offers a concise entry point to Gaudette’s work.
+## About the artist
 
-## Why follow this artist
-
-The attraction is character comedy: what someone believes about himself can diverge from what the world sees. A film built on that gap needs expressive reactions and timing, not just continuity of appearance. AIF’s 2026 Grand Prix provides a reason to investigate the work; it is not a substitute for judging it on screen.
+Robert Gaudette conceived, wrote and produced [A Face Only a Mother Could Love](/films/a-face-only-a-mother-could-love/), an unlikely encounter in Paris built around loneliness and confidence, running just under eight minutes. AIF, Runway's AI Festival, lists it as its 2026 Grand Prix winner, and Gaudette has published the complete film on his own YouTube channel.

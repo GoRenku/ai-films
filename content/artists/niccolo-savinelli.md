@@ -8,10 +8,8 @@ lastVerifiedAt: "2026-10-15"
 sources: [{"label": "Creator portfolio and credits", "url": "https://niccolosavinelli.com/"}, {"label": "Original series", "url": "https://realista.tv/"}, {"label": "Official festival programme", "url": "https://programme.baiff.eu/"}]
 ---
 
-Niccolò Savinelli founded Realista and created [INFERNO — The Series](/films/inferno-the-series/). His portfolio combines direction, editing, music production and sound design. It also documents the 51-minute **Rottincuore** discofilm with Romina Falconi; that background is not evidence that Rottincuore was AI-generated.
+## About the artist
 
-## Why follow this creator
+Niccolò Savinelli is an Italian director, editor and composer. He founded **Realista** and created [INFERNO — The Series](/films/inferno-the-series/), its adaptation of Dante. His portfolio spans direction, editing, music production and sound design, and includes the 51-minute discofilm **Rottincuore** with Romina Falconi and collaborations with InVideo.
 
-Savinelli’s practice connects image construction with composition and sound. INFERNO makes that division unusually explicit: generated images sit alongside music and sound designed in the studio, rather than an undifferentiated claim that everything was generated.
-
-His portfolio separately identifies InVideo collaborations. Those commissions do not establish INFERNO’s exact generation models, budget or complete team. No personal X profile is verified by the checked sources.
+INFERNO pairs generated journeys through Hell with music and sound designed in the studio. Realista lists **Selva**, **Antinferno** and **Limbo** as available episodes, with further circles in production, and the series was in the programme of BAIFF in Venice on October 15.

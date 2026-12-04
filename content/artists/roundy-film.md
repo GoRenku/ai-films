@@ -15,8 +15,8 @@ sources:
     url: "https://www.youtube.com/watch?v=KRcIDCA71DI"
 ---
 
-## Why follow this studio
+## About the studio
 
-ROUNDY FILM keeps returning to the same territory, Korean soldiers and machines of war, and gives each short a different dramatic frame. [MINE](/films/mine-roundy-film/) is the most ambitious so far: an almost 18-minute thriller in which a Korean army captain tries to protect villagers in South Sudan who have seen a smuggling deal behind a fake gold mine.
+ROUNDY FILM is a Korean studio that keeps returning to the same territory, Korean soldiers and machines of war, and gives each short a different dramatic frame. [MINE](/films/mine-roundy-film/) is its longest so far: an almost 18-minute thriller in which a Korean army captain tries to protect villagers in South Sudan who have seen a smuggling deal behind a fake gold mine.
 
-Its channel also carries the 11-minute mecha short [MACHINE](/films/machine-roundy-film/), a kaiju short set on Seoul's Gangnam-daero and a two-episode drama about soldiers on a DMZ patrol who end up in another world. The studio credits itself as director and editor and tags Higgsfield. Individual names, models and budgets have not been disclosed.
+Its channel also carries the 11-minute mecha short [MACHINE](/films/machine-roundy-film/), a kaiju short set on Seoul's Gangnam-daero and a two-episode drama about soldiers on a DMZ patrol who end up in another world. The studio credits itself as director and editor and tags Higgsfield.

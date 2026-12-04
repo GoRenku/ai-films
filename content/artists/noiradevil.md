@@ -9,13 +9,11 @@ lastVerifiedAt: "2026-11-04"
 sources: [{"label": "Original creator release share", "url": "https://x.com/NoiraDEVIL/status/2117378363161506165"}, {"label": "Complete release and character credits", "url": "https://www.youtube.com/watch?v=57Bzpl21-KQ"}, {"label": "Not Going Down Today original release", "url": "https://www.youtube.com/watch?v=kqV6aSFvjvo"}]
 ---
 
-NoiraDEVIL identifies publicly as an AI music artist making anime worlds and cinematic stories. Its original X share links the same **[Upgraded 2](/films/upgraded-2/)** published on its official YouTube artist channel; no legal identity or separate human singer is assumed.
+## About the project
 
-## Why follow this project
+NoiraDEVIL describes itself as an AI music artist making anime worlds and cinematic stories, and releases its videos on its own YouTube artist channel.
 
-The complete song-video gives its synthetic performer a specific world and a conflict: a shutdown mechanism becomes a challenge to agency. Keeping Noira and four companions recognisable across the release makes character continuity serve the song. Its explicit character acknowledgements also preserve the community personas without inventing crew roles.
-
-The checked release does not disclose exact generation tools, a full team or costs. Those remain unknown rather than borrowed from neighbouring creators.
+[Upgraded 2](/films/upgraded-2/) gives its performer, Noira, a world and a conflict: with four companions she resists a shutdown system, and a built-in shutdown mechanism becomes a fight over control and choice. Noira and her companions stay recognisable across the whole song, and the release acknowledges the community personas behind the characters.
 
 ## November 22 — Not Going Down Today
 

@@ -13,6 +13,8 @@ sources:
     url: "https://www.youtube.com/watch?v=LA266VjsYNU"
 ---
 
-## Why follow this director
+## About the artist
 
-Park Chan-soo's [EVEN](/films/even-park-chan-soo/) is a compact genre exercise: a chase thriller about a man who walked past and a man who went much too far, told in under six minutes. He releases it with a full list of tools by role (Nano Banana Pro, Seedance 2, Suno 5.5, ElevenLabs and Premiere Pro), a separate score and a subtitled version, which makes it easy for readers to see how the pieces fit.
+Park Chan-soo is a Korean director. His [EVEN](/films/even-park-chan-soo/) is a chase thriller about a man who walked past and a man who went much too far, told in under six minutes. He released it on FILMLIKE, a YouTube channel set up for the film, with a subtitled version and the score as a separate track.
+
+Park credits the tools by role: Nano Banana Pro for images, Seedance 2 for video, Suno 5.5 for the score, ElevenLabs for sound effects and Premiere Pro for the edit.

@@ -8,8 +8,8 @@ lastVerifiedAt: "2026-11-02"
 sources: [{"label": "Filmmaker’s YouTube channel", "url": "https://www.youtube.com/@ryanlightbourn"}, {"label": "Black Thunder — complete original", "url": "https://www.youtube.com/watch?v=igM6WwgyMbA"}, {"label": "Official Lumara director credit", "url": "https://lumarafilmfestival.com/"}, {"label": "Satoshi Sunrise, presented by MoonPay", "url": "https://www.youtube.com/watch?v=BwPYuYo2aLw"}]
 ---
 
-## Why follow this filmmaker
+## About the artist
 
-Ryan Lightbourn's channel is built around one consistent idea: AI-generated films that look and play like 1980s fantasy and science-fiction adventures. [Black Thunder](/films/black-thunder/), Lumara's 2026 Serenissima Award winner, is the longest of them, released both as a complete film and as six numbered parts, alongside a theme song and an excerpt whose music the channel credits to him.
+Ryan Lightbourn's channel is built around one idea: AI-made films in the style of 1980s fantasy and science-fiction adventures. [Black Thunder](/films/black-thunder/), winner of Lumara's 2026 Serenissima Award, is the longest of them, a retro fantasy of bizarre creatures, outrageous heroes, cosmic mythology and dark comedy. He released it both as a complete film and as six numbered parts, alongside a theme song and an excerpt whose music the channel credits to him.
 
-Commercial context matters here: his channel also hosts **Satoshi Sunrise** (2026), titled as presented by MoonPay, which co-presents the Lumara festival. That earlier upload lists its models; they are not assumed to describe Black Thunder. No personal website or biography is established, and no social handle is added without a link from his own channel.
+His channel also carries **Satoshi Sunrise** (2026), presented by MoonPay, which co-presents the Lumara festival.

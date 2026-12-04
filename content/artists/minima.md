@@ -9,6 +9,8 @@ lastVerifiedAt: "2026-11-13"
 sources: [{"label": "SAC portfolio", "url": "https://sac.epoch-inc.jp/member/minima/"}, {"label": "Short Shorts Film Festival & Asia director profile", "url": "https://www.shortshorts.org/2026autumn/en/program/kusarabi/"}, {"label": "Creator screening announcement and release", "url": "https://x.com/minima_ai/status/2107391242732790072"}]
 ---
 
-## Why follow this artist
+## About the artist
 
-MINIMA’s experimental music practice informs how the images move. In [kusarabi](/films/kusarabi/), repetition and interruption carry meaning across both the invented language and the grotesque animation. The SAC portfolio documents a broader practice spanning music videos and experimental moving-image work.
+MINIMA is a Japanese composer and filmmaker. Their SAC portfolio covers experimental music, music videos, animation and other moving-image work.
+
+In [kusarabi](/films/kusarabi/), yōkai sing over a grotesque banquet in lyrics that mix Japanese, invented words and archaic sounds. MINIMA describes using repetition, texture and interruption to make the feast feel familiar and unsettling at the same time. The video is in the autumn 2026 programme of the Short Shorts Film Festival & Asia.

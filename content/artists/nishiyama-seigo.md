@@ -9,8 +9,8 @@ lastVerifiedAt: "2026-09-20"
 sources: [{"label": "Creator or studio release", "url": "https://x.com/jokigen_nishi/status/2099454338582401159"}, {"label": "Public profile", "url": "https://x.com/jokigen_nishi"}]
 ---
 
-Nishiyama Seigo describes himself on his public profile as a writer, producer and AI creator. In releasing **NiE**, he says he had two months of AI experience and no previous filmmaking experience.
+## About the artist
 
-## Why follow this artist
+Nishiyama Seigo describes himself as a writer, producer and AI creator. When he released his debut, [NiE](/films/nie/), he said he had two months of AI experience and no previous filmmaking experience.
 
-The debut has an identifiable narrative aim: a young woman’s attempt to escape a village that has chosen her for a religious role. That makes it an emerging filmmaker lead worth following without claiming an established filmography. The useful question is how setting and suspense serve her choices, rather than how quickly a beginner can generate images.
+The six-minute short follows a young woman who is chosen by her village's god for a religious role, and runs, setting her wish to escape against the claim her community makes on her. Nishiyama says he made it over about two weeks alongside his regular work.

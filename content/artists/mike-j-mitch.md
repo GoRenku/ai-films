@@ -10,14 +10,12 @@ sources: [{"label": "Official series and filmmaker biography", "url": "https://p
 alias: "Michael Mitchell"
 ---
 
-**Michael Mitchell**, professionally **Mike J Mitch**, is a director and producer identified by Phantom X’s official filmmaker biography. His creator-linked directory connects his X profile, channel and studio. The same public name already appears among the collection’s Echo Hunter production credits; this profile gives his own directing work a home.
+## About the artist
 
-## Why follow this filmmaker
+**Michael Mitchell**, who works as **Mike J Mitch**, is a director and producer. Phantom X's filmmaker biography introduces him, and his link directory connects his X profile, channel and studio. His name also appears among the production credits of Echo Hunter.
 
-[The Sage](/films/the-sage/) is a continuing western-horror series with eight episodes listed by its studio. Episode 7 gives a rescue a concrete deadline: a storm offers Elijah one night to free Aiyana and Ines, while another man inside the settlement complicates the plan.
-
-That is a substantial production problem across episodes: maintain an ensemble, a geography and a world’s rules while changing the immediate dramatic task. The original release credits Mitchell’s direction and names Invideo Agent Two. It does not make the platform itself the author or establish a complete inventory of underlying models.
+[The Sage](/films/the-sage/) is his continuing western-horror series for Phantom X. In Episode 7, a storm gives Elijah one night to free Aiyana and Ines, while another man inside the settlement complicates the plan. The release credits Mitchell's direction and names Invideo Agent Two.
 
 ## October 20 — The Other Side
 
-[The Sage](/films/the-sage/) now has eight episodes in Phantom X’s official catalogue. The complete **22:27 Episode 8** turns the aftermath of an escape into a disagreement about retreat and responsibility. Its original description explicitly credits Mike J Mitch’s direction and Invideo Agent Two; no complete underlying-model, crew or cost breakdown is supplied.
+[The Sage](/films/the-sage/) now has eight episodes in Phantom X's catalogue. **Episode 8**, which runs 22:27, turns the aftermath of an escape into a disagreement about retreat and responsibility. Its release again credits Mike J Mitch's direction and Invideo Agent Two.

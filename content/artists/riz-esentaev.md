@@ -9,10 +9,8 @@ lastVerifiedAt: "2026-11-04"
 sources: [{"label": "Studio direction credit and verified profile link", "url": "https://x.com/magnific/status/2117651914557145387"}, {"label": "Original complete film", "url": "https://www.youtube.com/watch?v=psDurxghQ8Q"}]
 ---
 
-**Riz Esentaev** is credited as writer and director of **[ALMA: The Nomad Saga](/films/alma-the-nomad-saga/)** by its original Magnific release. The studio's named-credit post links his **@space_riz** profile, which identifies him as Head of AI at Magnific Creative Hub.
+## About the artist
 
-## Why follow this filmmaker
+**Riz Esentaev** wrote and directed **[ALMA: The Nomad Saga](/films/alma-the-nomad-saga/)**, released by Magnific. The studio's credit post links his **@space_riz** profile, which identifies him as Head of AI at Magnific Creative Hub, the studio behind the film.
 
-ALMA builds its science-fiction premise around an orchard worker, an apple and Almaty before introducing its larger Kazakh Dinosaur Era world. That connection between a character's local attachment and speculative scale is the reason for inclusion. A named multidisciplinary team also makes its authorship more useful to examine than an unqualified claim of automatic film creation.
-
-The Creative Hub relationship and Magnific's platform support are disclosed. The release's differing AI-artist and sound credits are documented on the film page; no full crew count, exact model inventory or cost is guessed.
+ALMA starts with a young orchard worker from outside Almaty, an apple she keeps and the launch of a global teleportation network, then opens onto its larger world, the Kazakh Dinosaur Era, where nomadic life and dinosaurs coexist. The film credits a named team alongside Esentaev, including a creative director, a cinematographer, editors and producers, and was made with Magnific's platform support.

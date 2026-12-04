@@ -12,6 +12,8 @@ sources:
     url: "https://www.youtube.com/watch?v=BMLTQ0ouz1U"
 ---
 
-## Why follow this artist
+## About the artist
 
-Max Barskih created and edited [RESET](/films/reset-max-barskih/) on his own, with every frame, voice and sound generated and the direction kept in his hands. His stated aim is restraint: a film that holds a frame on two faces and lets the silence between lines carry the scene. That is a clear position on what generated film should try to do, and a reason to see whether he makes another.
+Max Barskih created and edited [RESET](/films/reset-max-barskih/) on his own: a science-fiction two-hander in which the last two rulers of Earth meet on the Moon to argue over a sentence already passed on their planet. Every frame, voice and sound was generated, and the direction, he says, stayed in his hands.
+
+In his director's statement he describes the film he set out to make as a quiet one: holding a frame on two faces and letting the silence between lines carry the scene.

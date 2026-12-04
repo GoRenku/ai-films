@@ -8,10 +8,8 @@ lastVerifiedAt: "2026-10-15"
 sources: [{"label": "Producer portfolio", "url": "https://redrockfilms.net/"}, {"label": "Broadcaster production statement", "url": "https://press.foxnews.com/2026/10/fox-nation-set-to-premiere-houdini-back-from-the-dead-marking-platforms-first-full-length-project-created-entirely-with-ai-generated-imagery"}, {"label": "Production collaborator", "url": "https://x.com/magnific/status/2110400677554123054"}]
 ---
 
-Red Rock Films is the production company credited for [Houdini: Back from the Dead](/films/houdini-back-from-the-dead/). Its public portfolio spans documentary subjects, with an AI practice described as serving reconstruction and archival work.
+## About the studio
 
-## Why follow this studio
+Red Rock Films is a documentary production company. Its portfolio spans documentary subjects, and it describes its AI practice as serving reconstruction and archival work.
 
-A reconstructed interview with a historical figure raises a concrete editorial question: how clearly can a film distinguish documented words, performed interpretation and synthetic appearance? That makes the production’s stated evidence and performance methods as important to follow as its images.
-
-This is a studio credit. An individual series director, complete cast and total production team have not been established from the checked release sources.
+It produced [Houdini: Back from the Dead](/films/houdini-back-from-the-dead/), a three-part documentary that reconstructs Harry Houdini as the subject of a present-day interview, launched on FOX Nation on October 14. According to FOX, people wrote the scripts with the support of archival research and expert review, and actors supplied the movement, cadence and performance before AI transformed their appearance. Magnific says it worked with Red Rock on the production.

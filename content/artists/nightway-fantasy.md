@@ -9,22 +9,20 @@ lastVerifiedAt: "2026-10-28"
 sources: [{"label": "Official channel and artist description", "url": "https://www.youtube.com/@NightwayFantasy/about"}, {"label": "in Humilitate — complete original and process", "url": "https://www.youtube.com/watch?v=lqiFBi34S_I"}, {"label": "Creator X profile", "url": "https://x.com/NightwayFantasy"}, {"label": "Pilot collective credits", "url": "https://www.youtube.com/watch?v=ptvj_nR78oU"}, {"label": "Next-episode announcement", "url": "https://x.com/NightwayFantasy/status/2112453540576981021"}, {"label": "RIFT Episode 2 complete release and credits", "url": "https://www.youtube.com/watch?v=TEILaDYhR3s"}, {"label": "Complete release and work-specific credits", "url": "https://www.youtube.com/watch?v=RfpLwwSwxUo"}]
 ---
 
-Nightway Fantasy identifies as a music artist and AI animator on its official YouTube channel and linked X profile. The project describes an interest in glitchcore, progressive metal and dark phonk. Its public artist identity is retained here; a legal name, human vocalist and additional crew are not established.
+## About the project
 
-## Why follow this project
+Nightway Fantasy is a music artist and AI animator, as its YouTube channel and X profile describe it, with an interest in glitchcore, progressive metal and dark phonk.
 
-[in Humilitate](/films/in-humilitate/) makes spiritual conflict a sustained animated world. Its stated movement from pride toward surrender is carried by figures, light and transformation across a complete song. Music, imagery and an emotional progression give a firmer reason for inclusion than the project’s separate short experiments.
-
-The release reports a text-to-video workflow without image references or keyframes, with most effects included in the generated designs. That is a specific formal constraint to follow over future work. It does not identify a particular model, prove character consistency automatically, or disclose how the music and voices were produced.
+[in Humilitate](/films/in-humilitate/) is a dark animated music video that follows a descent through pride and isolation toward humility and surrender. The release says it was made entirely with text-to-video, without image references or keyframes, and that most of the effects were built into the generated designs.
 
 ## A collaborative anime pilot
 
-NightwayFantasy is one of six collaborators explicitly credited on [Lyrian Chronicles RIFT](/films/lyrian-chronicles-rift/), an older July 3 pilot set in Lyr. This collaboration is recorded under the [credited team](/artists/lyrian-chronicles-team/), preserving the other makers and the underlying-world credit. The project’s October 20 announcement placed another episode a few days away; its subsequent release is documented below, without inferring a sole directing credit.
+Nightway Fantasy is one of six collaborators credited on [Lyrian Chronicles RIFT](/films/lyrian-chronicles-rift/), a pilot released on July 3 and set in the world of Lyr. The collaboration has its own page under the [credited team](/artists/lyrian-chronicles-team/), alongside the other makers and the credit for the world itself. On October 20 the project announced another episode a few days away.
 
 ## October 24 — RIFT Episode 2
 
-The complete **[36:48 Episode 2](https://www.youtube.com/watch?v=TEILaDYhR3s)** is now publicly playable. NightwayFantasy remains one of six named collaborators, rather than the presumed sole director. The release’s Seedance 2 tags do not establish use of the Krea2 / Seedance 2.5 pipeline shown in a separate recent dance experiment.
+The complete **[36:48 Episode 2](https://www.youtube.com/watch?v=TEILaDYhR3s)** is out, again credited to six named collaborators including NightwayFantasy. The release is tagged Seedance 2.
 
-## October 28 — a new complete release
+## October 28 — Imagine More
 
-[Imagine More](/films/imagine-more/) is a complete music-video release combining old and new footage around a song held since May. The maker names Grok Imagine, Krea 2, Seedance 2.0 / 2.5 and Suno. The cameo list remains distinct from the RIFT production team and from a human voice cast.
+[Imagine More](/films/imagine-more/) is a solo music video that combines old and new footage around a song held since May, about the history of creative tools and who gets to make and share imagined worlds. Creators from the community appear in it as credited cameos. The maker names Grok Imagine, Krea 2, Seedance 2.0 / 2.5 and Suno.

@@ -9,10 +9,8 @@ sources: [{"label": "Creator profile and portfolio", "url": "https://www.instagr
 alias: "Nickolay Shestak"
 ---
 
-## Why follow this artist
+## About the artist
 
-[The First Honest Day](/films/the-first-honest-day/) uses a visible transformation to put a newsreader under pressure. The interesting choice is to make the image-making capability carry the central question of the story: what happens when conduct becomes publicly legible on a person’s face?
+Nikolay Shestak is an actor, film director and AI director based in Riga. His YouTube channel describes earlier projects made with professional actors and cinematographers alongside AI-assisted scripting.
 
-Shestak identifies himself as an actor, film director and AI director based in Riga. His cross-linked YouTube channel describes projects made with professional actors and cinematographers alongside AI-assisted scripting. Those earlier production credits are not transferred to The First Honest Day.
-
-The film won first place in Astana’s 2026 thematic competition. The festival spells his first name “Nickolay” in its winner announcement and “Nikolay” in its nominee profile; these identify the same creator linked as @shestak.mov. No verified X account was found in the checked original profiles, so none is guessed.
+In [The First Honest Day](/films/the-first-honest-day/), people's faces begin to change all over the world, and a television newsreader, Veronika Hale, reads out one explanation after another while the answer closes in on her own face. Shestak made it for the Astana AI Film Festival, where it won first place in the 2026 thematic competition, and released the complete 20-minute film on his YouTube channel on November 13, 2026.

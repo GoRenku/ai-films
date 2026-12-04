@@ -11,6 +11,8 @@ sources:
   - {label: "HKUST AI Film Festival 2025 laureates", url: "https://aiff.hkust.edu.hk/event/hkustfilm2025.html"}
 ---
 
-## Why follow this filmmaker
+## About the artist
 
-Kleverov directs [Memory Maker](/films/memory-maker/) as a Native Foreign original: a four-and-a-half-minute science-fiction drama with a screenwriter, a story team, an AI lead and human voice actors all credited. It won Best Film at the first HKUST AI Film Festival, and Wonder Studios later chose a Memory Maker by him to open its Beyond the Loop anthology. Wonder Studios describes him as Emmy-nominated. His work is worth following for how it organises an AI production like a conventional film crew.
+Nik Kleverov is a director at the studio **Native Foreign**; Wonder Studios describes him as Emmy-nominated. He directed [Memory Maker](/films/memory-maker/) as a Native Foreign original, a four-and-a-half-minute science-fiction drama: in a world ruled by androids, one of the last human memory makers is summoned for a mysterious assignment. Its credits name a screenwriter, a story team, an AI lead and human voice actors.
+
+Memory Maker won Best Film at the first HKUST AI Film Festival, and Wonder Studios later chose a longer Memory Maker by Kleverov to open its Beyond the Loop anthology.

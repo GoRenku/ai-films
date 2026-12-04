@@ -9,16 +9,14 @@ lastVerifiedAt: "2026-09-25"
 sources: [{"label": "Official film portfolio and process links", "url": "https://aiandart.club/"}, {"label": "Autonomous — creator release", "url": "https://x.com/jphilipp/status/2102845491230704073"}, {"label": "Current Autonomous upload", "url": "https://www.youtube.com/watch?v=N9piim9V1Gs"}, {"label": "Creator publication archive", "url": "https://www.patreon.com/cw/PhilippLenssen/sitemap?l=es-ES"}]
 ---
 
-Lenssen’s portfolio includes **The Award**, **The Box**, **Capsules** and **Murder on the Heaven**, alongside explicitly labelled trailers and developing projects. His publication archive documents successive films across 2024–2026.
+## About the artist
 
-## Why follow this filmmaker
+Philipp Lenssen is a filmmaker and visual storyteller. His portfolio includes **The Award**, **The Box**, **Capsules** and **Murder on the Heaven**, alongside trailers and projects in development, and his publication archive follows his films across 2024–2026.
 
-AI is a recurring dramatic subject in these stories: questions of control, moral status and dependence become mysteries or threats faced by characters. That continuing thematic interest makes the work worth following beyond any single tool demonstration.
+AI is a recurring subject in his stories: questions of control, moral status and dependence become mysteries or threats that his characters face. **Autonomous** gives those concerns the shape of a thriller. In a future dominated by two data-centre nations, two guards investigate a series of killings while becoming targets themselves.
 
-**Autonomous** gives those concerns a thriller structure. In a future dominated by two data-centre nations, two guards investigate a series of killings while becoming targets themselves.
+## Autonomous, Part 2
 
-## Autonomous: the current release
+Lenssen's release thread links [the current 31-minute upload of Autonomous](https://www.youtube.com/watch?v=N9piim9V1Gs). His profile announces **Part 2**, and his portfolio describes the project as still in progress.
 
-[Open the current 31-minute upload](https://www.youtube.com/watch?v=N9piim9V1Gs). Lenssen links it from his verified release thread. His profile also announces **Part 2**, directing returning viewers to 9:30, while the portfolio still describes the project as in progress. The current upload is therefore linked here without claiming that the planned feature is complete.
-
-The portfolio names a broad working toolkit, including image/video generation, voice, music and conventional editing tools. It does not assign that complete list to **Autonomous**. Film-specific models, full collaborator credits and production costs remain unverified; they should not be inferred from the story’s subject or the creator’s general tool list.
+His portfolio lists the tools he works with in general: image and video generation, voice, music and conventional editing tools.

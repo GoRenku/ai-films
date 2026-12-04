@@ -9,8 +9,8 @@ lastVerifiedAt: "2026-11-02"
 sources: [{"label": "Complete Apocalypse: The Art of Tovar, with the director credit in its artwork", "url": "https://www.youtube.com/watch?v=2MyRxsc0e9g"}, {"label": "WAIFF 2026 prize list", "url": "https://worldaifilmfestival.com/prize-list/"}, {"label": "Organiser’s upload and director credit", "url": "https://vimeo.com/1186172985"}]
 ---
 
-## Why follow this filmmaker
+## About the artist
 
-WAIFF credits Nyko Oliver of Brazil for [Apocalypse: The Art of Tovar](/films/apocalypse-the-art-of-tovar/), and the film’s release artwork reads “Agency Indigo, direction Nyko Oliver”. Based on true events, it follows an artist from Brazil’s dictatorship-era theatre to a private body of visionary drawings, and it received the CapCut Prize at WAIFF 2026 in Cannes.
+Nyko Oliver is a Brazilian director who releases AI shorts through **Agency Indigo**, whose channel carries several narrative shorts. The release artwork of [Apocalypse: The Art of Tovar](/films/apocalypse-the-art-of-tovar/) reads “Agency Indigo, direction Nyko Oliver”, and WAIFF credits Nyko Oliver of Brazil.
 
-The Agency Indigo channel also hosts other narrative shorts. This entry does not assume that every upload there is Oliver’s direction, and no personal site or social account has been established.
+Based on true events, the film follows an artist from the improvised theatre stages of Brazil's dictatorship era to a private body of visionary drawings, made almost in a trance, that resurface decades later. It received the CapCut Prize at WAIFF 2026 in Cannes.

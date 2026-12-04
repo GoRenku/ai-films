@@ -9,10 +9,10 @@ lastVerifiedAt: "2026-09-21"
 sources: [{"label": "Director’s portfolio", "url": "https://ai.ofaleco.xyz/sinuca-de-bico-cornered"}, {"label": "Official release credits", "url": "https://www.youtube.com/watch?v=HFuWPGTGUI4"}, {"label": "Faléco biography", "url": "https://ai.ofaleco.xyz/"}, {"label": "Studio and Moori affiliation", "url": "https://originals.zero1cine.com/"}]
 ---
 
-**Odair Faléco** writes and directs **Sinuca de Bico (Cornered)**; **Davi Moori** co-directs and handles its editing and sound design. Faléco’s portfolio describes two decades in the creative industry and includes other AI work such as *FungAI* and *Clothes of Deception*. The studio identifies Moori as the founder of Nave Madre, the film’s co-producer.
+## About the filmmakers
 
-## Why follow these collaborators
+**Odair Faléco** wrote and directed [Sinuca de Bico (Cornered)](/films/sinuca-de-bico-cornered/), and **Davi Moori** co-directed it, edited it and designed its sound. Faléco's portfolio describes two decades in the creative industry and includes other AI work such as *FungAI* and [Clothes of Deception](/films/clothes-of-deception/); he also has [his own page](/artists/odair-faleco/) for his solo films. The studio identifies Moori as the founder of Nave Madre, the film's co-producer.
 
-Their collaboration brings writing, visual generation, editing and sound into an intimate story about an overwhelmed worker. That focus makes them relevant to AI cinema beyond spectacle: the challenge is to give ordinary pressure a subjective visual and sonic form.
+Cornered brings writing, visual generation, editing and sound together in an intimate story about an overwhelmed worker: Bruno, in São Paulo, pushed toward a breakdown by work, noise and the demand for ever greater efficiency. The filmmakers say the story draws on real-life events.
 
-Faléco’s official site links the X account above; it is his account, not a shared profile or a verified personal account for Moori. Faléco publicly lists several platform partnerships, but those affiliations do not establish which models were used on *Cornered*.
+The X link below is Faléco's.
