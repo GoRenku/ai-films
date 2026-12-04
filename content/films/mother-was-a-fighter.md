@@ -1,7 +1,7 @@
 ---
 title: "Mother Was A Fighter"
 artist: "zack-london"
-description: "A queen’s last defence of her brood becomes a cruel story about the value of real stakes inside an artificial world."
+description: "A queen makes a last defence of her brood, until watching observers turn her fight into a debate about synthetic and organic souls."
 year: 2026
 format: "Short film"
 genre: "Dark fantasy satire"
@@ -19,10 +19,12 @@ sources: [{"label": "Original complete release", "url": "https://www.youtube.com
 production: []
 ---
 
-Gossip Goblin released the complete **2:23** story on October 13 on X and the original YouTube channel. The captioned narrative begins with a queen whose brood is being consumed and a captain urging resistance. Its later exchange reframes that desperate defence through observers discussing the difference between synthetic and organic souls.
+## About the film
 
-## Why this short matters
+A queen's brood is being consumed, and her captain urges her to fight back. Gossip Goblin's short, told in captions, follows that desperate defence, then turns to a group of observers discussing what they have just watched: the difference between synthetic and organic souls, and the queen's fear as something their entertainment requires.
 
-The story changes the audience’s understanding of a fight already shown. The queen’s fear first supplies the dramatic stakes; the observers then reduce those stakes to a requirement for their entertainment. That reversal gives the world-building a moral function, rather than treating ornate fantasy imagery as an end in itself.
+Gossip Goblin released the complete **2:23** story on October 13, on X and on the original YouTube channel.
 
-The original caption text, release identity, runtime and playback were checked. The short’s fictional claims about souls are not factual claims about machine consciousness. No relationship to the upcoming feature, specific models, cast or crew is inferred from the creator’s other work. The upload has no detailed production description, so budget, tools and work-specific collaborator credits remain unknown. This introduction does not claim a complete audiovisual critical review.
+## How it was made
+
+The release has no production notes. It does not list the tools, the budget or any collaborators.

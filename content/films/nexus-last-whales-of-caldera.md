@@ -18,8 +18,8 @@ sources: [{"label": "PJ Ace’s original release", "url": "https://www.youtube.c
 production: [{"label": "Episode direction", "detail": "PJ Ace is credited as creator and executive producer and Theo Dudley as episode director in the release announcement.", "source": "https://www.instagram.com/p/DewhSJmBpFE/"}]
 ---
 
-## Why this episode matters
+## About the episode
 
-The Keeper’s crew has to work at two scales. The family handles its small ship while a teenager wingsuits down to the injured whale. The rescue makes the airship action about care for a creature in danger.
+A family aboard the Keeper, their homemade airship, tries to free a sky-whale calf and its harpooned mother. The crew works at two scales: the family handles the small ship while a teenager wingsuits down to the injured whale.
 
-The YouTube title repeats the Episode 5 label. PJ Ace’s October 21 release announcement calls this Episode 6 and credits Theo Dudley as episode director.
+PJ Ace announced the episode on October 21 as Nexus Episode 6. The announcement credits Theo Dudley as episode director, with PJ Ace as creator and executive producer.

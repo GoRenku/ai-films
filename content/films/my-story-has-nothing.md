@@ -18,11 +18,12 @@ lastVerifiedAt: "2026-11-27"
 sources: [{"label": "Rollsound full release", "url": "https://www.youtube.com/watch?v=Fvf31inspgI"}]
 production: [{"label": "Director and producer", "detail": "The release artwork credits the film to Abhick Banerjee and Rollsound Studios as producer; the upload is on the Rollsound channel.", "source": "https://www.youtube.com/watch?v=Fvf31inspgI"}, {"label": "Contest", "detail": "Released as an entry in the Higgsfield Talent Contest 2026. The tools and models have not been disclosed.", "source": "https://www.youtube.com/watch?v=Fvf31inspgI"}]
 ---
-## Why this film matters
+
+## About the film
 
 He was painted in nine minutes with the cheapest paint in the shop, and nobody has ever stopped to look at him. One night he walks through the greatest paintings in the museum to fetch a single drop of blue for his mother; by morning the museum is on fire. The release poster adds a line about the masterpieces: it took lives to make them.
 
-The premise sets a throwaway image against the canon, which is a pointed question for a film made from generated pictures. It continues the concern of Abhick Banerjee's [SITARA](/films/sitara/), whose worker wants dignity and recognition, by giving the overlooked figure a journey through the very works that made him look small.
+The film returns to a theme from Abhick Banerjee's [SITARA](/films/sitara/), whose worker wants dignity and recognition. Here the overlooked figure makes his way through the great works that hang around him.
 
 ## How it was made
 

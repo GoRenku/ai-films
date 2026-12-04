@@ -17,8 +17,10 @@ sources: [{"label": "BIFAN programme and filmmaker credit", "url": "https://www.
 production: [{"label": "AI workflow", "detail": "The director lists text-to-image, image-to-video and AI super-resolution.", "source": "https://www.bifan.kr/eng/program/program_view.asp?actEvent=view&pk_seq=6842&sc_category_seq=7017&sc_num=1"}]
 ---
 
-## Why this film matters
+## About the film
 
-Kwon pairs Korean imagery with Halloween motifs to build a three-minute horror story. His festival notes identify text-to-image, image-to-video and AI upscaling as parts of the process.
+An elderly Korean couple's extraordinary longevity hides a story about greed. Kwon Hansl pairs Korean imagery with Halloween motifs in this three-minute folk horror short, which screened at BIFAN.
 
-BIFAN screened the 3-minute film. Public full-film playback is unverified.
+## How it was made
+
+Kwon's festival notes list text-to-image, image-to-video and AI upscaling as parts of the process.

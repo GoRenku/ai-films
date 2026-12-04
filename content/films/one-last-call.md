@@ -19,12 +19,12 @@ sources: [{"label": "Original full release, synopsis and credits (Midnight Monke
 production: [{"label": "Writer, designer and director", "detail": "Written, designed and directed by Allan Ripley (Midnight Monkeys).", "source": "https://www.youtube.com/watch?v=hNGpZ9IdAkA"}, {"label": "Video", "detail": "Seedance 2.5, on Higgsfield.", "source": "https://www.youtube.com/watch?v=hNGpZ9IdAkA"}, {"label": "Characters, props and model sheets", "detail": "GPT Image 2, used to build the character, prop and model sheets.", "source": "https://www.youtube.com/watch?v=hNGpZ9IdAkA"}, {"label": "Backgrounds", "detail": "Seedream, for the painted backgrounds.", "source": "https://www.youtube.com/watch?v=hNGpZ9IdAkA"}, {"label": "Music", "detail": "Suno, for an original ballad written in the style of Showa-era kayokyoku.", "source": "https://www.youtube.com/watch?v=hNGpZ9IdAkA"}, {"label": "Contest entry", "detail": "Made for the Higgsfield Talent Contest, a platform-run competition; the release says it was made entirely on Higgsfield.", "source": "https://www.youtube.com/watch?v=hNGpZ9IdAkA"}]
 ---
 
-## Why this film matters
+## About the film
 
 A tired old killer takes out a businessman from an empty construction site. It is a routine job, until a neon bar, a glass marked with lipstick and an envelope left "by the lady". In his cheap hotel room by the railway tracks he finds his own photograph circled in red, a note telling him to run, and a funeral notice. He does not run.
 
-Three days after [OTSUKAI](/films/otsukai/), Allan Ripley keeps the 1990s cel-animation look and turns it from comedy to melancholy. The release describes the aim in material terms: hand-inked characters, hand-painted gouache backgrounds, long silences and cold grey streets. It is a genre with strict conventions, and the film's interest is in whether generated images can hold its stillness rather than its action.
+Three days after [OTSUKAI](/films/otsukai/), Allan Ripley keeps the 1990s cel-animation look and turns it from comedy to melancholy. The release describes the aim in material terms: hand-inked characters, hand-painted gouache backgrounds, long silences and cold grey streets.
 
 ## How it was made
 
-Ripley again lists his tools by role. GPT Image 2 built the character, prop and model sheets, the reference pages an animation studio uses to keep a design consistent from shot to shot; Seedream painted the backgrounds; Seedance 2.5 animated them. Suno produced the theme, an original ballad in the manner of Showa-era kayokyoku, Japan's postwar popular song. The film was made for the Higgsfield Talent Contest. Crew size, schedule and budget have not been disclosed.
+Ripley wrote, designed and directed the film, and lists his tools by role. GPT Image 2 built the character, prop and model sheets; Seedream painted the backgrounds; Seedance 2.5 animated them, all on Higgsfield. Suno produced the theme, an original ballad in the manner of Showa-era kayokyoku, Japan's postwar popular song. The film was made for the Higgsfield Talent Contest. The release does not give the crew size, schedule or budget.

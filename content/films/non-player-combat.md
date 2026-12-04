@@ -1,7 +1,7 @@
 ---
 title: "Non Player Combat"
 artist: "tom-paton"
-description: "A serial experiment places artificial contestants inside a conflict shaped into television."
+description: "Six NPCs form alliances, unscripted, in a battle arena, in a reality series made for television-length episodes."
 year: 2025
 format: "Series"
 genre: "Experimental reality series"
@@ -44,8 +44,10 @@ episodes:
     source: "https://www.youtube.com/watch?v=oJ_AfyJBNBI"
 ---
 
-## Why this series matters
+## About the series
 
-Its interesting boundary lies between generated behavior and the choices made by a human editor. A simulation becomes a story only when events are selected, ordered and given consequences for an audience.
+AiMation Studios pitches Non Player Combat as six NPCs in a battle arena, forming alliances without a script. Four episodes of 33 to 38 minutes came out on the studio's YouTube channel between December 8 and 29, 2025, each a week after it reached the studio's own iOS streaming app. Tom Paton announced the finale publicly at the end of December.
 
-AiMation Studios released four episodes of 33 to 38 minutes on its YouTube channel between December 8 and 29, 2025, a week after each reached its own iOS streaming app. The studio pitches the show as six NPCs in a battle arena forming alliances unscripted; how much of each episode is simulated and how much shaped in the edit is not documented. Paton announced the finale publicly at the end of December.
+## How it was made
+
+The studio does not say how much of each episode is simulated and how much is shaped in the edit.

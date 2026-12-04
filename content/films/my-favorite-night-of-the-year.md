@@ -34,12 +34,12 @@ production:
     source: "https://www.youtube.com/watch?v=sikFS6LW604"
 ---
 
-## Why this film matters
+## About the film
 
-Kling introduces the film with its premise: every Halloween film wants you scared, and this one goes the other way. Its artwork shows the idea, a scarecrow and a small pale figure sitting together on a hillside above a town strung with lights, drawn in flat, saturated autumn colours closer to a picture book than to horror.
+Kling introduces the film with its premise: every Halloween film wants you scared, and this one goes the other way. The release artwork shows a scarecrow in a red scarf and a small pale figure sitting together on a hillside above a town strung with lights, in flat, saturated autumn colours.
 
-At nearly fifteen minutes it is a long piece for a single maker, and it comes from someone already working at length: Alex Duloz is also the author of the period thriller series [1848](/films/1848/).
+The film runs nearly fifteen minutes. Alex Duloz is also the author of the period thriller series [1848](/films/1848/).
 
 ## How it was made
 
-The film is a Kling AI Original: Kling commissioned and published it and says Duloz made it with Kling 4.0. Kling's behind-the-scenes video has Duloz explaining how he approached a Halloween story that is not meant to frighten and how he arrived at its look. A written breakdown of the workflow, and credits for voices and music, have not been published.
+The film is a Kling AI Original: Kling commissioned and published it and says Duloz made it with Kling 4.0. In Kling's behind-the-scenes video, Duloz talks about how he approached a Halloween story that is not meant to frighten and how he arrived at its look. Kling has not published a written breakdown of the workflow, or credits for voices and music.

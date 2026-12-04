@@ -18,6 +18,10 @@ sources: [{"label": "PJ Ace’s original release", "url": "https://www.youtube.c
 production: [{"label": "Direction and post", "detail": "PJ Ace directed and wrote with Dan Weller. Theo Wild, Damien Steck and Steven Quach are credited for images and animation. Quach and Tyler Messervey edited.", "source": "https://www.youtube.com/watch?v=F7LLRFMBuPM"}, {"label": "Production", "detail": "PJ Ace credits early access to Dreamina Seedance 2.5 and singles out its 30-second outputs.", "source": "https://www.youtube.com/watch?v=F7LLRFMBuPM"}]
 ---
 
-## Why this episode matters
+## About the episode
 
-Episode 3 makes the remains of a guardian part of the geography of the fight. The ribcage gives the revenge story a memorable location with a history of its own.
+In Nexus Episode 3, a samurai pursues revenge at a marauder camp built inside the ribcage of a colossal guardian. The guardian's remains are the ground the fight takes place on, a location with a history of its own.
+
+## How it was made
+
+PJ Ace directed and wrote the episode with Dan Weller. Theo Wild, Damien Steck and Steven Quach are credited for images and animation, and Quach and Tyler Messervey edited. PJ Ace credits early access to Dreamina Seedance 2.5 and singles out its 30-second outputs.

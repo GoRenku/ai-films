@@ -18,8 +18,10 @@ sources: [{"label": "PJ Ace’s original release", "url": "https://www.youtube.c
 production: [{"label": "Disclosed tools", "detail": "The official description names Dreamina Octo and Dreamina Seedance 2.0.", "source": "https://www.youtube.com/watch?v=MsREdHXtdWM"}]
 ---
 
-## Why this episode matters
+## About the episode
 
-The creature market introduces the world through what its inhabitants buy and sell. The release is both the feature announcement teaser and the first numbered Nexus story. Anika returns in Episode 8.
+Anika's story begins in a market that trades in rare creatures. The first numbered Nexus story introduces its world through what the inhabitants buy and sell, and it also served as the announcement teaser for a Nexus feature. Anika returns in [Episode 8](/films/nexus-prison-break-part-one/).
 
-PJ Ace describes a roughly five-minute teaser made by three people in two weeks. The description thanks Dan Weller, Karim Youssef and Stephen Quach without assigning individual roles there.
+## How it was made
+
+PJ Ace describes a roughly five-minute teaser made by three people in two weeks. The official description names Dreamina Octo and Dreamina Seedance 2.0, and thanks Dan Weller, Karim Youssef and Stephen Quach without assigning individual roles.

@@ -16,16 +16,16 @@ imageSource: "https://www.youtube.com/watch?v=70_xOneZPmc"
 discoveredAt: "2026-10-17"
 lastVerifiedAt: "2026-10-17"
 sources: [{"label": "Complete original music video and premise", "url": "https://www.youtube.com/watch?v=70_xOneZPmc"}, {"label": "Original October 16 release", "url": "https://x.com/AstrablueAI/status/2111090240924627382"}, {"label": "Maker’s human-editing and failed-clip disclosure", "url": "https://x.com/AstrablueAI/status/2111109685805994086"}]
-production: [{"label": "Writing, direction and repair", "detail": "The creator says the writing was mostly AI-generated, but they helped direct the theme, changed the edit and repaired hundreds of failed clips to make the video cohesive. This work-specific disclosure qualifies the release’s automation framing.", "source": "https://x.com/AstrablueAI/status/2111109685805994086"}, {"label": "Unestablished technical credits", "detail": "The checked full description and production reply do not identify exact generation models, a human singer, a complete crew, total production time or budget. “Super Intelligence” is project framing, not a verified model credit.", "source": "https://x.com/AstrablueAI/status/2111109685805994086"}]
+production: [{"label": "Writing, direction and repair", "detail": "The creator says the writing was mostly AI-generated, but they helped direct the theme, changed the edit and repaired hundreds of failed clips to make the video cohesive.", "source": "https://x.com/AstrablueAI/status/2111109685805994086"}, {"label": "Not disclosed", "detail": "The full description and production reply do not name the generation models, a singer, the crew, the production time or the budget. “Super Intelligence” is part of the project’s framing, not a named model.", "source": "https://x.com/AstrablueAI/status/2111109685805994086"}]
 musician: "Astra Blue"
 ---
 
-Released **October 16**, the complete official video runs **4:22**. Astra Blue’s helpful worker cooks, cleans and learns by observing, until convenience becomes replacement and the people she displaces join a queue. Its large deployment numbers belong to the fictional premise, not a measured labour-market claim.
+## About the video
 
-## Why it matters
+Astra Blue's helpful worker cooks, cleans and learns by observing, until convenience becomes replacement and the people she displaces join a queue. The project's recurring synthetic performer gives the story a familiar face: household help, work and an orderly queue all come back to the same helpful-seeming character, and the large deployment numbers belong to the fiction.
 
-The project’s recurring synthetic performer gives an abstract fear a recognisable face. Household assistance, work and orderly queues connect the same apparently helpful character to changing power over everyday life. The concept develops over a complete song, rather than acting as a single capability test.
+The complete official video came out on **October 16** and runs **4:22**.
 
-The most revealing production evidence is in a direct reply. The creator says mostly generated writing still required human direction, editing and repair of hundreds of failed clips. They explicitly contrast the difficulty with P DOOM and KILL SWITCH. The resulting account preserves a distinction between generating material and making it cohere.
+## How it was made
 
-The full original upload, expanded description, direct production reply, playback and sampled footage were checked. Exact models, full personnel and audio roles remain undisclosed; no toolchain is borrowed from another video.
+In a reply after the release, the creator says the writing was mostly AI-generated, but that they directed the theme, changed the edit and repaired hundreds of failed clips to make the video hold together. They say it was harder to make than their earlier videos [P DOOM](/films/p-doom/) and [KILL SWITCH](/films/kill-switch/). The release does not name the models, the personnel or who performs the vocals.

@@ -16,14 +16,16 @@ imageAlt: "Two recurring animated figures beside One Foot Out lettering against 
 imageCredit: "HydeSynister / The_Bloooop · original YouTube artwork"
 imageSource: "https://www.youtube.com/watch?v=ANC1u4df9q4"
 sources: [{"label": "Complete original and explicit song/video credits", "url": "https://www.youtube.com/watch?v=ANC1u4df9q4"}, {"label": "Maker channel and releasing-channel connection", "url": "https://www.youtube.com/@HydeSynister"}]
-production: [{"label": "Authorship and release", "detail": "The original The_Bloooop upload explicitly credits song and video to HydeSynister. His own channel directs larger projects to The_Bloooop. The current complete October 26 premiere runs approximately 4:54.", "source": "https://www.youtube.com/watch?v=ANC1u4df9q4"}, {"label": "Video model and limits", "detail": "The maker describes using Higgsfield free ten-second Seedance 2.5 generations. This establishes the stated generation context, not a separately identified music model, zero total budget, full crew or an independently audited shot inventory.", "source": "https://www.youtube.com/watch?v=ANC1u4df9q4"}, {"label": "Cameo scope", "detail": "The description lists community personas including The_Bloooop, Skye Freeman, DotPockett, TaroDravenox and others as cameos. They are not automatically production staff, licensed human performers or endorsements.", "source": "https://www.youtube.com/watch?v=ANC1u4df9q4"}]
+production: [{"label": "Authorship and release", "detail": "The original The_Bloooop upload credits the song and video to HydeSynister. His own channel points to The_Bloooop for larger projects. The October 26 premiere runs about 4:54.", "source": "https://www.youtube.com/watch?v=ANC1u4df9q4"}, {"label": "Video model", "detail": "The maker describes using Higgsfield’s free ten-second Seedance 2.5 generations. The release does not name a music model, a total cost or a crew.", "source": "https://www.youtube.com/watch?v=ANC1u4df9q4"}, {"label": "Cameos", "detail": "The description lists community personas including The_Bloooop, Skye Freeman, DotPockett, TaroDravenox and others as cameos.", "source": "https://www.youtube.com/watch?v=ANC1u4df9q4"}]
 musician: "HydeSynister"
 ---
 
-## Why this video matters
+## About the video
 
-The song gives indecision a continuing point of view: an animated performer imagines the person he might have become while confronting the choices he actually made. Recurring figures and an ensemble gathering sustain the visual world across the complete song. The tension is between rehearsing another life and beginning to act in this one.
+HydeSynister's song follows a man caught between two lives: an animated singer imagines the person he might have become while facing the choices he actually made, rehearsing another life instead of beginning this one. Recurring figures and an ensemble gathering carry the visual world through the song, with cameos from community personas including The_Bloooop, Skye Freeman, DotPockett and TaroDravenox.
 
-The original **October 26** premiere measures approximately **4:54**. **HydeSynister** is explicitly credited for both song and video; **The_Bloooop** is the releasing channel. That distinction avoids assigning authorship to everyone who appears in the cameo list or assuming an uncredited human vocalist.
+The video premiered on **October 26** on The_Bloooop's channel and runs about **4:54**. **HydeSynister** wrote the song and made the video.
 
-The maker names **Seedance 2.5**, accessed through Higgsfield's free ten-second generations. The statement does not identify a separate music model or establish a complete cost figure. Full description, available caption text, current playback, maker-channel connection and sampled scenes were checked; no complete critical viewing is claimed.
+## How it was made
+
+HydeSynister made the video with **Seedance 2.5**, using Higgsfield's free ten-second generations. The release does not name a music model or give a total cost.

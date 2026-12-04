@@ -17,19 +17,15 @@ imageFit: "contain"
 discoveredAt: "2026-09-20"
 lastVerifiedAt: "2026-09-20"
 sources: [{"label": "Creation", "url": "https://x.com/jokigen_nishi/status/2099454338582401159"}, {"label": "Schedule", "url": "https://x.com/jokigen_nishi/status/2099784093366186184"}]
-production: [{"label": "Creation", "detail": "Nishiyama describes the film as entirely AI-generated. Specific models are not established by the release post.", "source": "https://x.com/jokigen_nishi/status/2099454338582401159"}, {"label": "Schedule", "detail": "The creator reports around two weeks alongside his regular work, rather than two weeks of uninterrupted production.", "source": "https://x.com/jokigen_nishi/status/2099784093366186184"}]
+production: [{"label": "Creation", "detail": "Nishiyama describes the film as entirely AI-generated. The release post does not name the models.", "source": "https://x.com/jokigen_nishi/status/2099454338582401159"}, {"label": "Schedule", "detail": "The creator says he made the film over about two weeks alongside his regular work.", "source": "https://x.com/jokigen_nishi/status/2099784093366186184"}]
 ---
 
-Nishiyama’s original release contains the approximately **six-minute** short. He describes a twenty-year-old woman escaping a village after being chosen by its god.
+## About the film
 
-## Why this film matters
+A twenty-year-old woman is chosen by her village's god, and runs. Nishiyama Seigo's six-minute short sets one woman's wish to escape against the claim her community makes on her.
 
-The story has a clear human conflict: an individual’s wish to escape against a community’s claim over her. Religious space and village geography can carry dramatic meaning when they define where she can go and who controls her movements.
+Nishiyama says he plans to submit the film to the Higgsfield Global Film Festival, whose label appears on the release artwork.
 
-It is an emerging creator’s complete narrative attempt, rather than an isolated generation test. Inclusion recognizes that identifiable intent without treating the creator’s inexperience or the speed of production as a measure of quality.
+## How it was made
 
-## Production and festival status
-
-Nishiyama says he intends to submit the film to the Higgsfield Global Film Festival. The festival branding in the release image does not establish selection or an award.
-
-He links a public production project, but it was inaccessible during this check. Exact models, collaborators and budget remain unverified. The original film and his first-person schedule disclosure are available in the sources.
+Nishiyama describes the film as entirely AI-generated and says he made it over about two weeks alongside his regular work. He links a public production project. The release post does not name the models, collaborators or budget.

@@ -17,13 +17,15 @@ imageAlt: "A seated figure and a floating goldfish share a partly flooded room i
 imageCredit: "Kelly Boesch · original YouTube release artwork"
 imageSource: "https://www.youtube.com/watch?v=BjqhS7vbYIg"
 sources: [{"label": "Complete original release and description", "url": "https://www.youtube.com/watch?v=BjqhS7vbYIg"}, {"label": "Creator release and image disclosure", "url": "https://x.com/kellyeld/status/2113631290633412726"}]
-production: [{"label": "Song authorship", "detail": "The original description credits Kelly Boesch’s lyrics and creative direction, with music created using Suno. The musician credit follows the release; no separate human singer is identified.", "source": "https://www.youtube.com/watch?v=BjqhS7vbYIg"}, {"label": "Images and unknowns", "detail": "The original X release names Midjourney images. Exact model versions and the animation model are not established for this work. Earlier Pika, Kling, Veo and Seedance disclosures concern other releases or experiments.", "source": "https://x.com/kellyeld/status/2113631290633412726"}, {"label": "Song before images", "detail": "Boesch describes writing the song first and then looking for a visual direction, including a particular percussion and guitar feel. The account explains creative choices without establishing a full crew, schedule or budget.", "source": "https://www.youtube.com/watch?v=BjqhS7vbYIg"}]
+production: [{"label": "Song authorship", "detail": "The original description credits Kelly Boesch’s lyrics and creative direction, with music created using Suno. The release does not name a separate singer.", "source": "https://www.youtube.com/watch?v=BjqhS7vbYIg"}, {"label": "Images", "detail": "The original X release names Midjourney for the images. It does not give model versions or name the animation tool. Boesch has named Pika, Kling, Veo and Seedance for other releases.", "source": "https://x.com/kellyeld/status/2113631290633412726"}, {"label": "Song before images", "detail": "Boesch describes writing the song first and then looking for a visual direction, including a particular percussion and guitar feel. The release does not give a crew, schedule or budget.", "source": "https://www.youtube.com/watch?v=BjqhS7vbYIg"}]
 ---
 
-## Why this video matters
+## About the video
 
-The song asks who people are when they are alone. Boesch answers with conspicuously artificial figures whose bodies, clothing and surroundings are difficult to take for granted. A suited figure sitting in water with his head enclosed in a box makes concealment visible without reducing the song to a literal illustration of each line.
+Kelly Boesch's song asks who people are when they are alone. Her video answers with a procession of deliberately strange figures, their bodies, clothing and surroundings never quite ordinary: a suited man sits in water with his head enclosed in a box.
 
-The **October 23** original runs **3:23**. Its expanded description places the song before the search for imagery, making the sequence of decisions useful: lyrics and musical feeling set a problem that art direction then answers. Suno music and Midjourney images have separate disclosed roles; the animation tool remains unknown.
+The original came out on **October 23** and runs **3:23**.
 
-The complete release, full description, current playback, creator post and sampled footage were checked. This is an introduction to the work, not a claim of a complete critical review.
+## How it was made
+
+Boesch wrote the lyrics and led the creative direction, and made the music with Suno. She describes writing the song first and then looking for a visual direction to match it, down to a particular percussion and guitar feel. The images were made with Midjourney; the release does not name the animation tool.

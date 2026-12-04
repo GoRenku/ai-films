@@ -16,15 +16,15 @@ imageAlt: "Three figures in green and white suits are carried on a litter by hoo
 imageCredit: "Ricardo Villavicencio & Edward Saatchi / Runway · official YouTube thumbnail"
 imageSource: "https://www.youtube.com/watch?v=RA1euZknV28"
 sources: [{"label": "Complete film on Runway's channel", "url": "https://www.youtube.com/watch?v=RA1euZknV28"}, {"label": "Runway AI Festival 2025 Silver, credits and synopsis", "url": "https://aif.runwayml.com/screening-room"}]
-production: [{"label": "Credits and release", "detail": "Runway credits Ricardo Villavicencio & Edward Saatchi and lists the film at 6:18; its January 27, 2026 upload runs 6:19.", "source": "https://aif.runwayml.com/screening-room"}, {"label": "Unknown production details", "detail": "Neither the festival listing nor the upload discloses models, tools, the division of roles between the two credited makers, crew or budget.", "source": "https://www.youtube.com/watch?v=RA1euZknV28"}]
+production: [{"label": "Credits and release", "detail": "Runway credits Ricardo Villavicencio & Edward Saatchi and published the complete film on its YouTube channel on January 27, 2026.", "source": "https://aif.runwayml.com/screening-room"}, {"label": "Unknown production details", "detail": "Neither the festival listing nor the upload discloses models, tools, the division of roles between the two credited makers, crew or budget.", "source": "https://www.youtube.com/watch?v=RA1euZknV28"}]
 ---
 
-## Why this film matters
+## About the film
 
-ONE sets a large premise—Earth's collapse, a voyage along Voyager 1's path, a planet of souls who want bodies back—inside a six-minute animated short. The filmmaking problem is economy: establishing a world, a crew and a reversal of what being human is worth without the time to explain them.
+After Earth collapses, transhumans follow the path of Voyager 1 to a distant planet inhabited by lost souls who want human bodies again. Ricardo Villavicencio and Edward Saatchi's animated short sets that large premise, with a world, a crew and a reversal of what being human is worth, inside six minutes.
 
-Runway's 2025 AI Festival awarded ONE **Silver**, its third-ranked prize, and hosts the complete film on its channel.
+Runway's 2025 AI Festival awarded ONE **Silver**, its third-ranked prize, and Runway hosts the complete film on its channel.
 
-## Production evidence
+## How it was made
 
-The credits and synopsis come from Runway's screening room. How the film was made and who did what are not disclosed. The journal has checked the listing and the official upload but has not watched the complete film.
+The credits and synopsis come from Runway's screening room. Neither the festival listing nor the upload names the models or tools, says how the two makers divided the work, or lists the crew or budget.

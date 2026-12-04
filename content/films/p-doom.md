@@ -16,16 +16,16 @@ imageSource: "https://x.com/AstrablueAI/status/2109639386178650416"
 discoveredAt: "2026-10-13"
 lastVerifiedAt: "2026-11-26"
 sources: [{"label": "Astra Blue — official music video (YouTube)", "url": "https://www.youtube.com/watch?v=eTArfoeeUcw"}, {"label": "Original complete music-video release", "url": "https://x.com/AstrablueAI/status/2109639386178650416"}]
-production: [{"label": "Release and limits", "detail": "The original October 12 post explicitly calls P DOOM a music video. Its player runs approximately 4:30. The account claims twelve hours of unattended production without identifying specific models, individual direction or a full crew. Its Super Intelligence wording is promotional, not a technical model credit.", "source": "https://x.com/AstrablueAI/status/2109639386178650416"}]
+production: [{"label": "Release", "detail": "The original October 12 post presents P DOOM as a music video; it runs about 4:30. The account says it was made in twelve hours of unattended production, and does not name the models, a director or the crew. Its “Super Intelligence” wording is part of the project’s framing, not a named model.", "source": "https://x.com/AstrablueAI/status/2109639386178650416"}]
 musician: "Astra Blue AI"
 ---
 
-Astra Blue AI’s released music video places a synthetic persona beside an argument about control and catastrophic risk. Its city imagery, day labels and system-like overlays give that argument a visual setting.
+## About the video
 
-## Why this music video matters
+Astra Blue AI's synthetic pop persona is handed sweeping control, even as a fictional estimate of catastrophic risk hangs over the decision. The contradiction is the video's organising idea: a warning is acknowledged, yet authority is handed over anyway, and the performer's appealing presentation sits against the threat. City imagery, day labels and system-like overlays give the argument a visual setting.
 
-The contradiction is its organising idea: a warning is acknowledged, yet authority is handed over. The performer’s appealing presentation sits against that threat. This is covered as a speculative pop-video premise, not as evidence for the song’s fictional probability or the account’s claims about autonomous production.
+The video first came out on X on October 12 and runs about 4:30.
 
-## Viewing and credits
+## How it was made
 
-The original release, available production sources, playback and credited artwork were checked. This entry introduces the work; it is not a complete critical review. Undisclosed collaborators, total crew and production facts are not inferred from other projects.
+The account says the video was made in twelve hours of unattended production. It does not name the models, a director or the crew.

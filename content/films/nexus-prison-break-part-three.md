@@ -45,20 +45,20 @@ production:
     detail: "PJ Ace says the sheet combines tips from the creator second_bassoon with an hour-long call about performance with the team."
     source: "https://x.com/PJaccetturo/status/2126685045692002462"
   - label: "Credits"
-    detail: "This release does not restate the crew. Parts I and II credit Beau Fipke as director, PJ Ace as creator and executive producer, PJ Ace and Dan Weller as writers and Steven Quach as lead animator."
+    detail: "This release does not list the crew. Parts I and II credit Beau Fipke as director, PJ Ace as creator and executive producer, PJ Ace and Dan Weller as writers and Steven Quach as lead animator."
     source: "https://x.com/PJaccetturo/status/2123785938186711183"
 ---
 
-## Why this episode matters
+## About the episode
 
 Part III closes the three-week Episode 8 arc that [Part I](/films/nexus-prison-break-part-one/) and [Part II](/films/nexus-prison-break-part-two/) began, the first time Nexus carried characters from separate anthology episodes through one continuing story. PJ Ace said a full cut would follow, after which the series goes back to shorter one-off episodes. That cut arrived on November 30 as [Killing the Hive Queen](/films/nexus-killing-the-hive-queen/), the whole episode in 17 minutes on YouTube.
 
-What sets this chapter apart is what the team chose to talk about. Part I's thread was about plates and design, Part II's about camera and coverage. Part III's is about acting.
+Each part came with its own production thread. Part I's was about plates and design, Part II's about camera and coverage. Part III's is about acting.
 
 ## How it was made
 
-PJ Ace says the team spent $30,000 in credits learning to make its generated actors stop looking dead, and the public cheat sheet it released with the episode is the result. It reads like a director's notes to a cast. Act the moment out yourself first. Describe the brow, eyes and hands, not the emotion. Name the feeling under the line and the reading to avoid ("dry, mildly incredulous, not hurt"). Give everyone something to do between lines, and direct the person listening as well as the one speaking.
+PJ Ace says the team spent $30,000 in credits learning to make its generated actors stop looking dead, and the public cheat sheet it released with the episode collects what it learned. It is written like a director's notes to a cast. Act the moment out yourself first. Describe the brow, eyes and hands, not the emotion. Name the feeling under the line and the reading to avoid ("dry, mildly incredulous, not hurt"). Give everyone something to do between lines, and direct the person listening as well as the one speaking.
 
-The sheet also sets a discipline for generating: watch every take before running another, change a prompt only when the same fault repeats, fix one or two things per round, and stop at about five to seven takes and splice the best moments. Dialogue is numbered word for word and kept apart from performance notes, because phrases such as "as if to say" can end up spoken aloud.
+The sheet also sets a routine for generating: watch every take before running another, change a prompt only when the same fault repeats, fix one or two things per round, and stop at about five to seven takes and splice the best moments. Dialogue is numbered word for word and kept apart from performance notes, because phrases such as "as if to say" can end up spoken aloud.
 
-The sheet is written for Seedance on Dreamina, the series partner. PJ Ace frames the $102,725 budget as the cost of all three parts; no figure for Part III alone has been given.
+The sheet is written for Seedance on Dreamina, the series partner. PJ Ace frames the $102,725 budget as the cost of all three parts; he has not given a figure for Part III alone.

@@ -1,7 +1,7 @@
 ---
 title: "Oni-Slaying Maiden IV: The Gunner"
 artist: "ce-jiang"
-description: "Ce Jiang’s original anime project, represented by the completed 5:32 film awarded at OPUS."
+description: "The fourth Maiden, a cool-headed gunner with a transforming exorcism rifle, goes into the ruins after a comrade fails to return, in Ce Jiang’s OPUS-winning anime short."
 year: 2026
 format: "Short film"
 genre: "Anime fantasy"
@@ -18,14 +18,12 @@ watchUrl: "https://www.youtube.com/watch?v=RmVftxLk1Ek"
 watchLabel: "Watch the full film"
 ---
 
-## Why this film matters
+## About the film
 
-The official programme identifies this as **Ce Jiang / Lost Joker’s original anime project**. The drawn heroine and fantasy-action presentation give the festival a different visual vocabulary from its photorealistic entries. The completed screening supports inclusion; it does not substitute for a full-film review.
+Shio Kuroki is the fourth Maiden, a cool-headed gunner carrying a transforming exorcism rifle. When Ren fails to return from a mission, she is sent into the ruins after him. The OPUS programme describes **Oni-Slaying Maiden IV: The Gunner** as **Ce Jiang / Lost Joker's original anime project**: a drawn heroine in a fantasy-action story.
 
-## Festival and availability
+OPUS Film Awards gave the 5:32 film **Best AI Anime Film**. **LostJoker Films** released it on YouTube on **September 2**, in 2K, with Japanese dialogue and English closed captions.
 
-OPUS lists a **5:32** work and awards it **Best AI Anime Film**. This entry describes that film, not an assumed complete series. The complete original upload is now linked below; fuller individual production credits remain undisclosed.
+## How it was made
 
-## Public release verified — November 19, 2026
-
-**LostJoker Films’ original September 2 release** identifies this cut as **Oni-Slaying Maiden IV: The Gunner**. Shio Kuroki, the fourth Maiden and a cool-headed gunner carrying a transforming exorcism rifle, is sent into the ruins after Ren fails to return from a mission. The description specifies Japanese dialogue, English closed captions and a 2K release. The public player runs about **5:33**, compared with the programme’s **5:32**. Ce Jiang / Lost Joker is the identifiable creator; individual voice actors, exact models and budget remain undisclosed. The numeral IV belongs to the release title and does not establish that four complete episodes are publicly available.
+The release does not name the voice actors, the models or the budget.

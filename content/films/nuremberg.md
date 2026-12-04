@@ -29,22 +29,25 @@ sources:
     url: "https://www.e-manuscripta.ch/zuzneb/content/titleinfo/2723852"
 production:
   - label: "Trailer video generation"
-    detail: "TUPACABRA names Venice for video generation on the trailer. The underlying model and the feature’s production tools are undisclosed."
+    detail: "TUPACABRA names Venice for video generation on the trailer. He does not name the underlying model or the feature’s production tools."
     source: "https://x.com/tupacabra/status/2121391507659948056"
   - label: "Feature in production"
-    detail: "Caeraa reports a target of late 2027 and an estimated runtime of about 135 minutes. A firm release date, final runtime, distribution and full crew credits are unconfirmed."
+    detail: "Caeraa reports a target of late 2027 and an estimated runtime of about 135 minutes. No firm release date, final runtime, distributor or full crew has been announced."
     source: "https://x.com/AirballerJ/status/2121562990042570860"
 ---
 
-## Why this work matters
+## About the film
 
-TUPACABRA’s trailer opens with a historical reference point: a broadsheet by Hans Glaser describing strange forms over Nuremberg on April 14, 1561. It carries the idea of a battle in the sky across centuries, juxtaposing armored witnesses with wartime laboratories and fleets emerging from ice. The shifts in period give the same mystery different stakes as the technology around it changes.
+TUPACABRA's trailer opens with a historical reference point: a broadsheet by Hans Glaser describing strange forms over Nuremberg on April 14, 1561. It carries the idea of a battle in the sky across centuries, setting armored witnesses beside wartime laboratories and fleets emerging from ice, so that each change of period gives the same mystery new stakes as the technology around it changes.
 
-AI Film History reports eight million views on X within a day of the trailer’s release. Caeraa says a feature is in production and gives late 2027 and roughly two hours and fifteen minutes as targets. The public video is the trailer. TUPACABRA is credited here for the trailer, with the feature’s directing and crew credits still unconfirmed.
+Caeraa says a feature is in production and gives late 2027 and roughly two hours and fifteen minutes as targets. For now the public video is the trailer, which AI Film History reports drew eight million views on X within a day of its release.
+
+## How it was made
+
+TUPACABRA names Venice for video generation on the trailer, without naming the underlying model. The feature's tools, director and crew have not been announced.
 
 ## From the same world: TEMPLES
 
-**[TEMPLES](https://x.com/tupacabra/status/2101605649755124211)** is a 2:51 piece TUPACABRA posted on September 20 and shared again on November 24, after the Nuremberg trailer. It is a standalone piece rather than a film, with no caption beyond its title, and what it offers is the look of a world. In the frames we sampled, craft hang low over a grey modern city and a man with a suitcase walks beneath them. A tower is carved with colossal robed figures, a pope raises a vessel before rows of clergy, and a vast white temple complex rises to a single spire. The last frames show a lone figure at the end of a dim corridor.
+**[TEMPLES](https://x.com/tupacabra/status/2101605649755124211)** is a 2:51 piece TUPACABRA posted on September 20 and shared again on November 24, after the Nuremberg trailer. It has no caption beyond its title, and what it offers is the look of a world. Craft hang low over a grey modern city and a man with a suitcase walks beneath them. A tower is carved with colossal robed figures, a pope raises a vessel before rows of clergy, and a vast white temple complex rises to a single spire. Near the end, a lone figure stands at the end of a dim corridor.
 
-It shares the trailer’s subject: unexplained craft, and the religious and institutional order that grows up around them. We list it here as part of the world TUPACABRA is building around Nuremberg, not as a scene from the feature, which he has not said it is. We expect more pieces like it as the feature develops and will add them here.
-
+It shares the trailer's subject: unexplained craft, and the religious and institutional order that grows up around them. TUPACABRA has not said it is a scene from the feature; it belongs to the world he is building around Nuremberg.

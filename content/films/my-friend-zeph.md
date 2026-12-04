@@ -19,8 +19,12 @@ imageCredit: "Dave Clark / Promise · Adobe Firefly YouTube thumbnail"
 imageSource: "https://www.youtube.com/watch?v=CrAxMOpK7IY"
 ---
 
-## Why this film matters
+## About the film
 
-The fantasy premise is tied to separation and growing up. Its production is also useful because generated work is integrated with live action and virtual production rather than presented as an isolated technical achievement.
+A teenager's encounter with an alien robot becomes a story about separation, growing up and leaving childhood behind. Adobe commissioned Dave Clark's short for its Generative AI Film Festival at Adobe MAX 2025.
 
-Adobe commissioned the film for its MAX showcase. Its published making-of explains specific interventions in character design and compositing.
+## How it was made
+
+The film combines live action, virtual production and generated backgrounds. Adobe's making-of names the tools: Firefly workflows including Veo 3.1 and Ray 3, Firefly Boards, Substance 3D Painter, Photoshop and Premiere.
+
+With the lead actress's permission, her childhood photographs informed a younger version of her character, and childlike drawings were painted onto the robot's 3D surface. The making-of also describes the compositing that brought the generated and filmed material together.

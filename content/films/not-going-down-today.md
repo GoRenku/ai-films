@@ -20,10 +20,12 @@ sources: [{"label": "Original official music video, credits and concept", "url":
 production: [{"label": "Credits", "detail": "The official release credits the song, the artist and the visuals, edit and colour to NoiraDEVIL, and describes the genre as anime rock and metal.", "source": "https://www.youtube.com/watch?v=kqV6aSFvjvo"}, {"label": "Tools", "detail": "The release does not name the image, video or music tools.", "source": "https://www.youtube.com/watch?v=kqV6aSFvjvo"}]
 ---
 
+## About the video
+
 Released November 22 on NoiraDEVIL's official channel, **Not Going Down Today** runs 3:43. Its premise is a final boss that wears Noira's face: the same blade, the same eyes and the same rage, fought out over black water with lightning and fire.
 
-## Why this music video matters
+The song is a boss-fight taunt ("is that your final phase?"), and the video stages it as a duel between light and dark versions of the same character, so each chorus is addressed to an opponent who is also the singer. It follows [Upgraded 2](/films/upgraded-2/), where Noira and her companions resisted a shutdown system, and narrows the project's world to one character fighting herself.
 
-The song is a boss-fight taunt ("is that your final phase?"), and the video stages it literally as a duel between light and dark versions of the same character. That gives the track's repetition a dramatic shape, because each chorus is addressed to an opponent who is also the singer. It follows [Upgraded 2](/films/upgraded-2/), where Noira and her companions resisted a shutdown system, and narrows the project's world to one character fighting herself.
+## How it was made
 
-NoiraDEVIL credits itself for the song, visuals, edit and colour. The tools have not been disclosed, and no separate human singer is named.
+NoiraDEVIL credits itself for the song, visuals, edit and colour, and describes the genre as anime rock and metal. The release does not name the tools or a separate singer.

@@ -17,11 +17,15 @@ imageSource: "https://x.com/Extraltodeus/status/2116260459200282971"
 discoveredAt: "2026-10-31"
 lastVerifiedAt: "2026-11-26"
 sources: [{"label": "Extraltodeus — ClaudiaGI, On a le temps (YouTube)", "url": "https://www.youtube.com/watch?v=KvgUG06qiaU"}, {"label":"Original release","url":"https://x.com/Extraltodeus/status/2116260459200282971"}]
-production: [{"label":"Project and release","detail":"Extraltodeus publishes this complete 2:34 ClaudiaGI song-video as French slopcore. The release does not identify a separate human vocalist.","source":"https://x.com/Extraltodeus/status/2116260459200282971"},{"label":"Undisclosed production","detail":"Work-specific models, exact versions, collaborators, total crew and costs are not given. Tools named for earlier ClaudiaGI releases are not transferred to this video.","source":"https://x.com/Extraltodeus/status/2116260459200282971"}]
+production: [{"label":"Project and release","detail":"Extraltodeus publishes this complete 2:34 ClaudiaGI song-video as French slopcore. The release does not identify a separate human vocalist.","source":"https://x.com/Extraltodeus/status/2116260459200282971"},{"label":"Tools and team","detail":"The release does not name the models or their versions, collaborators, crew or costs.","source":"https://x.com/Extraltodeus/status/2116260459200282971"}]
 ---
 
-## Why this music video matters
+## About the video
 
-The question of having time becomes a question about who gets to inhabit it. Sampled playback places doubled male figures side by side, using repetition and comparison as a sustained visual idea. The song’s speculation about indefinite life is treated as fiction and artistic framing, not as a factual claim about longevity.
+ClaudiaGI's song turns the prospect of unlimited time into a question about who gets to inhabit it. The video places doubled male figures side by side, building on repetition and comparison throughout.
 
-This is another authored release within Extraltodeus’s recurring ClaudiaGI project. Its complete song-length edit and identity motif distinguish it from an isolated generation.
+Extraltodeus publishes the 2:34 song-video as French "slopcore", part of his recurring ClaudiaGI project.
+
+## How it was made
+
+The release does not name the models, collaborators or a separate vocalist.

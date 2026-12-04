@@ -20,6 +20,6 @@ imageCredit: "Official documentary poster via WAIFF"
 imageSource: "https://vimeo.com/1175510230"
 ---
 
-## Why this film matters
+## About the film
 
-The festival’s Best AI Feature Film award brings historical reconstruction into the same programme as synthetic fiction. Bonne Pioche lists the production as a documentary series. The film link points to the cut published by WAIFF.
+A 53-minute cut of a historical documentary about Napoléon III from the French production company Bonne Pioche, which lists the production as a documentary series. This cut won Best AI Feature Film at the World AI Film Festival (WAIFF), and WAIFF has published it on Vimeo.

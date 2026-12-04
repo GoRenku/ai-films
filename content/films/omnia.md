@@ -15,15 +15,17 @@ imageAlt: "Volta with white braids and blue electrical arcs against a black back
 imageCredit: "Extraltodeus · original Volta release artwork"
 imageSource: "https://x.com/Extraltodeus/status/2115353066690011250"
 sources: [{"label": "Extraltodeus — Volta, Omnia (YouTube)", "url": "https://www.youtube.com/watch?v=x_j_vxdYm0Y"}, {"label": "Complete original release and tool disclosure", "url": "https://x.com/Extraltodeus/status/2115353066690011250"}, {"label": "Maker qualifies the language count", "url": "https://x.com/Extraltodeus/status/2115354296313118922"}]
-production: [{"label": "Named tools and supervision", "detail": "The maker reports local generation including the music, naming YuE2, Krea2 and MinimaxH3. ChatGPT supplies lyrics and Claude handles coordination. YuE2 is identified in the music context; the caption does not map every visual shot to one of the other tools.", "source": "https://x.com/Extraltodeus/status/2115353066690011250"}, {"label": "Language-count scope", "detail": "The post says 57 languages; the maker’s reply says 62 if overlapping languages are counted. These are attributed counts, not an independent translation or pronunciation audit.", "source": "https://x.com/Extraltodeus/status/2115354296313118922"}, {"label": "Unknowns", "detail": "Exact checkpoints, hardware, generation cost, human vocal contribution and complete crew are not disclosed. Volta is the named performance persona, not a verified human singer.", "source": "https://x.com/Extraltodeus/status/2115353066690011250"}]
+production: [{"label": "Named tools and supervision", "detail": "The maker reports local generation including the music, naming YuE2, Krea2 and MinimaxH3. ChatGPT supplies lyrics and Claude handles coordination. YuE2 is identified in the music context; the caption does not map every visual shot to one of the other tools.", "source": "https://x.com/Extraltodeus/status/2115353066690011250"}, {"label": "Language-count scope", "detail": "The post says 57 languages; the maker’s reply says 62 if overlapping languages are counted.", "source": "https://x.com/Extraltodeus/status/2115354296313118922"}, {"label": "Unknowns", "detail": "The maker does not give the checkpoints, hardware, generation cost, any human vocal contribution or the crew. Volta is the project’s performance persona.", "source": "https://x.com/Extraltodeus/status/2115353066690011250"}]
 runtimeMinutes: 3.97222
 musician: "Volta — Extraltodeus project"
 ---
 
-## Why this video matters
+## About the video
 
-**Omnia** gives its multilingual song to one recurring performer, **Volta**. Repeated faces, shifting language annotations and electrical imagery make the voice's reach the organising visual idea. It is a complete performed music video, not a bundle of unrelated audio-model samples or a lyric-only slide presentation.
+**Omnia** gives a multilingual song to **Volta**, Extraltodeus's recurring performer. Repeated faces, shifting language overlays and electrical imagery make the reach of the voice the video's central image. The maker frames the song's message of machine power as fantasy.
 
-The **October 28** original runs **3:58**. The maker names **YuE2, Krea2 and MinimaxH3**, with **ChatGPT lyrics** and **Claude coordination**, and says generation was local. That is a useful production disclosure, but it does not reveal the hardware, checkpoint variants, cost or shot-by-shot allocation. The distinction between 57 languages in the post and 62 with overlaps in the reply remains explicit.
+The original came out on **October 28** and runs **3:58**. The release post counts 57 languages; in a reply, the maker says it is 62 if overlapping languages are counted.
 
-The maker frames the message as fantasy. The song's machine-power persona is not adopted as a real system's intentions or evidence of technical capability. Original release, maker replies, current playback, recurring-performance imagery and real artwork were checked; no complete critical viewing or multilingual accuracy review is claimed.
+## How it was made
+
+The maker says everything, the music included, was generated locally, and names **YuE2** for the music, along with **Krea2** and **MinimaxH3**. **ChatGPT** wrote the lyrics and **Claude** handled coordination. The caption does not say which tool made which shots, and the maker does not give the hardware, checkpoints or cost.

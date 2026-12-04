@@ -19,8 +19,6 @@ imageCredit: "Lucas Sabean · official Vimeo thumbnail"
 imageSource: "https://vimeo.com/1071250049"
 ---
 
-## Why this film matters
+## About the film
 
-The adaptation asks language and imagery to belong to different eras without breaking the emotional connection. That makes it worth studying for the relationship between a pre-existing text and newly invented images.
-
-Sabean’s official biography and Vimeo release identify the Shakespeare source; the complete short is linked here.
+Lucas Sabean's short takes words from Shakespeare's Richard II and sets them in a contemporary story of addiction, pairing the play's language with images from another era. Sabean's biography and the Vimeo release both name the Shakespeare source.

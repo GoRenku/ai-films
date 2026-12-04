@@ -19,12 +19,16 @@ sources: [{"label": "Complete competition cut, October 2026 upload and synopsis"
 production: [{"label": "Credits", "detail": "The release artwork reads 'A film by Cedric Acketoft Sjöberg, Anton Ariki, Patrik Thornell, Christian Thornell'. Curious Refuge names Christian Thornell in its results. The film is released by The Awarehouse Studio; each person's role is not broken down.", "source": "https://www.youtube.com/watch?v=mcUuKwvb3qw"}, {"label": "Tools", "detail": "The studio's Instagram announcement says the film was made with Dreamina. No model versions or other tools are listed.", "source": "https://www.instagram.com/p/DeeuCJYAokz/"}, {"label": "Versions", "detail": "The competition cut was published October 9, 2026 and runs 3:10. The studio published a 3:07 upload on October 23 with an extended synopsis, and a 3:23 version was shown on Big Screen Hack's London 2026 shortlist. The studio calls Nix the pilot for an anthology series built on Swedish folklore.", "source": "https://www.youtube.com/watch?v=1AD4_qLSBX0"}]
 ---
 
-## Why this film matters
+## About the film
 
-Nix draws on the Swedish legend of Näcken, a water spirit who teaches mortals to play in exchange for something precious. The story turns a gift of music into a curse that spreads through a village celebration, so sound and dance carry the horror. Its makers frame it as the pilot for a folklore anthology, a deliberate test of whether a three-minute piece can establish a world worth returning to.
+Nix draws on the Swedish legend of Näcken, a water spirit who teaches mortals to play in exchange for something precious. In a fog-bound village, a young man learns the violin from the spirit and comes home with a gift that turns into a curse, spreading through a village celebration. The Awarehouse Studio calls Nix the pilot for an anthology series built on Swedish folklore.
 
 Nix took **second place** in Curious Refuge's 2026 AI Horror Film Competition. The organiser says some jurors compared it to *The Witch* and wanted to see it as a feature.
 
-## Production evidence
+## How it was made
 
-Four names appear on the film's credit card, and the studio names Dreamina as its tool. Roles, other software and budget are not disclosed. At least three cuts exist; this entry links the one published for the competition. The journal has not watched the complete film.
+The film's credit card reads "A film by Cedric Acketoft Sjöberg, Anton Ariki, Patrik Thornell, Christian Thornell", and the studio says it was made with Dreamina. The release does not break down the roles, other software or budget.
+
+## Versions
+
+The watch link plays the 3:10 competition cut, published on October 9. The studio posted a [3:07 upload](https://www.youtube.com/watch?v=1AD4_qLSBX0) with a longer synopsis on October 23, and a 3:23 version was shown on Big Screen Hack's London 2026 shortlist.

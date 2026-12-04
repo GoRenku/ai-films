@@ -30,12 +30,12 @@ production:
     source: "https://aiff.hkust.edu.hk/event/hkustfilm2025.html"
 ---
 
-## Why this film matters
+## About the film
 
-Newton's Cradle turns a familiar desk toy into the symbol of a society where time itself is taken from people and traded. In Jeff Synthesized's own synopsis, one woman follows that symbol to the truth about the system that controls her, and the film ends as a cautionary tale about what the moments we have are for. The release artwork sets the tone: gargoyles over a crowd and an armoured police van, a gothic city run as a police state.
+Newton's Cradle turns a familiar desk toy into the symbol of a society where time itself is taken from people and traded. In Jeff Synthesized's own synopsis, one woman follows that symbol to the truth about the system that controls her, and the film ends as a cautionary tale about what the moments we have are for. The release artwork shows stone gargoyles looking down on a crowd around an armoured police van.
 
-It is an earlier, standalone piece than his anthology work such as [Blurred Horizon](/films/blurred-horizon/), and it shows the same interest in technological bargains and the people caught inside them. The Hong Kong University of Science and Technology's first AI film festival gave it its Frontier Award in April 2025.
+It is an earlier, standalone piece, made before his anthology work such as [Blurred Horizon](/films/blurred-horizon/), and shares its interest in technological bargains and the people caught inside them. The Hong Kong University of Science and Technology's first AI film festival gave it its Frontier Award in April 2025.
 
 ## How it was made
 
-The release credits a Midjourney style reference from another creator, which shaped the look of the stills. Jeff Synthesized has not listed the video models, the voice tools or how long the film took.
+The release thanks the creator FutureTechPilot for a Midjourney style reference, which shaped the look of the images. Jeff Synthesized does not list the video models, the voice tools or how long the film took.
