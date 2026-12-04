@@ -7,7 +7,7 @@ format: "Series"
 genre: "Romantic drama"
 status: "Watch now"
 discoveredAt: "2026-11-19"
-lastVerifiedAt: "2026-12-03"
+lastVerifiedAt: "2026-12-04"
 watchUrl: "https://www.youtube.com/watch?v=hqWNJ3L-EeI"
 watchLabel: "Watch Episode 1"
 image: "/media/salt.jpg"
@@ -21,6 +21,8 @@ sources:
     url: "https://www.youtube.com/watch?v=JiMv3W6-SPw"
   - label: "Episode 3, Sun Cream — original release and description"
     url: "https://www.youtube.com/watch?v=9fGT_rWbasc"
+  - label: "Episode 4, The Regatta — original release and description"
+    url: "https://www.youtube.com/watch?v=drZuq0JVJgM"
 episodes:
   - number: 1
     title: "She Came Back"
@@ -51,6 +53,19 @@ episodes:
     status: "Watch now"
     watchUrl: "https://www.youtube.com/watch?v=9fGT_rWbasc"
     source: "https://www.youtube.com/watch?v=9fGT_rWbasc"
+  - number: 4
+    title: "The Regatta"
+    synopsis: "Ren gives the sketchbook back, the harbour regatta comes round and Aubrey asks her to dance, as a joke. Then every light in the harbour goes out."
+    releasedOn: "2026-12-03"
+    addedAt: "2026-12-04"
+    runtimeMinutes: 11.45
+    status: "Watch now"
+    watchUrl: "https://www.youtube.com/watch?v=drZuq0JVJgM"
+    image: "/media/salt-ep4.jpg"
+    imageAlt: "Two adult women kiss in the rain against a harbour wall at night as spray rises behind them, beneath the SALT Season 1 Episode 4 title"
+    imageCredit: "GlassWeaver Productions · Episode 4 release thumbnail"
+    imageSource: "https://www.youtube.com/watch?v=drZuq0JVJgM"
+    source: "https://www.youtube.com/watch?v=drZuq0JVJgM"
 ---
 
 ## Why this series matters
@@ -70,3 +85,9 @@ The creator’s description notes intimate scenes and references to eating disor
 The second episode followed six days later, on **November 24**, at about 14 minutes. It moves the story out of the café: a tasting at the white house, a meeting that is less accidental than it looks, and a drive home in the rain with the couple’s old song on the radio. Freddie, the fiancé the first episode kept offstage, now arrives early and cuts it short. As in the first episode, the description sets the private reunion against other people’s plans for the couple.
 
 GlassWeaver now releases each episode a week early to Patreon members and says that, from Episode 5, members will get an extended cut with scenes removed from the YouTube version. The YouTube episodes are the editions listed here. The release still names no individual filmmakers or models. Episode 3 is announced without a date.
+
+## Episodes 3 and 4: Sun Cream and The Regatta
+
+**Sun Cream** (December 2) finally puts Ren and Aubrey on the boat Ren promised her three summers ago, and ends with a sketchbook Ren should not open. **The Regatta** (December 3, about 11 minutes) turns on that sketchbook: Ren hands it back, the harbour regatta comes round, and Aubrey asks her to dance, as a joke. Then every light in the harbour goes out. Four episodes in, the series keeps building each instalment around one public occasion, a party, a tasting, a boat trip, a regatta, that forces the two women into the same space with other people watching.
+
+The descriptions still name no individual filmmakers or models. Episode 5 is announced without a date.

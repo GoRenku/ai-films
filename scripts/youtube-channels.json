@@ -1362,7 +1362,8 @@
    "title": "PixVerse",
    "kind": "platform",
    "artists": [
-    "maria-zozulia"
+    "maria-zozulia",
+    "ai-sama-no-geboku"
    ]
   },
   {
@@ -1651,6 +1652,15 @@
    "kind": "creator",
    "artists": [
     "nik-kleverov"
+   ]
+  },
+  {
+   "id": "UCNBWx9JET3iRoCXliY2G4rQ",
+   "title": "AI様の下僕",
+   "handle": "@ai-geboku",
+   "kind": "creator",
+   "artists": [
+    "ai-sama-no-geboku"
    ]
   }
  ],
