@@ -52,9 +52,9 @@ editions:
       - {"category":"AIMMOVIE Audience Award","result":"Audience choice","credit":"LEE Yong-seuk","film":"ask-me-anything","source":"https://www.bifan.kr/eng/community/comm01_view.asp?actEvent=view&pk_seq=92660&sc_board_seq=1"}
 ---
 
-## Why it matters
+## About the festival
 
-BIFAN started its AI competition in 2024. The festival places these films in a genre programme with public screenings and gives audiences their own vote. The 2026 programme expanded to include features. BIFAN reports 576 submissions and 15 selected films that year.
+BIFAN, the Bucheon International Fantastic Film Festival, started its AI competition in 2024. The films play in the festival's genre programme with public screenings, and audiences get a vote of their own. In 2026 the programme opened to features; BIFAN reports 576 submissions and 15 selected films that year.
 
 ## Results across the first three editions
 

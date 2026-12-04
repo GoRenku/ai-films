@@ -43,9 +43,9 @@ editions:
       - {category: "Official Selection", result: "Official selection", film: "blurred-horizon", title: "Hate?", credit: "Jeff Synthesized", source: "https://www.austinaifilmfestival.com/"}
 ---
 
-## Why it matters
+## About the festival
 
-Austin pairs a juried competition with craft sessions in which filmmakers explain how their films were made. Its rules require largely human-authored screenplays, and its eleven categories run from micro-shorts to features, series, music videos and hybrid live action. That breadth makes its results a curated cross-section of AI filmmaking in a given year.
+Austin pairs a juried competition with craft sessions in which filmmakers talk through how their films were made. Its rules ask for largely human-written screenplays, and its eleven categories run from micro-shorts to features, series, music videos and hybrid live action.
 
 ## The 2026 edition
 

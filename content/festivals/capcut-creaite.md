@@ -39,9 +39,9 @@ editions:
       - {category: "Commercial Honoree", result: "Honourable mention", title: "THE ENCOUNTER", credit: "Ana Maria Garcia Wolff", watchUrl: "https://www.youtube.com/watch?v=zQNH_YMOdiI", addedAt: "2026-11-26", source: "https://capcut.creaite26.com/"}
 ---
 
-## Why it matters
+## About the competition
 
-CRE[AI]TE is CapCut's own festival, so the organiser is also the maker of the tools every entry had to use: AI had to play a central role in each work and CapCut Video Studio a primary one. That makes it a platform competition, and it is listed with that disclosed. What lifts it above a hashtag challenge is the structure: published rules and judging criteria, four categories with their own requirements, a named international jury drawn from studios and AI filmmaking schools, and a published list of every recognised work. The Film category asked for human-led storytelling of at least two minutes, and the jury's stated criteria put the maker's point of view and story ahead of the technology.
+CRE[AI]TE is CapCut's own festival: AI had to play a central role in every entry, and CapCut Video Studio a primary one. It has published rules and judging criteria, four categories with their own requirements, a named international jury from studios and AI filmmaking schools, and a published list of every recognised work. The Film category asked for human-led storytelling of at least two minutes, and the jury's stated criteria put the maker's point of view and story first.
 
 ## Editions
 

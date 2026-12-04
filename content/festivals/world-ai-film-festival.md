@@ -51,9 +51,9 @@ editions:
       - {kind: "Ceremony", date: "2027-04-07", source: "https://worldaifilmfestival.com/wp-content/uploads/2026/10/WAIFF-Competition-Rules-Edition-2027_October26.pdf"}
 ---
 
-## Why it matters
+## About the festival
 
-WAIFF stages AI cinema at the Palais des Festivals in Cannes, the month before the Cannes Film Festival, though it is not part of it. Its categories mirror a traditional festival (feature, short, series, advertising, music video and youth), and a franchise of regional editions feeds a Cannes "Horizons" competition. That makes it the nearest thing the field has to an international festival circuit.
+WAIFF stages AI cinema at the Palais des Festivals in Cannes, the month before the Cannes Film Festival, though it is not part of it. Its categories follow a traditional festival (feature, short, series, advertising, music video and youth), and regional editions around the world feed a Cannes "Horizons" competition.
 
 ## Editions
 

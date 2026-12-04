@@ -9,15 +9,11 @@ lastVerifiedAt: "2026-11-26"
 sources: [{"label": "Midnight Monkeys — filmmaker’s channel", "url": "https://www.youtube.com/@MidnightMonkeysStudio/about"}, {"label": "Midnight Monkeys — official film and production credits", "url": "https://www.youtube.com/watch?v=_MhKwYjkWFc"}, {"label": "Allan Ripley — public production project", "url": "https://higgsfield.ai/@allan_ripley/projects/the-prompter"}, {"label": "OTSUKAI — original release and credits", "url": "https://www.youtube.com/watch?v=enhIoKbufeY"}, {"label": "ONE LAST CALL — original release and credits", "url": "https://www.youtube.com/watch?v=hNGpZ9IdAkA"}]
 ---
 
-Allan Ripley is the writer, director and producer credited on [The Prompter](/films/the-prompter/). His YouTube channel, **Midnight Monkeys**, identifies itself as the home of his films and links to his [Higgsfield profile](https://higgsfield.ai/@allan_ripley).
+## About the artist
 
-## Why follow this artist
+Allan Ripley writes and directs short films under the name **Midnight Monkeys**. His YouTube channel is the home of his films and links to his [Higgsfield profile](https://higgsfield.ai/@allan_ripley).
 
-Ripley’s stated interest in emotion gives his speculative premise a concrete test: can a person inside an artificial world have wants that matter beyond the experiment? That question makes performance, point of view and the timing of revelations central to the work.
-
-He also makes the production unusually inspectable, linking the finished film to a public project and naming tools by their role. That is useful for following the decisions between an initial idea and a completed edit.
-
-The public biography is currently brief. This profile does not infer a wider career, nationality or crew size from the studio name. The verified places to follow his work are the channel and Higgsfield profile above; a personal X account has not yet been verified.
+His work moves between genres. [The Prompter](/films/the-prompter/) is psychological science fiction about a researcher who builds simulated worlds to draw out real emotion, then starts to lose control of the experiment. [OTSUKAI](/films/otsukai/) is a 1990s-style anime comedy, and [ONE LAST CALL](/films/one-last-call/) and its prequel [MIDORIGAOKA](/films/midorigaoka/) follow an ageing hitman in the same anime style. He names every tool by the job it did, and shares his projects publicly on Higgsfield.
 
 ## OTSUKAI
 
@@ -26,3 +22,7 @@ The public biography is currently brief. This profile does not infer a wider car
 ## ONE LAST CALL
 
 [ONE LAST CALL](/films/one-last-call/), released November 26 for the same contest, keeps the 1990s cel look but turns to melancholy crime: an ageing hitman who finds his own photograph in an envelope. Ripley credits himself as writer, designer and director and again names each tool by role, from GPT Image 2 model sheets to Seedream backgrounds.
+
+## MIDORIGAOKA
+
+[MIDORIGAOKA](/films/midorigaoka/), released December 3, goes back to the same hitman years before his last job: a two-minute scene at a window on a quiet night, set to original 1980s-style Japanese jazz. Ripley wrote, designed, directed and edited it, and shared its prompts and assets as a Higgsfield project.

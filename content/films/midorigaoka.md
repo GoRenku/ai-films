@@ -29,8 +29,12 @@ production:
     source: "https://www.youtube.com/watch?v=vYBn5gp0auQ"
 ---
 
-## Why this film matters
+## About the film
 
-A quiet night in Midorigaoka. An old hitman sets up by a window, assembles his rifle and waits. One clean shot, a routine job, until someone else walks into the frame. At two minutes this is a single scene, but it is a deliberate one: a prequel to Allan Ripley's [ONE LAST CALL](/films/one-last-call/), with the same tired killer years before his last contract.
+Years before [ONE LAST CALL](/films/one-last-call/), Allan Ripley's ageing hitman is still at work. MIDORIGAOKA finds him on a quiet night in the neighbourhood of the title, setting up at a window, assembling his rifle and waiting for a routine shot, until someone else walks into the frame.
 
-Returning to a character for a short, self-contained scene is a cheap way to test whether a design holds up outside the film it was made for, and the release artwork shows the same moustache, knit cap and 90s-anime grain. Ripley has again published every prompt and asset behind it on Higgsfield, so the scene can be studied shot by shot.
+Ripley wrote, designed, directed and edited this two-minute prequel himself. It returns to the character and the 1990s anime look of his November short, and sets the scene to original 1980s-style Japanese jazz.
+
+## How it was made
+
+Ripley made the film on Higgsfield with Seedance and GPT Image 2, and the music with Suno. As with ONE LAST CALL, he has shared the prompts and assets behind it as a [public Higgsfield project](https://higgsfield.ai/@allan_ripley/projects/wcc-4-c-604), for anyone curious to see how the scene came together.

@@ -37,9 +37,9 @@ editions:
       - {category: "Kids & Education, Jury Special Award (Matty Shimura)", result: "Jury selection", title: "SEA-BORNE PROMISE", credit: "Sami", source: "https://prtimes.jp/main/html/rd/p/000000313.000032396.html"}
 ---
 
-## Why it matters
+## About the competition
 
-WFAIA is a platform competition: Cloud Ace, a Tokyo cloud company, organises it around Floyo AI, and one of the five judges is Floyo's co-founder. It is listed with that disclosed. What makes it worth following is its stated criterion. The organiser says it judges how a maker used AI and built a workflow, not only how the output looks, and it screened its finalists on a cinema-sized screen at the University of Tokyo with the judges commenting on each award.
+WFAIA is organised by Cloud Ace, a Tokyo cloud company, around its Floyo AI platform, and Floyo's co-founder is one of the five judges. The organiser says it judges how a maker used AI and built a workflow as well as how the film looks, and it screened its finalists on a cinema-sized screen at the University of Tokyo, with the judges commenting on each award.
 
 ## 2026
 

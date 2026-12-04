@@ -39,9 +39,9 @@ editions:
       - {category: "Open Competition, Best Direction", result: "Winner", film: "the-fracture", credit: "Jacopo Reale", source: "https://www.aaiff.ai/"}
 ---
 
-## Why it matters
+## About the festival
 
-Astana offered the year's largest prize pool for AI-made films, and its rules ask entrants to disclose their models and pipeline and credit every contributor. The organiser counts 8,067 entries from 125 countries and regions. That makes its winners a well-documented sample of where narrative AI filmmaking stood in 2026.
+Astana offered the year's largest prize pool for AI-made films, and its rules ask entrants to disclose their models and pipeline and to credit every contributor. The organiser counts 8,067 entries from 125 countries and regions, so its winners come with an unusually full record of how they were made.
 
 ## The 2026 edition
 

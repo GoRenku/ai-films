@@ -38,9 +38,9 @@ editions:
       - {"category": "Rekt Award (finance or crypto satire)", "result": "Winner", "credit": "Yassine Le Gall", "source": "https://lumarafilmfestival.com/", "film": "just-say-solana"}
 ---
 
-## Why it matters
+## About the festival
 
-Lumara is one of the few platform-backed AI festivals to put its finalists on a real cinema screen, and it pays its winners in cash as well as credits. Its categories reward storytelling and genre rather than one vendor's toolchain: entrants could use any AI platform, and only the Serenissima Award is tied to Venice. Most of its nine judges are working AI filmmakers.
+Lumara is a platform-backed AI festival that screens its finalists in a cinema and pays its winners in cash as well as credits. Entrants could use any AI platform, its categories are built around storytelling and genre, and only the Serenissima Award is tied to Venice. Most of its nine judges are working AI filmmakers.
 
 ## The 2026 edition
 

@@ -50,9 +50,9 @@ editions:
       - {kind: "Results", date: "2027-02-11", note: "Awards livestream; an in-person gala follows in April 2027, day not yet announced", source: "https://elevenlabs.io/blog/chroma-awards-season-two-announcement"}
 ---
 
-## Why it matters
+## About the competition
 
-Chroma is the largest open AI-media competition by volume: the organiser counts more than 6,500 projects from over 5,500 participants in its first season. Its film categories are the genres of a conventional festival, so AI work is judged by form rather than by tool. Sponsor tool awards sit in a separate layer; winning one only shows that the entrant used that tool.
+Chroma is the largest open AI-media competition by volume: the organiser counts more than 6,500 projects from over 5,500 participants in its first season. Its film categories follow the genres of a conventional festival, and sponsors give separate awards for work made with their tools.
 
 ## Season 1
 

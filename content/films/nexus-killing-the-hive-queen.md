@@ -67,14 +67,14 @@ production:
     source: "https://x.com/PJaccetturo/status/2127429609356689494"
 ---
 
-## Why this episode matters
+## About the episode
 
-Nexus Episode 8 came out in three X instalments in November: [Part I](/films/nexus-prison-break-part-one/), [Part II](/films/nexus-prison-break-part-two/) and [Part III](/films/nexus-prison-break-part-three/). **Killing the Hive Queen** is the whole episode as one 17-minute 4K film on YouTube, and the easiest place to start. An imperial prison ship the size of an aircraft carrier has killed a giant bug, and the rest of the swarm saw it. Jace and Anika, strangers bound by manacles that drag one to the other if they get more than ten feet apart, have to break out of their cell, bluff their way through the ship and get past the Crimson Knight before the swarm tears it apart.
+Nexus Episode 8 came out in three X instalments in November: [Part I](/films/nexus-prison-break-part-one/), [Part II](/films/nexus-prison-break-part-two/) and [Part III](/films/nexus-prison-break-part-three/). **Killing the Hive Queen** is the whole episode as one 17-minute 4K film on YouTube, and the easiest place to start.
 
-The manacles make the escape a two-hander. Every scene has to keep two characters from separate earlier episodes in the same frame and moving together, which is a harder test of consistency than an anthology story with one lead.
+An imperial prison ship the size of an aircraft carrier has killed a giant bug, and the rest of the swarm saw it. Jace and Anika, strangers bound by manacles that drag one to the other if they get more than ten feet apart, have to break out of their cell, bluff their way through the ship and get past the Crimson Knight before the swarm tears it apart. The manacles make the escape a two-hander, keeping two characters who first appeared in separate earlier episodes side by side all the way out.
 
 ## How it was made
 
-PJ Ace's release thread is a production account in the form of a cost report. He says the team burned $35,000 in Seedance credits on the film and that most of it was avoidable. The fixes are practical: check blocking and timing in draft mode, where a 30-second shot costs $4.50 rather than $30; test every creature and prop design in motion before locking it; give each generation one job, so a line of dialogue and a gunshot are made separately; and hand the editor three or four takes rather than dozens.
+PJ Ace's release thread is an open account of what the film cost. He says the team spent $35,000 in Seedance credits on it and that most of it was avoidable. The changes they made are practical: check blocking and timing in draft mode, where a 30-second shot costs $4.50 rather than $30; try every creature and prop design in motion before locking it; give each generation one job, so a line of dialogue and a gunshot are made separately; and hand the editor three or four takes rather than dozens.
 
 The biggest saving, he says, would have come from the edit. For an episode of about twenty minutes, scenes the team re-rolled for days were cut in the end, and a quick rough version would have shown that early. The animators now work from a single Dreamina account with shared assets and prompts, and log what fails with Claude so they do not pay for the same mistake twice.

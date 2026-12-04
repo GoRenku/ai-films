@@ -46,9 +46,9 @@ editions:
       - {category: "Special mention", result: "Honourable mention", film: "the-child-of-the-sea", credit: "Ibai Abad", source: "https://www.reply.com/en/newsroom/news/robert-gaudette-wins-the-reply-ai-film-festival-2026"}
 ---
 
-## Why it matters
+## About the competition
 
-Reply's competition gives AI-made shorts a red-carpet moment during Venice festival week, judged by a jury led by Oscar winner Gabriele Salvatores. It is not an official Venice Film Festival section, but in 2026 its premiere was listed in the Venice Production Bridge programme for the first time. Its terms are unusually explicit about evaluation (AI impact, creativity and craftsmanship) and require a written account of how AI was used.
+Reply's competition gives AI-made shorts a red-carpet premiere during Venice festival week, with a jury led by Oscar winner Gabriele Salvatores. It is not an official Venice Film Festival section, but in 2026 its premiere was listed in the Venice Production Bridge programme for the first time. Entries are judged on AI impact, creativity and craftsmanship, and each comes with a written account of how AI was used.
 
 ## Editions
 

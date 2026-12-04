@@ -34,9 +34,9 @@ editions:
       - {category: "Special mention", result: "Honourable mention", title: "Maybe She Sleeps (Možda spava) – Cinematic Edition", credit: "Mirko Ristanović Petković", addedAt: "2026-11-26", source: "https://ai-filmfest.com/rezultati"}
 ---
 
-## Why it matters
+## About the festival
 
-AI FilmFest Serbia is run by a university art faculty, the Faculty of Contemporary Arts (FSU) in Belgrade. It has a public call on FilmFreeway, a six-member jury of filmmakers, faculty and AI researchers, cash prizes paired with study scholarships, and a full published list of results down to quarter-finalists and a 209-film official selection. Its finalists came from Türkiye, Argentina, Hong Kong, Italy, France and the United Kingdom, a spread that reaches well beyond the usual centres of AI filmmaking.
+AI FilmFest Serbia is run by a university art faculty, the Faculty of Contemporary Arts (FSU) in Belgrade. It takes entries through a public call on FilmFreeway, has a six-member jury of filmmakers, faculty and AI researchers, and pairs its cash prizes with study scholarships. Its published results run all the way down to quarter-finalists and a 209-film official selection, and its finalists came from Türkiye, Argentina, Hong Kong, Italy, France and the United Kingdom.
 
 ## Editions
 

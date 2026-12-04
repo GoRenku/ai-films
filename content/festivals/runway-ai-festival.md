@@ -62,9 +62,9 @@ editions:
       - {kind: "Screening", date: "2027-07-02", note: "Tokyo", source: "https://aif.runwayml.com/"}
 ---
 
-## Why it matters
+## About the festival
 
-Runway's festival was the first sustained annual festival run by an AI-tool company, and its screening-room archive is a reference set of award-winning AI shorts since 2023. Its 2026 film rules asked for a self-contained, linear narrative of three to fifteen minutes, which keeps the judging on storytelling rather than on effects. Winners are screened at cinema galas, in 2026 in New York, Los Angeles and Tokyo.
+Runway's festival was the first annual festival run by an AI-tool company, and its screening-room archive holds award-winning AI shorts going back to 2023. Its 2026 film rules asked for a self-contained, linear story of three to fifteen minutes. Winners are screened at cinema galas, in 2026 in New York, Los Angeles and Tokyo.
 
 ## Editions
 

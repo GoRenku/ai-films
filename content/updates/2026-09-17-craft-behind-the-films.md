@@ -38,12 +38,12 @@ sources:
   ]
 ---
 
-The collection now looks more closely at the decisions behind the images: who made the work, what they disclosed, and why a film deserves attention.
+The collection now says more about the people and decisions behind each film: who made the work and what they have shared about how.
 
-**DiDi_OK** brings a particularly clear voice. Website, Candy and Waste to Energy each build a story around an unusual rule or setting. Their value as a body of work comes from the questions they ask, not just the realism of their images.
+**DiDi_OK** joins with three shorts, Website, Candy and Waste to Energy, each built around an unusual rule or setting.
 
-**The Chronicles of Bone** and **Dark Paradise** expose different problems of sustained production: continuity across a series, and the organization of a feature's source material. **Love, Rendered** asks how performance and personal memory can guide reconstruction. **The Black Box** makes a small team's roles visible.
+**The Chronicles of Bone** follows its characters across a series, and the makers of **Dark Paradise** have opened up how they organised the material behind a feature. **Love, Rendered** draws on performance and personal memory, and **The Black Box** credits each member of its small team by role.
 
-The newest addition, **Sky Line Heist**, includes a public credit list and a breakdown of practical directing choices. Its makers discuss physical behavior, changing character states and relative scale—specific craft that other filmmakers can examine and test.
+The newest addition, **Sky Line Heist**, comes with a public credit list and a breakdown of its directing choices, in which its makers talk through physical behaviour, changing character states and relative scale.
 
-Production notes throughout the collection distinguish named collaborators from total crew counts, tool disclosures from assumptions, and completed work from future plans.
+Production notes across the collection now name collaborators, the tools the makers disclosed and what is still to come.

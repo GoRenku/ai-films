@@ -46,9 +46,9 @@ editions:
       - {"category": "Honorable Mention", "result": "Honourable mention", "credit": "sssacccade", "source": "https://higgsfield.ai/contests/higgsfield-global-film-festival", "film": "hunger-sssacccade"}
 ---
 
-## Why it matters
+## About the competition
 
-With $1 million in cash, this is the largest prize pool among the platform contests the journal has checked. It also tested a rule that matters for anyone studying how AI films are made: every generated image and shot had to be produced inside one project on the platform, so each winning film's project is published alongside it. That makes the winners a record of process, not only a list of titles.
+With $1 million in cash, this is one of the largest prize pools among platform contests. Every generated image and shot had to be made inside one project on the platform, so each winning film's project is published alongside it, for anyone curious to see how the winners were made.
 
 ## The 2026 edition
 

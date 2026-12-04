@@ -18,17 +18,45 @@ Music videos are collected as their own format (`format: "Music video"`), not as
 
 Series list their episodes in frontmatter (`episodes`, in release order); a series without episodes fails the build. Each inline episode needs a status and a `source` that evidences that episode, plus a number (as the maker numbers it) or a title; use `episodeNoun: "Chapter"` or `"Part"` when the maker does. Add `addedAt` with the refresh date when an episode joins an existing series: that is what marks the card "New episode", and moves the series up its rail. Include a continuing episode in a journal note when there is a substantive story, craft or production development; do not substitute addedAt for the authored editorial assessment. Use `status: "Coming soon"` for an announced episode; it is listed but never playable. The series `status` must equal its most available episode's, and its `watchUrl` must be the first playable episode's link (where new viewers start), not the latest; the build checks both. An anthology story with its own entry is linked with `- film: "<slug>"` instead of being described twice. Never list an episode the sources do not establish, and do not move a series runtime onto an episode without knowing which episode it describes.
 
-Every film and artist needs an original explanation of why it matters. Describe the actual filmmaking problem and what the work demonstrates or tests. Preserve useful public analysis from the original watch, but exclude personal plans, private product strategy, and copied transcripts. Do not claim to have watched or critically reviewed a complete film unless you actually did. A festival selection or a production milestone is evidence of that fact, not proof of artistic quality.
+Every film, artist and festival gets an original introduction in the house voice below. Exclude personal plans, private product strategy and copied transcripts. Do not claim to have watched or reviewed a complete film unless you actually did.
 
-## Writing for readers
+## House voice: the programme note
 
-Readers come to Latent Matinee to discover AI films worth watching and to learn how they were made. Write for them, not for an auditor.
+Latent Matinee writes like a good cinema's programme: it says what a film is, who made it and how, warmly and plainly, and leaves readers to make up their own minds. Inclusion in the collection already says a work is worth a reader's time; the copy never argues the case or rules on it.
 
-- **Lead with the work.** Say what it is and the concrete choice that makes it worth a viewer's time (staging, editing, performance, sound, visual form, structure). Avoid plot summary as a substitute for a reason.
-- **Show how it was made.** Tools and models with versions, the workflow and the order of steps, what was generated and what was made by hand, team size and roles, time, cost or sponsorship, and the specific problems the makers solved (character consistency, lip sync, continuity, voice, editing to a song). Attribute every claim to whoever disclosed it, with a source. Behind-the-scenes videos, making-of threads, interviews and full release descriptions are the best sources.
-- **Keep the verification log private.** Public copy does not discuss runtime discrepancies between players, "sampled playback", what was or was not converted into a budget, or which checks were run. No "What was verified" sections. Record those details in the private run summary.
-- **Stay honest without hedging every line.** Never claim to have watched a complete film or describe what the evidence cannot support. When an important fact is unknown, say so once and plainly ("The tools have not been disclosed."), and only when a reader would want to know.
-- Short paragraphs, concrete nouns, no hype adjectives, no marketing copy. Paraphrase sources; never copy descriptions or transcripts.
+### Who we write for
+
+- People who follow AI films and their makers and want to know what's new, who made it, how it connects to earlier work and where to watch.
+- People curious about how these films are made: tools, workflow, team and what the makers shared.
+- Visitors deciding whether to press play, who may not care about AI tools at all: premise, mood, length and what makes the work distinctive.
+
+Never write for the editor, a judge, a reviewer or a researcher, and never explain things as if teaching a class.
+
+### Section headings
+
+The body headings are fixed and neutral. Never use verdict headings such as "Why this film matters", "Why it matters" or "Why follow this artist".
+
+- Films: `## About the film`, then `## How it was made` when there is a production account. Series use `## About the series`, music videos `## About the video`, a standalone episode `## About the episode`, other works `## About the work`.
+- Artists: `## About the artist` (`## About the studio` for a studio or team, `## About the filmmakers` for a duo or group, `## About the project` for a persona or collective project). Dated or per-film sections below it keep their own descriptive headings.
+- Later dated sections describe the news, not the check: "November 19 — now on YouTube", never "Public release verified".
+- Festivals: `## About the festival` (`## About the competition` for a competition), then `## Editions` and dated headings as before.
+- Journal notes keep descriptive editorial headings that name the works or the news.
+
+### Ground rules
+
+1. **Introduce, don't rank.** Describe the work; don't grade it, defend it or say whether it "counts". No "matters", "worth", "deserves", "qualifies", "proof" or "evidence of quality".
+2. **Respect every choice.** Treat each decision as the maker's intent. Never frame a work or a choice as cheap, a test, an experiment, a case study, a specimen, a demonstration, a workaround or a "response to limitations". Never say a film "can be studied" or is "useful".
+3. **No lessons, no lectures.** Don't explain film grammar or genre conventions, and don't tell readers what to take away ("the useful lesson", "the real question", "what this shows").
+4. **No straw men.** Don't praise by contrast with a weaker thing nobody claimed: no "rather than simply", "not just", "more than a", "unlike most AI films".
+5. **Keep housekeeping off the page.** Verification status, monitoring sources, runtime discrepancies, sampled playback, what a profile does or does not infer and which checks were run all stay in the private run summary. No "What was verified" sections. When a fact a reader would want is unknown, say it once, neutrally, under How it was made or in the production list ("The release does not list the tools."), never as a pointed sentence in the introduction.
+6. **Story and people first, craft second.** Open with the premise and the makers. Tools, models, workflow, team, time and cost go in How it was made and the `production` list, told as the makers' own account and attributed to them.
+7. **Warmth through specifics, not superlatives.** No "stunning", "groundbreaking", "masterful", "one of the best", "impressive". Concrete details of story, look, sound and process carry the enthusiasm.
+8. **Accuracy is unchanged.** Every fact is sourced and maker claims are attributed. Describe what happens on screen only from the makers' own synopsis or release unless the film was actually watched. Paraphrase sources; never copy descriptions or transcripts.
+9. **Plain, short and readable.** Short paragraphs, concrete nouns, active verbs, no marketing copy. Two or three paragraphs usually do it.
+
+### How it was made
+
+Cover what the makers disclosed: tools and models with versions, the workflow and order of steps, what was generated and what was made by hand, team size and roles, time, cost or sponsorship, and how they handled character consistency, lip sync, continuity, voice or editing to a song. Behind-the-scenes videos, making-of threads, interviews and full release descriptions are the best sources. When the makers publish their prompts or projects, say where readers can find them, without suggesting the film is study material.
 
 ## Watch links
 
@@ -61,7 +89,7 @@ Do not report a journal refresh as complete solely because source links, individ
 
 The daily editorial refresh owns the ordered `content/featured.json` slate. Make a provisional selection after reading intake, then review it again before the publish or no-change decision so works found during the run can qualify. Compare the current picks with recent additions and substantive updates since the last slate change. Replace an incumbent when a new candidate makes the lineup stronger. If keeping the entire slate, record which candidates were considered and why the current lineup serves readers better in the private run summary. Feature exactly five works with credited artwork, at most one work per creator and at most two music videos. Use the film slug, the original Madrid calendar date it entered the slate as `since`, and a short editorial `reason`. Cite original audience or award evidence in the reason when it affects the pick. Weigh audience interest alongside recent releases, new episodes, availability, range across formats, and whether the actual image reads well at desktop and mobile hero crops. Prefer a representative still over an interface frame or an illegible poster crop. Keep popularity in context across platforms and release ages.
 
-Because the carousel plays YouTube full-screen and readers want to learn how films are made, prefer picks with an embeddable official YouTube full release and a substantive production account on the film page. A pick without an embeddable player, or without production notes, needs a specific reason recorded privately. Write each `reason` as one or two sentences that tell a browsing reader why to watch and what is interesting about how it was made; a plot synopsis alone is not a reason.
+Because the carousel plays YouTube full-screen and readers want to learn how films are made, prefer picks with an embeddable official YouTube full release and a substantive production account on the film page. A pick without an embeddable player, or without production notes, needs a specific reason recorded privately. Write each `reason` as one or two sentences in the house voice that introduce the work to a browsing reader: what it is, and what stands out about the story or how it was made. A plot synopsis alone is not enough, and a reason never ranks or grades the work.
 
 Retain a worthwhile pick with its original date for at most seven days. Seven days is a ceiling. Rotate earlier when a stronger candidate arrives. Check recent slate history before bringing back a pick, and give it at least one week off after removal. Change the order only for a reason. Verify that the rendered home has the intended lineup, no repeated creator, loaded artwork and working carousel controls before committing and again on the public site. An unchanged slate does not require a commit.
 

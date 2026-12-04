@@ -33,9 +33,9 @@ editions:
       - {category: "Audience Favorite", result: "Audience choice", film: "john-o-lantern", credit: "Artem Krykun", source: "https://curiousrefuge.com/2026-ai-horror-film-competition"}
 ---
 
-## Why it matters
+## About the competition
 
-Now in its fourth year, this is one of the longest-running genre contests for short AI films. Its rules make it a tight test of short-form craft: three minutes at most, AI in every shot and original stories only. A five-person jury chooses the top three; the audience vote decides only the Audience Favorite. Catalogue artists [Verena Puhm](/artists/verena-puhm/) and [Dave Clark](/artists/dave-clark/) sat on the 2026 jury.
+Now in its fourth year, this is one of the longest-running genre contests for short AI films. Films run three minutes at most, with AI in every shot and original stories only. A five-person jury chooses the top three, and the audience vote decides the Audience Favorite. [Verena Puhm](/artists/verena-puhm/) and [Dave Clark](/artists/dave-clark/), both in the collection, sat on the 2026 jury.
 
 ## The 2026 edition
 

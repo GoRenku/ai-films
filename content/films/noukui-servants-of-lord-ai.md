@@ -42,15 +42,15 @@ production:
     source: "https://www.youtube.com/watch?v=XBpm9ahjOCo"
 ---
 
-## Why it matters
+## About the film
 
 It is the year 2100 in Edo, and everyone lives through the Nock, a ring-shaped AI that thinks, prints and pays for them. The Shogunate and Kobayakawa Corp. control the supply. When the Noukui, a stolen national treasure that devours Nock power, falls into the hands of two girls who run a failing bathhouse, Samyu, a mouse who tinkers and codes by feel, and Tomo, a rabbit with an enormous mallet, they rob a megacorp, outrun a gorilla policeman and crash back into their own bathhouse. There the Shogunate's strongest warrior is waiting with a request: reset Edo.
 
-PixLight asked for pilots, stories that make a viewer want episode two, and this one is built exactly that way: eight minutes with an evening-news opening that lays out the world, a heist, a car chase and a closing truce that sets up the rest. PixVerse's jurors singled out its art direction and character design. The look is the draw: a neon castle town under a full moon, animal-eared heroines with clear silhouettes, and a lion warrior in polka-dot armour.
+PixLight asked for pilots, stories that make a viewer want episode two, and NOUKUI is shaped as one: eight minutes with an evening-news opening that lays out the world, a heist, a car chase and a closing truce that sets up what comes next. PixVerse's jurors singled out its art direction and character design: a neon castle town under a full moon, animal-eared heroines with clear silhouettes, and a lion warrior in polka-dot armour.
 
 ## How it was made
 
-The maker, a Japanese YouTuber who reviews AI tools under the name AI様の下僕 ("servant of Lord AI"), publishes an unusually complete workflow with the film. Character sheets came first, from Midjourney and PixVerse's own image tools; every shot was then generated in PixVerse Canvas and upscaled to 4K in Topaz Video AI. Two read-only Canvas projects, one for the film and one for the character sheets, are linked from the release.
+The maker, a Japanese YouTuber who reviews AI tools under the name AI様の下僕 ("servant of Lord AI"), sets out the whole workflow with the film. Character sheets came first, from Midjourney and PixVerse's own image tools; every shot was then generated in PixVerse Canvas and upscaled to 4K in Topaz Video AI. Two read-only Canvas projects, one for the film and one for the character sheets, are linked from the release.
 
 The sound got as much attention as the picture. Voices come from PixVerse and Hailuo and the music from Suno, but the maker also split dialogue from ambience with Demucs and rebuilt the background sound across the cuts, so that each generated clip's own audio does not jump at every edit. Some effects were synthesised in code written with Codex. The edit, English titles, Fairlight mix and burned-in subtitles were done in DaVinci Resolve Studio.
 

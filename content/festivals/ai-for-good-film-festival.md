@@ -41,9 +41,9 @@ editions:
       - {kind: "Screening", date: "2027-06-22", note: "Premiere screening at Palexpo; awards during the summit in June", source: "https://aiforgood.itu.int/ai-for-good-film-festival/"}
 ---
 
-## Why it matters
+## About the competition
 
-This is the United Nations' own AI film competition. It asks for one- to ten-minute films that engage with social impact, and its judging explicitly weighs ethical and legal integrity, making it one of the few competitions that treats responsible AI practice as part of the craft. Entry is free; the reward is a trophy and a place at the AI for Good Global Summit.
+This is the United Nations' own AI film competition. It asks for one- to ten-minute films that engage with social impact, and its judges weigh ethical and legal integrity alongside the filmmaking. Entry is free; the reward is a trophy and a place at the AI for Good Global Summit.
 
 ## Editions
 

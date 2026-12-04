@@ -36,9 +36,9 @@ editions:
       - {category: "Official Selection", result: "Official selection", title: "AFTER THE STARS", artist: "eliott-mogenet", credit: "Eliott Mogenet", watchUrl: "https://www.youtube.com/watch?v=nV_zpleatU8", source: "https://fvxp.moonshots.com/"}
 ---
 
-## Why it matters
+## About the competition
 
-Future Vision funds development rather than handing out a trophy: the grand prize is $2.5 million towards producing the winning feature. A three-minute trailer and a treatment become a route into financed production. The competition is open to any tools, but its winner and many of its selections were made by AI filmmakers, which is why it is listed here.
+Future Vision funds a film rather than handing out a trophy: the grand prize is $2.5 million towards producing the winning feature, starting from a three-minute trailer and a treatment. Entrants may use any tools, and its winner and many of its selections were made by AI filmmakers.
 
 ## The 2026 edition
 

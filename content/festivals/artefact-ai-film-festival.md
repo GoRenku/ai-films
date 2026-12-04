@@ -47,9 +47,9 @@ editions:
       - {kind: "Voting closes", date: "2027-01-13", source: "https://artefact-ai-film-festival.com/"}
 ---
 
-## Why it matters
+## About the festival
 
-Artefact is a data and AI consultancy, so this is a company-run festival and is listed as one. Its partner is what sets it apart: mk2 is one of France's main independent cinema groups, the ceremony is held in its Bibliothèque cinema in Paris, and the juries are led by working French directors, Cédric Klapisch for the second edition and Olivier Nakache and Éric Toledano for the third. The rules cap films at 314 seconds and require generative AI at every stage from writing to post-production.
+Artefact, a data and AI consultancy, runs this festival with mk2, one of France's main independent cinema groups. The ceremony is held in mk2's Bibliothèque cinema in Paris, and the juries are led by French directors: Cédric Klapisch for the second edition, and Olivier Nakache and Éric Toledano for the third. Films can run up to 314 seconds and must use generative AI at every stage, from writing to post-production.
 
 ## Editions
 

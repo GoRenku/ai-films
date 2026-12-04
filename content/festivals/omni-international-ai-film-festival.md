@@ -87,9 +87,9 @@ editions:
       - {kind: "Screening", date: "2027-01-17", note: "Twenty finalists at SPLICE Festival, judged live", source: "https://www.omnifilmfestival.com/"}
 ---
 
-## Why it matters
+## About the festival
 
-OMNI screens only in cinemas and follows every screening with an expert discussion. Its juries draw on established directors (George Miller for OMNI 1.0, Alex Proyas for OMNI 1.5), and its long-form awards are among the few that recognise AI narratives running from 30 to 80 minutes.
+OMNI screens only in cinemas and follows every screening with an expert discussion. Its juries are led by established directors (George Miller for OMNI 1.0, Alex Proyas for OMNI 1.5), and its long-form awards recognise AI narratives running from 30 to 80 minutes.
 
 ## OMNI 1.5 Hyperphantasia
 

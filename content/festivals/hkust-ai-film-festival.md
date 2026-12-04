@@ -61,9 +61,9 @@ editions:
       - {kind: "Deadline", date: "2027-02-28", note: "Selected entrants are to be notified on March 15, 2027", source: "https://aiff.hkust.edu.hk/"}
 ---
 
-## Why it matters
+## About the festival
 
-Few AI film festivals are run by a university, and this one asks entrants to explain how they made their films: every submission comes with a document on the AI tools and the production workflow. The juries mix filmmakers and visual-effects pioneers (Paul Debevec, Richard Chuang, the actor Tia Carrere) with researchers and, in 2026, a separate music jury, so sound and score are judged on their own terms. [Jacob Adler](/artists/jacob-adler/), a catalogue artist and Runway festival Gold winner, sat on the 2026 film jury.
+Run by a university, this festival asks every entrant to explain how their film was made, with a document on the AI tools and production workflow. Its juries bring together filmmakers and visual-effects pioneers (Paul Debevec, Richard Chuang, the actor Tia Carrere) with researchers, and in 2026 a separate music jury judged sound and score. [Jacob Adler](/artists/jacob-adler/), a Runway festival Gold winner in the collection, sat on the 2026 film jury.
 
 ## 2025 and 2026
 

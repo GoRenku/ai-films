@@ -50,16 +50,16 @@ production:
     source: "https://www.youtube.com/watch?v=oPJ-vNSrlrU"
 ---
 
-## Why it matters
+## About the video
 
-[Cutting Room Floor](/films/cutting-room-floor/) was a song about the work hidden behind a generated video. **Hold Still** turns from argument to memory. It follows two teenagers across one night in July 1986: golden hour, a tired suburb, an empty mall where they find a VHS-C camcorder, and the road out of town before first light. The release's chapter list tracks that journey against the song's sections.
+**Hold Still** follows two teenagers across one night in July 1986: golden hour, a tired suburb, an empty mall where they find a VHS-C camcorder, and the road out of town before first light. The release's chapter list follows that journey through the song's sections. Where antic's [Cutting Room Floor](/films/cutting-room-floor/) was a song about the work hidden behind a generated video, Hold Still turns to memory.
 
-The concrete choice is texture. Adam Eivy describes grading the video to feel like a shoebox of found flash photos cut together with grainy 16mm film, and the found camcorder adds a third format inside the story itself. The look stands for how the night is remembered, not only for how it might have looked.
+Adam Eivy describes grading the video to feel like a shoebox of found flash photos cut together with grainy 16mm film, and the found camcorder adds a third format inside the story itself.
 
 ## How it was made
 
-The release puts a number on the work: **82 scenes and more than 1,200 takes**, directed, edited and graded by Eivy, with music by atomantic. Shortly before posting it, antic wrote that the video had taken more hours and iterations than people would believe, with a dozen complaints still outstanding. The models behind it have not been named.
+The release counts **82 scenes and more than 1,200 takes**, directed, edited and graded by Eivy, with music by atomantic. Shortly before posting it, antic wrote that the video had taken more hours and iterations than people would believe. The release does not list the models.
 
 ## The final cut
 
-On December 2, a week after the first release, Eivy published a **final cut**, saying he had made more than 30 edits after sharing what he now calls the rough cut. In his post he added that he had learned a lot on the project and improved his own tools and process along the way. The song came out on Spotify and Apple Music at the same time. The watch link now points to the final cut; the first version stays listed in the sources.
+On December 2, a week after the first release, Eivy published a **final cut**, saying he had made more than 30 edits after sharing what he now calls the rough cut. He added that he had learned a lot on the project and improved his own tools and process along the way. The song came out on Spotify and Apple Music at the same time. The watch link above plays the final cut.

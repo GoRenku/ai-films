@@ -15,8 +15,8 @@ sources:
     url: "https://www.youtube.com/@ai-geboku"
 ---
 
-## Why follow this creator
+## About the artist
 
-Most of this channel is long Japanese-language reviews and explainers about AI video, image, music and coding tools, along with talks about screening AI work in cinemas. [**NOUKUI — Servants of Lord AI**](/films/noukui-servants-of-lord-ai/) is where that experience turns into a film: an eight-minute anime pilot set in a cyber-Edo of 2100, written, directed and edited by the channel's host and named the PixLight 2026 Gold Award winner by PixVerse.
+AI様の下僕 ("servant of Lord AI") is a Japanese YouTuber whose channel is mostly long Japanese-language reviews and explainers about AI video, image, music and coding tools, along with talks about screening AI work in cinemas. [**NOUKUI — Servants of Lord AI**](/films/noukui-servants-of-lord-ai/) is the host's film: an eight-minute anime pilot set in a cyber-Edo of 2100, written, directed and edited by the host and named the PixLight 2026 Gold Award winner by PixVerse.
 
-What sets the release apart is how much it shows. The description lays out every stage of the workflow, from character sheets to the sound rebuild and the final mix, and links read-only copies of the PixVerse Canvas projects behind the film. NOUKUI is billed as Part One; later parts have not been announced.
+The release lays out every stage of the workflow, from character sheets to the sound rebuild and the final mix, and links read-only copies of the PixVerse Canvas projects behind the film. NOUKUI is billed as Part One.

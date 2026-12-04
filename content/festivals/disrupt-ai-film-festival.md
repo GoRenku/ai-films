@@ -35,9 +35,9 @@ editions:
       - {category: "Best Student Film", result: "Winner", film: "ding-qian-deng", credit: "Qian Deng", addedAt: "2026-11-23", source: "https://daiff.com.au/2026-winners"}
 ---
 
-## Why it matters
+## About the festival
 
-DISRUPT is run by the advertising agency TBWA Australia and is open only to filmmakers based in Australia, with free entry and a jury of twelve from film, academia, government and advertising. Its judging criteria put original storytelling ahead of what the tools can do, and its terms allow conventional editing as long as the core creative work is generated. The agency publishes an annual report on the entries, which makes the festival a useful record of how one national scene is changing year to year.
+DISRUPT is run by the advertising agency TBWA Australia for filmmakers based in Australia, with free entry and a jury of twelve from film, academia, government and advertising. Its judging criteria put original storytelling first, and its terms allow conventional editing as long as the core creative work is generated. The agency also publishes an annual report on the entries, following the Australian scene from year to year.
 
 ## Editions
 

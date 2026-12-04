@@ -72,9 +72,9 @@ editions:
       - {"category": "SIO Award 3rd", "result": "Runner-up", "title": "Until the Sky Falls", "credit": "CRS", "addedAt": "2026-11-09", "source": "https://www.aifilm.jp/#award-winners-2026"}
 ---
 
-## Why it matters
+## About the festival
 
-AIFJ is Japan's main international AI film festival and links filmmakers to Japanese industry programmes. Its 2026 edition added an AI film-score category, in which entrants compose music for a supplied clip, treating sound as a craft of its own rather than a by-product of video generation.
+AIFJ is Japan's main international AI film festival, and it connects filmmakers with Japanese industry programmes. In 2026 it added an AI film-score category, in which entrants compose music for a supplied clip, giving sound and score a competition of their own.
 
 ## Editions
 

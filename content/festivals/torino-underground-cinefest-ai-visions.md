@@ -35,9 +35,9 @@ editions:
       - {kind: "Screening", date: "2027-09-27", endDate: "2027-10-03", note: "Festival dates; the AI Visions screening times are still to be announced", source: "https://filmfreeway.com/TUCFEST"}
 ---
 
-## Why it matters
+## About the festival
 
-Torino Underground Cinefest is an independent festival in its thirteenth edition. Its AI competition shows an established festival giving AI-made work a competitive lane of its own, screened in a cinema alongside conventional features and documentaries rather than in a separate technology showcase.
+Torino Underground Cinefest is an independent festival in its thirteenth edition. Its AI competition gives AI-made work a competitive section of its own, screened in a cinema alongside the festival's features and documentaries.
 
 ## Editions
 

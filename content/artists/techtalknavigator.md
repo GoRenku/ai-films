@@ -9,9 +9,9 @@ lastVerifiedAt: "2026-11-30"
 sources: [{"label": "LAST WISH — original release", "url": "https://www.youtube.com/watch?v=WLunxPngdJ4"}, {"label": "Cloud Ace — WFAIA 2026 results", "url": "https://prtimes.jp/main/html/rd/p/000000313.000032396.html"}, {"label": "Studio portfolio", "url": "https://techtalknavi-studio.jp/"}, {"label": "Creator’s compilation and credits", "url": "https://www.youtube.com/watch?v=qjPNe9bYfuI"}, {"label": "AIFJ official awards", "url": "https://www.aifilm.jp/#award-winners-2026"}, {"label": "FRIENDLY FIRE — original release", "url": "https://www.youtube.com/watch?v=fOa4nKcU7A0"}, {"label": "TechTalkNavi Studio YouTube channel", "url": "https://www.youtube.com/@techtalknavistudio"}, {"label": "Second YouTube channel (HALF FRAME)", "url": "https://www.youtube.com/@techtalknavi_sub"}, {"label": "HALF FRAME — original release", "url": "https://www.youtube.com/watch?v=2o-fHxmuPYU"}, {"label": "LAST TAKE — original release", "url": "https://www.youtube.com/watch?v=YWKNbDHYMFI"}]
 ---
 
-## Why follow this artist
+## About the artist
 
-TechTalkNavigator develops an original robot anime at TechTalkNavi Studio. [Confronting the World](/films/eisenritter-confronting-the-world/) shows how the creator reworked the first four episodes for a theatrical screening.
+TechTalkNavigator makes original robot anime at TechTalkNavi Studio. The first four episodes of the studio's serial EISENRITTER were reworked into [Confronting the World](/films/eisenritter-confronting-the-world/) for a theatrical screening, and the studio's recent work runs from a seven-minute mecha short to a twenty-minute story about people who wear robots.
 
 ## November 24 — FRIENDLY FIRE
 
@@ -23,4 +23,4 @@ TechTalkNavigator develops an original robot anime at TechTalkNavi Studio. [Conf
 
 ## November 30 — LAST WISH and the WFAIA results
 
-[LAST WISH](/films/last-wish/), released in September, is an eighteen-minute dark fantasy about a swordsman in a cave where no one can die, made in CapCut Video Studio with Seedance. The organiser of the [WORLD Floyo.AI CREATIVE AWARDS](/festivals/world-floyo-ai-creative-awards/) has published its results, which confirm LAST TAKE’s jury special award in the short drama category.
+[LAST WISH](/films/last-wish/), released in September, is an eighteen-minute dark fantasy about a swordsman in a cave where no one can die, made in CapCut Video Studio with Seedance. The [WORLD Floyo.AI CREATIVE AWARDS](/festivals/world-floyo-ai-creative-awards/) results include LAST TAKE’s jury special award in the short drama category.
