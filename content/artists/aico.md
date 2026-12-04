@@ -12,6 +12,6 @@ sources:
     url: "https://prtimes.jp/main/html/rd/p/000000313.000032396.html"
 ---
 
-## Why follow this artist
+## About the artist
 
-AICO signs [THE IRON NEST](/films/the-iron-nest/) as an original anime: a four-minute story of a wounded ex-soldier and a baby found in scrap. It took three prizes at WFAIA 2026 in Tokyo, including the AI Anime grand prize. The film sets up a relationship and a world in very little time, which is the reason to look out for whatever AICO makes at greater length.
+AICO is a Japanese anime maker who signs [THE IRON NEST](/films/the-iron-nest/) as an original anime: a four-minute story of a wounded former soldier who finds a baby in the scrap of a rain-soaked iron city. It took three prizes at WFAIA 2026 in Tokyo: the AI Anime category, the jury's overall special award and a sponsor award from ElevenLabs.

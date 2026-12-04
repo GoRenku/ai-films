@@ -9,12 +9,10 @@ lastVerifiedAt: "2026-09-18"
 sources: [{"label": "Charlie Driscoll — film and process", "url": "https://x.com/CharlieDFilm/status/2098929162735997071"}, {"label": "Reallusion — filmmaker interview", "url": "https://magazine.reallusion.com/2025/05/12/animate-epic-fight-scenes-with-actorcore-and-metahumans/amp/"}]
 ---
 
-Driscoll is a director, cinematographer and producer associated with Northwoods Revolution and the creator of The Darkest Age. His earlier work explores Unreal Engine filmmaking and real-time animation.
+## About the artist
 
-## Why follow this artist
+Charlie Driscoll is a director, cinematographer and producer associated with Northwoods Revolution and the creator of The Darkest Age. His earlier work is in Unreal Engine filmmaking and real-time animation.
 
-[**Tales of Grimwicke — Chapter I**](/films/tales-of-grimwicke/) connects that background to an extended, authored fantasy. His production account is unusually useful because it describes selection and editing alongside generation: hundreds of takes become a much smaller set of chosen clips.
+[**Tales of Grimwicke — Chapter I**](/films/tales-of-grimwicke/) carries that background into a 22-minute dark fantasy, his reinterpretation of the anthropomorphic animal stories he grew up reading. His production account covers selection and editing as well as generation: hundreds of takes narrowed down to a much smaller set of chosen clips.
 
-He also articulates a visual approach. Imperfect camera movement, changing focus and weather are deliberate ways to make a generated world feel inhabited. These are choices to investigate in the film, not a claim that a tool automatically supplies cinematic judgment.
-
-Driscoll says Chapter II is in production, with an initial release planned for his YouTube channel. A completion date has not been verified.
+He also describes his visual approach. Imperfect camera movement, shifting focus and weather are deliberate choices to make the world feel inhabited. Driscoll says Chapter II is in production, with a first release planned for his YouTube channel.

@@ -12,6 +12,8 @@ sources:
     url: "https://www.youtube.com/watch?v=VZ_kaBaIaVM"
 ---
 
-## Why follow this studio
+## About the studio
 
-Adfusion Studio's channel is mostly commercial work and contest entries, which makes [ÍCARO](/films/icaro-adfusion-studio/) stand out. The 15-minute film, made with Inti Sonqo and presented at the Higgsfield Global Film Festival 2026, is a fiction in documentary form about a man who spends years climbing toward a final truth. The studio names Higgsfield Cinema Studio with Seedance for the images and ElevenLabs for all sound, effects and music. Individual credits and budget have not been disclosed.
+Adfusion Studio is a Spanish-language production studio whose YouTube channel is mostly commercial work and contest entries. [ÍCARO](/films/icaro-adfusion-studio/), made with Inti Sonqo and presented at the Higgsfield Global Film Festival 2026, is a 15-minute fiction in the language of documentary about a man who spends years climbing toward a final truth.
+
+The studio names Higgsfield Cinema Studio with Seedance for the images and ElevenLabs for all the sound, effects and music.

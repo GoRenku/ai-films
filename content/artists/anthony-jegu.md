@@ -9,10 +9,8 @@ lastVerifiedAt: "2026-10-03"
 sources: [{"label":"Original creator credits","url":"https://crackedchimes.com/creators"},{"label":"Artist portfolio","url":"https://www.anthonyjegu.com/"},{"label":"Film's visual approach","url":"https://crackedchimes.com/about"}]
 ---
 
-The original **Cracked Chimes** credits name **Anthony Jegu** as director, animator and editor. His portfolio spans sculpture, bas-relief, ink drawing, photography and murals, and links his digital studio **Moss+Stone**.
+## About the artist
 
-## Why follow this artist
+Anthony Jegu is a multidisciplinary artist whose portfolio spans sculpture, bas-relief, ink drawing, photography and murals, and links his digital studio **Moss+Stone**. The original credits of [Cracked Chimes](/films/cracked-chimes/) name him as director, animator and editor.
 
-This is an artist with a visual practice beyond generated video. That background makes the passage from designed still form to animated space worth following: a film needs its image language to hold across movement and editing as well as in a striking single frame.
-
-The film belongs to a collaboration. **Dr Scott** is credited with production and story, **Brandon Hartley** with writing, and separate contributors with music and sound. The linked X account is the official film project; it is not presented as Jegu's personal account.
+Cracked Chimes is an expressionist horror film in which an occult printing commission draws a troubled pilgrim into a nightmare in Leiden. It is a collaboration: **Dr Scott** is credited with production and story, **Brandon Hartley** with writing, and other contributors with music and sound. The X link below is the film project's official account.

@@ -14,6 +14,6 @@ sources:
     url: "https://www.youtube.com/watch?v=sikFS6LW604"
 ---
 
-## Why follow this artist
+## About the artist
 
-Alex Duloz works under the name Panaviscope and makes both the pictures and the sound of his films. [1848](/films/1848/) is a serial mystery set in Switzerland that has reached three episodes; [My Favorite Night of the Year](/films/my-favorite-night-of-the-year/), commissioned by Kling as one of its Originals, is a fifteen-minute Halloween film built to be gentle. The two look nothing alike, and both run long enough to need a story rather than a mood.
+Alex Duloz works under the name Panaviscope and makes both the pictures and the sound of his films. [1848](/films/1848/) is a period mystery series, now three episodes long, about a traveller investigating a woman's death in Switzerland in 1848. [My Favorite Night of the Year](/films/my-favorite-night-of-the-year/), commissioned by Kling as one of its Originals, is a fifteen-minute Halloween film that sets out to be warm instead of frightening. The two look nothing alike.

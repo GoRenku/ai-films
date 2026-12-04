@@ -8,6 +8,6 @@ lastVerifiedAt: "2026-11-16"
 sources: [{"label": "Festival partner’s co-director credit", "url": "https://uk.linkedin.com/company/jamesdraketv"}, {"label": "Published project synopsis and co-director credit", "url": "https://diariosabemos.com/cultura/cine/maria-maria-corto-en-espanol-se-colo-en-elite-mundial-ia_519677_102.html"}]
 ---
 
-## Why follow this artist
+## About the artist
 
-Alex Marco and Tomas Bucetto co-directed <em>María, María</em>. The short turns a psychiatric care worker’s routine night shift into a confrontation, using an isolated setting and a patient’s Christmas song.
+Alex Marco co-directed the Spanish-language horror short [*María, María*](/films/maria-maria-alex-marco-tomas-bucetto/) with [Tomas Bucetto](/artists/tomas-bucetto/), and wrote its screenplay. At an isolated psychiatric residence, a care worker's routine night shift turns into a confrontation after a patient starts to sing a Christmas song. The film won Best Thriller at the first London edition of the AI Movie Awards.

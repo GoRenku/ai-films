@@ -10,22 +10,22 @@ lastVerifiedAt: "2026-11-04"
 sources: [{"label": "Official studio and director biographies", "url": "https://www.contanimation.com/"}, {"label": "The Sorrowful Figure — original credits", "url": "https://www.youtube.com/watch?v=Ixj6Zu9bahU"}, {"label": "CHUMBO original title announcement", "url": "https://x.com/Cont_animation/status/2110675513257738586"}, {"label": "CHUMBO complete release", "url": "https://www.youtube.com/watch?v=PCi7AuMpAw8"}, {"label": "CHUMBO production case study", "url": "https://www.magnific.com/originals/contanimation-tv/chumbo"}, {"label": "CHUMBO studio credits", "url": "https://x.com/Cont_animation/status/2113285680335819174"}, {"label": "Original kiss-shot breakdown", "url": "https://x.com/Cont_animation/status/2117744830298431931"}]
 ---
 
+## About the filmmakers
+
 **Contanimation Films** is the Madrid studio run by directors **Guillermo Miranda** and **Javier de la Chica**. Its biography describes de la Chica’s experience directing more than 100 animated-series episodes and Miranda’s background in television editing, 3D, VR and medical animation.
 
-## Why follow these directors
+Their anthology **Contanimation TV** is a series of stories about escaping reality. It begins by showing the world as Don Quixote experiences it, so the visual invention follows his point of view, and the comedy comes from the collision between his imagined heroism and Sancho’s sense of events.
 
-Their anthology **Contanimation TV** starts with a specific storytelling choice: show the world as Don Quixote experiences it. That makes visual invention serve a character’s point of view, with comedy emerging when his imagined heroism collides with Sancho’s understanding of events.
-
-The named collaborators on **The Sorrowful Figure** also make the studio useful to follow as a team-based production practice. Storyboards, voices, composition, editing and sound have identifiable contributors. AI animation is one credited part of that work, rather than a substitute for explaining who made the film.
+[The Sorrowful Figure](/films/the-sorrowful-figure/) credits a team by name for its storyboards, voices, composition, editing and sound, with AI animation as one credited part of the work.
 
 ## October 15 — CHUMBO announced
 
-The studio has named **CHUMBO**, Issue 2 of Contanimation TV, as a forthcoming Magnific Original. The announcement extends the anthology’s escape-from-reality premise. Its short teaser is not a verified complete episode, so it does not become a released-film card.
+The studio announced **CHUMBO**, Issue 2 of Contanimation TV, as a forthcoming Magnific Original, with a short teaser. It continues the anthology’s escape-from-reality premise.
 
 ## October 23 — CHUMBO released
 
-[CHUMBO](/films/chumbo/) is now available as a complete standalone anthology short, superseding the earlier teaser-only status. Its official breakdown records named collaborators, Seedance 2.5, 272 final shots and a manual finishing process behind its room-to-room sequence. The practical lesson is that consistent staging and an apparently continuous camera move still depend on reference preparation, take selection and compositing.
+[CHUMBO](/films/chumbo/) is out in full as a standalone anthology short: a happiness-drop salesman who cannot escape his own longing in a surreal desert neighbourhood. Its official breakdown names the collaborators, Seedance 2.5 and 272 final shots, and describes the hand finishing behind its room-to-room sequence.
 
-## November 4 — The kiss as a directed shot
+## November 4 — the kiss as a directed shot
 
-[CHUMBO](/films/chumbo/) gains a practical four-reference breakdown: two character sheets, a car and a flowering-cactus world. The studio scopes its one-generation, 17-second Seedance Pro 2.5 on Magnific claim to the kiss shot. Text defines the seating, rear-window framing and changing action; the existing full-film credits remain intact.
+A new [CHUMBO](/films/chumbo/) breakdown shows the four references behind one shot: two character sheets, a car and a flowering-cactus world. The studio says the 17-second kiss shot came from a single generation with Seedance Pro 2.5 on Magnific, with text setting the seating, the rear-window framing and the changing action.

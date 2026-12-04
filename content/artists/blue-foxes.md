@@ -12,6 +12,6 @@ sources:
     url: "https://www.youtube.com/watch?v=M5TWHXzgImA"
 ---
 
-## Why follow this studio
+## About the studio
 
-Blue Foxes is credited with [Anything You Want](/films/anything-you-want/), a three-minute film that follows two friends through a lifetime inside one white room and won the Creative category at CapCut's CRE[AI]TE festival in 2026. The festival names Renan Giroldi as director, writer and editor, with Marco Favero, Daniel Correa, Maxime Horbez and Paula Layoun producing. The studio has no verified channel of its own yet; its film is published by the festival's organiser.
+Blue Foxes is credited with [Anything You Want](/films/anything-you-want/), a three-minute film that follows two friends through a lifetime inside one white room. It won the Creative category at CapCut's CRE[AI]TE festival in 2026. The festival names Renan Giroldi as director, writer and editor, with Marco Favero, Daniel Correa, Maxime Horbez and Paula Layoun producing. The film is published by the festival's organiser.

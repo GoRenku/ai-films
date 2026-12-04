@@ -8,8 +8,6 @@ lastVerifiedAt: "2026-11-09"
 sources: [{"label": "AIFJ official programme", "url": "https://aifilm.jp/program_en.html"}, {"label": "AIFJ finalist and selection catalogue", "url": "https://www.aifilm.jp/nominations_en.html"}, {"label": "AIFJ official awards", "url": "https://www.aifilm.jp/#award-winners-2026"}]
 ---
 
-## Why follow this artist
+## About the artist
 
-The Tokyo Stories commission gives Fukoe room to work at the scale of a city portrait, where the film’s visual rhythm carries much of the meaning.
-
-[Film in the catalogue](/films/tokyo-stories-new-wave/).
+Arata Fukoe is a commercial director. His [TOKYO NEW WAVE](/films/tokyo-stories-new-wave/) is a city portrait built around the energy of Tokyo, made for TYO Inc.'s Tokyo Stories AI short-film project. AI Film Festival Japan programmed it and awarded it **OUTSTANDING** at its 2026 edition.

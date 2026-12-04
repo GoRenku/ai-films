@@ -1,6 +1,6 @@
 ---
 title: "Christopher Gwinn / Grindhouse Glitch"
-description: "A designer, musician and writer developing a continuing Technicolor-inspired fantasy through Grindhouse Glitch."
+description: "A designer, musician and writer making continuing Technicolor-inspired fantasies as Grindhouse Glitch."
 focus: "Serial fantasy, storybook design and musical atmosphere"
 website: "https://www.youtube.com/@grindhouseglitch"
 x: {"url": "https://x.com/ChrisGwinnLA", "label": "Christopher Gwinn on X", "source": "https://x.com/ChrisGwinnLA/status/2106436890241151065"}
@@ -9,34 +9,32 @@ lastVerifiedAt: "2026-10-31"
 sources: [{"label":"Gwinn — original profile","url":"https://x.com/ChrisGwinnLA"},{"label":"Grindhouse Glitch — Episode 3 and full description","url":"https://www.youtube.com/watch?v=c04CDs4unHY"},{"label":"Gwinn — Episode 1 context","url":"https://x.com/ChrisGwinnLA/status/2106558105027014888"},{"label":"Treasure of the Himalayas Part One announcement","url":"https://x.com/ChrisGwinnLA/status/2112615028591591927"},{"label":"Maker’s dated premiere-window announcement","url":"https://x.com/ChrisGwinnLA/status/2113840442899067178"},{"label":"Complete opening teaser and exact model roles","url":"https://www.youtube.com/watch?v=uTE0zs345Pg"},{"label":"Original release thread and forthcoming scope","url":"https://x.com/ChrisGwinnLA/status/2114026522801811633"},{"label":"Peter Hyoguchi named writing/direction/production credit","url":"https://x.com/ChrisGwinnLA/status/2114051607621185715"},{"label":"Official project page","url":"https://roninfilm.com/treasureofthehimalayas"},{"label":"Maker’s dated Part Two announcement","url":"https://x.com/ChrisGwinnLA/status/2115122225452085702"},{"label":"Part Two original release","url":"https://x.com/ChrisGwinnLA/status/2116198660585537725"},{"label":"Reference continuity method","url":"https://x.com/ChrisGwinnLA/status/2116264493470871565"}]
 ---
 
-Gwinn publishes as **Grindhouse Glitch**. His original X profile identifies him as a digital/AI creator, graphic designer, musician and writer based in Hollywood. The same account links the Grindhouse Glitch release channel, establishing the connection between the name and the films.
+## About the artist
 
-## Why follow this filmmaker
+Christopher Gwinn is a digital and AI creator, graphic designer, musician and writer based in Hollywood, and publishes his films as **Grindhouse Glitch**.
 
-[**Wendy’s Wonderful Dreamworld**](/films/wendys-wonderful-dreamworld/) is a continuing fantasy, with three numbered releases rather than disconnected demonstrations. Its protagonist carries an emotional motive from Victorian drudgery into an escapist kingdom, then into a rescue. That progression gives the elaborate imagery a dramatic purpose.
+[**Wendy’s Wonderful Dreamworld**](/films/wendys-wonderful-dreamworld/) is a continuing fantasy in three numbered episodes. Wendy, a young tutor in Victorian England, escapes her drudgery into a dream kingdom, and her wish to escape turns into the rescue of her friend Kavi. The release artwork sets out the look: a richly coloured storybook world, ornate architecture and eccentric creatures.
 
-The inspected release artwork and opening footage establish a specific visual direction: a richly coloured storybook world, ornate architecture and eccentric creatures. The useful question is how that design supports a returning character and a connected geography across episodes. Inclusion recognises sustained authorship and a defined story world; it is not a claim to have critically reviewed the full series.
-
-Gwinn also publishes episode-specific production inventories. Those are useful precisely because the series spans different releases: a tool named for Episode 3 should not silently become a credit for every earlier instalment. His profile lists creator-program affiliations with Dreamina, Kling, Hailuo and CapCut; the Episode 3 release includes a Dreamina creator-program tag. Financial terms and total crew size are not established.
+Gwinn publishes a production list for each episode. His profile lists creator-program affiliations with Dreamina, Kling, Hailuo and CapCut, and the Episode 3 release carries a Dreamina creator-program tag.
 
 ## October 20 — Treasure of the Himalayas announced
 
-Gwinn’s [original announcement](https://x.com/ChrisGwinnLA/status/2112615028591591927) sets **Part One of Treasure of the Himalayas** for **October 24**, identifying a joint Roninfilm / Grindhouse Glitch production and tagging Peter Hyoguchi. The date remains a premiere target. A completed public film, runtime, division of directing roles and exact production-model list are not established by that announcement.
+Gwinn [announced](https://x.com/ChrisGwinnLA/status/2112615028591591927) **Part One of Treasure of the Himalayas** for **October 24**, as a joint Roninfilm / Grindhouse Glitch production, tagging Peter Hyoguchi.
 
-## October 24 — the premiere window
+## October 24 — premiere day
 
-The maker’s [latest announcement](https://x.com/ChrisGwinnLA/status/2113840442899067178) sets **Treasure of the Himalayas, Part One** for **18:00 CEST today**. Its young heiress travels into the Victorian-era Himalayas. At the time of this refresh the stated window is still ahead: this is a release plan, not a claim that a complete film is already publicly playable. The joint Roninfilm / Grindhouse Glitch attribution is retained without guessing individual directing roles or models.
+His [follow-up announcement](https://x.com/ChrisGwinnLA/status/2113840442899067178) set **Treasure of the Himalayas, Part One** for **18:00 CEST** that day: a young heiress travels into the Victorian-era Himalayas.
 
-## October 25 — the opening teaser and named director
+## October 25 — the opening teaser and its director
 
-**[Treasure of the Himalayas, Part One](https://www.youtube.com/watch?v=uTE0zs345Pg)** is now publicly playable at **1:26**. Its full original description names **Midjourney images** and **Seedance 2.5 video through Dreamina**, with Dreamina creator-program context. The linked Roninfilm page preserves the joint project's Victorian adventure premise.
+**[Treasure of the Himalayas, Part One](https://www.youtube.com/watch?v=uTE0zs345Pg)** is out, running **1:26**. Its description names **Midjourney images** and **Seedance 2.5 video through Dreamina**, with a Dreamina creator-program tag, and the linked Roninfilm page sets out the Victorian adventure premise.
 
-Gwinn's [direct credit reply](https://x.com/ChrisGwinnLA/status/2114051607621185715) identifies **Peter Hyoguchi** as writer, director and executive producer. This is a useful new division of authorship; Gwinn's contribution is not silently expanded into sole direction. A later maker reply calls this opening a teaser, says longer episodes are coming and describes a feature as the ultimate goal. It is therefore linked as project news here, rather than a completed feature or a new standalone narrative-film card. Those future targets are plans.
+In a [reply about the credits](https://x.com/ChrisGwinnLA/status/2114051607621185715), Gwinn names **Peter Hyoguchi** as writer, director and executive producer. In a later reply he calls this opening a teaser, says longer episodes are coming and describes a feature as the ultimate goal.
 
 ## October 28 — Treasure of the Himalayas, Part Two announced
 
-Gwinn's [October 27 announcement](https://x.com/ChrisGwinnLA/status/2115122225452085702) sets **Part Two for October 30**. This remains forthcoming. The post lists several regional clock times with seasonal abbreviations that do not all agree after daylight-saving changes, so no single converted premiere instant is asserted here. The earlier Part One remains an opening teaser; neither the new announcement nor its poster establishes a released longer episode.
+In an [October 27 announcement](https://x.com/ChrisGwinnLA/status/2115122225452085702), Gwinn set **Part Two for October 30**.
 
-## October 31 — Part Two is released
+## October 31 — Part Two is out
 
-[Treasure of the Himalayas](/films/treasure-of-the-himalayas/) now has a complete **3:29 Part Two** in the original X release, replacing the forthcoming status of the earlier dated note. Peter Hyoguchi’s named writing, directing and executive-producing credit remains distinct from Gwinn’s contribution. The maker’s new reference-method reply explains preparing character and location images first, then reusing the same basic prompt, style references and moodboard for additions.
+[Treasure of the Himalayas](/films/treasure-of-the-himalayas/) now has a complete **3:29 Part Two**, released on X, with Peter Hyoguchi credited as writer, director and executive producer. In a new reply, Gwinn explains the reference method: character and location images are prepared first, then the same basic prompt, style references and moodboard are reused for each addition.

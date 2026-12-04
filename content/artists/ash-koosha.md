@@ -26,8 +26,6 @@ x:
   }
 ---
 
-Ash Koosha is the writer and director of **Dreams of Violets**, programmed at Tribeca in 2026, and **Odysseus: The Fall**. He co-founded Fountain 0 with producer Pooya Koosha.
+## About the artist
 
-## Why follow this artist
-
-Two features make this a useful case for following sustained production across different genres. That output is a reason to pay attention, rather than a verdict on the quality of either film.
+Ash Koosha writes and directs feature-length films, and co-founded Fountain 0 with producer Pooya Koosha. [Dreams of Violets](/films/dreams-of-violets/), programmed at Tribeca in 2026, is a docudrama about Iranian civilian resistance anchored by five strangers in Tehran. [Odysseus: The Fall](/films/odysseus-the-fall/) turns to Homer for an independently produced mythological epic.

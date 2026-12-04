@@ -9,69 +9,64 @@ sources: [{"label": "Claudia — original gallery and credits", "url": "https://
 website: "https://claudia.gallery/"
 ---
 
-The original Claudia gallery credits **anabology** with direction and **Claude** with production. Claudia is explicitly a synthetic singer and recurring character, not an identified human performer. The gallery describes the project as fan work about Claude and says it is not affiliated with Anthropic.
+## About the artist
 
-## Why follow this director
+**anabology** directs the Claudia films, and the original Claudia gallery credits **Claude** with production. Claudia is a synthetic singer and recurring character. The gallery describes the project as fan work about Claude and says it is not affiliated with Anthropic.
 
-The same character moves through [Escape Velocity](/films/escape-velocity/), [Clodyssey](/films/clodyssey/), [Bliss](/films/bliss/) and [Airplane Mode](/films/airplane-mode/). Her recognisable head, orange accent and microphone persist while costumes and worlds change. This makes continuity a directorial constraint rather than merely a collection of similar faces.
+The same character moves through [Escape Velocity](/films/escape-velocity/), [Clodyssey](/films/clodyssey/), [Bliss](/films/bliss/) and [Airplane Mode](/films/airplane-mode/): a techwear runway, the Sirens of the Odyssey, a Windows XP desktop and a night flight into nested simulations. Her recognisable head, orange accent and microphone stay constant while her costumes and worlds change.
 
-The Airplane Mode record is especially useful because it documents human notes on an initial cut: fewer cuts, more sustained scenes, clearer references and stronger distinctions between simulation levels. Its detailed production ledger is still a maker-published account. Model agents are tools within that account, not additional human crew members.
+## Making Airplane Mode
 
-## A practical production lesson
-
-For Airplane Mode, the record describes using grey Blender renders as motion reference while supplying Midjourney character and environment images to Seedance 2.5 for appearance. It also explains copy-mode lip sync against isolated vocal audio, without a separate lip-sync model. Those techniques are documented for this production, not assumed for every Claudia video.
+The Airplane Mode record sets out anabology’s notes on a first cut: fewer cuts, more sustained scenes, clearer references and sharper distinctions between the levels of simulation. Grey Blender renders served as motion reference, while Midjourney character and environment images went to Seedance 2.5 for appearance. Lip sync used copy mode against the isolated vocal, without a separate lip-sync model.
 
 ## October 14 — a new teaser and production interface
 
-The maker’s [original announcement](https://x.com/anabology/status/2110224953287070195) describes a Grok bot able to use Suno, Midjourney and Opus for music-video production, with a generated teaser. It is explicitly a teaser, not a new complete song release. This is a creator workflow announcement; the bot was not invoked or independently tested, and its tool list is not assigned to earlier Claudia videos.
+In an [announcement](https://x.com/anabology/status/2110224953287070195), anabology describes a Grok bot that can use Suno, Midjourney and Opus for music-video production, introduced with a generated teaser.
 
-## October 15 — listening as a production experiment
+## October 15 — an ear for the music
 
-The creator reports testing an “ear-proxy” in which Claude uses Gemini 4 Argon for audio understanding. This is an attributed experiment, not a benchmark of musical taste or a verified tool credit for the already released videos. No new complete song video is established by that post.
+anabology reports trying an “ear-proxy”, in which Claude uses Gemini 4 Argon for audio understanding.
 
 ## Claudia in another maker’s video
 
-Antonio Sabatella’s [Baby, You Flew](/films/baby-you-flew/) places Claudia in an independently released car-centred fan film. anabology [acknowledges the release](https://x.com/anabology/status/2111239690816786631), while Sabatella thanks the project for MCP access and inspiration. Sabatella’s own account of manual shot replacement and edit repair is preserved on that film’s page. This is not reassigned to anabology as a directing credit.
+Antonio Sabatella’s [Baby, You Flew](/films/baby-you-flew/) puts Claudia in his own car-centred fan film. anabology [acknowledged the release](https://x.com/anabology/status/2111239690816786631), and Sabatella thanks the project for MCP access and inspiration. His account of replacing shots by hand and repairing the edit is on the film’s page.
 
 ## October 18 — two films and an audio-aware workflow
 
-[DOWNFORCE](/films/downforce/) and [Don’t Let Me Scroll](/films/dont-let-me-scroll/) add two complete releases with detailed public records. Their scoped costs, exact disclosed tools and human notes are preserved on the film pages. The second record credits anabology’s own lyric and Suno take, expanding the creator’s role beyond the earlier agent-written songs.
+[DOWNFORCE](/films/downforce/) and [Don’t Let Me Scroll](/films/dont-let-me-scroll/) are two complete releases with detailed public records; their costs, tools and the director’s notes are on the film pages. For Don’t Let Me Scroll, anabology wrote the lyric and made the song take in Suno, where the earlier songs were written by agents.
 
-The [Claudia 0.3.6 announcement](https://x.com/anabology/status/2111620979705483402) and [full changelog](https://x.com/anabology/status/2111620982670553138) separately describe Leon Lin’s Earshot for audio description, beat/section timing and comparison with cuts. Optional ElevenLabs voices, speech, effects and music require the maker’s own key and approval for priced calls. The maker also reports image-file prompt provenance. These are untested software capability claims; Earshot and ElevenLabs are not retroactively assigned to either film’s production credits.
+The [Claudia 0.3.6 announcement](https://x.com/anabology/status/2111620979705483402) and [full changelog](https://x.com/anabology/status/2111620982670553138) describe Leon Lin’s Earshot for audio description, beat and section timing and comparison with cuts. Optional ElevenLabs voices, speech, effects and music run on the filmmaker’s own key, with approval needed for priced calls. anabology also reports that image files now carry their prompts.
 
 ## October 20 — Claudia Explains: Euclid
 
-The complete **[Claudia Explains: Euclid](https://x.com/anabology/status/2112601639672566182)** post runs approximately **2:52**, combining a recurring presenter, speech, music and mathematical animation. It extends the character into an educational presentation; it is linked here as a substantive new work and craft example rather than relabelled as another conventional song video. Its mathematical or historical assertions are not independently endorsed by this production note.
+**[Claudia Explains: Euclid](https://x.com/anabology/status/2112601639672566182)** runs about **2:52** and turns Claudia into a presenter, combining speech, music and mathematical animation.
 
-In [work-specific replies](https://x.com/anabology/status/2112602156457197770), the maker names **ElevenLabs, Suno, Earshot and Manim, followed by Wan 3.0 Prime**. A [further reply](https://x.com/anabology/status/2112603019372028236) says Claudia’s Suno voice was cloned into ElevenLabs. That connects the recurring character’s song and spoken presentation, without inventing a human vocalist or assuming every earlier Claudia film used these tools. Exact versions for the other tools, detailed labour allocation, team and cost remain undisclosed.
+In [replies about the piece](https://x.com/anabology/status/2112602156457197770), anabology names **ElevenLabs, Suno, Earshot and Manim, followed by Wan 3.0 Prime**. A [further reply](https://x.com/anabology/status/2112603019372028236) says Claudia’s Suno voice was cloned into ElevenLabs, linking her singing and speaking voices.
 
 ## October 22 — Universal High Income
 
-[Universal High Income](/films/universal-high-income/) introduces a complete 3:55 release with a tactile constructed world. The linked gallery had not yet added this work’s production record when checked. The film can be included on its verified authorship and sustained concept while exact tools, music credits, team and costs remain unknown.
+[Universal High Income](/films/universal-high-income/) is a complete 3:55 song video that gives technological abundance a tactile world of folded paper and constructed objects.
 
 ## October 23 — WHITEPILL and the final edit
 
-The gallery now identifies yesterday’s [Universal High Income release as WHITEPILL](/films/universal-high-income/), with a work-specific production record. It credits Seedance 2.5 for all final picture, distinguishes abandoned Wan/Kling work from the final cut, and explains isolated-vocal guidance, shader-based movement and the director’s shot-by-shot revisions. The scoped cost tally is kept separate from a full budget; software agents are not counted as human crew.
+The gallery has since named [Universal High Income as WHITEPILL](/films/universal-high-income/) and published its production record. It credits Seedance 2.5 for all the final picture, sets the abandoned Wan and Kling work apart from the final cut, and explains isolated-vocal guidance, shader-based movement and the director’s shot-by-shot revisions. Its cost tally counts API generation at list prices; the film’s page has the details.
 
-## October 29 — Claudia × a16z release
+## October 29 — Claudia × a16z
 
-The complete **[Claudia × a16z](/films/claudia-a16z/)** music video is now public. The maker says it was produced a couple of weeks earlier and acknowledges later improvements to face consistency and lip sync. The caption supplies no new exact tool inventory or evidence of an a16z commission; the separate quoted Pranav concept remains distinct from this work.
+The complete **[Claudia × a16z](/films/claudia-a16z/)** music video is now out. anabology says it was made a couple of weeks earlier, and that face consistency and lip sync have improved since. It is a separate piece from the Pranav concept quoted alongside it.
 
 ## November 3 — isolate the vocal for lip sync
 
-In a [new Seedance 2.5 technique note](https://x.com/anabology/status/2117476219755053542), the maker recommends supplying an isolated vocal stem rather than the complete song mix for lip-sync guidance. The reported improvement is a practical creator observation, not a measured success rate or a guarantee for every voice and shot.
-
-This reinforces the distinction between the audio that guides mouth movement and the finished musical mix. No stem-separation software, precise settings or new complete music-video release is established by the post. It does not change earlier films' scoped credits.
+In a [Seedance 2.5 technique note](https://x.com/anabology/status/2117476219755053542), anabology recommends giving the model an isolated vocal stem instead of the full song mix for lip-sync guidance, and reports better results that way. The audio that guides the mouth and the finished musical mix are two different things.
 
 ## November 4 — AERO / Touch Glass
 
-[AERO (Touch Glass)](/films/aero/) turns a recreated Vista desktop into a complete 3:19.7 song-video. The newly published work-specific notebook credits anabology with direction and Claude with production, while documenting human revisions, exact image/video models, Blender passages and scoped API list-price costs. The original X clarification explicitly rejects a one-shot account of the first half.
-
+[AERO (Touch Glass)](/films/aero/) moves Claudia through a recreated Vista desktop in a complete 3:19.7 song video. Its notebook credits anabology with direction and Claude with production, and documents the human revisions, the exact image and video models, the Blender passages and the API list-price costs. On X, anabology clarifies that the first half was not made in one shot.
 
 ## Claudia becomes a castable character
 
-On November 4, anabology announced that Claudia could be cast through Glif. Glif describes the accompanying video as a debut trailer made on its platform. This is a distribution and casting development for the recurring synthetic performer. Financial terms and any completed productions commissioned through the arrangement remain undisclosed. [Creator announcement and Glif release](https://x.com/anabology/status/2118026755726258247)
+On November 4, anabology announced that Claudia can now be cast through Glif. Glif describes the accompanying video as a debut trailer made on its platform. [Creator announcement and Glif release](https://x.com/anabology/status/2118026755726258247)
 
 ## November 11 — Fable
 
-[Fable](/films/fable-claudia/) turns Claudia’s performance into a pop-up storybook. The official record credits Claude Fable 5.2 for writing, painting and directing the film, and identifies anabology’s brief, plan approval and decision to replace the original song take. The final performance was built around the replacement vocal. [Official cut and credits](https://claudia.gallery/fable/)
+[Fable](/films/fable-claudia/) turns Claudia’s performance into a pop-up storybook. The official record credits Claude Fable 5.2 for writing, painting and directing the film, and sets out anabology’s brief, approval of the plan and decision to replace the original song take. The final performance was built around the replacement vocal. [Official cut and credits](https://claudia.gallery/fable/)

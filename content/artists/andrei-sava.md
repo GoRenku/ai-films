@@ -15,8 +15,6 @@ discoveredAt: "2026-09-17"
 lastVerifiedAt: "2026-09-17"
 ---
 
-Andrei Sava is a Romanian director whose **Yuki** premiered at the AI International Film Festival in September 2026.
+## About the artist
 
-## Why follow this artist
-
-The festival describes a parallel between a collapsing civilization and an animal in a coma. That premise puts a specific emotional idea at the center of the generated world.
+Andrei Sava is a Romanian director whose [Yuki](/films/yuki/) premiered at the AI International Film Festival in September 2026. The short follows a woman, her dog and a world falling apart, and the festival describes it as drawing a parallel between a collapsing civilization and an animal in a coma.

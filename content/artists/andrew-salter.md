@@ -8,8 +8,8 @@ lastVerifiedAt: "2026-11-02"
 sources: [{"label": "Complete original and process note", "url": "https://www.youtube.com/watch?v=-87zR06PkOc"}, {"label": "Runway AI Festival 2025 Gold", "url": "https://aif.runwayml.com/screening-room"}]
 ---
 
-## Why follow this filmmaker
+## About the artist
 
-Andrew Salter's [JAILBIRD](/films/jailbird/) won Gold at Runway's 2025 AI Festival. His release description explains a method that is easy to follow and test: he drew illustrated storyboards first, described them to AI, then refined the generated shots for the edit.
+Andrew Salter made [JAILBIRD](/films/jailbird/), a chicken's-eye view of being sent to a human prison, which won Gold at Runway's 2025 AI Festival. He published it on his YouTube channel.
 
-The YouTube channel that published the film is used as his public credit source. No broader portfolio, collaborators or specific models were confirmed.
+In the release description he explains how he worked: he drew illustrated storyboards first, described them to AI, then refined the generated shots for the edit.

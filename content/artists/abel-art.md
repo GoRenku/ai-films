@@ -9,10 +9,10 @@ lastVerifiedAt: "2026-09-23"
 sources: [{"label": "Official portfolio", "url": "https://abelart.studio/home/"}, {"label": "Filmmaker credits and social links", "url": "https://filmfreeway.com/AbelArt"}, {"label": "An Artist — original release", "url": "https://www.youtube.com/watch?v=9dssOJbHK7I"}]
 ---
 
-Abel Art describes a background in traditional production and post-production and a move into AI narrative work in 2023. The portfolio traces a continuing practice through **Sh*t!**, **The Prometheus Expedition**, **The Dinner**, **Le Voyageur**, **Half** and **An Artist**.
+## About the artist
 
-## Why follow this filmmaker
+Abel Art comes from traditional production and post-production and moved into AI narrative work in 2023. His portfolio runs through **Sh*t!**, **The Prometheus Expedition**, **The Dinner**, **Le Voyageur**, **Half** and **An Artist**.
 
-There is a useful tension in this work: generated images are used to tell stories about human memory, displacement and belonging. **An Artist** makes that tension explicit by following a creative worker excluded from an automated economy. Its premise gives the technology a subject to interrogate, rather than making technical novelty the entire attraction.
+His films use generated images to tell stories about human memory, displacement and belonging. [An Artist](/films/an-artist/) follows an unemployed artist trying to survive in a city that has automated creativity and treats him as obsolete.
 
-The earlier **The Dinner** is also a concrete process reference: the portfolio describes a ten-minute experiment combining Unreal Engine with Runway Gen-1 video restylization. That disclosure applies to that film, not automatically to later releases. Follow the verified X account for new films and project-specific production notes.
+The portfolio describes the earlier **The Dinner** as a ten-minute film combining Unreal Engine with Runway Gen-1 video restylization. New films and project notes appear on his X account.
