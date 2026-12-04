@@ -10,9 +10,9 @@ sources: [{"label": "DISRUPT AI Film Festival — 2026 winners", "url": "https:/
 
 ## A festival in Melbourne
 
-The [DISRUPT AI Film Festival](/festivals/disrupt-ai-film-festival/) joins the festivals section. It is run by the advertising agency TBWA Australia, free to enter, open only to filmmakers based in Australia and judged by a named jury of twelve chaired by TBWA\Melbourne's Paul Reardon. Its second edition drew 487 entries, and the four winners were announced at The Capitol in Melbourne on November 18. The festival put all four on its YouTube channel the same night, so each now has a catalogue page with the complete film.
+The [DISRUPT AI Film Festival](/festivals/disrupt-ai-film-festival/) joins the festivals section. It is run by the advertising agency TBWA Australia, free to enter, open only to filmmakers based in Australia and judged by a named jury of twelve chaired by TBWA\Melbourne's Paul Reardon. Its second edition drew 487 entries, and the four winners were announced at The Capitol in Melbourne on November 18. The festival put all four on its YouTube channel the same night, and each now has its own page here with the complete film.
 
-Jamin Tasker's **[Everything Soft](/films/everything-soft/)** took the Grand Prix; juror Tessa Conrad singles it out as a hopeful film in a field that leans dystopian. Genki Yamasaki's **[Daylight Saving Time!](/films/daylight-saving-time/)** won Best Long Film, Jonathan Heath's **[QWERTY](/films/qwerty-jonathan-heath/)**, which two jurors call funny and original, won Best Short Film, and Qian Deng's animated **[Ding!](/films/ding-qian-deng/)** won Best Student Film. The festival has not yet published synopses or credits, so these pages are short for now. Reardon's report is worth reading for its theme: the films that won knew what to leave out.
+Jamin Tasker's **[Everything Soft](/films/everything-soft/)** took the Grand Prix; juror Tessa Conrad singles it out as a hopeful film in a field that leans dystopian. Genki Yamasaki's **[Daylight Saving Time!](/films/daylight-saving-time/)** won Best Long Film, Jonathan Heath's **[QWERTY](/films/qwerty-jonathan-heath/)**, which two jurors call funny and original, won Best Short Film, and Qian Deng's animated **[Ding!](/films/ding-qian-deng/)** won Best Student Film. The festival has not yet published synopses or credits. Reardon's report on the judging comes back to one idea: the films that won knew what to leave out.
 
 ## A two-hour anime from three people
 
@@ -24,7 +24,7 @@ Wonder Studios' anthology closed with Junie Lau's **[Goldfish Mayhem](/films/gol
 
 ## Two tool-company originals
 
-Magnific's **[Before the Show](/films/before-the-show/)**, written and directed by Cristina Polo, is a Brooklyn family comedy that will tell one day from five characters' points of view; the first episode follows Nora, cast as Tree Number Three in the school play. Its credits are unusually complete, down to the six people on AI visuals and the Seedance, Nano Banana, ElevenLabs and Suno roles. Kling's **[REDLINE](/films/redline-stephane-benini/)** is Stephane Benini's 11-minute racing drama made with Kling 4.0; Benini was earlier an image and animation artist on [Sky Line Heist](/films/sky-line-heist/).
+Magnific's **[Before the Show](/films/before-the-show/)**, written and directed by Cristina Polo, is a Brooklyn family comedy that will tell one day from five characters' points of view; the first episode follows Nora, cast as Tree Number Three in the school play. Its credits run down to the six people on AI visuals and the Seedance, Nano Banana, ElevenLabs and Suno roles. Kling's **[REDLINE](/films/redline-stephane-benini/)** is Stephane Benini's 11-minute racing drama made with Kling 4.0; Benini was earlier an image and animation artist on [Sky Line Heist](/films/sky-line-heist/).
 
 ## Features back in play
 

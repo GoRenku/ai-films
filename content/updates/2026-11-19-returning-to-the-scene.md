@@ -1,6 +1,6 @@
 ---
 title: "Returning to the scene"
-description: "Two festival shorts gain full players; a Cornish reunion and an older science-fiction serial join the collection."
+description: "Two OPUS winners can now be watched in full; a Cornish reunion and a science-fiction serial from September join the collection."
 date: "2026-11-19"
 films: ["department-of-good-memories", "kakehashi-the-bridge", "salt", "dropfall", "afahria-the-wicked-worm"]
 artists: ["caroline-kiessling", "luke-mazey", "glassweaver-productions", "aaaaaigc", "billy-woodward"]
@@ -21,24 +21,22 @@ sources:
 
 ## Two moments reconsidered
 
-The full original players for **[Department of Good Memories](/films/department-of-good-memories/)** and **[Kakehashi (The Bridge)](/films/kakehashi-the-bridge/)** are now verified alongside their festival records. Both make reconsidering an encounter the engine of a short story: Pearl confronts a memory that resists her archive’s categories, while a salaryman is returned to someone he passed on a Tokyo bridge.
+**[Department of Good Memories](/films/department-of-good-memories/)** and **[Kakehashi (The Bridge)](/films/kakehashi-the-bridge/)**, both OPUS winners, can now be watched in full. Each turns on a second look at an encounter: Pearl confronts a memory that resists her archive’s categories, while a salaryman is returned to someone he passed on a Tokyo bridge.
 
-Kiessling’s production notebook adds a tangible continuity method: her own scanned handwriting was composited into generated reference images. Its confined archive and recurring props keep attention on a change in perception. That formal focus, a newly verified full player and a representative landscape still earn the film the homepage’s opening position.
+In her production notebook, Kiessling describes compositing her own scanned handwriting into generated reference images to keep details consistent. The film stays within a confined archive and its recurring props. It now opens the homepage, introduced by a landscape still.
 
-The current players run approximately **5:28** and **2:02**, respectively. Their programme runtimes differ by about a second. The original upload dates are **April 21** and **July 20**; these are availability checks, not new premieres. Descriptions, playback and selected images were checked, without claiming whole-film critical reviews.
+The two films run about **5:28** and **2:02** and were first uploaded on **April 21** and **July 20**.
 
-## A reunion with an audience
+## A reunion in Cornwall
 
-**[SALT](/films/salt/)** begins with **She Came Back**, GlassWeaver Productions’ November 18 episode. Aubrey returns to Ren’s Cornish café after three years, with her mother present and a fiancé expected. The opening’s remembered intimacy meets a later café grouping in which the reunion must coexist with family and work.
+**[SALT](/films/salt/)** begins with **She Came Back**, GlassWeaver Productions’ November 18 episode. Aubrey returns to Ren’s Cornish café after three years, with her mother present and a fiancé expected. Remembered intimacy gives way to a busier café, where the reunion has to make room for family and work.
 
-The full first episode plays for about **14:12**. The creator discloses AI video production and announces another episode, while individual filmmaking roles and exact models remain unknown. The original player attributes **Tragic Cello** to **Ashot Danielyan**; this is a music attribution, not a complete score inventory.
+The first episode runs about **14:12**. The creator discloses AI video production and announces another episode; the release does not list individual roles or models. The music credit names **Tragic Cello** by **Ashot Danielyan**.
 
-## An older serial, newly found
+## An earlier serial
 
-**[DROPFALL — Episodes 1–2](/films/dropfall/)** is AAAAAIGC’s combined **16:49** science-fiction release. Its opening links a threatened city to a military response; the maker’s premise turns former comrades into enemies. Exact tools and individual credits are undisclosed.
-
-The original upload is dated **September 23**, correcting any impression that its November discovery-index listing was a premiere. The combined player is preserved as one cut without inventing separate episode runtimes. An advertisement interrupted a middle sample, so this note’s visual account is limited to the checked opening.
+**[DROPFALL — Episodes 1–2](/films/dropfall/)** is AAAAAIGC’s combined **16:49** science-fiction release, uploaded on **September 23**. Its opening links a threatened city to a military response; the maker’s premise turns former comrades into enemies. The release does not list tools or individual credits.
 
 ## The pub’s party continues
 
-[Afahria](/films/afahria-the-wicked-worm/) adds **What’s in That Birthday Cake?!**, the complete **4:17 November 18 release**. The Troggens dislike the entertainment, Wick faces a difficult promise, and Gorm schemes over the drinks. Its original credits retain Billy Woodward and Showrunner. The upload supplies no episode number, so the guide preserves release order without assigning one.
+[Afahria](/films/afahria-the-wicked-worm/) adds **What’s in That Birthday Cake?!**, released in full on **November 18** and running **4:17**. The Troggens dislike the entertainment, Wick faces a difficult promise, and Gorm schemes over the drinks. The credits name Billy Woodward and Showrunner. The episode has no number and sits in the guide in release order.

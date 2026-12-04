@@ -15,7 +15,7 @@ The studio builds the story on a folk legend told across Europe, the midwife fet
 
 ## The Fixer
 
-[Nathaniel Chan](/artists/nathaniel-chan/)'s earlier shorts ran about a minute. **[The Fixer](/films/the-fixer-nathaniel-chan/)** is close to nine: a man repairs everything for everyone in his neighbourhood because he cannot face the one thing he cannot repair. The release places it in **PLAYGROUND Season 1**, an anthology produced by Storybook Studios and made on Cuelist, and Chan opens it with a personal note about piling on work to avoid a hurt. The models, cast and the anthology's other stories have not been named. Chan's [Midnight Snack](/films/midnight-snack-nathaniel-chan/) now plays from the filmmaker's own YouTube channel.
+[Nathaniel Chan](/artists/nathaniel-chan/)'s earlier shorts ran about a minute. **[The Fixer](/films/the-fixer-nathaniel-chan/)** is close to nine: a man repairs everything for everyone in his neighbourhood because he cannot face the one thing he cannot repair. The release places it in **PLAYGROUND Season 1**, an anthology produced by Storybook Studios and made on Cuelist, and Chan opens it with a personal note about piling on work to avoid a hurt. The release does not name the models, the cast or the anthology's other stories. Chan's [Midnight Snack](/films/midnight-snack-nathaniel-chan/) now plays from the filmmaker's own YouTube channel.
 
 ## Hold Still
 
@@ -23,5 +23,5 @@ The studio builds the story on a folk legend told across Europe, the midwife fet
 
 ## Two series move on
 
-- **[Bone China](/films/bone-china/)**: [Daniił Vołkaŭ](/artists/daniil-volkau/)'s porcelain war-horror reaches Episode 3, **Ambrosia**. Klara is now inside the Spire, where every guest at the October Ball must drink the substance that keeps porcelain whole, and she learns it is made from the men of her own sector. The series' rule turns inward: survival is now something she must take part in.
+- **[Bone China](/films/bone-china/)**: [Daniił Vołkaŭ](/artists/daniil-volkau/)'s porcelain war-horror reaches Episode 3, **Ambrosia**. Klara is now inside the Spire, where every guest at the October Ball must drink the substance that keeps porcelain whole, and she learns it is made from the men of her own sector.
 - **[The House of Amun](/films/house-of-amun/)**: two days after the feature cut of Season 1, [Isaac Rodriguez](/artists/isaac-rodriguez/) opens Season 2 with the 15-minute **The Widow of Egypt**. Tutankhamun is dead, Ay is crowned, and Ankhesenamun, now the prize of the succession, slips through Thebes at night to have a scribe write a dangerous message.

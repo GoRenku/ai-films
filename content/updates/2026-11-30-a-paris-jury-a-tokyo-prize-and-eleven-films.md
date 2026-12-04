@@ -1,6 +1,6 @@
 ---
 title: "A Paris jury, a Tokyo prize and eleven films from four continents"
-description: "Two festivals join the collection, Artefact's Paris festival with mk2 and Tokyo's WFAIA, Runway opens its fifth edition, and the catalogue gains eleven works, from a Swiss period mystery to a Fujian family drama."
+description: "Two festivals join the collection, Artefact's Paris festival with mk2 and Tokyo's WFAIA, Runway opens its fifth edition, and eleven works arrive, from a Swiss period mystery to a Fujian family drama."
 date: "2026-11-30"
 films: ["the-iron-nest", "last-take-techtalknavi", "the-cinema-that-never-was", "la-tisseuse-dombres", "anything-you-want", "childfree", "the-stray-fam", "a-damp-day", "1848", "my-favorite-night-of-the-year", "reset-max-barskih", "last-wish", "thara", "unburnt", "odysseus-the-fall"]
 artists: ["aico", "techtalknavigator", "mark-wachholz", "anne-horel", "blue-foxes", "kate-polet", "julius-cea", "alliswell-studio", "alex-duloz", "max-barskih", "le-jardin-du-jardinier", "ash-koosha"]
@@ -10,9 +10,9 @@ sources: [{"label": "Artefact AI Film Festival — official site", "url": "https
 
 ## Two festivals join the collection
 
-The [Artefact AI Film Festival](/festivals/artefact-ai-film-festival/) is run in Paris by the data and AI company Artefact with the cinema group mk2. It accepts films of up to 314 seconds that use generative AI at every stage of production, and its juries are led by French directors: Cédric Klapisch last season, Olivier Nakache and Éric Toledano this one. Two of its second-edition winners were already in the catalogue. Mark Wachholz's **[The Cinema That Never Was](/films/the-cinema-that-never-was/)** won the €10,000 Grand Prix in February, and Anne Horel's **[La Tisseuse d'Ombres](/films/la-tisseuse-dombres/)** won the award for best use of AI. The third edition closes to entries on December 2, with a public vote from December 9.
+The [Artefact AI Film Festival](/festivals/artefact-ai-film-festival/) is run in Paris by the data and AI company Artefact with the cinema group mk2. It accepts films of up to 314 seconds that use generative AI at every stage of production, and its juries are led by French directors: Cédric Klapisch last season, Olivier Nakache and Éric Toledano this one. Two of its second-edition winners were already in the collection. Mark Wachholz's **[The Cinema That Never Was](/films/the-cinema-that-never-was/)** won the €10,000 Grand Prix in February, and Anne Horel's **[La Tisseuse d'Ombres](/films/la-tisseuse-dombres/)** won the award for best use of AI. The third edition closes to entries on December 2, with a public vote from December 9.
 
-Tokyo's [WORLD Floyo.AI CREATIVE AWARDS](/festivals/world-floyo-ai-creative-awards/), or WFAIA, is a platform competition organised by Cloud Ace around Floyo AI. It says it judges the workflow behind a film as well as the result. Its published results confirm an award this journal reported earlier today from the maker's side: TechTalkNavigator's **[LAST TAKE](/films/last-take-techtalknavi/)** received judge Colin Brady's special award for short drama. The AI Anime category and the jury's overall special award went to a film new to the collection, AICO's **[THE IRON NEST](/films/the-iron-nest/)**, four minutes about a one-legged former soldier and a baby found in a city of scrap.
+Tokyo's [WORLD Floyo.AI CREATIVE AWARDS](/festivals/world-floyo-ai-creative-awards/), or WFAIA, is a platform competition organised by Cloud Ace around Floyo AI. It says it judges the workflow behind a film as well as the result. Its published results include TechTalkNavigator's **[LAST TAKE](/films/last-take-techtalknavi/)** received judge Colin Brady's special award for short drama. The AI Anime category and the jury's overall special award went to a film new to the collection, AICO's **[THE IRON NEST](/films/the-iron-nest/)**, four minutes about a one-legged former soldier and a baby found in a city of scrap.
 
 [Runway](/festivals/runway-ai-festival/) has opened its fifth festival. Films must now run three to ten minutes, entries close on April 5, 2027, and screenings are set for New York on June 10 and Tokyo on July 2.
 
@@ -28,7 +28,7 @@ Alex Duloz, who publishes as Panaviscope, arrives with two works that look nothi
 
 ## A film that sets out to be quiet
 
-Max Barskih made **[RESET](/films/reset-max-barskih/)** alone. Two rulers, a queen of light and a king of fire, meet on the Moon to argue over a verdict on Earth that has already been passed. His director's statement is the interesting part: every frame, voice and sound was generated, but he wanted to show that an AI film can hold a frame, trust a face and let two characters simply look at each other. Eleven minutes of conversation is a deliberate answer to the fast montage most generated films lean on.
+Max Barskih made **[RESET](/films/reset-max-barskih/)** alone. Two rulers, a queen of light and a king of fire, meet on the Moon to argue over a verdict on Earth that has already been passed. In his director's statement, he says every frame, voice and sound was generated, and that he wanted to show an AI film can hold a frame, trust a face and let two characters simply look at each other. The film is eleven minutes of conversation.
 
 ## Studio 141 and TechTalkNavigator
 
@@ -38,4 +38,4 @@ TechTalkNavigator's **[LAST WISH](/films/last-wish/)**, from September, is an ei
 
 ## Now playing in full on YouTube
 
-Twenty-one catalogue works that previously played from X or another site now play from their makers' YouTube uploads. The longest is Ash Koosha's **[Odysseus: The Fall](/films/odysseus-the-fall/)**, whose complete two-and-a-half-hour cut is free on the Fountain 0 channel. The others include Afahria's first two episodes, DiDi_OK's Candy, The Last Nursery of Elderwall: Origins, Christopher Gwinn's When Death Whispers Your Name, and music videos by Extraltodeus, Kelly Boesch, anabology, antic and Astra Blue.
+Twenty-one works in the collection that previously played from X or another site now play from their makers' YouTube uploads. The longest is Ash Koosha's **[Odysseus: The Fall](/films/odysseus-the-fall/)**, whose complete two-and-a-half-hour cut is free on the Fountain 0 channel. The others include Afahria's first two episodes, DiDi_OK's Candy, The Last Nursery of Elderwall: Origins, Christopher Gwinn's When Death Whispers Your Name, and music videos by Extraltodeus, Kelly Boesch, anabology, antic and Astra Blue.

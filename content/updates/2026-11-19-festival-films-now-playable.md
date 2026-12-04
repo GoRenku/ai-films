@@ -1,6 +1,6 @@
 ---
 title: "Festival films, now playable"
-description: "Thirteen festival-linked records gain verified public playback, including Oni-Slaying Maiden IV and The First Honest Day’s named dub cast."
+description: "Thirteen festival films can now be played in full, including Oni-Slaying Maiden IV and The First Honest Day with its credited Russian dub."
 date: "2026-11-19"
 films: ["oni-slaying-maiden", "ticket-to-neverland", "the-first-honest-day", "the-tree-ivan-yeh", "the-hidden-tremor", "the-man-behind-the-cartoon", "rendai-vous", "roar-vermeer-ice", "soulless-yoav-yariv", "the-coat-davidacfilm", "lullaby-keigo-matsumaru", "girls-demons", "hunger-sssacccade"]
 artists: ["ce-jiang", "min-heo-minho-son-hanin-kim", "nikolay-shestak", "ivan-yeh", "leo-cannone", "raphael-alistair", "marius-doicov", "vermeer-ice-9000", "yoav-yariv", "davidacfilm", "keigo-matsumaru", "tambv", "sssacccade"]
@@ -9,30 +9,26 @@ sources: [{"label": "Oni-Slaying Maiden IV: The Gunner — verified public relea
 
 ## A gunner’s mission
 
-**[Oni-Slaying Maiden IV: The Gunner](/films/oni-slaying-maiden/)** is the complete LostJoker Films release that matches the OPUS programme’s short. Shio Kuroki enters the ruins after Ren fails to return; her transforming rifle makes the assignment specific to this heroine. The original description confirms Japanese dialogue and English captions. The public player runs about 5:33 against the programme’s 5:32. The numeral is preserved without inventing a complete publicly released series.
+LostJoker Films has released **[Oni-Slaying Maiden IV: The Gunner](/films/oni-slaying-maiden/)**, the short from the OPUS programme, in full. Shio Kuroki enters the ruins after Ren fails to return, armed with a transforming rifle. The film is in Japanese with English captions and runs about 5:33.
 
 ## Fairy tales and an honest face
 
-**[Ticket to Neverland](/films/ticket-to-neverland/)** has a complete WAIFF Seoul upload: 10:18, with chapters for Pinocchio, Hansel and Gretel, Mr. Wolf and the result. Its reality-show structure turns familiar characters’ hardships into competitive assets. The catalogue preserves AIFJ’s separate 10:00 programme timing.
+**[Ticket to Neverland](/films/ticket-to-neverland/)** plays in WAIFF Seoul’s full 10:18 upload, with chapters for Pinocchio, Hansel and Gretel, Mr. Wolf and the result. Its reality-show structure turns familiar characters’ hardships into competitive assets.
 
-**[The First Honest Day](/films/the-first-honest-day/)** is available in Nikolay Shestak’s full 20:15 release, uploaded November 13. Newsreader Veronika Hale’s changing face brings a worldwide phenomenon into the intimate space of a live broadcast. Its description credits Shestak with writing, direction, editing and production, and names SIA SHESTAK.
+**[The First Honest Day](/films/the-first-honest-day/)** is available in Nikolay Shestak’s full 20:15 release, uploaded November 13. Newsreader Veronika Hale’s changing face brings a worldwide phenomenon into the intimate space of a live broadcast. The description credits Shestak with writing, direction, editing and production, and names SIA SHESTAK.
 
-The Russian dub is credited to **SYNCMER**, with **Olga Verbitskaya, Anatoly Fechin, Victoria Babanova and Dmitry Shandro**. These are dub credits, not an inferred English voice cast or character assignments. The film page preserves the creator’s tool disclosures and distinguishes an ambiguous product spelling from verified model names. Its original song is **The Honest Men — Leave the light on**.
+The Russian dub is credited to **SYNCMER**, with **Olga Verbitskaya, Anatoly Fechin, Victoria Babanova and Dmitry Shandro**. The film page lists the tools the creator disclosed. The original song is **The Honest Men — Leave the light on**.
 
 ## Landscapes, labour and an encounter
 
-The official AIFJ upload makes **[The Tree](/films/the-tree-ivan-yeh/)** playable in full at about 2:52. Ivan Yeh uses one tree as a point of reference through changes in time; the festival’s description names LTX Studio and KlingAI without versions.
+AIFJ’s official upload of **[The Tree](/films/the-tree-ivan-yeh/)** runs about 2:52. Ivan Yeh follows one tree through changes in time; the festival’s description names LTX Studio and KlingAI.
 
-**[The Hidden Tremor](/films/the-hidden-tremor/)** plays in NOWNESS’s complete 4:45 release. Its original account places Léo Cannone’s imagined forces inside landscapes documented during travel through Indonesia, Thailand and Vietnam.
+**[The Hidden Tremor](/films/the-hidden-tremor/)** plays in NOWNESS’s full 4:45 release. According to the original account, Léo Cannone places imagined forces inside landscapes documented while travelling through Indonesia, Thailand and Vietnam.
 
-The complete original **[The Man behind the Cartoon](/films/the-man-behind-the-cartoon/)** remains a 3:50 story about the unseen human cost of a cartoon rabbit’s indestructibility. **[RendAI-vous](/films/rendai-vous/)** also gains a verified official WAIFF player, running 5:13, preserving its contrast between a fantastical virtual courtship and an ordinary encounter.
+**[The Man behind the Cartoon](/films/the-man-behind-the-cartoon/)**, now playable in its original version, is a 3:50 story about the unseen human cost of a cartoon rabbit’s indestructibility. **[RendAI-vous](/films/rendai-vous/)** plays in WAIFF’s official 5:13 upload, setting a fantastical virtual courtship against an ordinary encounter.
 
-## Six complete creator releases
+## Six films on Higgsfield
 
-Six Higgsfield project pages offer public full-film players: **[ROAR](/films/roar-vermeer-ice/)** (3:15), **[Soulless](/films/soulless-yoav-yariv/)** (18:39), **[THE COAT](/films/the-coat-davidacfilm/)** (9:20), **[Lullaby](/films/lullaby-keigo-matsumaru/)** (21:00), **[GIRLS / DEMONS](/films/girls-demons/)** (7:46) and **[HUNGER](/films/hunger-sssacccade/)** (4:11).
+Six films can be watched in full on their Higgsfield project pages: **[ROAR](/films/roar-vermeer-ice/)** (3:15), **[Soulless](/films/soulless-yoav-yariv/)** (18:39), **[THE COAT](/films/the-coat-davidacfilm/)** (9:20), **[Lullaby](/films/lullaby-keigo-matsumaru/)** (21:00), **[GIRLS / DEMONS](/films/girls-demons/)** (7:46) and **[HUNGER](/films/hunger-sssacccade/)** (4:11).
 
-These premises give spectacle consequences: memories of a father, a pianist’s recovery, attachment to a mother’s coat, farewells to living swords, dangerous desire and an appetite that grows with consumption. The existing editorial accounts remain alongside the newly confirmed access. Platform credits and generated-asset counts are not converted into cash budgets.
-
-## What was verified
-
-These are full-release availability checks, including sampled playback and original descriptions, rather than whole-film critical reviews or thirteen new premieres. Existing discovery dates and festival recognition remain intact. Trailers, unrelated title matches, broken project links and sign-in-only screening rooms were not promoted to free public full films.
+Their stories take in memories of a father, a pianist’s recovery, attachment to a mother’s coat, farewells to living swords, dangerous desire and an appetite that grows with consumption.

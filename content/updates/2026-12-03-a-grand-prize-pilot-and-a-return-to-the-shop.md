@@ -9,13 +9,13 @@ sources: [{"label": "OFF LEASH — original complete pilot", "url": "https://www
 
 ## A pilot that won the prize
 
-PixVerse has announced the top prize of PixLight 2026, its own contest for AI pilots: US$100,000 to **[OFF LEASH](/films/off-leash/)**, by the Indonesian channel [Karya Bang Jumawa](/artists/karya-bang-jumawa/). The makers say it was chosen from 1,726 films from 95 countries and regions. Their own upload from October 31 runs 15:42 and is the one linked here.
+PixVerse has announced the top prize of PixLight 2026, its own contest for AI pilots: US$100,000 to **[OFF LEASH](/films/off-leash/)**, by the Indonesian channel [Karya Bang Jumawa](/artists/karya-bang-jumawa/). The makers say it was chosen from 1,726 films from 95 countries and regions. Their own upload, from October 31, runs 15:42.
 
-Marcus is the muscle in Saint's crew, in a neon city where chrome limbs are cheap. His right arm is metal. When his boss hands him a large bonus, he decides to quit and take Iris, the woman he loves, somewhere she can be treated. PixLight asked for the opening episode of a series, and the film uses its length to set up a city, a boss and a debt before Marcus tries to leave. The jurors' comments, published with the winner, single out the characters and how consistently the neon city holds together. The release credits PixVerse as the tool and names no individual makers. The rest of the channel is mostly one-minute comedies and short tests, which makes OFF LEASH its clear starting point. It now opens the homepage.
+Marcus is the muscle in Saint's crew, in a neon city where chrome limbs are cheap. His right arm is metal. When his boss hands him a large bonus, he decides to quit and take Iris, the woman he loves, somewhere she can be treated. PixLight asked for the opening episode of a series; OFF LEASH sets up the city, the boss and a debt before Marcus tries to leave. The jurors' comments, published with the winner, single out the characters and how consistently the neon city holds together. The release credits PixVerse as the tool and names no individual makers. The rest of the channel is mostly one-minute comedies and short pieces. OFF LEASH now opens the homepage.
 
 ## Back to the junk shop
 
-[Henry Daubrez](/artists/henry-daubrez/)'s **[JUNKYARD KING Chapter 4: The Watcher](/films/junkyard-king-the-watcher/)** came out yesterday and runs just over 15 minutes. After Chapter 3's journey into Avalon, the story returns to the shop, where something has been watching Artie, Kai and Socket for longer than they knew. In October, while making it, Daubrez wrote that these interiors were the hard part: a cluttered room shows every generated detail that drifts between shots, and locking down previs still often failed. The finished chapter is the test of that work.
+[Henry Daubrez](/artists/henry-daubrez/)'s **[JUNKYARD KING Chapter 4: The Watcher](/films/junkyard-king-the-watcher/)** came out yesterday and runs just over 15 minutes. After Chapter 3's journey into Avalon, the story returns to the shop, where something has been watching Artie, Kai and Socket for longer than they knew. In October, while making it, Daubrez wrote that these interiors were the hardest part: a cluttered room shows every generated detail that drifts between shots, and even locked-down previs often failed.
 
 ## Second and third episodes
 
@@ -25,7 +25,7 @@ Marcus is the muscle in Saint's crew, in a neon city where chrome limbs are chea
 
 ## Three shorter pieces and a final cut
 
-- **[À vue d'œil](/films/a-vue-doeil/)**, from [Loïc Ramboanasolo](/artists/loic-ramboanasolo/)'s Tell me Songs channel, is a five-minute love story between a painter who notices everything and a man building AI systems late into the night. It was made for the 2026 Artefact AI Film Festival's (Dis)Connection theme, and it is a long way from his two-minute vertical Remember Me.
+- **[À vue d'œil](/films/a-vue-doeil/)**, from [Loïc Ramboanasolo](/artists/loic-ramboanasolo/)'s Tell me Songs channel, is a five-minute love story between a painter who notices everything and a man building AI systems late into the night. It was made for the 2026 Artefact AI Film Festival's (Dis)Connection theme; his earlier Remember Me was a two-minute vertical piece.
 - [Kelly Boesch](/artists/kelly-boesch/)'s **[The Keeper Of Lost Things](/films/the-keeper-of-lost-things/)** tells a small fable through one of her own songs. She describes a new working order: instrumental first, then lyrics, then images, with the story changing at each stage.
 - [Astra Blue](/artists/astra-blue-ai/)'s **[You Hate That You Like It](/films/you-hate-that-you-like-it/)** turns the project's running joke on its critics, with a sceptic who cannot stop rewatching.
-- [antic](/artists/antic/)'s Adam Eivy published a **final cut of [Hold Still](/films/hold-still/)** a week after the first release, with more than 30 further edits, and the song is now on streaming services. The catalogue links the final cut.
+- [antic](/artists/antic/)'s Adam Eivy published a **final cut of [Hold Still](/films/hold-still/)** a week after the first release, with more than 30 further edits, and the song is now on streaming services. The film page now plays the final cut.

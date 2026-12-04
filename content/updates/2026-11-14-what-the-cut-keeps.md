@@ -9,7 +9,7 @@ sources: [{"label": "Dream Tape release", "url": "https://x.com/antic/status/212
 
 ## Dreams and childhood
 
-In [Dream Tape](/films/dream-tape-antic/), antic gives the dream premise a physical object in the cassette deck. The maker describes replanning shots and correcting the edit after working with Fable 5.2. [Before I Knew](/films/before-i-knew-kelly-boesch/) gives Kelly Boesch’s childhood holiday memory a world of little boats and pastel towers.
+In [Dream Tape](/films/dream-tape-antic/), antic anchors a dream in a physical object, a cassette deck. The maker describes replanning shots and correcting the edit after working with Fable 5.2. [Before I Knew](/films/before-i-knew-kelly-boesch/) gives Kelly Boesch’s childhood holiday memory a world of little boats and pastel towers.
 
 ## A clue survives the fall
 

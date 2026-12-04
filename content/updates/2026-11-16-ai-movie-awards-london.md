@@ -1,6 +1,6 @@
 ---
 title: "Nine London AI Movie Awards winners you can watch"
-description: "The London results connect nine awarded films to full releases, from paper animation to a school-set horror short."
+description: "Nine winners from the London AI Movie Awards, all with full releases, from paper animation to a school-set horror short."
 date: "2026-11-16"
 festivals: ["ai-movie-awards"]
 films: ["a-face-only-a-mother-could-love", "the-trials-hal-watmough", "the-finding", "the-gift-junho-her", "when-you-run-from-your-mom", "elara-and-the-ash-king", "the-one-who-watches", "maria-maria-alex-marco-tomas-bucetto", "they-came-when-we-left"]
@@ -10,7 +10,7 @@ sources: [{"label":"The Blue Horizon’s full film", "url":"https://www.youtube.
 
 ## Three films already in the collection
 
-[A Face Only a Mother Could Love](/films/a-face-only-a-mother-could-love/) took Best Short. Hal Watmough’s [The Trials](/films/the-trials-hal-watmough/) won Best Feature, the festival’s category for the 32-minute film. Vincenzo Lo Re’s [The Finding](/films/the-finding/) received Best Cultural Heritage.
+[A Face Only a Mother Could Love](/films/a-face-only-a-mother-could-love/) took Best Short. Hal Watmough’s 32-minute [The Trials](/films/the-trials-hal-watmough/) won Best Feature. Vincenzo Lo Re’s [The Finding](/films/the-finding/) received Best Cultural Heritage.
 
 ## Six more full releases
 

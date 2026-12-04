@@ -9,9 +9,9 @@ sources: [{"label": "HALF FRAME — original release", "url": "https://www.youtu
 
 ## HALF FRAME and LAST TAKE
 
-[TechTalkNavigator](/artists/techtalknavigator/) has two more films in the collection, and they could hardly be further apart in length. **[HALF FRAME](/films/half-frame/)** runs twenty minutes. It was the studio's entry in the long-film category of the Robot Carnival AI Film Contest, released in October, and it is set in a world where people have begun to wear robots and now have to decide whether humans and machines can coexist. After the self-contained seven minutes of [FRIENDLY FIRE](/films/friendly-fire-techtalknavi/), it is the studio's longest single story so far.
+[TechTalkNavigator](/artists/techtalknavigator/) has two more films in the collection, at two very different lengths. **[HALF FRAME](/films/half-frame/)** runs twenty minutes. It was the studio's entry in the long-film category of the Robot Carnival AI Film Contest, released in October, and it is set in a world where people have begun to wear robots and now have to decide whether humans and machines can coexist. After the self-contained seven minutes of [FRIENDLY FIRE](/films/friendly-fire-techtalknavi/), it is the studio's longest single story so far.
 
-The creator added English subtitles four days after release because viewers abroad asked for them, and says the film has since passed 40,000 views on YouTube and brought in work enquiries from outside Japan. The release tags CapCut and ElevenLabs without saying what each did, and the models have not been named.
+The creator added English subtitles four days after release because viewers abroad asked for them, and says the film has since passed 40,000 views on YouTube and brought in work enquiries from outside Japan. The release tags CapCut and ElevenLabs without saying what each did, and does not name the models.
 
 **[LAST TAKE](/films/last-take-techtalknavi/)** goes the other way: two and a half minutes about a robot that wakes in an abandoned film studio, picks up a script from the floor and, through broken memories, attempts one last job. The studio lists it as the winner of the Colin Brady Jury Special Award in the short drama category of the WORLD Floyo.AI CREATIVE AWARDS 2026 in Tokyo.
 
@@ -19,8 +19,8 @@ The creator added English subtitles four days after release because viewers abro
 
 [Thousand Words FilmS](/artists/thousand-words-films/) has released its fourth long film in five days. **[The Obsidian Dragon](/films/the-obsidian-dragon/)** is a 22-minute fantasy on Kalyra, an invented Bronze Age island modelled on Thera before its eruption. A stone-cutter raises a dragon made of volcanic glass, while a foundry lord sends a twelve-metre bronze guardian, a descendant of the Talos myth, to capture it.
 
-The director's note describes a deliberate reversal. In most dragon stories the dragon is the disaster; here its glowing seams are a warning of the earthquakes to come, and the island reads them backwards. As in [The Dragon Midwife](/films/the-dragon-midwife/), the description lists what was drawn from history and myth and what was invented.
+The director's note describes a reversal: in most dragon stories the dragon is the disaster, but here its glowing seams are a warning of the earthquakes to come, and the island reads them backwards. As in [The Dragon Midwife](/films/the-dragon-midwife/), the description lists what was drawn from history and myth and what was invented.
 
 ## Obliteration on YouTube
 
-[Samyaza Speaks](/artists/samyaza-speaks/) has pointed followers to a YouTube channel, and **[Obliteration](/films/obliteration/)**, the apocalyptic Pali-language short, is there in full. Its watch link now plays on YouTube instead of X. The creator has announced a second episode for December.
+[Samyaza Speaks](/artists/samyaza-speaks/) has pointed followers to a YouTube channel, and **[Obliteration](/films/obliteration/)**, the apocalyptic Pali-language short, is there in full. The creator has announced a second episode for December.
