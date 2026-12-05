@@ -4,8 +4,8 @@ description: "A studio whose creature stories develop the customs and obligation
 focus: "Creature fables and continuing fantasy worlds"
 website: "https://www.youtube.com/@ThousandWordsFilmS"
 discoveredAt: "2026-11-06"
-lastVerifiedAt: "2026-12-02"
-sources: [{"label": "Original studio channel", "url": "https://www.youtube.com/@ThousandWordsFilmS"}, {"label": "Studio world and creature catalogue", "url": "https://thousandwordsfilms.com/"}, {"label": "The River Mother original", "url": "https://www.youtube.com/watch?v=J_G18bb0Izs"}, {"label": "The Clay Legion Episode 1 original release", "url": "https://www.youtube.com/watch?v=lD-m_MHcokA"}, {"label": "The Red Wolf original release", "url": "https://www.youtube.com/watch?v=iwbPRja7wyQ"}, {"label": "The King's Wolf original release", "url": "https://www.youtube.com/watch?v=aRoyUZaHWdE"}, {"label": "The Obsidian Dragon original release", "url": "https://www.youtube.com/watch?v=FeHF6gw2VZA"}, {"label": "The Arena Calf original release", "url": "https://www.youtube.com/watch?v=cOvTTAaAKOA"}]
+lastVerifiedAt: "2026-12-05"
+sources: [{"label": "Original studio channel", "url": "https://www.youtube.com/@ThousandWordsFilmS"}, {"label": "Studio world and creature catalogue", "url": "https://thousandwordsfilms.com/"}, {"label": "The River Mother original", "url": "https://www.youtube.com/watch?v=J_G18bb0Izs"}, {"label": "The Clay Legion Episode 1 original release", "url": "https://www.youtube.com/watch?v=lD-m_MHcokA"}, {"label": "The Red Wolf original release", "url": "https://www.youtube.com/watch?v=iwbPRja7wyQ"}, {"label": "The King's Wolf original release", "url": "https://www.youtube.com/watch?v=aRoyUZaHWdE"}, {"label": "The Obsidian Dragon original release", "url": "https://www.youtube.com/watch?v=FeHF6gw2VZA"}, {"label": "The Arena Calf original release", "url": "https://www.youtube.com/watch?v=cOvTTAaAKOA"}, {"label": "The Fen Dragon original release", "url": "https://www.youtube.com/watch?v=8WU0BIxEFIU"}]
 ---
 
 ## About the studio
@@ -41,3 +41,7 @@ The studio's published catalogue describes designing creatures before making sce
 ## The Arena Calf
 
 [The Arena Calf](/films/the-arena-calf/), released December 2, runs 28 minutes and moves the studio's creature fables to the harbour city of an invented ancient empire. A keeper steals the medicine that saves her one-horned rhinoceros and is arrested by the festival master who wants the animal for his arena. As before, the description separates the real species, which survives in India and Nepal, from the invented city and people.
+
+## The Fen Dragon
+
+[The Fen Dragon](/films/the-fen-dragon/), released December 5, is a 27-minute fantasy set in the English Fens in 1380. An eel-catcher takes in a stolen dragon the size of a cat while three giants of peat, bog oak and stone wait at the edge of the marsh. The director's note says the giants never speak, only hold out an open hand, and the film lets that gesture change meaning halfway through.

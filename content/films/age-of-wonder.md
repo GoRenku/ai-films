@@ -1,0 +1,48 @@
+---
+title: "Age Of Wonder"
+artist: "sho-ai-studio"
+description: "Decades after a meteor strike, sixteen-year-old Sho pilots his father's guardian mecha across the wasteland, hunting giant MUTO creatures for bounties, until one job leads back to his parents' past."
+year: 2026
+format: "Series"
+genre: "Science-fiction animation"
+status: "Watch now"
+watchUrl: "https://www.youtube.com/watch?v=uqBx-NrDBAQ"
+watchLabel: "Start with Part 1"
+episodeNoun: "Part"
+image: "/media/age-of-wonder.jpg"
+imageAlt: "A battered white and red mecha marked GATO stands beside an armoured Nomad Carrier crossing a desert at sunset, under the Age Of Wonder: Monster War title"
+imageCredit: "Sho AI Studio · original YouTube release artwork"
+imageSource: "https://www.youtube.com/watch?v=uqBx-NrDBAQ"
+discoveredAt: "2026-12-05"
+lastVerifiedAt: "2026-12-05"
+sources:
+  - label: "Part 1, The Beginning — original release, synopsis and method"
+    url: "https://www.youtube.com/watch?v=uqBx-NrDBAQ"
+  - label: "Original studio channel"
+    url: "https://www.youtube.com/@shoAIStudio"
+production:
+  - label: "Method and model"
+    detail: "Sho AI Studio says it uses character designs, storyboards and visual references to guide each scene, then generates each scene individually with MiniMax H3."
+    source: "https://www.youtube.com/watch?v=uqBx-NrDBAQ"
+  - label: "Unknowns"
+    detail: "Part 1 does not list voice or music credits, the team size, the schedule or the budget."
+    source: "https://www.youtube.com/watch?v=uqBx-NrDBAQ"
+episodes:
+  - number: 1
+    title: "The Beginning"
+    releasedOn: "2026-12-04"
+    runtimeMinutes: 24.57
+    status: "Watch now"
+    watchUrl: "https://www.youtube.com/watch?v=uqBx-NrDBAQ"
+    source: "https://www.youtube.com/watch?v=uqBx-NrDBAQ"
+---
+
+## About the series
+
+In 2050 a meteor struck the Earth and left its cities in ruins. In the years since, giant creatures called MUTOs have roamed what is left. Sixteen-year-old Sho pilots Gato, the guardian mecha his father left behind, and crosses the wasteland with Rina and Yasa aboard the Nomad Carrier, taking MUTO bounties to keep the crew going. When a new bounty matches a creature from his parents' past, the hunt becomes personal.
+
+Age Of Wonder, billed as the Monster War series, is [Sho AI Studio](/artists/sho-ai-studio/)'s new original after the two [ATLAS](/films/atlas/) seasons. Part 1, The Beginning, runs just under 25 minutes.
+
+## How it was made
+
+The studio describes the same order of work as on [ATLAS — NEXT](/films/atlas-next/): character designs, storyboards and visual references come first, and each scene is then generated on its own. This time the release names MiniMax H3 as the video model, where the earlier seasons named Seedance. It does not list the voice and music credits or the size of the team.

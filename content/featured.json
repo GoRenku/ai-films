@@ -1,5 +1,10 @@
 [
   {
+    "film": "the-fen-dragon",
+    "since": "2026-12-05",
+    "reason": "In the English Fens of 1380, an eel-catcher takes in a stolen dragon the size of a cat while three giants of peat, bog oak and stone sit down at the edge of the marsh to wait. Thousand Words FilmS never lets the giants speak: their open hands read as a demand until the fifth night shows what they are asking for."
+  },
+  {
     "film": "noukui-servants-of-lord-ai",
     "since": "2026-12-04",
     "reason": "Two broke bathhouse girls in a cyber-Edo of 2100 steal the one treasure that can drain everyone's AI rings. The PixLight 2026 Gold Award pilot comes with its maker's full workflow, down to how the background sound was rebuilt across every cut."
@@ -18,10 +23,5 @@
     "film": "half-frame",
     "since": "2026-11-30",
     "reason": "TechTalkNavigator's twenty-minute robot anime imagines a world where people have begun to wear robots, and asks whether the two can coexist. Made for the long-film category of the Robot Carnival AI Film Contest, it gained English subtitles four days after release because viewers abroad asked for them."
-  },
-  {
-    "film": "hold-still",
-    "since": "2026-11-28",
-    "reason": "antic follows two teenagers across one hot July night in 1986, from a tired suburb to an abandoned mall with a found camcorder. The release counts 82 scenes and more than 1,200 takes, graded to look like a shoebox of found flash prints spliced with 16mm."
   }
 ]
