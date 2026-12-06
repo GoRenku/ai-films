@@ -14,8 +14,8 @@ imageAlt: "People run toward the camera down a city street as a giant face with 
 imageCredit: "Danioros · original X release video poster"
 imageSource: "https://x.com/Dani__oros/status/2089187312118993153"
 discoveredAt: "2026-11-22"
-lastVerifiedAt: "2026-11-22"
-sources: [{"label": "Original complete release", "url": "https://x.com/Dani__oros/status/2089187312118993153"}, {"label": "Sequel announcement", "url": "https://x.com/Dani__oros/status/2123178309362356345"}]
+lastVerifiedAt: "2026-12-06"
+sources: [{"label": "Original complete release", "url": "https://x.com/Dani__oros/status/2089187312118993153"}, {"label": "Sequel announcement", "url": "https://x.com/Dani__oros/status/2123178309362356345"}, {"label": "Part 2 teaser (December 4)", "url": "https://x.com/Dani__oros/status/2128961410348777842"}]
 production: [{"label": "Schedule and tools", "detail": "Danioros says the film was made in four days with Seedance 2.5 on Dreamina.", "source": "https://x.com/Dani__oros/status/2089187312118993153"}, {"label": "Length", "detail": "The maker calls it a first attempt at a longer story, after usually keeping AI videos under 90 seconds.", "source": "https://x.com/Dani__oros/status/2089187312118993153"}]
 ---
 
@@ -23,7 +23,7 @@ production: [{"label": "Schedule and tools", "detail": "Danioros says the film w
 
 The video's release poster shows people running down a city street as a colossal face with coloured tendrils rises between the buildings. Danioros released **Do Not Wake Her** on X on **August 17, 2026**, calling it the most ambitious short the maker had made so far. It runs about two minutes.
 
-In November Danioros announced a sequel, under the placeholder title **Part 2**, with no release date yet.
+In November Danioros announced a sequel. On December 4 the maker posted a [first teaser for Part 2](https://x.com/Dani__oros/status/2128961410348777842), saying the script was finished after many drafts and generation had begun, and that the sequel keeps the title **Do Not Wake Her**. Danioros expects it to run considerably longer than the first film; no release date has been given.
 
 ## How it was made
 

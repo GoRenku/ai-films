@@ -836,3 +836,9 @@ Audited all **151 festival-linked canonical films**: **95** already carried Watc
 - Lullaby (Keigo Matsumaru): a 1:31:45 XR Consortium talk with the director about the film's production (https://www.youtube.com/watch?v=1m9VhSUy65I) is a production source for the record.
 - Artwork: KARMA's YouTube thumbnail is letterboxed, so its cover stays. Higgsfield-movies thumbnails were not used.
 - Featured back-catalogue candidates for the daily review: The Arc (all five episodes now on YouTube, strong production account), Memory Maker (HKUST Best Film, full credits), The Field Agent (Higgsfield third place, maker upload).
+
+## December 6, 2026 — daily refresh
+
+- Published: The Way It Is Episodes 10 and 11 (Episode 10 was missed when it came out on November 14), Do Not Wake Her Part 2 teaser.
+- Held: TechTalkNavigator's KAMINARI BUSTERS INC. (about two minutes, all shots made with Topview T1 for the Topview T1 Challenge; X only so far) and his children's anime series about the submarine Leviathan (episodes 3–6 posted on X on December 5, credited to Hailuo and TripoAI); check for YouTube releases, runtimes and whether the Leviathan series is platform-sponsored before adding.
+- Not catalogue releases: Mike Bennion's HIMI The Pink Chair (a behind-the-scenes video; the film it describes is not yet identified), Domain Films A.I's BRINGER OF DOOM Part 2 (19:53; held with the channel's other uploads for a deep-watch assessment of Part 1 and credits), LouieVerse and DotPockett Draconia videos (fan works of an existing franchise), machina9000 spec ads, TechTalkNavigator's CARRY spec ad and Grok tests, CapCut World London talks, schmede_AI livestream.
