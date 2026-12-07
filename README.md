@@ -683,3 +683,7 @@ Added Thousand Words FilmS's 27-minute The Fen Dragon (released on YouTube as An
 ## December 6, 2026 — The Way It Is Episodes 10 and 11; Do Not Wake Her Part 2 teaser
 
 Added Episodes 10 (Unfinished Business, November 14, missed by earlier sweeps) and 11 (Between Love and Loyalty, December 6) to Urban Novel Studios' The Way It Is, with the tool list the studio published for the first time in Episode 11 (Seedance 2.0 on Higgsfield, Google Flow, ChatGPT, CapCut, Suno) and the West Haven Sessions soundtrack. Do Not Wake Her gains Danioros's December 4 Part 2 teaser. Journal: Back in West Haven. Homepage slate unchanged; The Fen Dragon stays in the lead for its second day.
+
+## December 7, 2026 — Iterum Respirare Me, All You Do Is Take, Old Warrior Ride; Foka's Planet Episode 3
+
+Added Nightway Fantasy's Iterum Respirare Me (the sequel to in Humilitate, Grok Imagine text-to-video), Higginswerx's fairytale music video All You Do Is Take (Brett and Cherie Higgins; Vivix W1.2, DaVinci Resolve) and Karya Bang Jumawa's two-minute PixVerse short Old Warrior Ride, all from the makers' own YouTube uploads with 1280 px release artwork. Foka's Planet gains Episode 3 (X release, 6:10, video poster at 1920 px). For The Record moves to its December 6 re-upload after the earlier link went offline; its artwork and Mirror9's are re-cropped from 4:3 letterboxed thumbnails. Four artist pages are updated. Journal: A long night and a glass coffin (five works, four artists). All You Do Is Take leads the homepage; HALF FRAME leaves the slate after seven days.

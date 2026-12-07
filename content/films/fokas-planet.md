@@ -13,8 +13,8 @@ imageAlt: "The Foka’s Planet Episode 2 ensemble beneath the Hide the Seal titl
 imageCredit: "Daniił Vołkaŭ · original Episode 2 YouTube artwork"
 imageSource: "https://www.youtube.com/watch?v=grhBD_mUktc"
 discoveredAt: "2026-10-09"
-lastVerifiedAt: "2026-10-25"
-sources: [{"label": "Original full episode and expanded description", "url": "https://www.youtube.com/watch?v=qq9ShmAJR6s"}, {"label": "Creator — original public release link", "url": "https://x.com/machina9000/status/2108286265250455613"}, {"label": "Episode 2 complete original and authorship", "url": "https://www.youtube.com/watch?v=grhBD_mUktc"}, {"label": "Original creator release", "url": "https://x.com/machina9000/status/2114252981440778713"}]
+lastVerifiedAt: "2026-12-07"
+sources: [{"label": "Original full episode and expanded description", "url": "https://www.youtube.com/watch?v=qq9ShmAJR6s"}, {"label": "Creator — original public release link", "url": "https://x.com/machina9000/status/2108286265250455613"}, {"label": "Episode 2 complete original and authorship", "url": "https://www.youtube.com/watch?v=grhBD_mUktc"}, {"label": "Original creator release", "url": "https://x.com/machina9000/status/2114252981440778713"}, {"label": "Episode 3 — creator release on X", "url": "https://x.com/machina9000/status/2129712479550755054"}]
 production: [{"label": "Authorship and disclosure scope", "detail": "The original release identifies Daniił Vołkaŭ. The release does not give exact models, performers, crew, editing software or budget.", "source": "https://www.youtube.com/watch?v=qq9ShmAJR6s"}]
 episodes:
   - number: 1
@@ -38,6 +38,18 @@ episodes:
     imageCredit: "Daniił Vołkaŭ · original Episode 2 YouTube artwork"
     imageSource: "https://www.youtube.com/watch?v=grhBD_mUktc"
     source: "https://www.youtube.com/watch?v=grhBD_mUktc"
+  - number: 3
+    synopsis: "Drawn to a canyon that lights up with every sound, Astrid, Ayo and Foka befriend a creature who can only echo others, until a voice-stealing collector turns their game of Marco Polo into a test of friendship."
+    releasedOn: "2026-12-06"
+    addedAt: "2026-12-07"
+    runtimeMinutes: 6.17
+    status: "Watch now"
+    watchUrl: "https://x.com/machina9000/status/2129712479550755054"
+    image: "/media/fokas-planet-episode-3.jpg"
+    imageAlt: "A small unicorn-hooded astronaut with a glowing horn squeezes its eyes shut in a dark night canyon"
+    imageCredit: "Daniił Vołkaŭ · Episode 3 video poster on X"
+    imageSource: "https://x.com/machina9000/status/2129712479550755054"
+    source: "https://x.com/machina9000/status/2129712479550755054"
 ---
 
 ## About the series
@@ -55,3 +67,7 @@ Vołkaŭ's X announcement describes using AI to make the series. The releases do
 ## October 25 — a stowaway at the spaceport
 
 **[Episode 2](https://www.youtube.com/watch?v=grhBD_mUktc)**, **Hide the Seal**, came out on October 25 and runs about five minutes. Astrid and Ayo must hide a stowaway seal during an inspection by a walrus harbourmaster, while Grandma Vera insists that a homesick creature be taken home. The [first episode](https://www.youtube.com/watch?v=qq9ShmAJR6s) is still on YouTube, and the new description links back to it.
+
+## December 6 — an echo in the canyon
+
+**[Episode 3](https://x.com/machina9000/status/2129712479550755054)** came out on X on December 6 and runs about six minutes, the longest episode so far. Astrid, Ayo and Foka are drawn to a canyon that lights up with every sound and make friends with a creature that can only echo others, until a collector who steals voices turns their game of Marco Polo into a test of friendship. It is not yet on YouTube, where Vołkaŭ has been posting short clips from Episode 2.

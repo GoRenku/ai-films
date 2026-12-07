@@ -5,8 +5,8 @@ focus: "Music-driven animation, spiritual conflict and visual effects"
 website: "https://www.youtube.com/@NightwayFantasy"
 x: {"url": "https://x.com/NightwayFantasy", "label": "Nightway Fantasy on X", "source": "https://www.youtube.com/@NightwayFantasy/about"}
 discoveredAt: "2026-10-16"
-lastVerifiedAt: "2026-10-28"
-sources: [{"label": "Official channel and artist description", "url": "https://www.youtube.com/@NightwayFantasy/about"}, {"label": "in Humilitate — complete original and process", "url": "https://www.youtube.com/watch?v=lqiFBi34S_I"}, {"label": "Creator X profile", "url": "https://x.com/NightwayFantasy"}, {"label": "Pilot collective credits", "url": "https://www.youtube.com/watch?v=ptvj_nR78oU"}, {"label": "Next-episode announcement", "url": "https://x.com/NightwayFantasy/status/2112453540576981021"}, {"label": "RIFT Episode 2 complete release and credits", "url": "https://www.youtube.com/watch?v=TEILaDYhR3s"}, {"label": "Complete release and work-specific credits", "url": "https://www.youtube.com/watch?v=RfpLwwSwxUo"}]
+lastVerifiedAt: "2026-12-07"
+sources: [{"label": "Official channel and artist description", "url": "https://www.youtube.com/@NightwayFantasy/about"}, {"label": "in Humilitate — complete original and process", "url": "https://www.youtube.com/watch?v=lqiFBi34S_I"}, {"label": "Creator X profile", "url": "https://x.com/NightwayFantasy"}, {"label": "Pilot collective credits", "url": "https://www.youtube.com/watch?v=ptvj_nR78oU"}, {"label": "Next-episode announcement", "url": "https://x.com/NightwayFantasy/status/2112453540576981021"}, {"label": "RIFT Episode 2 complete release and credits", "url": "https://www.youtube.com/watch?v=TEILaDYhR3s"}, {"label": "Complete release and work-specific credits", "url": "https://www.youtube.com/watch?v=RfpLwwSwxUo"}, {"label": "Iterum Respirare Me — complete release", "url": "https://www.youtube.com/watch?v=DoTQCfmbeqA"}]
 ---
 
 ## About the project
@@ -26,3 +26,7 @@ The complete **[36:48 Episode 2](https://www.youtube.com/watch?v=TEILaDYhR3s)** 
 ## October 28 — Imagine More
 
 [Imagine More](/films/imagine-more/) is a solo music video that combines old and new footage around a song held since May, about the history of creative tools and who gets to make and share imagined worlds. Creators from the community appear in it as credited cameos. The maker names Grok Imagine, Krea 2, Seedance 2.0 / 2.5 and Suno.
+
+## December 6 — Iterum Respirare Me
+
+[Iterum Respirare Me](/films/iterum-respirare-me/) is the sequel to in Humilitate: where the first song was pride broken from outside, this one is the long night within, with Latin prayer and English confession woven together. The visuals were made with Grok Imagine, all text-to-video.

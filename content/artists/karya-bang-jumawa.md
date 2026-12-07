@@ -4,7 +4,7 @@ description: "An Indonesian channel whose cyberpunk pilot OFF LEASH won the PixL
 focus: "Genre pilots, comedy shorts and parody"
 website: "https://www.youtube.com/@karyabangjumawa"
 discoveredAt: "2026-12-03"
-lastVerifiedAt: "2026-12-03"
+lastVerifiedAt: "2026-12-07"
 sources:
   - label: "OFF LEASH — original complete pilot"
     url: "https://www.youtube.com/watch?v=VMA899_YI5k"
@@ -12,6 +12,8 @@ sources:
     url: "https://www.youtube.com/watch?v=M7rpv0u0vI0"
   - label: "Grand Prize acceptance video"
     url: "https://www.youtube.com/watch?v=2ZlsArR8AZw"
+  - label: "Old Warrior Ride — original release"
+    url: "https://www.youtube.com/watch?v=OJy1nZ-lo30"
 ---
 
 ## About the studio
@@ -19,3 +21,7 @@ sources:
 Karya Bang Jumawa is an Indonesian YouTube channel with a busy, varied output: one-minute comedies and satires, an Indonesian-flavoured parody series, short Halloween and Christmas pieces, and a run of brief Blender-to-PixVerse animations. [**OFF LEASH**](/films/off-leash/) is its longest work so far and the place to start: a 15-minute cyberpunk crime pilot about an enforcer with a metal arm who tries to quit his crew.
 
 PixVerse, which organises PixLight, named OFF LEASH the PixLight 2026 Grand Prize winner, worth US$100,000; the makers say it was chosen from 1,726 films from 95 countries and regions. The releases credit the work to Karya Bang Jumawa as a team, speaking of "our" pilot.
+
+## December 6 — Old Warrior Ride
+
+[Old Warrior Ride](/films/old-warrior-ride/) is a two-minute PixVerse short about an old man and his old horse riding out one more time, through a storm, toward a camp of soldiers. The release links its PixVerse canvas project.
