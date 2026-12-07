@@ -10,6 +10,7 @@ discoveredAt: "2026-11-02"
 lastVerifiedAt: "2026-11-30"
 sources:
   - {label: "Official festival page, 2027 call, jury and 2026 winners", url: "https://aiforgood.itu.int/ai-for-good-film-festival/"}
+  - {label: "2026 results announcement", url: "https://aiforgood.itu.int/plastic-erosion-wins-the-ai-for-good-film-festival-2026-with-utility-and-the-homo-sapiens-family-taking-second-and-third/"}
   - {label: "2025 winner announcement", url: "https://aiforgood.itu.int/final-cut-the-ai-for-good-film-festival-2025-crowns-this-years-winning-film/"}
 editions:
   - label: "2025"
@@ -22,11 +23,11 @@ editions:
   - label: "2026"
     location: "AI for Good Global Summit, Geneva"
     milestones:
-      - {kind: "Results", date: "2026-07-09", note: "Date of ITU's winners announcement", source: "https://aiforgood.itu.int/ai-for-good-film-festival/"}
+      - {kind: "Results", date: "2026-07-09", note: "Announced at the awards ceremony during the summit", source: "https://aiforgood.itu.int/plastic-erosion-wins-the-ai-for-good-film-festival-2026-with-utility-and-the-homo-sapiens-family-taking-second-and-third/"}
     awards:
       - {category: "Overall winner", result: "Winner", film: "plastic-erosion", credit: "Directed by Yifei LI and Zheng BAO", source: "https://aiforgood.itu.int/ai-for-good-film-festival/"}
-      - {category: "Finalist", result: "Finalist", film: "utility", credit: "Directed by Yuichi Ono", source: "https://aiforgood.itu.int/ai-for-good-film-festival/"}
-      - {category: "Finalist", result: "Finalist", film: "homo-sapiens-family", credit: "Directed by Vic Wanchana", source: "https://aiforgood.itu.int/ai-for-good-film-festival/"}
+      - {category: "Second place", result: "Runner-up", film: "utility", credit: "Directed by Yuichi Ono", source: "https://aiforgood.itu.int/plastic-erosion-wins-the-ai-for-good-film-festival-2026-with-utility-and-the-homo-sapiens-family-taking-second-and-third/"}
+      - {category: "Third place", result: "Runner-up", film: "homo-sapiens-family", credit: "Directed by Vic Wanchana", source: "https://aiforgood.itu.int/plastic-erosion-wins-the-ai-for-good-film-festival-2026-with-utility-and-the-homo-sapiens-family-taking-second-and-third/"}
   - label: "2027"
     location: "Palexpo, Geneva"
     url: "https://aiforgood.itu.int/ai-for-good-film-festival/"
@@ -47,6 +48,6 @@ This is the United Nations' own AI film competition. It asks for one- to ten-min
 
 ## Editions
 
-The 2026 winner was *PLASTIC EROSION*, directed by Yifei Li and Zheng Bao, announced on July 9 during the summit. In 2025 *Souls of the Shipwreck* won; [Odair Faléco](/artists/odair-faleco/)'s *Clothes of Deception* was among the finalists. ITU also chooses an AI for Good Award within the [Reply AI Film Festival](/festivals/reply-ai-film-festival/).
+The 2026 winner was *PLASTIC EROSION*, directed by Yifei Li and Zheng Bao, announced on July 9 during the summit. More than 1,300 films were entered and ten reached the final; [UTILITY](/films/utility/) by Yuichi Ono took second place and [HOMO SAPIENS FAMILY](/films/homo-sapiens-family/) by Vic Wanchana third. In 2025 *Souls of the Shipwreck* won; [Odair Faléco](/artists/odair-faleco/)'s *Clothes of Deception* was among the finalists. ITU also chooses an AI for Good Award within the [Reply AI Film Festival](/festivals/reply-ai-film-festival/).
 
 The 2027 call opens on January 15, 2027 and closes on May 1. Finalists are announced on May 24 and premiere at Palexpo in Geneva on June 22.
