@@ -695,3 +695,7 @@ Added two platform competitions with organiser-published results. The Higgsfield
 ## December 7, 2026 — AI for Good 2026 placings
 
 The AI for Good Film Festival record now gives UTILITY's second place and HOMO SAPIENS FAMILY's third place, as ITU's July 9 results announcement states, instead of listing both as finalists. The festival page, and Yuichi Ono's and Vic Wanchana's artist pages, now say the same.
+
+## December 8, 2026 — Show Me, The Leshy, Dave Clark's parents' love story, Happy Together
+
+Added PJ Ace and Steven Quach's Show Me (Wan 4.0 on fal, released at the model's launch, with the release thread's five-step process and prompts), Thousand Words FilmS's 24-minute The Leshy (Polesia, 1848; folklore sources and director's note), Dave Clark's short about how his parents met in South Korea, made for his mother's 80th birthday, and Andrea Trias's seven-minute comedy Happy Together, all from the makers' own YouTube uploads with 1280 px release artwork. PJ Ace gets his own artist page, linked from Nexus, and his channel now maps to both. The Sorrowful Figure and Chumbo list Magnific's December 6 making-of. Journal: Death, a wood giant and a wedding photograph (four works, four artists). Show Me leads the homepage; Nexus: Killing the Hive Queen leaves the slate after seven days.

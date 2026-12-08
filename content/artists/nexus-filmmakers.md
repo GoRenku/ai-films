@@ -18,7 +18,7 @@ x:
 
 ## About the filmmakers
 
-Nexus is an anthology, and now a serial, made by a team around **PJ Ace**, its creator and executive producer. Its stories revolve around creatures in danger, and the credits change from story to story: on **Squid Heist**, Beau Fipke directs, and PJ Ace writes with Dan Weller. The team shares a great deal about how it works, from breakdowns that connect look development, performance direction and editing to the finished films, to cost accounts and workflow documents. It has also talked about making a feature. The X link below is PJ Ace's, where the team's production news and credits appear.
+Nexus is an anthology, and now a serial, made by a team around **PJ Ace**, its creator and executive producer. Its stories revolve around creatures in danger, and the credits change from story to story: on **Squid Heist**, Beau Fipke directs, and PJ Ace writes with Dan Weller. The team shares a great deal about how it works, from breakdowns that connect look development, performance direction and editing to the finished films, to cost accounts and workflow documents. It has also talked about making a feature. The X link below is PJ Ace's, where the team's production news and credits appear. His own short films outside Nexus are on [his page](/artists/pj-ace/).
 
 ## October 22 — staging before generation
 
