@@ -6,23 +6,25 @@ year: 2026
 format: "Series"
 genre: "Western horror"
 status: "Watch now"
-watchUrl: "https://www.youtube.com/watch?v=Hyz5zYRBrB4"
-watchLabel: "Watch Episode 7 — The Storm"
+watchUrl: "https://www.youtube.com/watch?v=R2mwBtuuKsA"
+watchLabel: "Start with Episode 1 — Homecoming"
 image: "/media/the-sage-episode-8.jpg"
 imageAlt: "The Reverend stands in a hall beneath The Sage Episode 8 — The Other Side title"
 imageCredit: "Mike J Mitch / Phantom X · original Episode 8 release artwork"
 imageSource: "https://www.youtube.com/watch?v=kN1E4JiC7oM"
 discoveredAt: "2026-10-16"
-lastVerifiedAt: "2026-10-21"
-sources: [{"label": "Official episode catalogue", "url": "https://phantomx.ai/shows/the-sage"}, {"label": "The Storm — complete Episode 7 and directing credit", "url": "https://www.youtube.com/watch?v=Hyz5zYRBrB4"}, {"label": "Creator’s Agent Two release disclosure", "url": "https://x.com/mikejmitch/status/2099890998897996140"}, {"label": "Creator’s next-episode announcement", "url": "https://x.com/mikejmitch/status/2112393311352963310"}, {"label": "The Other Side — complete original Episode 8", "url": "https://www.youtube.com/watch?v=kN1E4JiC7oM"}, {"label": "Creator’s Episode 8 release", "url": "https://x.com/mikejmitch/status/2112577530393985434"}]
+lastVerifiedAt: "2026-12-09"
+sources: [{"label": "Official episode catalogue", "url": "https://phantomx.ai/shows/the-sage"}, {"label": "The Storm — complete Episode 7 and directing credit", "url": "https://www.youtube.com/watch?v=Hyz5zYRBrB4"}, {"label": "Creator’s Agent Two release disclosure", "url": "https://x.com/mikejmitch/status/2099890998897996140"}, {"label": "Creator’s next-episode announcement", "url": "https://x.com/mikejmitch/status/2112393311352963310"}, {"label": "The Other Side — complete original Episode 8", "url": "https://www.youtube.com/watch?v=kN1E4JiC7oM"}, {"label": "Creator’s Episode 8 release", "url": "https://x.com/mikejmitch/status/2112577530393985434"}, {"label": "Homecoming — complete Episode 1 on YouTube", "url": "https://www.youtube.com/watch?v=R2mwBtuuKsA"}]
 production: [{"label": "Direction and production", "detail": "The complete Episode 7 description credits direction to Mike J Mitch and identifies a Phantom X Original made in Invideo.", "source": "https://www.youtube.com/watch?v=Hyz5zYRBrB4"}, {"label": "Platform scope", "detail": "The title and original creator post name Invideo Agent Two for The Storm. No shot-by-shot underlying model/version list, full crew, total budget or total season runtime is supplied.", "source": "https://x.com/mikejmitch/status/2099890998897996140"}, {"label": "Episode 8 release", "detail": "The October 20 release credits direction to Mike J Mitch, identifies Invideo Agent Two and a Phantom X Original, and runs 22:27. The studio lists eight episodes. Exact underlying models, full crew and budget are not disclosed.", "source": "https://www.youtube.com/watch?v=kN1E4JiC7oM"}]
 episodes:
   - number: 1
     title: "Homecoming"
-    status: "Released"
-    watchUrl: "https://phantomx.ai/shows/the-sage"
-    watchLabel: "Via Phantom X’s episode catalogue"
-    source: "https://phantomx.ai/shows/the-sage"
+    synopsis: "After years of war, Elijah Kelly comes home to Mill Ford and finds the town not empty but waiting."
+    releasedOn: "2026-03-17"
+    runtimeMinutes: 12.166666666666666
+    status: "Watch now"
+    watchUrl: "https://www.youtube.com/watch?v=R2mwBtuuKsA"
+    source: "https://www.youtube.com/watch?v=R2mwBtuuKsA"
   - number: 2
     status: "Released"
     watchUrl: "https://phantomx.ai/shows/the-sage"
@@ -88,3 +90,7 @@ Elijah and his companions escape the town, but something lost along the way stre
 ## How it was made
 
 Both episodes credit direction to **Mike J Mitch** and present the series as a Phantom X Original made with **Invideo Agent Two**. The releases do not list the underlying models, the voice and music team, the crew or the budget.
+
+## Episode 1 — Homecoming on YouTube
+
+The opening episode, [Homecoming](https://www.youtube.com/watch?v=R2mwBtuuKsA), is on Mike J Mitch's YouTube channel too, so the series can now be started from the beginning there. Released on **March 17** and running about twelve minutes, it brings Elijah Kelly home to Mill Ford after years of war, to a town that is not empty but waiting. The description credits direction to Mike J Mitch and calls it a Phantom X Original made in Invideo.

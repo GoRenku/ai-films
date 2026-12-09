@@ -7,14 +7,14 @@ format: "Series"
 genre: "Science-fiction mystery"
 status: "Watch now"
 discoveredAt: "2026-10-06"
-lastVerifiedAt: "2026-11-18"
+lastVerifiedAt: "2026-12-09"
 watchUrl: "https://www.youtube.com/watch?v=85nLjDZ0TBE"
 watchLabel: "Start with Episode 1"
 image: "/media/holed.jpg"
 imageAlt: "A silhouetted figure at the rim of a vast hole beneath the HOLED Episode 1 title"
 imageCredit: "Daniił Vołkaŭ · original Episode 1 release thumbnail"
 imageSource: "https://www.youtube.com/watch?v=85nLjDZ0TBE"
-sources: [{"label": "Episode 1 — full release and description", "url": "https://www.youtube.com/watch?v=85nLjDZ0TBE"}, {"label": "Episode 2 — full release and description", "url": "https://www.youtube.com/watch?v=mo_FxJs6ctA"}, {"label": "Official series playlist", "url": "https://www.youtube.com/playlist?list=PLcWjFYhh9VDc"}, {"label": "Original maker portfolio", "url": "https://daniilvolkau.myportfolio.com/holed-clean-edges-ep1"}, {"label": "Episode 4 — complete original release", "url": "https://www.youtube.com/watch?v=ZEHH-plxP7M"}, {"label": "Episode 4 — creator Dreamina disclosure", "url": "https://x.com/machina9000/status/2111332903586300036"}, {"label": "Episode 6 — full original, title, date and credits", "url": "https://www.youtube.com/watch?v=oH3E-AAyihY"}]
+sources: [{"label": "Episode 1 — full release and description", "url": "https://www.youtube.com/watch?v=85nLjDZ0TBE"}, {"label": "Episode 2 — full release and description", "url": "https://www.youtube.com/watch?v=mo_FxJs6ctA"}, {"label": "Official series playlist", "url": "https://www.youtube.com/playlist?list=PLcWjFYhh9VDc"}, {"label": "Original maker portfolio", "url": "https://daniilvolkau.myportfolio.com/holed-clean-edges-ep1"}, {"label": "Episode 4 — complete original release", "url": "https://www.youtube.com/watch?v=ZEHH-plxP7M"}, {"label": "Episode 4 — creator Dreamina disclosure", "url": "https://x.com/machina9000/status/2111332903586300036"}, {"label": "Episode 6 — full original, title, date and credits", "url": "https://www.youtube.com/watch?v=oH3E-AAyihY"}, {"label": "Episode 7 — full original, title, date and credits", "url": "https://www.youtube.com/watch?v=zCYl6eaQBLU"}]
 production: [{"label": "Authorship and release scope", "detail": "Published by Daniił Vołkaŭ on his original channel. Episode 1 describes a ten-episode plan; the official playlist lists five numbered full episodes plus three related excerpts. Episodes 1 and 2 run about 9:30 and 9:25.", "source": "https://www.youtube.com/playlist?list=PLcWjFYhh9VDc"}, {"label": "Colour as narrative information", "detail": "The maker reserves terracotta for residue in the HOLED universe and asks viewers to identify an object that breaks that rule. Episode 2 continues this colour-based clue.", "source": "https://www.youtube.com/watch?v=85nLjDZ0TBE"}, {"label": "Undisclosed production details", "detail": "The release descriptions do not give models and versions, full individual credits, team size, schedule or budget for this series. Prompts and workflows are offered to paying members.", "source": "https://www.youtube.com/watch?v=mo_FxJs6ctA"}, {"label": "Episode 4 — named platform", "detail": "The maker’s October 17 public full-episode reply names Dreamina. The linked episode was uploaded September 4. Models, versions, crew and budget are not given.", "source": "https://x.com/machina9000/status/2111332903586300036"}]
 episodes:
   - number: 1
@@ -63,6 +63,19 @@ episodes:
     status: "Watch now"
     watchUrl: "https://www.youtube.com/watch?v=oH3E-AAyihY"
     source: "https://www.youtube.com/watch?v=oH3E-AAyihY"
+  - number: 7
+    title: "One Name Each"
+    synopsis: "A requisition threatens the register of the vanished, Lena Voss faces the price of her experiment, and Sister Kess turns six years of names into a record no single person can own."
+    releasedOn: "2026-12-08"
+    addedAt: "2026-12-09"
+    runtimeMinutes: 9.833333333333334
+    status: "Watch now"
+    watchUrl: "https://www.youtube.com/watch?v=zCYl6eaQBLU"
+    image: "/media/holed-episode-7.jpg"
+    imageAlt: "A woman in a dark jacket sits in a dim room beside the title I Remember His File, HOLED Ep. 07, One Name Each"
+    imageCredit: "Daniił Vołkaŭ · original Episode 7 release artwork"
+    imageSource: "https://www.youtube.com/watch?v=zCYl6eaQBLU"
+    source: "https://www.youtube.com/watch?v=zCYl6eaQBLU"
 ---
 
 ## About the series
@@ -90,3 +103,11 @@ The [complete Episode 6](https://www.youtube.com/watch?v=oH3E-AAyihY) came out o
 Physicist **Lena Voss** has 23 days before the next placement reaches a corridor of nine million people. A controlled outcome promises no deaths, at a cost. Elsewhere, a living counter-record and a man assembled from her memories keep another strand of evidence in circulation. The episode extends the series’ concern with what institutions preserve, bargain away or erase.
 
 The description credits **Daniił Vołkaŭ** and states that the visuals and voices are **AI-generated**. It does not name the models, voice performers, team or budget.
+
+## December 8 — Episode 7: One Name Each
+
+The [complete Episode 7](https://www.youtube.com/watch?v=zCYl6eaQBLU), **One Name Each**, came out on **December 8** and runs 9:50; its YouTube headline reads *I Remember His File*. The description calls it chapter 7 of 10.
+
+A requisition now threatens the register of the vanished. Lena Voss has to face the price of her experiment, while Sister Kess turns six years of names into a record no single person can own. Across the index plane, a silent machine waits, and the man it escorts sees a chance to leave the route.
+
+As before, the description credits **Daniił Vołkaŭ** and says the visuals and voices are AI-generated, without naming the models.
