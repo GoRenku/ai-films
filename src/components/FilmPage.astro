@@ -4,6 +4,7 @@ import FilmCard from './FilmCard.astro';
 import Rail from './Rail.astro';
 import Sources from './Sources.astro';
 import PlayIcon from './PlayIcon.astro';
+import { RENKU_FILM_URL } from '../lib/external-links';
 import { render } from 'astro:content';
 import { awardLabel, catalog, editionName, embedOf, genresOf, minutes, longMinutes, hostOf, displayDate, shareImageOf, statusKey, statusLabel, workNoun, startEpisode, releasedEpisodes, totalMinutesOf, type Film, type Episode } from '../lib/catalog';
 interface Props { film: Film; episode?: Episode }
@@ -228,6 +229,13 @@ const seriesData = isSeries && {
         <strong>{artist.data.title}</strong>
         <span>{artist.data.focus}</span>
         <span class="maker-count">{c.filmsBy(artist.id).length} in the collection →</span>
+      </a>
+      <a class="renku-card" href={RENKU_FILM_URL}>
+        <span class="kicker">From the makers of Latent Matinee</span>
+        <strong>Plan your own film with Renku Studio</strong>
+        <span>A free, open-source tool for planning films with AI agents.</span>
+        <span class="renku-cta">Try Renku Studio <span aria-hidden="true">↗</span></span>
+        <small>Films here are chosen whatever tools they were made with.</small>
       </a>
       {honours.length > 0 && (
         <div class="aside-block">
