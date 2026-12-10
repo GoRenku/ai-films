@@ -358,7 +358,7 @@ html:not(.js) .browser, html:not(.js) .result-line { display: none; }
 .artist-meta { display: flex; justify-content: space-between; gap: 8px; margin-top: 9px; font-size: 12px; color: var(--dim); }
 
 /* ---------- Film page ---------- */
-.film-hero { position: relative; padding-block: clamp(32px, 5vw, 64px) 40px !important; isolation: isolate; }
+.film-hero { position: relative; padding-block: clamp(32px, 5vw, 64px) 40px !important; isolation: isolate; overflow-x: clip; }
 .film-hero::before { content: ""; position: absolute; inset: calc(-1 * var(--header)) 0 0; z-index: -1; background: var(--img, none) center / cover; filter: blur(80px) saturate(1.4); opacity: 0.32; mask-image: linear-gradient(#000 40%, transparent); transform: scale(1.1); }
 .film-hero-inner { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(28px, 4vw, 64px); align-items: center; }
 .film-media { position: relative; aspect-ratio: 16 / 9; border-radius: 18px; overflow: hidden; background: #000; box-shadow: 0 50px 120px -40px rgb(0 0 0 / 0.95), 0 0 0 1px var(--line); }
@@ -497,7 +497,7 @@ html:not(.js) .browser, html:not(.js) .result-line { display: none; }
 .footer-inner { display: grid; grid-template-columns: 1fr auto auto; gap: 24px 56px; align-items: end; padding: 48px var(--pad) 40px; }
 .footer-brand { font: 420 18px/1 var(--display); }
 .footer-line { margin-top: 12px; font: 380 clamp(28px, 3vw, 40px)/1 var(--display); letter-spacing: -0.03em; color: var(--text); }
-.site-footer nav { display: flex; gap: 20px; font-size: 14px; color: var(--soft); }
+.site-footer nav { display: flex; flex-wrap: wrap; gap: 10px 20px; font-size: 14px; color: var(--soft); }
 .site-footer nav a:hover, .site-footer nav .analytics-choice:hover { color: var(--accent); }
 .site-footer nav .analytics-choice { padding: 0; border: 0; background: none; color: inherit; cursor: pointer; }
 .footer-meta { font-size: 13px; color: var(--dim); }
@@ -745,6 +745,14 @@ html:not(.js) .edition-panel + .edition-panel { margin-top: 72px; }
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
   html.js [data-reveal] { opacity: 1; transform: none; }
   .ticker-viewport { overflow-x: auto; }
+}
+/* Small phones: the header's first row (brand + pulse pill) and the stats strip must fit the screen. */
+@media (max-width: 420px) {
+  .week, .week:has(div:nth-child(5)) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .pulse-word { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+}
+@media (max-width: 350px) {
+  .brand-word { font-size: 11px; letter-spacing: 0.1em; }
 }
 @media (prefers-reduced-motion: reduce) {
   .hero.autoplay [aria-selected="true"] .bar i { width: 100%; }

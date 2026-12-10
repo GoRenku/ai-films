@@ -47,7 +47,7 @@ const nav = [
           {nav.map(([label, href]) => <a href={href} aria-current={path.startsWith(href) ? 'page' : undefined}>{label}</a>)}
           <a class="renku-pill" href={RENKU_HEADER_URL}><span class="renku-mark" aria-hidden="true">R</span>Renku Studio <span aria-hidden="true">↗</span></a>
         </nav>
-        <a class="pulse-pill" href="/journal/"><span class="live-dot" aria-hidden="true"></span>Updated <time datetime={latest}>{shortDate(latest)}</time></a>
+        <a class="pulse-pill" href="/journal/"><span class="live-dot" aria-hidden="true"></span><span class="pulse-word">Updated</span> <time datetime={latest}>{shortDate(latest)}</time></a>
       </div>
     </header>
     <main id="main"><slot /></main>
