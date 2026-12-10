@@ -4,7 +4,7 @@ description: "Maker of THE STRAY FAM, a puppet-style short about an alley cat fa
 focus: "Stop-motion-style animation"
 website: "https://www.youtube.com/@julzcea"
 discoveredAt: "2026-11-30"
-lastVerifiedAt: "2026-12-01"
+lastVerifiedAt: "2026-12-10"
 sources:
   - label: "Julz Cea — YouTube channel"
     url: "https://www.youtube.com/@julzcea"
@@ -14,6 +14,8 @@ sources:
     url: "https://www.youtube.com/watch?v=dcsbiuGjFsY"
   - label: "Prompted Date original release"
     url: "https://www.youtube.com/watch?v=15cZ-50FvcM"
+  - label: "Molded by Time original release"
+    url: "https://www.youtube.com/watch?v=Ig2derSaqvA"
 ---
 
 ## About the artist
@@ -23,3 +25,7 @@ Julius Cea signs his work as Julz. [THE STRAY FAM](/films/the-stray-fam/) puts o
 ## Late November — two more shorts
 
 Late November brought two short pieces made for platform programmes. [Prompted Date](/films/prompted-date/), made with PixVerse, is a comedy about a man who prompts his ideal date into being and keeps editing her; Julz built her from more than twelve chained edits of one image. [To the Kid I Used to Be](/films/to-the-kid-i-used-to-be/), an entry for ElevenLabs' ElevenCreative competition, sends a director who freezes at his moment of triumph back ten years to thank his younger self, with every shot and voice made in ElevenCreative.
+
+## December 9 — Molded by Time
+
+[Molded by Time](/films/molded-by-time/) takes the puppet look into carved wood: a two-minute love story about two imperfect people, each holding half a heart, who stop trying to be whole. Julz made it entirely in Higgsfield, from character sheets to every shot, for the platform's WCC#7 challenge.

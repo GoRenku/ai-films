@@ -1,5 +1,10 @@
 [
   {
+    "film": "the-frozen-fish",
+    "since": "2026-12-10",
+    "reason": "On a snowy harbour a mackerel lies asleep in the ice. A little brother is sure it only wants to go home, and his older sister gives in: two children and one scarf on the long way back to the sea. Allan Ripley tells the three-minute story in soft watercolour, a winter turn from the hitman anime of ONE LAST CALL."
+  },
+  {
     "film": "show-me",
     "since": "2026-12-08",
     "reason": "A little girl in hospital meets Death, and he keeps coming back while she spends her whole life showing him things: a daisy, ice cream, how to dance. PJ Ace and Steven Quach posted their full process, from reference sheets for Jessie at every age to giving Death a goal and a tactic instead of an emotion."
@@ -18,10 +23,5 @@
     "film": "noukui-servants-of-lord-ai",
     "since": "2026-12-04",
     "reason": "Two broke bathhouse girls in a cyber-Edo of 2100 steal the one treasure that can drain everyone's AI rings. The PixLight 2026 Gold Award pilot comes with its maker's full workflow, down to how the background sound was rebuilt across every cut."
-  },
-  {
-    "film": "off-leash",
-    "since": "2026-12-03",
-    "reason": "A metal-armed enforcer in a neon city tries to quit his crew and take the woman he loves somewhere she can be treated. Karya Bang Jumawa's 15-minute pilot won the US$100,000 PixLight 2026 Grand Prize, where PixVerse's jurors praised its characters and how steadily it holds the look of its city across the whole film."
   }
 ]

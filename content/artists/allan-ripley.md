@@ -5,8 +5,8 @@ description: "A filmmaker exploring constructed realities and human emotion thro
 focus: "Psychological science fiction & shared process"
 website: "https://www.youtube.com/@MidnightMonkeysStudio"
 discoveredAt: "2026-09-17"
-lastVerifiedAt: "2026-11-26"
-sources: [{"label": "Midnight Monkeys — filmmaker’s channel", "url": "https://www.youtube.com/@MidnightMonkeysStudio/about"}, {"label": "Midnight Monkeys — official film and production credits", "url": "https://www.youtube.com/watch?v=_MhKwYjkWFc"}, {"label": "Allan Ripley — public production project", "url": "https://higgsfield.ai/@allan_ripley/projects/the-prompter"}, {"label": "OTSUKAI — original release and credits", "url": "https://www.youtube.com/watch?v=enhIoKbufeY"}, {"label": "ONE LAST CALL — original release and credits", "url": "https://www.youtube.com/watch?v=hNGpZ9IdAkA"}]
+lastVerifiedAt: "2026-12-10"
+sources: [{"label": "Midnight Monkeys — filmmaker’s channel", "url": "https://www.youtube.com/@MidnightMonkeysStudio/about"}, {"label": "Midnight Monkeys — official film and production credits", "url": "https://www.youtube.com/watch?v=_MhKwYjkWFc"}, {"label": "Allan Ripley — public production project", "url": "https://higgsfield.ai/@allan_ripley/projects/the-prompter"}, {"label": "OTSUKAI — original release and credits", "url": "https://www.youtube.com/watch?v=enhIoKbufeY"}, {"label": "ONE LAST CALL — original release and credits", "url": "https://www.youtube.com/watch?v=hNGpZ9IdAkA"}, {"label": "THE FROZEN FISH — original release", "url": "https://www.youtube.com/watch?v=NfDYXK_sWO4"}]
 ---
 
 ## About the artist
@@ -26,3 +26,7 @@ His work moves between genres. [The Prompter](/films/the-prompter/) is psycholog
 ## MIDORIGAOKA
 
 [MIDORIGAOKA](/films/midorigaoka/), released December 3, goes back to the same hitman years before his last job: a two-minute scene at a window on a quiet night, set to original 1980s-style Japanese jazz. Ripley wrote, designed, directed and edited it, and shared its prompts and assets as a Higgsfield project.
+
+## THE FROZEN FISH
+
+[The Frozen Fish](/films/the-frozen-fish/), released December 10, sets the hitman aside for a three-minute watercolour story about two children carrying a frozen mackerel back to the sea through a snowy harbour town. Ripley made it with Happy Wan on Higgsfield.
