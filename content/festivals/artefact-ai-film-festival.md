@@ -8,7 +8,7 @@ sponsors: "Paris Aéroport sponsored a named award in the second edition"
 cadence: "Annual"
 website: "https://artefact-ai-film-festival.com/"
 discoveredAt: "2026-11-30"
-lastVerifiedAt: "2026-11-30"
+lastVerifiedAt: "2026-12-10"
 sources:
   - {label: "Official site: third edition theme, jury, calendar and awards", url: "https://artefact-ai-film-festival.com/"}
   - {label: "Submission rules", url: "https://artefact-ai-film-festival.com/rules"}

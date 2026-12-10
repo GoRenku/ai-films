@@ -1752,6 +1752,84 @@
    "artists": [
     "sam-wasserman"
    ]
+  },
+  {
+   "id": "UCdvosa472ot9IUyj0ctCoAQ",
+   "title": "TAMBV",
+   "handle": "@tambv",
+   "kind": "creator",
+   "artists": [
+    "tambv"
+   ]
+  },
+  {
+   "id": "UCqk7apHzmHCD5xh-tC6Nlxw",
+   "title": "Machina Machina",
+   "handle": "@machinamachinamachinamachina",
+   "kind": "creator",
+   "artists": [
+    "machina-machina"
+   ]
+  },
+  {
+   "id": "UCmir82NFx249yaSANwE69JA",
+   "title": "Vumster",
+   "handle": "@vumster",
+   "kind": "creator",
+   "artists": [
+    "vumster"
+   ]
+  },
+  {
+   "id": "UCFa8lD1wzmrBwc9NcOlAGTQ",
+   "title": "The Director's Room",
+   "handle": "@islamashraf7832",
+   "kind": "creator",
+   "artists": [
+    "iss-prod"
+   ]
+  },
+  {
+   "id": "UCnIBktmAuqbl-2f_XbwKlvg",
+   "title": "Swann + Yoann",
+   "handle": "@swannyoann",
+   "kind": "creator",
+   "artists": [
+    "swann-yoann"
+   ]
+  },
+  {
+   "id": "UCduEa0BTEVt0CiLuBkWM5TQ",
+   "title": "AØRUM Creative Studio",
+   "handle": "@aorumstudio",
+   "kind": "creator",
+   "artists": [
+    "davidacfilm"
+   ]
+  },
+  {
+   "id": "UC6DqX3_IFWesDvowFCUP5mg",
+   "title": "Marvs AI",
+   "kind": "creator",
+   "artists": [
+    "curious-media-2026"
+   ]
+  },
+  {
+   "id": "UCKW3UH1A-qbUdKhaSlNDH8g",
+   "title": "sssacccade",
+   "kind": "creator",
+   "artists": [
+    "sssacccade"
+   ]
+  },
+  {
+   "id": "UCOmFkfsjgMOIIGkMAB0P-ag",
+   "title": "YoavYariv",
+   "kind": "creator",
+   "artists": [
+    "yoav-yariv"
+   ]
   }
  ],
  "excluded": [
