@@ -7,7 +7,7 @@ format: "Series"
 genre: "Romantic drama"
 status: "Watch now"
 discoveredAt: "2026-11-19"
-lastVerifiedAt: "2026-12-04"
+lastVerifiedAt: "2026-12-11"
 watchUrl: "https://www.youtube.com/watch?v=hqWNJ3L-EeI"
 watchLabel: "Watch Episode 1"
 image: "/media/salt.jpg"
@@ -23,6 +23,8 @@ sources:
     url: "https://www.youtube.com/watch?v=9fGT_rWbasc"
   - label: "Episode 4, The Regatta — original release and description"
     url: "https://www.youtube.com/watch?v=drZuq0JVJgM"
+  - label: "Episode 5, Pretend — original release and description"
+    url: "https://www.youtube.com/watch?v=wLNFJPtFYQI"
 episodes:
   - number: 1
     title: "She Came Back"
@@ -66,6 +68,19 @@ episodes:
     imageCredit: "GlassWeaver Productions · Episode 4 release thumbnail"
     imageSource: "https://www.youtube.com/watch?v=drZuq0JVJgM"
     source: "https://www.youtube.com/watch?v=drZuq0JVJgM"
+  - number: 5
+    title: "Pretend"
+    synopsis: "Kit finds the letters her mother burned. At the engagement dinner Aubrey walks out into the storm, barefoot, to the café door, and in the morning the two women must decide whether to go back to pretending."
+    releasedOn: "2026-12-10"
+    addedAt: "2026-12-11"
+    runtimeMinutes: 14.08
+    status: "Watch now"
+    watchUrl: "https://www.youtube.com/watch?v=wLNFJPtFYQI"
+    image: "/media/salt-ep5.jpg"
+    imageAlt: "Two adult women kiss in the rain beside a stone wall at night as a wave breaks behind them, beneath the SALT Season 1 Episode 5 title"
+    imageCredit: "GlassWeaver Productions · Episode 5 release thumbnail"
+    imageSource: "https://www.youtube.com/watch?v=wLNFJPtFYQI"
+    source: "https://www.youtube.com/watch?v=wLNFJPtFYQI"
 ---
 
 ## About the series
@@ -88,4 +103,8 @@ GlassWeaver now releases each episode a week early to Patreon members and says t
 
 **Sun Cream** (December 2) finally puts Ren and Aubrey on the boat Ren promised her three summers ago, and ends with a sketchbook Ren should not open. **The Regatta** (December 3, about 11 minutes) turns on that sketchbook: Ren hands it back, the harbour regatta comes round, and Aubrey asks her to dance, as a joke. Then every light in the harbour goes out.
 
-Each instalment so far gathers the two women around one occasion, a party, a tasting, a boat trip, a regatta, with other people watching. Episode 5 is announced without a date.
+Each instalment so far gathers the two women around one occasion, a party, a tasting, a boat trip, a regatta, with other people watching.
+
+## Episode 5: Pretend
+
+This time the occasion is the engagement dinner. In **Pretend** (December 10, about 14 minutes), Kit finds the letters her mother burned, and Aubrey walks out of the dinner into the storm, barefoot, and knocks on the café door. In the morning they have to decide whether to go back to pretending. The episode has an original song, **Let It Run**, written for SALT. As announced, Patreon members get a longer cut with a scene left out of the YouTube version. Episode 6 is announced without a date.

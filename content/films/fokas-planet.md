@@ -13,8 +13,8 @@ imageAlt: "The Foka’s Planet Episode 2 ensemble beneath the Hide the Seal titl
 imageCredit: "Daniił Vołkaŭ · original Episode 2 YouTube artwork"
 imageSource: "https://www.youtube.com/watch?v=grhBD_mUktc"
 discoveredAt: "2026-10-09"
-lastVerifiedAt: "2026-12-07"
-sources: [{"label": "Original full episode and expanded description", "url": "https://www.youtube.com/watch?v=qq9ShmAJR6s"}, {"label": "Creator — original public release link", "url": "https://x.com/machina9000/status/2108286265250455613"}, {"label": "Episode 2 complete original and authorship", "url": "https://www.youtube.com/watch?v=grhBD_mUktc"}, {"label": "Original creator release", "url": "https://x.com/machina9000/status/2114252981440778713"}, {"label": "Episode 3 — creator release on X", "url": "https://x.com/machina9000/status/2129712479550755054"}]
+lastVerifiedAt: "2026-12-11"
+sources: [{"label": "Original full episode and expanded description", "url": "https://www.youtube.com/watch?v=qq9ShmAJR6s"}, {"label": "Creator — original public release link", "url": "https://x.com/machina9000/status/2108286265250455613"}, {"label": "Episode 2 complete original and authorship", "url": "https://www.youtube.com/watch?v=grhBD_mUktc"}, {"label": "Original creator release", "url": "https://x.com/machina9000/status/2114252981440778713"}, {"label": "Episode 3 — creator release on X", "url": "https://x.com/machina9000/status/2129712479550755054"}, {"label": "Episode 3, Marco Polo — original YouTube release and description", "url": "https://www.youtube.com/watch?v=WpfwbiTCfA0"}]
 production: [{"label": "Authorship and disclosure scope", "detail": "The original release identifies Daniił Vołkaŭ. The release does not give exact models, performers, crew, editing software or budget.", "source": "https://www.youtube.com/watch?v=qq9ShmAJR6s"}]
 episodes:
   - number: 1
@@ -39,17 +39,18 @@ episodes:
     imageSource: "https://www.youtube.com/watch?v=grhBD_mUktc"
     source: "https://www.youtube.com/watch?v=grhBD_mUktc"
   - number: 3
+    title: "Marco Polo"
     synopsis: "Drawn to a canyon that lights up with every sound, Astrid, Ayo and Foka befriend a creature who can only echo others, until a voice-stealing collector turns their game of Marco Polo into a test of friendship."
     releasedOn: "2026-12-06"
     addedAt: "2026-12-07"
     runtimeMinutes: 6.17
     status: "Watch now"
-    watchUrl: "https://x.com/machina9000/status/2129712479550755054"
+    watchUrl: "https://www.youtube.com/watch?v=WpfwbiTCfA0"
     image: "/media/fokas-planet-episode-3.jpg"
     imageAlt: "A small unicorn-hooded astronaut with a glowing horn squeezes its eyes shut in a dark night canyon"
     imageCredit: "Daniił Vołkaŭ · Episode 3 video poster on X"
     imageSource: "https://x.com/machina9000/status/2129712479550755054"
-    source: "https://x.com/machina9000/status/2129712479550755054"
+    source: "https://www.youtube.com/watch?v=WpfwbiTCfA0"
 ---
 
 ## About the series
@@ -62,7 +63,7 @@ Vołkaŭ's other films include institutional satire and unsettling science ficti
 
 ## How it was made
 
-Vołkaŭ's X announcement describes using AI to make the series. The releases do not name voice performers, models, editing tools, crew or budget.
+Vołkaŭ's X announcement describes using AI to make the series, and the Episode 3 description says the visuals and voices were AI-generated. The releases do not name voice performers, models, editing tools, crew or budget.
 
 ## October 25 — a stowaway at the spaceport
 
@@ -70,4 +71,4 @@ Vołkaŭ's X announcement describes using AI to make the series. The releases do
 
 ## December 6 — an echo in the canyon
 
-**[Episode 3](https://x.com/machina9000/status/2129712479550755054)** came out on X on December 6 and runs about six minutes, the longest episode so far. Astrid, Ayo and Foka are drawn to a canyon that lights up with every sound and make friends with a creature that can only echo others, until a collector who steals voices turns their game of Marco Polo into a test of friendship. It is not yet on YouTube, where Vołkaŭ has been posting short clips from Episode 2.
+**[Episode 3](https://x.com/machina9000/status/2129712479550755054)** came out on X on December 6 and runs about six minutes, the longest episode so far. Astrid, Ayo and Foka are drawn to a canyon that lights up with every sound and make friends with a creature that can only echo others, until a collector who steals voices turns their game of Marco Polo into a test of friendship. On December 10 it reached YouTube as **[Marco Polo](https://www.youtube.com/watch?v=WpfwbiTCfA0)**. Its description introduces the lonely echo creature, Polo, and says the episode was made with AI-generated visuals and voices.

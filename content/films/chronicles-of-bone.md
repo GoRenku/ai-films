@@ -10,10 +10,14 @@ watchUrl: "https://www.youtube.com/watch?v=1qqG_jV9Q_U"
 watchLabel: "Start with Prologue One on YouTube"
 order: 5
 discoveredAt: "2026-09-17"
-lastVerifiedAt: "2026-11-26"
+lastVerifiedAt: "2026-12-11"
 sources:
-  - label: "Kavan the Kid — YouTube channel, all six prologues and seven chapters"
+  - label: "Kavan the Kid — YouTube channel, all six prologues and eight chapters"
     url: "https://www.youtube.com/@kavanthekid"
+  - label: "Kavan — Chapter Eight: Return to Neverland, season one finale (YouTube)"
+    url: "https://www.youtube.com/watch?v=7XDPRrdH2cQ"
+  - label: "Kavan — season one finale release post"
+    url: "https://x.com/Kavanthekid/status/2131082768700621026"
   - label: "Kavan — Chapter Seven: No More Kings (YouTube)"
     url: "https://www.youtube.com/watch?v=7HGw8O2J0eA"
   - label: "Kavan — complete Chapter Six release"
@@ -48,11 +52,16 @@ production:
       "detail": "Composed by Miguel Johnson, per the episode's description.",
       "source": "https://www.youtube.com/watch?v=GUTH_Sk90pU",
     },
+    {
+      "label": "Chapter Eight tools",
+      "detail": "Kavan says the season finale was created entirely with the tools inside Magnific, and that it is the longest project he has made. He thanks Magnific and his team at Phantom X.",
+      "source": "https://x.com/Kavanthekid/status/2131082768700621026",
+    },
   ]
-image: "/media/chronicles-of-bone-chapter-three.jpg"
-imageAlt: "A hooded, tentacle-faced figure with glowing eyes rises from dark water above The Chronicles of Bone Chapter Three title"
-imageCredit: "Kavan the Kid / Magnific Originals · Chapter Three YouTube release artwork"
-imageSource: "https://www.youtube.com/watch?v=yfzepggtAxE"
+image: "/media/chronicles-of-bone-chapter-eight.jpg"
+imageAlt: "A pale, blue-eyed face half hidden behind a cracked wooden antlered mask, above The Chronicles of Bone Chapter Eight title"
+imageCredit: "Kavan the Kid / Magnific Originals · Chapter Eight YouTube release artwork"
+imageSource: "https://www.youtube.com/watch?v=7XDPRrdH2cQ"
 episodeNoun: "Chapter"
 episodes:
   - title: "Prologue: The Last Lost Boy"
@@ -175,13 +184,27 @@ episodes:
     status: "Watch now"
     watchUrl: "https://www.youtube.com/watch?v=7HGw8O2J0eA"
     source: "https://www.youtube.com/watch?v=7HGw8O2J0eA"
+  - number: 8
+    season: 1
+    title: "Return to Neverland"
+    synopsis: "After Horns Canyon, Robin Hood, Tink, the Last Lost Boy, Jackal and the other survivors go to Neverland, hoping the Last Never Tree can heal Tink, and find the Lost Boy's old home taken by darkness."
+    releasedOn: "2026-12-10"
+    addedAt: "2026-12-11"
+    runtimeMinutes: 30.3
+    status: "Watch now"
+    watchUrl: "https://www.youtube.com/watch?v=7XDPRrdH2cQ"
+    image: "/media/chronicles-of-bone-chapter-eight.jpg"
+    imageAlt: "A pale, blue-eyed face half hidden behind a cracked wooden antlered mask, above The Chronicles of Bone Chapter Eight title"
+    imageCredit: "Kavan the Kid / Magnific Originals · Chapter Eight YouTube release artwork"
+    imageSource: "https://www.youtube.com/watch?v=7XDPRrdH2cQ"
+    source: "https://www.youtube.com/watch?v=7XDPRrdH2cQ"
 ---
 
 ## About the series
 
 The Chronicles of Bone is Kavan Cardoza's dark-fantasy series, a shared world where prophecy and vengeance draw figures from public-domain stories, among them Robin Hood, Captain Hook, Captain Nemo and King Arthur, into conflict with the Mordane Empire. It runs alongside his [Echo Hunter](/films/echo-hunter/) films as a continuing story told across many episodes.
 
-Kavan's own YouTube channel carries the whole series so far. Six prologues, released between November 2025 and April 2026, each introduce one figure of the shared world (Peter Pan's lost boy, Varek Mordane, the Collector, Robin Hood, Captain Hook, King Arthur), and they grow from a 90-second opening to 17 minutes. Seven chapters of season one follow, each running about 19 to 28 minutes. The series starts here with Prologue One.
+Kavan's own YouTube channel carries the whole series so far. Six prologues, released between November 2025 and April 2026, each introduce one figure of the shared world (Peter Pan's lost boy, Varek Mordane, the Collector, Robin Hood, Captain Hook, King Arthur), and they grow from a 90-second opening to 17 minutes. Season one follows in eight chapters, from about 19 minutes to the 30-minute finale. The series starts here with Prologue One.
 
 ## Chapter Six: The Ghost of the Dawn Spawn
 
@@ -191,9 +214,13 @@ Kavan released season one's sixth chapter on **October 6**, first as a complete 
 
 **Chapter Seven**, released November 5 at about 28 minutes, picks up Hook and Anne stranded on Dead Man's Bay after the battle of Chapter Four, and sends them to the Mad Pirate King Crowe's Cannibal's Cove while Varek and the Shadow Knight move against Robin Hood.
 
+## December 10 — the season one finale
+
+**Chapter Eight: Return to Neverland** closes season one at a little over **30 minutes**, Kavan's longest film so far. After the losses at Horns Canyon, Robin Hood, Tink, the Last Lost Boy, Jackal and the remaining survivors make for Neverland, hoping the Last Never Tree can heal the wounds Tink took fighting Lorsett Mordane. It is the Lost Boy's first time home in twenty years, and the island is no longer the place he remembers.
+
 ## How it was made
 
-Magnific's July account of **The Nightmare Below**, season one's third chapter, follows a conversation aboard a moving ship, where the reverse angles had to keep the vessel's direction, props and lighting consistent. For that episode, Cardoza used Nano Banana 2 for locations and character references and Seedance 2.0 for video. For group shots he supplied an image establishing where everyone stands, treating it as a spatial guide that holds the blocking across cuts. The breakdown also describes writing the music prompts around dramatic timing. These model names belong to episode three's workflow; Cardoza says Chapter Six was made entirely with tools inside Magnific.
+Magnific's July account of **The Nightmare Below**, season one's third chapter, follows a conversation aboard a moving ship, where the reverse angles had to keep the vessel's direction, props and lighting consistent. For that episode, Cardoza used Nano Banana 2 for locations and character references and Seedance 2.0 for video. For group shots he supplied an image establishing where everyone stands, treating it as a spatial guide that holds the blocking across cuts. The breakdown also describes writing the music prompts around dramatic timing. These model names belong to episode three's workflow; Cardoza says Chapters Six and Eight were made entirely with tools inside Magnific, and on the finale he thanks his team at Phantom X.
 
 On November 20 Magnific published a four-minute [interview with Kavan](https://www.youtube.com/watch?v=Le631J6Ziv0) about building the series. Magnific's summary says it covers assembling a shared universe from public-domain characters, holding a dark tone across a large cast, and designing the clay creature models such as the Collector, as well as the details behind Chapter Six.
 

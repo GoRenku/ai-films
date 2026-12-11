@@ -1,11 +1,11 @@
 ---
 title: "sssacccade"
-description: "The maker of HUNGER, a short about a compulsive shopper and a creature that grows by eating what she throws away."
+description: "An independent AI studio whose HUNGER feeds a creature on a shopper's castoffs and whose TIME FLIES follows one fly across sixty-six million years."
 focus: "Surreal short"
 website: "https://higgsfield.ai/@sssacccade"
 discoveredAt: "2026-11-06"
-lastVerifiedAt: "2026-12-10"
-sources: [{"label": "Official film or programme", "url": "https://higgsfield.ai/@sssacccade/projects/hunger-ai-short-film"}, {"label": "Official festival award", "url": "https://higgsfield.ai/contests/higgsfield-global-film-festival"}, {"label": "SSSACCCADE on YouTube", "url": "https://www.youtube.com/channel/UCKW3UH1A-qbUdKhaSlNDH8g"}]
+lastVerifiedAt: "2026-12-11"
+sources: [{"label": "Official film or programme", "url": "https://higgsfield.ai/@sssacccade/projects/hunger-ai-short-film"}, {"label": "Official festival award", "url": "https://higgsfield.ai/contests/higgsfield-global-film-festival"}, {"label": "SSSACCCADE on YouTube", "url": "https://www.youtube.com/channel/UCKW3UH1A-qbUdKhaSlNDH8g"}, {"label": "TIME FLIES — original release and credits", "url": "https://www.youtube.com/watch?v=zrlFk3Yyrro"}]
 ---
 
 ## About the artist
@@ -13,3 +13,7 @@ sources: [{"label": "Official film or programme", "url": "https://higgsfield.ai/
 sssacccade made [HUNGER](/films/hunger-sssacccade/), a four-minute short about Lora, a compulsive shopper, and a creature that grows by eating the things she throws away. The maker links hyperconsumption to the creature's appetite, which gives the consequences of Lora's shopping a visible form.
 
 HUNGER received an Honorable Mention at the Higgsfield Global Film Festival. The studio describes itself as an independent AI production studio. The complete film is on its YouTube channel and Higgsfield project page.
+
+## TIME FLIES
+
+[TIME FLIES](/films/time-flies-sssacccade/), released on November 28, is a two-minute single shot through the eyes of a fly, from the dinosaurs to a melting ice cream cone. Its credits name Daria Gnetova as director, Anna Dumitskaya for the original idea, Egor Dodonov as director of photography, Sofia Vasilieva for edit and colour and Jack Lanc for sound.
