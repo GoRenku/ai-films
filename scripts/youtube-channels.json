@@ -1364,7 +1364,9 @@
    "kind": "platform",
    "artists": [
     "maria-zozulia",
-    "ai-sama-no-geboku"
+    "ai-sama-no-geboku",
+    "dwlsdigital",
+    "leijia-jiang"
    ]
   },
   {
@@ -1829,6 +1831,15 @@
    "kind": "creator",
    "artists": [
     "yoav-yariv"
+   ]
+  },
+  {
+   "id": "UCBcWG9dFhtRq8nLFTsbK_4Q",
+   "title": "dwlsdigital",
+   "handle": "@dwlsdigital",
+   "kind": "creator",
+   "artists": [
+    "dwlsdigital"
    ]
   }
  ],

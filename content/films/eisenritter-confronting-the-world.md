@@ -20,7 +20,7 @@ production: [{"label": "Compilation edit", "detail": "The creator identifies thi
 
 ## About the film
 
-EISENRITTER is TechTalkNavigator's original robot anime, and Confronting the World brings its first four episodes together as a single theatrical cut of about fifteen minutes. The creator reworked the material for the screen and added scenes not released before, shaping the serial into one story for a festival audience.
+[EISENRITTER](/films/eisenritter/) is TechTalkNavigator's original robot anime, and Confronting the World brings its first four episodes together as a single theatrical cut of about fifteen minutes. The creator reworked the material for the screen and added scenes not released before, shaping the serial into one story for a festival audience.
 
 AI Film Festival Japan screened the cut and gave it the CapCut Award. The full compilation is on YouTube.
 

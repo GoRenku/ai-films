@@ -5,8 +5,8 @@ focus: "Surreal fashion, music and choreographed synthetic figures"
 website: "https://www.kellyboesch.com/"
 x: {"url": "https://x.com/kellyeld", "label": "Kelly Boesch on X", "source": "https://linktr.ee/kellyboeschaiart"}
 discoveredAt: "2026-10-16"
-lastVerifiedAt: "2026-12-03"
-sources: [{"label":"Wouldn't It Be Something — original video and creator's note","url":"https://www.youtube.com/watch?v=8S69EmIHgUA"},{"label":"Official artist portfolio","url":"https://www.kellyboesch.com/"},{"label":"Creator-linked profiles and music","url":"https://linktr.ee/kellyboeschaiart"},{"label":"Between Me and You — original video and process","url":"https://www.youtube.com/watch?v=c2-HEkIvVqE"},{"label":"Somewhere Along the Way original release","url":"https://x.com/kellyeld/status/2112897019845165440"},{"label":"Seedance storytelling experiment — original maker post","url":"https://x.com/kellyeld/status/2113092624227922020"},{"label":"Nobody’s Watching complete original and process","url":"https://www.youtube.com/watch?v=BjqhS7vbYIg"},{"label":"Original release and Midjourney image disclosure","url":"https://x.com/kellyeld/status/2113631290633412726"},{"label":"Complete release and work-specific credits","url":"https://x.com/kellyeld/status/2115433552997486917"},{"label":"The Toy Mender original short and programme disclosure","url":"https://x.com/kellyeld/status/2117112589096554623"}]
+lastVerifiedAt: "2026-12-12"
+sources: [{"label": "Wouldn't It Be Something — original video and creator's note", "url": "https://www.youtube.com/watch?v=8S69EmIHgUA"}, {"label": "Official artist portfolio", "url": "https://www.kellyboesch.com/"}, {"label": "Creator-linked profiles and music", "url": "https://linktr.ee/kellyboeschaiart"}, {"label": "Between Me and You — original video and process", "url": "https://www.youtube.com/watch?v=c2-HEkIvVqE"}, {"label": "Somewhere Along the Way original release", "url": "https://x.com/kellyeld/status/2112897019845165440"}, {"label": "Seedance storytelling experiment — original maker post", "url": "https://x.com/kellyeld/status/2113092624227922020"}, {"label": "Nobody’s Watching complete original and process", "url": "https://www.youtube.com/watch?v=BjqhS7vbYIg"}, {"label": "Original release and Midjourney image disclosure", "url": "https://x.com/kellyeld/status/2113631290633412726"}, {"label": "Complete release and work-specific credits", "url": "https://x.com/kellyeld/status/2115433552997486917"}, {"label": "The Toy Mender original short and programme disclosure", "url": "https://x.com/kellyeld/status/2117112589096554623"}, {"label": "I Met A Strange Man In Paris — original release", "url": "https://www.youtube.com/watch?v=09SSPt68oPw"}]
 ---
 
 ## About the artist
@@ -44,3 +44,7 @@ In a [1:51 post](https://x.com/kellyeld/status/2113092624227922020), Boesch shar
 ## December 3 — The Keeper Of Lost Things
 
 [The Keeper Of Lost Things](/films/the-keeper-of-lost-things/) is a three-minute story told through one of her own songs: an old woman who looks after what other people have lost. Boesch describes a new working order, starting from an instrumental, writing lyrics to it and only then making the images, and credits Suno for the music under her direction. The release is tagged Seedance.
+
+## December 9 — I Met A Strange Man In Paris
+
+[I Met A Strange Man In Paris](/films/i-met-a-strange-man-in-paris/) turns a song Boesch wrote more than a year ago into the story she had always wanted to make of it: a bench in the rain, and a stranger who has lost the moon.

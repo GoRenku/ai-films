@@ -5,13 +5,13 @@ focus: "Serial science-fiction animation and festival edits"
 website: "https://techtalknavi-studio.jp/"
 x: {"url": "https://x.com/TechTalkNAVI", "label": "TechTalkNavigator on X", "source": "https://techtalknavi-studio.jp/"}
 discoveredAt: "2026-11-12"
-lastVerifiedAt: "2026-11-30"
-sources: [{"label": "LAST WISH — original release", "url": "https://www.youtube.com/watch?v=WLunxPngdJ4"}, {"label": "Cloud Ace — WFAIA 2026 results", "url": "https://prtimes.jp/main/html/rd/p/000000313.000032396.html"}, {"label": "Studio portfolio", "url": "https://techtalknavi-studio.jp/"}, {"label": "Creator’s compilation and credits", "url": "https://www.youtube.com/watch?v=qjPNe9bYfuI"}, {"label": "AIFJ official awards", "url": "https://www.aifilm.jp/#award-winners-2026"}, {"label": "FRIENDLY FIRE — original release", "url": "https://www.youtube.com/watch?v=fOa4nKcU7A0"}, {"label": "TechTalkNavi Studio YouTube channel", "url": "https://www.youtube.com/@techtalknavistudio"}, {"label": "Second YouTube channel (HALF FRAME)", "url": "https://www.youtube.com/@techtalknavi_sub"}, {"label": "HALF FRAME — original release", "url": "https://www.youtube.com/watch?v=2o-fHxmuPYU"}, {"label": "LAST TAKE — original release", "url": "https://www.youtube.com/watch?v=YWKNbDHYMFI"}]
+lastVerifiedAt: "2026-12-12"
+sources: [{"label": "LAST WISH — original release", "url": "https://www.youtube.com/watch?v=WLunxPngdJ4"}, {"label": "Cloud Ace — WFAIA 2026 results", "url": "https://prtimes.jp/main/html/rd/p/000000313.000032396.html"}, {"label": "Studio portfolio", "url": "https://techtalknavi-studio.jp/"}, {"label": "Creator’s compilation and credits", "url": "https://www.youtube.com/watch?v=qjPNe9bYfuI"}, {"label": "AIFJ official awards", "url": "https://www.aifilm.jp/#award-winners-2026"}, {"label": "FRIENDLY FIRE — original release", "url": "https://www.youtube.com/watch?v=fOa4nKcU7A0"}, {"label": "TechTalkNavi Studio YouTube channel", "url": "https://www.youtube.com/@techtalknavistudio"}, {"label": "Second YouTube channel (HALF FRAME)", "url": "https://www.youtube.com/@techtalknavi_sub"}, {"label": "HALF FRAME — original release", "url": "https://www.youtube.com/watch?v=2o-fHxmuPYU"}, {"label": "LAST TAKE — original release", "url": "https://www.youtube.com/watch?v=YWKNbDHYMFI"}, {"label": "EISENRITTER Episode 11 — season one finale", "url": "https://www.youtube.com/watch?v=9kTJUbWnFCM"}]
 ---
 
 ## About the artist
 
-TechTalkNavigator makes original robot anime at TechTalkNavi Studio. The first four episodes of the studio's serial EISENRITTER were reworked into [Confronting the World](/films/eisenritter-confronting-the-world/) for a theatrical screening, and the studio's recent work runs from a seven-minute mecha short to a twenty-minute story about people who wear robots.
+TechTalkNavigator makes original robot anime at TechTalkNavi Studio. The first four episodes of the studio's serial [EISENRITTER](/films/eisenritter/) were reworked into [Confronting the World](/films/eisenritter-confronting-the-world/) for a theatrical screening, and the studio's recent work runs from a seven-minute mecha short to a twenty-minute story about people who wear robots.
 
 ## November 24 — FRIENDLY FIRE
 
@@ -24,3 +24,7 @@ TechTalkNavigator makes original robot anime at TechTalkNavi Studio. The first f
 ## November 30 — LAST WISH and the WFAIA results
 
 [LAST WISH](/films/last-wish/), released in September, is an eighteen-minute dark fantasy about a swordsman in a cave where no one can die, made in CapCut Video Studio with Seedance. The [WORLD Floyo.AI CREATIVE AWARDS](/festivals/world-floyo-ai-creative-awards/) results include LAST TAKE’s jury special award in the short drama category.
+
+## December 11 — EISENRITTER season one ends
+
+[EISENRITTER](/films/eisenritter/) closes its first season with an eleven-minute eleventh episode. The whole serial, from the first three-minute episode to the finale, is on the studio's second YouTube channel, and season two is planned for 2027.

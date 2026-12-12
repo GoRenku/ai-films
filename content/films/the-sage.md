@@ -13,7 +13,7 @@ imageAlt: "The Reverend stands in a hall beneath The Sage Episode 8 — The Othe
 imageCredit: "Mike J Mitch / Phantom X · original Episode 8 release artwork"
 imageSource: "https://www.youtube.com/watch?v=kN1E4JiC7oM"
 discoveredAt: "2026-10-16"
-lastVerifiedAt: "2026-12-09"
+lastVerifiedAt: "2026-12-12"
 sources: [{"label": "Official episode catalogue", "url": "https://phantomx.ai/shows/the-sage"}, {"label": "The Storm — complete Episode 7 and directing credit", "url": "https://www.youtube.com/watch?v=Hyz5zYRBrB4"}, {"label": "Creator’s Agent Two release disclosure", "url": "https://x.com/mikejmitch/status/2099890998897996140"}, {"label": "Creator’s next-episode announcement", "url": "https://x.com/mikejmitch/status/2112393311352963310"}, {"label": "The Other Side — complete original Episode 8", "url": "https://www.youtube.com/watch?v=kN1E4JiC7oM"}, {"label": "Creator’s Episode 8 release", "url": "https://x.com/mikejmitch/status/2112577530393985434"}, {"label": "Homecoming — complete Episode 1 on YouTube", "url": "https://www.youtube.com/watch?v=R2mwBtuuKsA"}]
 production: [{"label": "Direction and production", "detail": "The complete Episode 7 description credits direction to Mike J Mitch and identifies a Phantom X Original made in Invideo.", "source": "https://www.youtube.com/watch?v=Hyz5zYRBrB4"}, {"label": "Platform scope", "detail": "The title and original creator post name Invideo Agent Two for The Storm. No shot-by-shot underlying model/version list, full crew, total budget or total season runtime is supplied.", "source": "https://x.com/mikejmitch/status/2099890998897996140"}, {"label": "Episode 8 release", "detail": "The October 20 release credits direction to Mike J Mitch, identifies Invideo Agent Two and a Phantom X Original, and runs 22:27. The studio lists eight episodes. Exact underlying models, full crew and budget are not disclosed.", "source": "https://www.youtube.com/watch?v=kN1E4JiC7oM"}]
 episodes:
@@ -26,30 +26,45 @@ episodes:
     watchUrl: "https://www.youtube.com/watch?v=R2mwBtuuKsA"
     source: "https://www.youtube.com/watch?v=R2mwBtuuKsA"
   - number: 2
-    status: "Released"
-    watchUrl: "https://phantomx.ai/shows/the-sage"
-    watchLabel: "Via Phantom X’s episode catalogue"
-    source: "https://phantomx.ai/shows/the-sage"
+    title: "Survivors"
+    synopsis: "Strangers find Elijah and the others who are left, and recognise what he is carrying."
+    releasedOn: "2026-04-21"
+    runtimeMinutes: 13.75
+    status: "Watch now"
+    watchUrl: "https://www.youtube.com/watch?v=9ox3ssFNeO0"
+    source: "https://www.youtube.com/watch?v=9ox3ssFNeO0"
   - number: 3
-    status: "Released"
-    watchUrl: "https://phantomx.ai/shows/the-sage"
-    watchLabel: "Via Phantom X’s episode catalogue"
-    source: "https://phantomx.ai/shows/the-sage"
+    title: "Sundown"
+    synopsis: "Part of the group rides for Walker Lake in search of answers, while Jake stays behind for a chance to walk away."
+    releasedOn: "2026-05-14"
+    runtimeMinutes: 21.4333
+    status: "Watch now"
+    watchUrl: "https://www.youtube.com/watch?v=vSfjWmE3rqM"
+    source: "https://www.youtube.com/watch?v=vSfjWmE3rqM"
   - number: 4
-    status: "Released"
-    watchUrl: "https://phantomx.ai/shows/the-sage"
-    watchLabel: "Via Phantom X’s episode catalogue"
-    source: "https://phantomx.ai/shows/the-sage"
+    title: "The Hunted"
+    synopsis: "Cut off from the others, Elijah is hunted across open country by something that knows his name. Jake is held by men with a relic of their own."
+    releasedOn: "2026-06-16"
+    runtimeMinutes: 13.6167
+    status: "Watch now"
+    watchUrl: "https://www.youtube.com/watch?v=u0jcbOFGhOg"
+    source: "https://www.youtube.com/watch?v=u0jcbOFGhOg"
   - number: 5
-    status: "Released"
-    watchUrl: "https://phantomx.ai/shows/the-sage"
-    watchLabel: "Via Phantom X’s episode catalogue"
-    source: "https://phantomx.ai/shows/the-sage"
+    title: "The Four"
+    synopsis: "Elijah meets the woman at Walker Lake, and his questions about the amulet lead him into himself."
+    releasedOn: "2026-07-21"
+    runtimeMinutes: 14.4333
+    status: "Watch now"
+    watchUrl: "https://www.youtube.com/watch?v=tw1bOCpU9jM"
+    source: "https://www.youtube.com/watch?v=tw1bOCpU9jM"
   - number: 6
-    status: "Released"
-    watchUrl: "https://phantomx.ai/shows/the-sage"
-    watchLabel: "Via Phantom X’s episode catalogue"
-    source: "https://phantomx.ai/shows/the-sage"
+    title: "The Salt"
+    synopsis: "Matters at Walker Lake come to a head, and the group learns there are more evils loose than they have seen."
+    releasedOn: "2026-08-12"
+    runtimeMinutes: 10.7333
+    status: "Watch now"
+    watchUrl: "https://www.youtube.com/watch?v=_Yi-UQOEYNQ"
+    source: "https://www.youtube.com/watch?v=_Yi-UQOEYNQ"
   - number: 7
     title: "The Storm"
     synopsis: "Elijah has one night to break Aiyana and Ines out of the town, with the storm as both cover and deadline."
@@ -71,11 +86,20 @@ episodes:
     imageCredit: "Mike J Mitch / Phantom X · original Episode 8 release artwork"
     imageSource: "https://www.youtube.com/watch?v=kN1E4JiC7oM"
     source: "https://www.youtube.com/watch?v=kN1E4JiC7oM"
+  - number: 9
+    title: "The Narrows"
+    synopsis: "The corrupted now walk in daylight and the canyon camp is the last refuge. Elijah rides in with a way to end it, the Reverend's men close behind."
+    releasedOn: "2026-11-17"
+    addedAt: "2026-12-12"
+    runtimeMinutes: 11.3667
+    status: "Watch now"
+    watchUrl: "https://www.youtube.com/watch?v=T0_J2ZsOIqM"
+    source: "https://www.youtube.com/watch?v=T0_J2ZsOIqM"
 ---
 
 ## About the series
 
-**The Sage** is a western-horror series from Mike J Mitch and Phantom X, following an ensemble that escapes a hostile town and then splits over whether to retreat or confront the darkness gathering around its relics. Phantom X's official catalogue lists **eight episodes** so far, from Homecoming to **The Other Side**, and the studio page has the earlier episodes for anyone who wants to start at the beginning.
+**The Sage** is a western-horror series from Mike J Mitch and Phantom X, following an ensemble that escapes a hostile town and then splits over whether to retreat or confront the darkness gathering around its relics. There are **nine episodes** so far, from Homecoming to **The Narrows**, all on Mike J Mitch's YouTube channel, and the studio page has the earlier episodes for anyone who wants to start at the beginning.
 
 ## Episode 7 — The Storm
 

@@ -5,8 +5,8 @@ focus: "Cyberpunk anime music-video storytelling"
 website: "https://www.youtube.com/@NoiraDEVIL"
 x: {"url": "https://x.com/NoiraDEVIL", "label": "NoiraDEVIL on X", "source": "https://x.com/NoiraDEVIL/status/2117378363161506165"}
 discoveredAt: "2026-11-04"
-lastVerifiedAt: "2026-11-04"
-sources: [{"label": "Original creator release share", "url": "https://x.com/NoiraDEVIL/status/2117378363161506165"}, {"label": "Complete release and character credits", "url": "https://www.youtube.com/watch?v=57Bzpl21-KQ"}, {"label": "Not Going Down Today original release", "url": "https://www.youtube.com/watch?v=kqV6aSFvjvo"}]
+lastVerifiedAt: "2026-12-12"
+sources: [{"label": "Original creator release share", "url": "https://x.com/NoiraDEVIL/status/2117378363161506165"}, {"label": "Complete release and character credits", "url": "https://www.youtube.com/watch?v=57Bzpl21-KQ"}, {"label": "Not Going Down Today original release", "url": "https://www.youtube.com/watch?v=kqV6aSFvjvo"}, {"label": "Digital Dreams — original release", "url": "https://www.youtube.com/watch?v=3LpYY_KQFmc"}]
 ---
 
 ## About the project
@@ -18,3 +18,7 @@ NoiraDEVIL describes itself as an AI music artist making anime worlds and cinema
 ## November 22 — Not Going Down Today
 
 [Not Going Down Today](/films/not-going-down-today/) narrows the world to Noira alone, fighting a dark double with her own face. The release credits the visuals, edit and colour to NoiraDEVIL.
+
+## December 11 — Digital Dreams
+
+[Digital Dreams](/films/digital-dreams-noiradevil/) sets an android hacker against a hunter in the rain, with lyrics by Reservoir Reaper.
