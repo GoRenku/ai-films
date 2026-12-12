@@ -13,6 +13,7 @@
     "build": "astro build && node scripts/validate-build.mjs",
     "preview": "astro preview --host 127.0.0.1 --port 4327",
     "check": "astro check",
+    "check:pages": "node scripts/check-pages.mjs",
     "deploy:cloudflare": "pnpm check && pnpm build && node scripts/deploy-cloudflare.mjs"
   },
   "dependencies": {

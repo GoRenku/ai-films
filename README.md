@@ -11,7 +11,10 @@ pnpm install --frozen-lockfile
 pnpm dev
 pnpm check
 pnpm build
+pnpm check:pages
 ```
+
+`pnpm check:pages` opens the built homepage and changed pages in headless Chrome at desktop and mobile widths, reports problems and saves screenshots; it needs an installed Chrome and no running server. `--base https://latentmatinee.com` runs the same checks on the live site.
 
 The local preview uses port 4327. Production is static output in dist/, published to https://latentmatinee.com on Cloudflare Pages (project `latent-matinee`, configured in wrangler.jsonc). Dist and node_modules are not committed.
 
@@ -718,4 +721,8 @@ The Chronicles of Bone adds Chapter Eight: Return to Neverland, the 30-minute se
 
 ## December 12, 2026 — BLACKOUT, Santa Zombie, two PixLight winners, EISENRITTER finale, Anunnaki Episode 4
 
-Added Karya Bang Jumawa's BLACKOUT (2:25, built in code with GPT-6.3 Astra, Blender, Python and a Metal ray tracer), Production Pi's Santa Zombie (5:46) and the PixLight Spotlight winners BUNT CITY (dwlsdigital) and The Day The Aliens Came (Leijia Jiang), both from PixVerse's official full releases. dwlsdigital and Leijia Jiang get artist pages, and dwlsdigital's R.S.V.P. and everything has grown since you left join from the maker's channel. EISENRITTER becomes a series page with all eleven season one episodes. The First Anunnaki becomes the Anunnaki Movie Series with Episodes 1 to 4 (same address). Three music videos: Kelly Boesch's I Met A Strange Man In Paris, Sara Aurorix's Abliterated and NoiraDEVIL's Digital Dreams. The Sage Episodes 2 to 6 now play from Mike J Mitch's YouTube channel, and Episode 9, The Narrows, joins. All new artwork is 1280 px YouTube release artwork. The YouTube registry adds dwlsdigital. Journal: A hand in the dark, a zombie Santa and a city run by baseball (eleven works, nine artists). BLACKOUT leads the homepage; The Fen Dragon leaves the slate.
+Added Karya Bang Jumawa's BLACKOUT (2:25, built in code with GPT-6.3 Astra, Blender, Python and a Metal ray tracer), Production Pi's Santa Zombie (5:46) and the PixLight Spotlight winners BUNT CITY (dwlsdigital) and The Day The Aliens Came (Leijia Jiang), both from PixVerse's official full releases. dwlsdigital and Leijia Jiang get artist pages, and dwlsdigital's R.S.V.P. and everything has grown since you left join from the maker's channel. EISENRITTER becomes a series page with all eleven season one episodes. The First Anunnaki becomes the Anunnaki Movie Series with Episodes 1 to 4 (same address). Three music videos: Kelly Boesch's I Met A Strange Man In Paris, Sara Aurorix's Abliterated and NoiraDEVIL's Digital Dreams. The Sage Episodes 2 to 6 now play from Mike J Mitch's YouTube channel, and Episode 9, The Narrows, joins. All new artwork is 1280 px from the YouTube releases; BLACKOUT uses a frame without the thumbnail's lettering. The YouTube registry adds dwlsdigital. Journal: A hand in the dark, a zombie Santa and a city run by baseball (eleven works, nine artists). BLACKOUT leads the homepage; The Fen Dragon leaves the slate.
+
+## December 12, 2026 — page check for scheduled runs
+
+Added `pnpm check:pages`, which replaces the preview server in both scheduled tasks. The Claude app cannot approve starting a preview server in a scheduled run, so since November 20 runs had skipped the rendered-page check before publishing. The runbook now says what to do for each result, without waiting for an answer.

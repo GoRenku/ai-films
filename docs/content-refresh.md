@@ -80,8 +80,8 @@ Before committing or deploying a journal change:
 
 1. Compare all substantive film/music-video/series mentions and their credited artists with `films` and `artists`. Check that every slug resolves, lists are deduplicated, and referenced works have the expected credited artwork or a specifically documented image gap. Do not rely on optional schema defaults.
 2. Run `pnpm check` and `pnpm build`, then inspect the built journal HTML. Count its `.note-film` cards against `films.length` and its artist-sidebar links against `artists.length`; verify that each card links to the correct entry and uses that entry's artwork. A missing expected card or sidebar entry blocks publication even when the build passes.
-3. Open the rendered journal in the browser. Verify the image grid, headings, artist sidebar and sources visually, and confirm card images load after scrolling them into view. Compare with a recent complete journal so omitted sections are caught. Do not repair CSS or templates to compensate for missing content references. Save a review screenshot.
-4. After the normal GitHub-first deployment, open the journal on latentmatinee.com and verify the same card/sidebar counts, links and loaded images before reporting success. Check the journal itself, not only individual film pages.
+3. Run `pnpm check:pages` (see the runbook's "Validation and publication") and read its screenshots of the rendered journal. Verify the image grid, headings, artist sidebar and sources visually, and confirm the card images loaded. Compare with a recent complete journal so omitted sections are caught. Do not repair CSS or templates to compensate for missing content references.
+4. After the normal GitHub-first deployment, run `pnpm check:pages` with `--base https://latentmatinee.com` and verify the same card/sidebar counts, links and loaded images before reporting success. Check the journal itself, not only individual film pages.
 
 Do not report a journal refresh as complete solely because source links, individual film images or generic build validation passed. This review is required in addition to those checks.
 
