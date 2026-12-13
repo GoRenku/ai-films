@@ -10,8 +10,10 @@ watchUrl: "https://www.youtube.com/watch?v=1qqG_jV9Q_U"
 watchLabel: "Start with Prologue One on YouTube"
 order: 5
 discoveredAt: "2026-09-17"
-lastVerifiedAt: "2026-12-11"
+lastVerifiedAt: "2026-12-13"
 sources:
+  - label: "Mike J Mitch — season two announcement"
+    url: "https://x.com/mikejmitch/status/2131846802936840372"
   - label: "Kavan the Kid — YouTube channel, all six prologues and eight chapters"
     url: "https://www.youtube.com/@kavanthekid"
   - label: "Kavan — Chapter Eight: Return to Neverland, season one finale (YouTube)"
@@ -217,6 +219,10 @@ Kavan released season one's sixth chapter on **October 6**, first as a complete 
 ## December 10 — the season one finale
 
 **Chapter Eight: Return to Neverland** closes season one at a little over **30 minutes**, Kavan's longest film so far. After the losses at Horns Canyon, Robin Hood, Tink, the Last Lost Boy, Jackal and the remaining survivors make for Neverland, hoping the Last Never Tree can heal the wounds Tink took fighting Lorsett Mordane. It is the Lost Boy's first time home in twenty years, and the island is no longer the place he remembers.
+
+## Season two in February
+
+Mike J Mitch, Kavan's co-founder at Phantom X, [says season two](https://x.com/mikejmitch/status/2131846802936840372) starts in February 2027.
 
 ## How it was made
 

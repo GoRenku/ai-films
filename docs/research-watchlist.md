@@ -865,3 +865,11 @@ Audited all **151 festival-linked canonical films**: **95** already carried Watc
 - Published: see the README summary. The PixLight award rows for BUNT CITY and The Day The Aliens Came still need linking to their new film pages in the next deep watch.
 - To assess: Lucas Cinematic Studio's What Remains (EaTvBF1I6ZQ, 20:21; the maker reports a KCAIF award), The Tragedy of Medusa (sWUfz19b3mo, 17:47) and First Contact Protocol (tSts43lIxCQ, 5:57). dwlsdigital's MOVE ON (zombie dark comedy, on Contra; no YouTube release). Magnific Original The Human Condition with Verena Puhm and Matriarch (teaser only).
 - Held: TechTalkNavigator's X-only Kling 4.5 preview shorts (The Night Shift; the scarf music video), AAAAAIGC's uploads without synopsis or credits.
+
+## December 13, 2026 — daily refresh
+
+- Published: see the README summary. The PixLight award row for SIN-EATER needs linking to its new film page in the next deep watch.
+- To assess: Sun-wook Moon's Apology (i15OvC03a6s, 9:38; the release calls it an AI Film Awards Cannes 2026 official selection; no synopsis). Domain Films A.I's BRINGER OF DOOM Parts 1 and 2 (DrhkJw8Typ0, AmYnvZdwB4E) and Son of Winter (gWZWbWGNYnM, 16:44). Gossip Goblin's Utopia, Rabbit Spools, The Abominable Claudette, Space Data and Data & Diapers (no descriptions).
+- Held: The 9 to 5 Knight (Jaiostudios, X only, Higgsfield Runtime Hackathon; runtime not readable). Extraltodeus's Pressure Point (IlQY32cvOp4) and Water the roses (dtt5w8ZsZ4Q), local-model music videos with tool lists and no concept statement. AAAAAIGC's uploads without synopsis or credits.
+- Upcoming: Eliott Mogenet's next short, with a set built in GPT-6.3 Astra, due within weeks. AISTLabs' DETOUR, with music breakdowns already published.
+- Registry: the channel For The Record: True Crime From the Transcripts (UC9n3AHH2zFACJgxlL5PI4jg) returned playlistNotFound in today's sweep; recheck.

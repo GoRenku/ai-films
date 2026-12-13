@@ -4,10 +4,12 @@ description: "A studio building survival stories around recurring worlds and gia
 focus: "Post-apocalyptic serial science fiction"
 website: "https://www.youtube.com/@DomainfilmsA.I"
 discoveredAt: "2026-11-06"
-lastVerifiedAt: "2026-11-12"
-sources: [{"label": "Original studio channel", "url": "https://www.youtube.com/@DomainfilmsA.I"}, {"label": "Earth Fall opening chapter", "url": "https://www.youtube.com/watch?v=5GpZIK52gp0"}]
+lastVerifiedAt: "2026-12-13"
+sources: [{"label": "Black Wave Part 2 — original release", "url": "https://www.youtube.com/watch?v=rkv1LU0ww7A"}, {"label": "Original studio channel", "url": "https://www.youtube.com/@DomainfilmsA.I"}, {"label": "Earth Fall opening chapter", "url": "https://www.youtube.com/watch?v=5GpZIK52gp0"}]
 ---
 
-Domain Filmes A.I publishes original speculative fiction on its own channel. In [Earth Fall 2763](/films/earth-fall-2763/), a pact, a hostile landscape and bio-cybernetic giants return across four chapters as survivors adapt between encounters.
+Domain Filmes A.I publishes original speculative fiction on its own channel. In [Earth Fall 2763](/films/earth-fall-2763/), a pact, a hostile landscape and bio-cybernetic giants return across five chapters as survivors adapt between encounters.
 
 The channel also collects its installments into full cuts. [After Impact](/films/after-impact-domain-filmes/) returns to survival on Earth, while [Black Horizon](/films/black-horizon-domain-filmes/) and [Black Horizon Ancestral](/films/black-horizon-ancestral/) revisit an alien world.
+
+In [Black Wave](/films/black-wave/), released from late November, the last humans reach a new planet and the ocean pulls back from the shore.

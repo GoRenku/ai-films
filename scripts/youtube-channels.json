@@ -1366,7 +1366,8 @@
     "maria-zozulia",
     "ai-sama-no-geboku",
     "dwlsdigital",
-    "leijia-jiang"
+    "leijia-jiang",
+    "sun-wook-moon"
    ]
   },
   {
@@ -1840,6 +1841,15 @@
    "kind": "creator",
    "artists": [
     "dwlsdigital"
+   ]
+  },
+  {
+   "id": "UCtsDkZOr2qf8DSLB5ampmqA",
+   "title": "몹시도문선욱",
+   "handle": "@mopmoon90",
+   "kind": "creator",
+   "artists": [
+    "sun-wook-moon"
    ]
   }
  ],

@@ -4,8 +4,10 @@ description: "Maker of THE STRAY FAM, a puppet-style short about an alley cat fa
 focus: "Stop-motion-style animation"
 website: "https://www.youtube.com/@julzcea"
 discoveredAt: "2026-11-30"
-lastVerifiedAt: "2026-12-10"
+lastVerifiedAt: "2026-12-13"
 sources:
+  - label: "ITADAKIMASU — original release"
+    url: "https://www.youtube.com/watch?v=PlyhgT_WG0s"
   - label: "Julz Cea — YouTube channel"
     url: "https://www.youtube.com/@julzcea"
   - label: "CapCut CRE[AI]TE 2026 — Spotlight Selections"
@@ -29,3 +31,7 @@ Late November brought two short pieces made for platform programmes. [Prompted D
 ## December 9 — Molded by Time
 
 [Molded by Time](/films/molded-by-time/) takes the puppet look into carved wood: a two-minute love story about two imperfect people, each holding half a heart, who stop trying to be whole. Julz made it entirely in Higgsfield, from character sheets to every shot, for the platform's WCC#7 challenge.
+
+## December 13 — ITADAKIMASU
+
+[ITADAKIMASU](/films/itadakimasu/) leaves the puppets for Japan in 1946, where a mother and son sit down to eat. Julz made the 90-second film alone, with Japanese dialogue.
