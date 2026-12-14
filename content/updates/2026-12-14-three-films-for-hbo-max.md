@@ -7,6 +7,12 @@ artists: ["vikki-bardot", "alkan-avcioglu"]
 sources:
   - label: "Variety — HBO Max Turkey acquires three Spongeworthy films"
     url: "https://www.yahoo.com/entertainment/movies/articles/hbo-max-picks-three-ai-114053197.html"
+  - label: "A Woman Asleep — official trailer"
+    url: "https://www.youtube.com/watch?v=gIQfpXkGcXE"
+  - label: "Dreamt by Another — official trailer"
+    url: "https://www.youtube.com/watch?v=yY30NzGAiGQ"
+  - label: "Post Truth — official trailer"
+    url: "https://www.youtube.com/watch?v=tmpHlf3nMoQ"
   - label: "Dreamt by Another — MUBI"
     url: "https://mubi.com/en/us/films/dreamt-by-another"
   - label: "International Experimental Film Festival #4, Athens — programme"
@@ -21,7 +27,7 @@ sources:
 
 ## Two makers, one studio
 
-[Vikki Bardot](/artists/vikki-bardot/) and [Alkan Avcıoğlu](/artists/alkan-avcioglu/) are partners in life and in Spongeworthy, their Istanbul studio. Variety reports that HBO Max has taken exclusive Turkish streaming rights to three of its English-language films: two features and a short. No streaming dates have been announced, and the deal covers Türkiye only.
+[Vikki Bardot](/artists/vikki-bardot/) and [Alkan Avcıoğlu](/artists/alkan-avcioglu/) are partners in life and in Spongeworthy, their Istanbul studio. Variety reports that HBO Max has taken exclusive Turkish streaming rights to three of its English-language films: two features and a short. No streaming dates have been announced, and the deal covers Türkiye only. Official trailers for all three can be watched on their film pages.
 
 ## Dreamt by Another joins the collection
 

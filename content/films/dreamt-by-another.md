@@ -7,6 +7,8 @@ format: "Short film"
 genre: "Experimental / literary allegory"
 runtimeMinutes: 8
 status: "Festival screening"
+watchUrl: "https://www.youtube.com/watch?v=yY30NzGAiGQ"
+watchLabel: "Watch the official trailer"
 discoveredAt: "2026-12-14"
 lastVerifiedAt: "2026-12-14"
 image: "/media/dreamt-by-another.jpg"
@@ -14,6 +16,8 @@ imageAlt: "A woman in a pale dress lies asleep on wet sand as waves break behind
 imageCredit: "Vikki Bardot / Spongeworthy · Dreamt by Another · film still via MUBI"
 imageSource: "https://mubi.com/en/us/films/dreamt-by-another"
 sources:
+  - label: "Official trailer and production note — Spongeworthy Studio"
+    url: "https://www.youtube.com/watch?v=yY30NzGAiGQ"
   - label: "MUBI — film page and synopsis"
     url: "https://mubi.com/en/us/films/dreamt-by-another"
   - label: "International Experimental Film Festival #4, Athens — programme"
@@ -29,8 +33,8 @@ production:
     detail: "Directed by Vikki Bardot. Studio: Spongeworthy, Istanbul."
     source: "https://www.yahoo.com/entertainment/movies/articles/hbo-max-picks-three-ai-114053197.html"
   - label: "Process"
-    detail: "Made entirely with AI tools, according to the Trani Film Festival coverage. The individual tools are not listed."
-    source: "https://www.pugliaplanet.com/2026/11/16/trani-film-festival-la-short-session-prosegue-il-suo-viaggio-internazionale/"
+    detail: "Visuals, voiceover and sound were all generated with AI. The individual tools are not listed."
+    source: "https://www.youtube.com/watch?v=yY30NzGAiGQ"
 ---
 
 ## About the film
@@ -41,7 +45,7 @@ The film's Turkish title is *Bir Başkasının Rüyası*. Bardot followed it wit
 
 ## How it was made
 
-The Trani Film Festival coverage describes the short as made entirely with AI tools. The published credits do not list which ones.
+Spongeworthy says every element of the short was generated with AI, including the visuals, the sound and the [voiceover that reads the four texts](https://www.youtube.com/watch?v=yY30NzGAiGQ). The release does not list the tools.
 
 ## On the festival circuit
 
