@@ -11,8 +11,8 @@ lastVerifiedAt: "2026-11-13"
 watchUrl: "https://www.youtube.com/watch?v=v8izfEepwEw"
 watchLabel: "Watch the original episode"
 image: "/media/nexus-last-whales.jpg"
-imageAlt: "Airship crew man a cannon as a sky whale looms behind them"
-imageCredit: "PJ Ace / Nexus · original release thumbnail"
+imageAlt: "A whaler in a black cap and metal eye mask smiles beside a brass harpoon gun"
+imageCredit: "PJ Ace / Nexus · frame from the original release (black bars cropped)"
 imageSource: "https://www.youtube.com/watch?v=v8izfEepwEw"
 sources: [{"label": "PJ Ace’s original release", "url": "https://www.youtube.com/watch?v=v8izfEepwEw"}, {"label": "PJ Ace’s Episode 6 release announcement", "url": "https://www.instagram.com/p/DewhSJmBpFE/"}]
 production: [{"label": "Episode direction", "detail": "PJ Ace is credited as creator and executive producer and Theo Dudley as episode director in the release announcement.", "source": "https://www.instagram.com/p/DewhSJmBpFE/"}]

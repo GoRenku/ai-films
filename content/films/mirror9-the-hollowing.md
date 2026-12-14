@@ -10,14 +10,14 @@ status: "Watch now"
 watchUrl: "https://www.youtube.com/watch?v=YPaMX_CahgM"
 watchLabel: "Watch the complete original"
 image: "/media/mirror9.jpg"
-imageAlt: "Metallic Mirror9: The Hollowing title over a fiery Halloween skyline"
-imageCredit: "Higginswerx · official full-movie thumbnail"
+imageAlt: "Two costumed heroes in silver and magenta suits sit side by side, one with a white cat on her shoulder"
+imageCredit: "Higginswerx · frame from the official full-movie release (black bars cropped)"
 imageSource: "https://www.youtube.com/watch?v=YPaMX_CahgM"
 discoveredAt: "2026-10-30"
 lastVerifiedAt: "2026-10-30"
 sources: [{"label":"Official complete movie and credits","url":"https://www.youtube.com/watch?v=YPaMX_CahgM"},{"label":"Creator profile linking the movie","url":"https://x.com/higginswerx"},{"label":"Maker’s scoped production account","url":"https://x.com/higginswerx/status/2115909934168907930"}]
 production: [{"label":"Named creative credits","detail":"The expanded original description credits creation to Higginswerx and Frank Mirrorize, and screenplay to Cherie Higgins.","source":"https://www.youtube.com/watch?v=YPaMX_CahgM"},{"label":"Release and running time","detail":"The official full-movie upload is dated October 18 and runs 1:23:44.","source":"https://www.youtube.com/watch?v=YPaMX_CahgM"},{"label":"Maker-reported model and cost","detail":"In a Seedance-production discussion, Higginswerx says Mirror9 was made on SD 2.5 for around 3k, with few rerenders but substantial rewrites. He does not give the currency or say what the figure covers.","source":"https://x.com/higginswerx/status/2115909934168907930"},{"label":"Unknowns","detail":"The credits do not list the full crew, performers, schedule, or the editing, voice and music tools.","source":"https://www.youtube.com/watch?v=YPaMX_CahgM"}]
-imageFit: "contain"
+imageFit: "cover"
 ---
 
 ## About the film

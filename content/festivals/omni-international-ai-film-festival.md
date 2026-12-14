@@ -9,7 +9,7 @@ cadence: "Biannual"
 website: "https://www.omnifilmfestival.com/"
 x: {url: "https://x.com/OMNI_AI_Film", label: "@OMNI_AI_Film on X", source: "https://www.omnifilmfestival.com/"}
 discoveredAt: "2026-11-02"
-lastVerifiedAt: "2026-12-03"
+lastVerifiedAt: "2026-12-14"
 sources:
   - {label: "OMNI TOKYO 2027 call, categories, prizes and jury", url: "https://www.omnitokyo.com/2027/"}
   - {label: "OMNI: ERRATA 2027 call (home page)", url: "https://www.omnifilmfestival.com/"}
@@ -28,17 +28,17 @@ editions:
       - {category: "Signal To Noise Award (Short Form Abstract/Artistic/Conceptual)", result: "Winner", title: "Memory Hole", credit: "Andrew Frost (Australia)", addedAt: "2026-12-03", source: "https://www.omnifilmfestival.com/omni-one-point-zero"}
       - {category: "Golden Cloud Award", result: "Jury selection", title: "Katana", credit: "Mathieu Samson (Portugal)", addedAt: "2026-12-03", source: "https://www.omnifilmfestival.com/omni-one-point-zero"}
       - {category: "Golden Cloud Award", result: "Jury selection", title: "Summer Triangle", credit: "Takeru Nakazawa (Japan)", addedAt: "2026-12-03", source: "https://www.omnifilmfestival.com/omni-one-point-zero"}
-      - {category: "Golden Cloud Award", result: "Jury selection", title: "1895", credit: "Hadrien Gautrot, Ilia Gerber (France)", addedAt: "2026-12-03", source: "https://www.omnifilmfestival.com/omni-one-point-zero"}
+      - {category: "Golden Cloud Award", result: "Jury selection", film: "1895", credit: "Hadrien Gautrot, Ilia Gerber (France)", addedAt: "2026-12-03", source: "https://www.omnifilmfestival.com/omni-one-point-zero"}
       - {category: "Golden Cloud Award", result: "Jury selection", film: "friends", title: "Friends", credit: "Ji Hyun Kim (South Korea)", addedAt: "2026-12-03", source: "https://www.omnifilmfestival.com/omni-one-point-zero"}
-      - {category: "Golden Cloud Award", result: "Jury selection", title: "The Kitchen Tapes: Mr. Garlic’s last Session", credit: "Carol Delgado (Brazil)", addedAt: "2026-12-03", source: "https://www.omnifilmfestival.com/omni-one-point-zero"}
+      - {category: "Golden Cloud Award", result: "Jury selection", film: "mr-garlics-last-session", credit: "Carol Delgado (Brazil)", addedAt: "2026-12-03", source: "https://www.omnifilmfestival.com/omni-one-point-zero"}
       - {category: "Golden Cloud Award", result: "Jury selection", title: "The Walk", credit: "Eric Argiro (USA)", addedAt: "2026-12-03", source: "https://www.omnifilmfestival.com/omni-one-point-zero"}
-      - {category: "Golden Cloud Award", result: "Jury selection", title: "Color of my Garden", credit: "Roy Oh (South Korea)", addedAt: "2026-12-03", source: "https://www.omnifilmfestival.com/omni-one-point-zero"}
+      - {category: "Golden Cloud Award", result: "Jury selection", film: "color-of-my-garden", credit: "Roy Oh (South Korea)", addedAt: "2026-12-03", source: "https://www.omnifilmfestival.com/omni-one-point-zero"}
       - {category: "Golden Cloud Award", result: "Jury selection", title: "Lens Wide Open", credit: "Bruce Hunt (Australia)", addedAt: "2026-12-03", source: "https://www.omnifilmfestival.com/omni-one-point-zero"}
       - {category: "Golden Cloud Award", result: "Jury selection", title: "August 32nd", credit: "Yunbin An (South Korea)", addedAt: "2026-12-03", source: "https://www.omnifilmfestival.com/omni-one-point-zero"}
-      - {category: "Golden Cloud Award", result: "Jury selection", title: "The Russian Sleep Experiment", credit: "Nicolas Pomet (France)", addedAt: "2026-12-03", source: "https://www.omnifilmfestival.com/omni-one-point-zero"}
+      - {category: "Golden Cloud Award", result: "Jury selection", film: "the-russian-sleep-experiment", credit: "Nicolas Pomet (France)", addedAt: "2026-12-03", source: "https://www.omnifilmfestival.com/omni-one-point-zero"}
       - {category: "Golden Cloud Award", result: "Jury selection", title: "Memory Hole - On the Nature of Memory", credit: "Andrew Frost (Australia)", addedAt: "2026-12-03", source: "https://www.omnifilmfestival.com/omni-one-point-zero"}
-      - {category: "Golden Cloud Award", result: "Jury selection", title: "Over the Arirang Hill You Go", credit: "Jae Kingsley (South Korea)", addedAt: "2026-12-03", source: "https://www.omnifilmfestival.com/omni-one-point-zero"}
-      - {category: "Golden Cloud Award", result: "Jury selection", title: "Zìrán", credit: "Mitchell Louis Flautt (USA)", addedAt: "2026-12-03", source: "https://www.omnifilmfestival.com/omni-one-point-zero"}
+      - {category: "Golden Cloud Award", result: "Jury selection", film: "over-the-arirang-hill-you-go", credit: "Jae Kingsley (South Korea)", addedAt: "2026-12-03", source: "https://www.omnifilmfestival.com/omni-one-point-zero"}
+      - {category: "Golden Cloud Award", result: "Jury selection", title: "Zìrán", credit: "Mitchell Louis Flautt (USA)", watchUrl: "https://www.youtube.com/watch?v=IZnLfT0ePD8", addedAt: "2026-12-03", source: "https://www.omnifilmfestival.com/omni-one-point-zero"}
   - label: "1.5 Hyperphantasia"
     location: "The Collider, Sydney"
     url: "https://www.omnifilmfestival.com/hyperphantasia"
@@ -97,7 +97,9 @@ The organiser published its winners at The Collider in Sydney on July 3, 2026; a
 
 ## OMNI 1.0 Iterations
 
-The first edition screened in Sydney on November 6, 2025, with a jury that included George Miller; the organiser says it drew nearly 400 entries. Mark Wacholz's [The Cinema That Never Was](/films/the-cinema-that-never-was/), later the Grand Prix winner at Artefact, took the Mirror Award, and Andrew Frost's Memory Hole the Signal To Noise Award. Thirteen films received the Golden Cloud Award, including Ji Hyun Kim's [FRIENDS](/films/friends/) and Bruce Hunt's Lens Wide Open; nine more were named Silver Cloud finalists. The other awarded films are not in the collection yet.
+The first edition screened in Sydney on November 6, 2025, with a jury that included George Miller; the organiser says it drew nearly 400 entries. Mark Wacholz's [The Cinema That Never Was](/films/the-cinema-that-never-was/), later the Grand Prix winner at Artefact, took the Mirror Award, and Andrew Frost's Memory Hole the Signal To Noise Award. Thirteen films received the Golden Cloud Award, including Ji Hyun Kim's [FRIENDS](/films/friends/) and Bruce Hunt's Lens Wide Open; nine more were named Silver Cloud finalists.
+
+Five more Golden Cloud films are in the collection: [1895](/films/1895/), Hadrien Gautrot and Ilia Gerber's tribute to the Lumière brothers; Carol Delgado's [Mr. Garlic's Last Session](/films/mr-garlics-last-session/); Nicolas Pomet's [The Russian Sleep Experiment](/films/the-russian-sleep-experiment/); Jae Kingsley's documentary [Over the Arirang Hill You Go](/films/over-the-arirang-hill-you-go/); and Roy Oh's Frida Kahlo film [Color of My Garden](/films/color-of-my-garden/).
 
 ## Coming dates
 

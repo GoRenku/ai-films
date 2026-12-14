@@ -4,8 +4,8 @@ description: "Swiss-Mozambican filmmaker behind the undead-family comedy The Wal
 focus: "Recurring characters and suburban horror comedy"
 website: "https://shaike.ai/shaiker/dj-marcelll/"
 discoveredAt: "2026-11-19"
-lastVerifiedAt: "2026-11-19"
-sources: [{"label": "Creator profile", "url": "https://shaike.ai/shaiker/dj-marcelll/"}, {"label": "The Walkers concept and creator artwork", "url": "https://shaike.ai/meet-the-walkers-a-1970s-zombie-sitcom-%F0%9F%A7%9F%E2%99%82%EF%B8%8F%F0%9F%93%BA-official-selection-fantastic-pavilion/"}, {"label": "OPUS official results", "url": "https://opusfilmawards.com/winners"}]
+lastVerifiedAt: "2026-12-14"
+sources: [{"label": "The Walkers — complete film and credits", "url": "https://www.youtube.com/watch?v=n2oH3qUXJUk"}, {"label": "Creator profile", "url": "https://shaike.ai/shaiker/dj-marcelll/"}, {"label": "The Walkers concept and creator artwork", "url": "https://shaike.ai/meet-the-walkers-a-1970s-zombie-sitcom-%F0%9F%A7%9F%E2%99%82%EF%B8%8F%F0%9F%93%BA-official-selection-fantastic-pavilion/"}, {"label": "OPUS official results", "url": "https://opusfilmawards.com/winners"}]
 ---
 
 ## About the artist

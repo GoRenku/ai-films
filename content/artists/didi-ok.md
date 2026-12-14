@@ -6,8 +6,8 @@ focus: "Conceptual science fiction"
 website: "https://x.com/DiDi_OKK"
 featured: true
 discoveredAt: "2026-09-17"
-lastVerifiedAt: "2026-11-19"
-sources: [{"label": "DiDi_OK — official films and announcements", "url": "https://x.com/DiDi_OKK"}, {"label": "Reply — 2026 awards", "url": "https://www.reply.com/de/artificial-intelligence/reply-ai-film-festival"}, {"label": "Jiaze Li — production credits", "url": "https://www.linkedin.com/posts/jiaze-li-a54494228_ai-aifilm-generativeai-activity-7481413564684017664-Mpd-"}, {"label": "Official Lumara result", "url": "https://lumarafilmfestival.com/"}, {"label": "OPUS official results", "url": "https://opusfilmawards.com/winners"}]
+lastVerifiedAt: "2026-12-14"
+sources: [{"label": "ARROW — original release", "url": "https://www.youtube.com/watch?v=Y0wwpPWNjls"}, {"label": "DiDi_OK — official films and announcements", "url": "https://x.com/DiDi_OKK"}, {"label": "Reply — 2026 awards", "url": "https://www.reply.com/de/artificial-intelligence/reply-ai-film-festival"}, {"label": "Jiaze Li — production credits", "url": "https://www.linkedin.com/posts/jiaze-li-a54494228_ai-aifilm-generativeai-activity-7481413564684017664-Mpd-"}, {"label": "Official Lumara result", "url": "https://lumarafilmfestival.com/"}, {"label": "OPUS official results", "url": "https://opusfilmawards.com/winners"}]
 x:
   {
     "url": "https://x.com/DiDi_OKK",
@@ -39,3 +39,7 @@ The [official Lumara results](https://lumarafilmfestival.com/) name **Candy / Ji
 ## November 19 — OPUS Best AI Feature Film
 
 OPUS named **Jiaze Li / Candy** its **Best AI Feature Film** winner at its November 14 ceremony.
+
+## ARROW at Artefact
+
+[ARROW](/films/arrow-didi-ok/), from December 2025, hangs a giant mouse cursor in the sky and follows the people beneath it. A five-minute version won the Audience Award at the [Artefact AI Film Festival](/festivals/artefact-ai-film-festival/) in Paris in February 2026.

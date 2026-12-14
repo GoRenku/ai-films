@@ -14,8 +14,8 @@ production: [{"label": "Disclosed tools", "detail": "Runway, Pika, Magnific, Ele
 watchUrl: "https://www.youtube.com/watch?v=WCIsHNQHcKQ"
 watchLabel: "Watch film"
 image: "/media/borrowing-time.jpg"
-imageAlt: "Official artwork for Borrowing Time"
-imageCredit: "Dave Clark · official YouTube thumbnail"
+imageAlt: "An astronaut’s face behind a glowing glass visor"
+imageCredit: "Dave Clark · frame from the official YouTube release (black bars cropped)"
 imageSource: "https://www.youtube.com/watch?v=WCIsHNQHcKQ"
 ---
 

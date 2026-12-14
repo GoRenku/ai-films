@@ -5,8 +5,8 @@ focus: "Historical reconstruction and first-person narration"
 website: "https://x.com/diaryoffather"
 x: {"url": "https://x.com/diaryoffather", "label": "The Diary of Father on X", "source": "https://x.com/diaryoffather/status/2119792132676260235"}
 discoveredAt: "2026-11-11"
-lastVerifiedAt: "2026-11-23"
-sources: [{"label": "Original creator release", "url": "https://x.com/diaryoffather/status/2119792132676260235"}, {"label": "Kuvâ-yi Milliye Episode 1 — original release", "url": "https://x.com/diaryoffather/status/2124435319441314131"}]
+lastVerifiedAt: "2026-12-14"
+sources: [{"label": "Kuvâ-yi Milliye Episode 1 on YouTube", "url": "https://www.youtube.com/watch?v=OprspKn5uaU"}, {"label": "Original creator release", "url": "https://x.com/diaryoffather/status/2119792132676260235"}, {"label": "Kuvâ-yi Milliye Episode 1 — original release", "url": "https://x.com/diaryoffather/status/2124435319441314131"}]
 ---
 
 ## About the project

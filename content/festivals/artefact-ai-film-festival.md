@@ -8,7 +8,7 @@ sponsors: "Paris Aéroport sponsored a named award in the second edition"
 cadence: "Annual"
 website: "https://artefact-ai-film-festival.com/"
 discoveredAt: "2026-11-30"
-lastVerifiedAt: "2026-12-10"
+lastVerifiedAt: "2026-12-14"
 sources:
   - {label: "Official site: third edition theme, jury, calendar and awards", url: "https://artefact-ai-film-festival.com/"}
   - {label: "Submission rules", url: "https://artefact-ai-film-festival.com/rules"}
@@ -28,11 +28,11 @@ editions:
     awards:
       - {category: "Grand Prix", result: "Winner", film: "the-cinema-that-never-was", credit: "Mark Wachholz", source: "https://mk2pro.com/wp-content/uploads/2026/02/aaiff-dossier-de-presse-final.pdf"}
       - {category: "Artefact Best Use of AI", result: "Winner", film: "la-tisseuse-dombres", credit: "Anne Horel", source: "https://mk2pro.com/wp-content/uploads/2026/02/aaiff-dossier-de-presse-final.pdf"}
-      - {category: "Jury Award (ex aequo)", result: "Jury selection", title: "Hard Dayzzz", credit: "Max De Donato", watchUrl: "https://www.youtube.com/watch?v=nrLcl8zzw_I", source: "https://mk2pro.com/wp-content/uploads/2026/02/aaiff-dossier-de-presse-final.pdf"}
+      - {category: "Jury Award (ex aequo)", result: "Jury selection", film: "hard-dayzzz", credit: "Max De Donato", source: "https://mk2pro.com/wp-content/uploads/2026/02/aaiff-dossier-de-presse-final.pdf"}
       - {category: "Jury Award (ex aequo)", result: "Jury selection", title: "Roped", credit: "Cokau Lab", source: "https://mk2pro.com/wp-content/uploads/2026/02/aaiff-dossier-de-presse-final.pdf"}
-      - {category: "Audience Award", result: "Audience choice", title: "ARROW", credit: "Jiaze Li", artist: "didi-ok", source: "https://mk2pro.com/wp-content/uploads/2026/02/aaiff-dossier-de-presse-final.pdf"}
-      - {category: "French Touch Award", result: "Winner", title: "Field Notes", credit: "Ariel Kotzer", watchUrl: "https://vimeo.com/1128575637", source: "https://mk2pro.com/wp-content/uploads/2026/02/aaiff-dossier-de-presse-final.pdf"}
-      - {category: "Paris Aéroport Award", result: "Winner", title: "Le temps d'un souvenir", credit: "Alix André-Kellershohn", watchUrl: "https://www.youtube.com/watch?v=ZeuOJuwOyPI", source: "https://mk2pro.com/wp-content/uploads/2026/02/aaiff-dossier-de-presse-final.pdf"}
+      - {category: "Audience Award", result: "Audience choice", film: "arrow-didi-ok", credit: "Jiaze Li", source: "https://mk2pro.com/wp-content/uploads/2026/02/aaiff-dossier-de-presse-final.pdf"}
+      - {category: "French Touch Award", result: "Winner", film: "field-notes-ariel-kotzer", credit: "Ariel Kotzer", source: "https://mk2pro.com/wp-content/uploads/2026/02/aaiff-dossier-de-presse-final.pdf"}
+      - {category: "Paris Aéroport Award", result: "Winner", film: "le-temps-dun-souvenir", credit: "Alix André-Kellershohn", source: "https://mk2pro.com/wp-content/uploads/2026/02/aaiff-dossier-de-presse-final.pdf"}
   - label: "Third edition"
     location: "mk2 Bibliothèque, Paris"
     url: "https://artefact-ai-film-festival.com/"
@@ -53,8 +53,8 @@ Artefact, a data and AI consultancy, runs this festival with mk2, one of France'
 
 ## Editions
 
-The second edition, themed (Dis)play, received 265 entries from 52 countries and announced its winners at mk2 Bibliothèque on February 12, 2026. Mark Wachholz's [The Cinema That Never Was](/films/the-cinema-that-never-was/) won the €10,000 Grand Prix. Anne Horel's [La Tisseuse d'Ombres](/films/la-tisseuse-dombres/) won Artefact's Best Use of AI award. The Jury Award was shared between Max De Donato's Hard Dayzzz, the trials of a single fly, and Cokau Lab's Roped. The Audience Award went to ARROW by Jiaze Li, who publishes as [DiDi_OK](/artists/didi-ok/); the cut on his channel runs longer than the five-minute festival version. Ariel Kotzer's Field Notes won the French Touch Award and Alix André-Kellershohn's Le temps d'un souvenir the Paris Aéroport Award.
+The second edition, themed (Dis)play, received 265 entries from 52 countries and announced its winners at mk2 Bibliothèque on February 12, 2026. Mark Wachholz's [The Cinema That Never Was](/films/the-cinema-that-never-was/) won the €10,000 Grand Prix. Anne Horel's [La Tisseuse d'Ombres](/films/la-tisseuse-dombres/) won Artefact's Best Use of AI award. The Jury Award was shared between Max De Donato's [Hard Dayzzz](/films/hard-dayzzz/), the trials of a single fly, and Cokau Lab's Roped. The Audience Award went to [ARROW](/films/arrow-didi-ok/) by Jiaze Li, who publishes as [DiDi_OK](/artists/didi-ok/); the cut on his channel runs longer than the five-minute festival version. Ariel Kotzer's [field notes](/films/field-notes-ariel-kotzer/) won the French Touch Award and Alix André-Kellershohn's [Le temps d'un souvenir](/films/le-temps-dun-souvenir/) the Paris Aéroport Award.
 
-The third edition, themed (Dis)connection, takes entries until December 2, 2026, followed by an audience vote from December 9 to January 13. The organisers plan the ceremony for February 2027 without a published day. Max de Donato, a second-edition winner, sits on its jury.
+The third edition, themed (Dis)connection, closed for entries on December 2, 2026. The audience vote is open from December 9 to January 13. The organisers plan the ceremony for February 2027 without a published day. Max de Donato, a second-edition winner, sits on its jury.
 
 The first edition, in 2024, was chaired by Jean-Pierre Jeunet. Its results are not recorded here yet because the organiser's announcement could not be read during this check.

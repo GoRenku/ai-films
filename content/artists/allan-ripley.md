@@ -6,7 +6,7 @@ focus: "Psychological science fiction & shared process"
 website: "https://www.youtube.com/@MidnightMonkeysStudio"
 discoveredAt: "2026-09-17"
 lastVerifiedAt: "2026-12-14"
-sources: [{"label": "Midnight Monkeys — filmmaker’s channel", "url": "https://www.youtube.com/@MidnightMonkeysStudio/about"}, {"label": "Midnight Monkeys — official film and production credits", "url": "https://www.youtube.com/watch?v=_MhKwYjkWFc"}, {"label": "Allan Ripley — public production project", "url": "https://higgsfield.ai/@allan_ripley/projects/the-prompter"}, {"label": "OTSUKAI — original release and credits", "url": "https://www.youtube.com/watch?v=enhIoKbufeY"}, {"label": "ONE LAST CALL — original release and credits", "url": "https://www.youtube.com/watch?v=hNGpZ9IdAkA"}, {"label": "THE FROZEN FISH — original release", "url": "https://www.youtube.com/watch?v=NfDYXK_sWO4"}, {"label": "STILL LIFE — original release and tools", "url": "https://www.youtube.com/watch?v=PzST8FcUbio"}]
+sources: [{"label": "STANDING WAVES — original release and tools", "url": "https://www.youtube.com/watch?v=j9Xgo7XuREQ"}, {"label": "Midnight Monkeys — filmmaker’s channel", "url": "https://www.youtube.com/@MidnightMonkeysStudio/about"}, {"label": "Midnight Monkeys — official film and production credits", "url": "https://www.youtube.com/watch?v=_MhKwYjkWFc"}, {"label": "Allan Ripley — public production project", "url": "https://higgsfield.ai/@allan_ripley/projects/the-prompter"}, {"label": "OTSUKAI — original release and credits", "url": "https://www.youtube.com/watch?v=enhIoKbufeY"}, {"label": "ONE LAST CALL — original release and credits", "url": "https://www.youtube.com/watch?v=hNGpZ9IdAkA"}, {"label": "THE FROZEN FISH — original release", "url": "https://www.youtube.com/watch?v=NfDYXK_sWO4"}, {"label": "STILL LIFE — original release and tools", "url": "https://www.youtube.com/watch?v=PzST8FcUbio"}]
 ---
 
 ## About the artist
@@ -34,3 +34,7 @@ His work moves between genres. [The Prompter](/films/the-prompter/) is psycholog
 ## STILL LIFE
 
 [STILL LIFE](/films/still-life-allan-ripley/), released December 13, is a ninety-second anime short about a boy who turns slowly into a plant and feels at home. Ripley made it for Higgsfield's RUN:TIME Hackathon and shared the project publicly.
+
+## STANDING WAVES
+
+[STANDING WAVES](/films/standing-waves/), released October 25, is the seventeen-minute pilot of a science-fiction series about a man who evaluates synthetics. Ripley wrote and directed it for [PixLight](/festivals/pixlight/), where it received a Spotlight Award, and shared the whole Canvas project.

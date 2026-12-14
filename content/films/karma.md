@@ -10,9 +10,9 @@ runtimeMinutes: 2
 watchUrl: "https://www.youtube.com/watch?v=ldgUWWfNyhw"
 watchLabel: "Watch the film on YouTube"
 image: "/media/karma.jpg"
-imageAlt: "A child eating a lollipop on a waiting-room bench as an adult stands nearby"
-imageCredit: "Joss Monzoni · original KARMA video thumbnail"
-imageSource: "https://x.com/JossMonzoni/status/2108719172582826207"
+imageAlt: "A boy looks at a striped lollipop held out by a tattooed hand"
+imageCredit: "Joss Monzoni · frame from the original YouTube release (black bars cropped)"
+imageSource: "https://www.youtube.com/watch?v=ldgUWWfNyhw"
 discoveredAt: "2026-10-10"
 lastVerifiedAt: "2026-12-03"
 sources: [{"label":"Joss Monzon — complete film (YouTube, November 3)","url":"https://www.youtube.com/watch?v=ldgUWWfNyhw"}, {"label":"Monzoni — original complete release","url":"https://x.com/JossMonzoni/status/2108719172582826207"},{"label":"Creator’s CapCut campaign disclosure","url":"https://x.com/JossMonzoni/status/2115811511826542953"}]

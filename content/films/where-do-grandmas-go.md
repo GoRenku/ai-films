@@ -14,10 +14,10 @@ production: []
 watchUrl: "https://www.youtube.com/watch?v=dRFuTIjkiSg"
 watchLabel: "Watch the film"
 runtimeMinutes: 2.32
-image: "/media/where-do-grandmas-go.webp"
-imageAlt: "Official artwork for Where Do Grandmas Go When They Get Lost?"
-imageCredit: "Léo Cannone · artwork via AIF"
-imageSource: "https://aif.runwayml.com/screening-room"
+image: "/media/where-do-grandmas-go.jpg"
+imageAlt: "A giant grandmother in a blue cloak stands in a wide green field beside a child and a horse"
+imageCredit: "Léo Cannone · frame from the official YouTube release"
+imageSource: "https://www.youtube.com/watch?v=dRFuTIjkiSg"
 ---
 
 ## About the film

@@ -15,9 +15,9 @@ watchUrl: "https://www.youtube.com/watch?v=clLfbEMHpGA"
 watchLabel: "Watch the stop-motion edition"
 runtimeMinutes: 82.57
 image: "/media/a-very-long-carriage-ride.jpg"
-imageAlt: "Official artwork for A Very Long Carriage Ride"
-imageCredit: "Hooroo Jackson · official film artwork"
-imageSource: "https://hooroojackson.com/portfolio-item/a-very-long-carriage-ride/"
+imageAlt: "A young woman in a green dress waves from a carriage window with fields behind her"
+imageCredit: "Hooroo Jackson · frame from the official YouTube release"
+imageSource: "https://www.youtube.com/watch?v=clLfbEMHpGA"
 ---
 
 ## About the film

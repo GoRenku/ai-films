@@ -1851,6 +1851,182 @@
    "artists": [
     "sun-wook-moon"
    ]
+  },
+  {
+   "id": "UCWb36Tli5Mw-w6DW0k174BA",
+   "title": "The DING",
+   "handle": "@the_ding",
+   "kind": "creator",
+   "artists": [
+    "the-ding"
+   ]
+  },
+  {
+   "id": "UCg86bL_A3YepOzSKohotSiQ",
+   "title": "STXRYTXLLA",
+   "handle": "@stxrytxlla",
+   "kind": "creator",
+   "artists": [
+    "emmanuel-peters"
+   ]
+  },
+  {
+   "id": "UCuei3ZrG-yvMV0dROMsLkEg",
+   "title": "YO豹工作室",
+   "handle": "@yo_pard_studio",
+   "kind": "creator",
+   "artists": [
+    "yo-pard-studio"
+   ]
+  },
+  {
+   "id": "UC-2MUK5YtpRHF9ZnFbszlbQ",
+   "title": "Antonio Cortés - La FactorIA",
+   "kind": "creator",
+   "artists": [
+    "antonio-cortes"
+   ]
+  },
+  {
+   "id": "UCcryHjZVZIK5S380bF-xmjg",
+   "title": "Aima Productions",
+   "kind": "publisher",
+   "artists": [
+    "dreyv"
+   ]
+  },
+  {
+   "id": "UCu_RrBniyG3U7q7w--cz5ow",
+   "title": "AI Movie Awards",
+   "handle": "@aimovieawards",
+   "kind": "publisher",
+   "artists": [
+    "emanuele-riccetti"
+   ]
+  },
+  {
+   "id": "UCDyvBgu-qDlZUC3VvucAmaA",
+   "title": "sunomono Films",
+   "kind": "creator",
+   "artists": [
+    "sunomono-films"
+   ]
+  },
+  {
+   "id": "UCR753GeTB6j6yvIMM83R-og",
+   "title": "Queen One Studios",
+   "kind": "creator",
+   "artists": [
+    "ryan-patterson"
+   ]
+  },
+  {
+   "id": "UC1MXgUwtRp87PWXA1ofF0dQ",
+   "title": "Giulio Fulchignoni",
+   "kind": "creator",
+   "artists": [
+    "giulio-fulchignoni"
+   ]
+  },
+  {
+   "id": "UCQf9UWBGToClkTOMOwMlh4A",
+   "title": "M8N ROCI",
+   "kind": "creator",
+   "artists": [
+    "m8n-kim"
+   ]
+  },
+  {
+   "id": "UCf1cjTNQNX7jjmY1vCS6xow",
+   "title": "JAMESDRAKE TV",
+   "kind": "publisher",
+   "artists": [
+    "thomas-righini-carrington"
+   ]
+  },
+  {
+   "id": "UC86ls_rnOgG-f1nW-elMblA",
+   "title": "Carol Delgado",
+   "kind": "creator",
+   "artists": [
+    "carol-delgado"
+   ]
+  },
+  {
+   "id": "UCjT4vAsfdN0Hc7AgPQ_698A",
+   "title": "Nicolas Pomet",
+   "kind": "creator",
+   "artists": [
+    "nicolas-pomet"
+   ]
+  },
+  {
+   "id": "UCHuicxTFLrfz5FaLXrilyZQ",
+   "title": "Jae Kingsley",
+   "kind": "creator",
+   "artists": [
+    "jae-kingsley"
+   ]
+  },
+  {
+   "id": "UCwpJvAQ0lygmoLzt0sMgdKA",
+   "title": "ODDY STUDIO",
+   "handle": "@oddystudio",
+   "kind": "creator",
+   "artists": [
+    "roy-oh"
+   ]
+  },
+  {
+   "id": "UC81w1qbMn4xXAl6K5TSCE6w",
+   "title": "Haggar shoval",
+   "handle": "@haggarshoval",
+   "kind": "creator",
+   "artists": [
+    "haggar-shoval"
+   ]
+  },
+  {
+   "id": "UCga0eO7aQ-cUXyenC66TUYA",
+   "title": "Global AI Film Hack",
+   "kind": "publisher",
+   "artists": [
+    "yuqing-liu-and-jintao-sun"
+   ]
+  },
+  {
+   "id": "UCucI9NYy-kWlngZEKFAQSAg",
+   "title": "Alix",
+   "handle": "@alixandrek",
+   "kind": "creator",
+   "artists": [
+    "alix-andre-kellershohn"
+   ]
+  },
+  {
+   "id": "UCXvJdaSzVF3naAeiCzo4qHQ",
+   "title": "Max De Donato",
+   "handle": "@max2donato",
+   "kind": "creator",
+   "artists": [
+    "max-de-donato"
+   ]
+  },
+  {
+   "id": "UCE1Mu3LbnE7_OzPfsKqDS-g",
+   "title": "DjMarcelll",
+   "kind": "creator",
+   "artists": [
+    "dj-marcelll"
+   ]
+  },
+  {
+   "id": "UCbLtd3grxPbsu0lHOVreIeg",
+   "title": "The Diary Of Father",
+   "kind": "creator",
+   "artists": [
+    "the-diary-of-father"
+   ]
   }
  ],
  "excluded": [
