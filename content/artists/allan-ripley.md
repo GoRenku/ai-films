@@ -5,8 +5,8 @@ description: "A filmmaker exploring constructed realities and human emotion thro
 focus: "Psychological science fiction & shared process"
 website: "https://www.youtube.com/@MidnightMonkeysStudio"
 discoveredAt: "2026-09-17"
-lastVerifiedAt: "2026-12-10"
-sources: [{"label": "Midnight Monkeys — filmmaker’s channel", "url": "https://www.youtube.com/@MidnightMonkeysStudio/about"}, {"label": "Midnight Monkeys — official film and production credits", "url": "https://www.youtube.com/watch?v=_MhKwYjkWFc"}, {"label": "Allan Ripley — public production project", "url": "https://higgsfield.ai/@allan_ripley/projects/the-prompter"}, {"label": "OTSUKAI — original release and credits", "url": "https://www.youtube.com/watch?v=enhIoKbufeY"}, {"label": "ONE LAST CALL — original release and credits", "url": "https://www.youtube.com/watch?v=hNGpZ9IdAkA"}, {"label": "THE FROZEN FISH — original release", "url": "https://www.youtube.com/watch?v=NfDYXK_sWO4"}]
+lastVerifiedAt: "2026-12-14"
+sources: [{"label": "Midnight Monkeys — filmmaker’s channel", "url": "https://www.youtube.com/@MidnightMonkeysStudio/about"}, {"label": "Midnight Monkeys — official film and production credits", "url": "https://www.youtube.com/watch?v=_MhKwYjkWFc"}, {"label": "Allan Ripley — public production project", "url": "https://higgsfield.ai/@allan_ripley/projects/the-prompter"}, {"label": "OTSUKAI — original release and credits", "url": "https://www.youtube.com/watch?v=enhIoKbufeY"}, {"label": "ONE LAST CALL — original release and credits", "url": "https://www.youtube.com/watch?v=hNGpZ9IdAkA"}, {"label": "THE FROZEN FISH — original release", "url": "https://www.youtube.com/watch?v=NfDYXK_sWO4"}, {"label": "STILL LIFE — original release and tools", "url": "https://www.youtube.com/watch?v=PzST8FcUbio"}]
 ---
 
 ## About the artist
@@ -30,3 +30,7 @@ His work moves between genres. [The Prompter](/films/the-prompter/) is psycholog
 ## THE FROZEN FISH
 
 [The Frozen Fish](/films/the-frozen-fish/), released December 10, sets the hitman aside for a three-minute watercolour story about two children carrying a frozen mackerel back to the sea through a snowy harbour town. Ripley made it with Happy Wan on Higgsfield.
+
+## STILL LIFE
+
+[STILL LIFE](/films/still-life-allan-ripley/), released December 13, is a ninety-second anime short about a boy who turns slowly into a plant and feels at home. Ripley made it for Higgsfield's RUN:TIME Hackathon and shared the project publicly.

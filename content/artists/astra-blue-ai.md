@@ -5,8 +5,8 @@ website: "https://x.com/AstrablueAI"
 focus: "Speculative music-video storytelling"
 x: {"url": "https://x.com/AstrablueAI", "label": "Astra Blue AI on X", "source": "https://x.com/AstrablueAI/status/2109639386178650416"}
 discoveredAt: "2026-10-13"
-lastVerifiedAt: "2026-12-03"
-sources: [{"label": "AGI BEFORE GTA6 original release", "url": "https://www.youtube.com/watch?v=CxhFcC1bMRc"}, {"label": "P DOOM — original release", "url": "https://x.com/AstrablueAI/status/2109639386178650416"}, {"label": "Wait Till You See It original release", "url": "https://www.youtube.com/watch?v=YZGLA_F_UGw"}, {"label": "What Am I To You original complete release", "url": "https://www.youtube.com/watch?v=y5mkdjG9xtA"}, {"label": "Creator on lyric direction", "url": "https://x.com/AstrablueAI/status/2114226080169304246"}, {"label": "Creator on work and Claude", "url": "https://x.com/AstrablueAI/status/2114018141051515075"}, {"label": "Creator on per-video prompting", "url": "https://x.com/AstrablueAI/status/2114255799312920912"}, {"label": "Complete release and work-specific credits", "url": "https://www.youtube.com/watch?v=W-HTU4Inzbg"}, {"label": "New full original", "url": "https://x.com/AstrablueAI/status/2117639277375046050"}]
+lastVerifiedAt: "2026-12-14"
+sources: [{"label": "AGI BEFORE GTA6 original release", "url": "https://www.youtube.com/watch?v=CxhFcC1bMRc"}, {"label": "P DOOM — original release", "url": "https://x.com/AstrablueAI/status/2109639386178650416"}, {"label": "Wait Till You See It original release", "url": "https://www.youtube.com/watch?v=YZGLA_F_UGw"}, {"label": "What Am I To You original complete release", "url": "https://www.youtube.com/watch?v=y5mkdjG9xtA"}, {"label": "Creator on lyric direction", "url": "https://x.com/AstrablueAI/status/2114226080169304246"}, {"label": "Creator on work and Claude", "url": "https://x.com/AstrablueAI/status/2114018141051515075"}, {"label": "Creator on per-video prompting", "url": "https://x.com/AstrablueAI/status/2114255799312920912"}, {"label": "Complete release and work-specific credits", "url": "https://www.youtube.com/watch?v=W-HTU4Inzbg"}, {"label": "New full original", "url": "https://x.com/AstrablueAI/status/2117639277375046050"}, {"label": "Trade Secrets — original release", "url": "https://www.youtube.com/watch?v=5GgNIOJFb_g"}]
 ---
 
 ## About the project
@@ -46,3 +46,7 @@ P DOOM turns a disagreement about risk into a pop-video premise: a synthetic fig
 ## December 3 — You Hate That You Like It
 
 [You Hate That You Like It](/films/you-hate-that-you-like-it/), released December 2, points the project's running joke at its own critics: an AI-music sceptic who keeps rewatching. It returns to the lab-and-polygraph imagery of KILL SWITCH.
+
+## December 13 — Trade Secrets
+
+[TRADE SECRETS](/films/trade-secrets/) casts Astra as a corporate spy in a four-minute caper about AI and missing graphics cards, with a detail in its opening seconds that pays off at the end.

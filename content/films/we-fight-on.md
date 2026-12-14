@@ -5,11 +5,9 @@ description: "A song of persistence cuts between ATLAS pilots, their machines an
 year: 2026
 format: "Music video"
 genre: "Music video"
-status: "Watch now"
-watchUrl: "https://www.youtube.com/watch?v=3QKV2-d8IPg"
-watchLabel: "Watch the complete original"
+status: "Released"
 discoveredAt: "2026-10-29"
-lastVerifiedAt: "2026-10-29"
+lastVerifiedAt: "2026-12-14"
 image: "/media/we-fight-on.jpg"
 imageAlt: "A red armored machine in a hangar beneath the We Fight On title"
 imageCredit: "Sho AI Studio · original official music-video artwork"
@@ -24,7 +22,7 @@ musician: "Sho AI Studio — ATLAS project"
 
 **We Fight On!** is an original song from Sho AI Studio's ATLAS project, a song about persistence. The video cuts between the **ATLAS pilots and their machines**, through combat and preparation together, with the song's captions on screen. Sho AI Studio ties its subject to the pilots' bonds and the struggle of a new generation in [ATLAS — NEXT](/films/atlas-next/); the video shares that world without being an extra episode of the series.
 
-Sho AI Studio published the full **4:42** official video on **September 28**.
+Sho AI Studio published the full **4:42** official video on **September 28**. The original YouTube upload is no longer available.
 
 ## How it was made
 

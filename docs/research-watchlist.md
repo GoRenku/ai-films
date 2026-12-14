@@ -873,3 +873,11 @@ Audited all **151 festival-linked canonical films**: **95** already carried Watc
 - Held: The 9 to 5 Knight (Jaiostudios, X only, Higgsfield Runtime Hackathon; runtime not readable). Extraltodeus's Pressure Point (IlQY32cvOp4) and Water the roses (dtt5w8ZsZ4Q), local-model music videos with tool lists and no concept statement. AAAAAIGC's uploads without synopsis or credits.
 - Upcoming: Eliott Mogenet's next short, with a set built in GPT-6.3 Astra, due within weeks. AISTLabs' DETOUR, with music breakdowns already published.
 - Registry: the channel For The Record: True Crime From the Transcripts (UC9n3AHH2zFACJgxlL5PI4jg) returned playlistNotFound in today's sweep; recheck.
+
+## December 14, 2026 — daily refresh
+
+- Published: see the README summary.
+- Held: Dan Shipper's animated Plato's Protagoras (X 2132149892520776097; Astra 6.3, Gemini and Runway; runtime and completeness not established). Gossip Goblin's Cyber Karma (pQzd4aora8Y, 2:31, no description). STAND-IN by Karya Bang Jumawa (k1_rHKwpfFM, 0:49, made around OpenArt's Swap It feature with an affiliate link). javiexmachina's Calling Clones song (_h8ftivn5eo, promotes an app). OVIS AI's DOOM VS Knight & the Dragon (ezbD4Rckuxs, platform's own demo). AAAAAIGC's RAISING and 《唐妖傳》捌 (no synopsis or credits).
+- Upcoming: TechTalkNavigator's SF anime film REGALIA (voice auditions to December 19, cast presented December 26 in Tokyo). Eliott Mogenet's next short, with its Texas town built in Blender and WebGL with GPT-6.3 Astra. Henry Daubrez's MOLT, a series in parts; Part 1 runs 28 seconds (BNZWzihyhFc), so assess it once more parts are out.
+- We Fight On! (Sho AI Studio): the YouTube upload 3QKV2-d8IPg is gone and the channel's public uploads have no replacement; recheck.
+- Registry: the channel For The Record (UC9n3AHH2zFACJgxlL5PI4jg) still returns playlistNotFound.
