@@ -32,4 +32,6 @@ Memory, atmosphere and uncertain perception run through his films, and he descri
 
 [Boiling Point](/films/boiling-point/) is a 53-minute border thriller about a woman undercover inside a cartel. Karasu wrote, directed and edited it, and BKFILM has published [an illustrated account of the production](https://www.bkfilm.net/post/making-boiling-point-building-a-film-with-ai-one-shot-at-a-time).
 
-His other recent work includes the cyberpunk series [Recall](https://cinematixtv.com/series/recall), about a detective who encounters memories that should not exist, and [First Contact Protocol](https://www.youtube.com/watch?v=cC_i9bvU55M), a 14-minute short set in the Alien universe. The psychological science-fiction film [The Other](https://www.youtube.com/watch?v=OhNSh0hVOOc) has a trailer and is listed as coming soon.
+[First Contact Protocol](/films/first-contact-protocol-bahadir-karasu/) is a fourteen-minute fan film set in the Alien universe, two days before the Marines of Aliens arrive. Karasu made it alone. [Recall](/films/recall/) is a cyberpunk series in short vertical episodes, about a detective who encounters memories that should not exist.
+
+The psychological science-fiction film The Other has a [trailer](https://www.youtube.com/watch?v=OhNSh0hVOOc) and is listed as coming soon.
