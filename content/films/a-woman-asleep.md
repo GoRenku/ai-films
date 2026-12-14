@@ -1,6 +1,6 @@
 ---
 discoveredAt: "2026-10-01"
-lastVerifiedAt: "2026-11-12"
+lastVerifiedAt: "2026-12-14"
 title: "A Woman Asleep"
 artist: "vikki-bardot"
 description: "An experimental feature about alienation in a world of constant connection."
@@ -11,7 +11,7 @@ runtimeMinutes: 80
 status: "Festival screening"
 watchUrl: "https://www.milliyetsanat.com/haberler/diger/yapay-zekanin-gordugu-insanin-unuttugu-dunya/59741"
 watchLabel: "Film details, credits and release reporting"
-sources: [{"label": "Milliyet Sanat — credits and production account", "url": "https://www.milliyetsanat.com/haberler/diger/yapay-zekanin-gordugu-insanin-unuttugu-dunya/59741"}, {"label": "Ankara Film Festival official programme", "url": "https://filmfestankara.org.tr/tr/uyuyan-kadin-a-woman-asleep"}, {"label": "Ankara screening listing", "url": "https://biletinial.com/tr-tr/sinema/festival-uyuyan-kadin"}, {"label": "Signes de Nuit opening programme", "url": "https://www.signesdenuit.com/paris/2026/open.htm"}, {"label": "Cottbus November 4 ticket listing", "url": "https://www.reservix.de/tickets-a-woman-asleep-in-cottbus-weltspiegel-am-4-11-2026/e2620322"}, {"label": "Cottbus November 7 ticket listing", "url": "https://www.adticket.de/A-WOMAN-ASLEEP/Cottbus-Weltspiegel-Cottbus-Saal-3/07-11-2026_13-30.html"}, {"label": "rbbKultur interview with Vikki Bardot and Alkan Avcıoğlu", "url": "https://www.rbb-online.de/rbbkultur-magazin/archiv/20261107_1830/Bardot-Avcioglu-regie-paar-ki-film-festival-cottbus-wettbewerb-a-woman-asleep.html"}]
+sources: [{"label": "Milliyet Sanat — credits and production account", "url": "https://www.milliyetsanat.com/haberler/diger/yapay-zekanin-gordugu-insanin-unuttugu-dunya/59741"}, {"label": "Ankara Film Festival official programme", "url": "https://filmfestankara.org.tr/tr/uyuyan-kadin-a-woman-asleep"}, {"label": "Ankara screening listing", "url": "https://biletinial.com/tr-tr/sinema/festival-uyuyan-kadin"}, {"label": "Signes de Nuit opening programme", "url": "https://www.signesdenuit.com/paris/2026/open.htm"}, {"label": "Cottbus November 4 ticket listing", "url": "https://www.reservix.de/tickets-a-woman-asleep-in-cottbus-weltspiegel-am-4-11-2026/e2620322"}, {"label": "Cottbus November 7 ticket listing", "url": "https://www.adticket.de/A-WOMAN-ASLEEP/Cottbus-Weltspiegel-Cottbus-Saal-3/07-11-2026_13-30.html"}, {"label": "rbbKultur interview with Vikki Bardot and Alkan Avcıoğlu", "url": "https://www.rbb-online.de/rbbkultur-magazin/archiv/20261107_1830/Bardot-Avcioglu-regie-paar-ki-film-festival-cottbus-wettbewerb-a-woman-asleep.html"}, {"label": "Variety — HBO Max Turkey acquires three Spongeworthy films", "url": "https://www.yahoo.com/entertainment/movies/articles/hbo-max-picks-three-ai-114053197.html"}]
 image: "/media/a-woman-asleep.jpg"
 imageAlt: "A woman leans out of a car window amid reflected city lights"
 imageCredit: "A Woman Asleep · film image published by Milliyet Sanat"
@@ -46,3 +46,7 @@ Signes de Nuit lists the French premiere of **A Woman Asleep** in its opening pr
 ## November 13 — Ankara Film Festival
 
 The 37th Ankara Film Festival programmed the film in Taptaze / Fresh at Büyülü Fener Kızılay, Salon 3, and its ticketing partner lists **November 13, 2026**. The official programme credits Spongeworthy Studio for production and world sales and Başka Sinema for distribution. It describes the film as assembled from a pool of more than 50,000 generated shots using customised models and narrated with Bardot’s own voice clone. [Festival programme](https://filmfestankara.org.tr/tr/uyuyan-kadin-a-woman-asleep) · [Screening listing](https://biletinial.com/tr-tr/sinema/festival-uyuyan-kadin)
+
+## December 14 — acquired by HBO Max in Türkiye
+
+[Variety reports](https://www.yahoo.com/entertainment/movies/articles/hbo-max-picks-three-ai-114053197.html) that HBO Max has taken exclusive Turkish streaming rights to the film, together with Bardot's short [Dreamt by Another](/films/dreamt-by-another/) and Alkan Avcıoğlu's [Post Truth](/films/post-truth/). Cinemas come first: Başka Sinema releases A Woman Asleep in 20 Turkish cities in 2027, and the streaming premiere follows. No streaming date has been announced.
