@@ -1,5 +1,10 @@
 [
   {
+    "film": "cyclone-idai",
+    "since": "2026-12-15",
+    "reason": "On the night Cyclone Idai struck Beira, a mother leads her three children through flood and flying debris to a school, while her son's green glow stick guides the neighbours behind them. Dj Marcelll lives in Beira and lost his home to the storm; he made this 90-second film in Mozambican Portuguese, with every image, voice and sound generated inside Higgsfield."
+  },
+  {
     "film": "what-could-go-right",
     "since": "2026-12-13",
     "reason": "Claudia plays a song as a fourteen-level video game, all ink and grey wash, to win over a robot who keeps his umbrella up because he remembers every catch. anabology published the whole road to it: six earlier drafts, a 2D engine written for the film, and 4,756 drawings of the cast in motion."
@@ -18,10 +23,5 @@
     "film": "the-frozen-fish",
     "since": "2026-12-10",
     "reason": "On a snowy harbour a mackerel lies asleep in the ice. A little brother is sure it only wants to go home, and his older sister gives in: two children and one scarf on the long way back to the sea. Allan Ripley tells the three-minute story in soft watercolour, a winter turn from the hitman anime of ONE LAST CALL."
-  },
-  {
-    "film": "show-me",
-    "since": "2026-12-08",
-    "reason": "A little girl in hospital meets Death, and he keeps coming back while she spends her whole life showing him things: a daisy, ice cream, how to dance. PJ Ace and Steven Quach posted their full process, from reference sheets for Jessie at every age to giving Death a goal and a tactic instead of an emotion."
   }
 ]

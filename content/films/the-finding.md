@@ -6,12 +6,12 @@ year: 2026
 format: "Short film"
 genre: "Folk western"
 runtimeMinutes: 13.83
-status: "Released"
-watchUrl: "https://deovr.com/m5epmh"
-watchLabel: "Watch on DeoVR"
+status: "Watch now"
+watchUrl: "https://www.youtube.com/watch?v=KritHkLs_OQ"
+watchLabel: "Watch the full film on YouTube"
 discoveredAt: "2026-11-09"
-lastVerifiedAt: "2026-11-09"
-sources: [{"label": "AIFJ official programme", "url": "https://aifilm.jp/program_en.html"}, {"label": "AIFJ finalist and selection catalogue", "url": "https://www.aifilm.jp/nominations_en.html"}, {"label": "AIFJ official awards", "url": "https://www.aifilm.jp/#award-winners-2026"}, {"label": "Director’s DeoVR listing", "url": "https://deovr.com/m5epmh"}]
+lastVerifiedAt: "2026-12-15"
+sources: [{"label": "AIFJ official programme", "url": "https://aifilm.jp/program_en.html"}, {"label": "AIFJ finalist and selection catalogue", "url": "https://www.aifilm.jp/nominations_en.html"}, {"label": "AIFJ official awards", "url": "https://www.aifilm.jp/#award-winners-2026"}, {"label": "Director’s DeoVR listing", "url": "https://deovr.com/m5epmh"}, {"label": "AI Movie Awards upload of the full film", "url": "https://www.youtube.com/watch?v=KritHkLs_OQ"}, {"label": "AIMA London results announcement", "url": "https://www.londondaily.news/ai-movie-awards-announces-winners-of-first-london-edition-celebrating-global-ai-filmmaking-talent/"}]
 production: [{"label": "Image and music", "detail": "The festival programme describes both as AI-generated. It does not identify the tools or models.", "source": "https://www.aifilm.jp/nominations_en.html"}]
 image: "/media/the-finding.jpg"
 imageAlt: "An orange western poster showing a rider and the title The Finding"
@@ -24,7 +24,11 @@ imageFit: "contain"
 
 In Sicily, a hidden treasure brings a bargain with the Devil back into force. Vincenzo Lo Re's 14-minute short sets that supernatural pact inside a western, so the hunt for the treasure carries consequences beyond the object itself.
 
-AI Film Festival Japan programmed the film and awarded it the **GRAND PRIX** at its 2026 edition. Lo Re's own upload plays in a web browser on DeoVR.
+AI Film Festival Japan programmed the film and awarded it the **GRAND PRIX** at its 2026 edition, and AI Movie Awards named it Best Cultural Heritage at its first London edition.
+
+## Where to watch
+
+The full film is on the AI Movie Awards [YouTube channel](https://www.youtube.com/watch?v=KritHkLs_OQ) as part of its London 2026 winners collection. Lo Re's own upload also plays in a web browser on [DeoVR](https://deovr.com/m5epmh).
 
 ## How it was made
 
