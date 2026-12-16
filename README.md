@@ -758,3 +758,7 @@ Added three shorts from artists already in the collection: Dj Marcelll's [Cyclon
 ## December 16, 2026 — CONTACT by Diffract Studio
 
 Added Diffract Studio's cosmic horror short [CONTACT](content/films/contact-diffract-studio.md) (9:01, 4:3, made in under three weeks for Wonder Studios and OpenArt) with a new [artist page](content/artists/diffract-studio.md) for Michael Allingag's studio. The film page links the full walkthrough in Wonder's OpenArt short film masterclass and his behind-the-scenes clip on the Moon landing previs. His channel joins the YouTube registry. Artwork is the 1280 px YouTube release image. Journal: CONTACT: a Moon landing in 4:3 (one work, one artist). CONTACT leads the homepage; Chronicles of Bone leaves the slate after six days.
+
+## December 16, 2026 — Bird of Garbage and Uchigatana by Öner S. Biberkökü
+
+Added Öner S. Biberkökü with a new [artist page](content/artists/oner-s-biberkoku.md): his wildlife series [Bird of Garbage](content/films/bird-of-garbage.md), about a bowerbird in love with a bird-of-paradise (Episodes 1 and 2 on YouTube, 4:51 and 5:45; Episode 3 on X, 6:56; made with Happy Wan and fal), and his AI music video for Ezhel, Murda and Bugy's [Uchigatana](content/films/uchigatana-ezhel.md) (3:47, Ezhel's official channel, 2025). His channel joins the YouTube registry. Artwork: 1280 px YouTube release images; Episode 3 uses its 854 px X video poster. Pepper Root's launch film is a studio promo and stays out of the catalogue. Journal: A bowerbird in love (two works, one artist). Homepage slate unchanged.
