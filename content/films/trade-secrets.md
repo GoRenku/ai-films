@@ -6,15 +6,13 @@ year: 2026
 format: "Music video"
 genre: "Music video"
 runtimeMinutes: 4.0
-status: "Watch now"
-watchUrl: "https://www.youtube.com/watch?v=5GgNIOJFb_g"
-watchLabel: "Watch the music video on YouTube"
+status: "Released"
 image: "/media/trade-secrets.jpg"
 imageAlt: "A woman with a blue bob and a red leather dress carries a silver case past a crowd of photographers, beside the title TRADE SECRETS"
 imageCredit: "Astra Blue AI · original YouTube release artwork"
 imageSource: "https://www.youtube.com/watch?v=5GgNIOJFb_g"
 discoveredAt: "2026-12-14"
-lastVerifiedAt: "2026-12-14"
+lastVerifiedAt: "2026-12-16"
 sources: [{"label": "Original official music video", "url": "https://www.youtube.com/watch?v=5GgNIOJFb_g"}]
 production: [{"label": "Release", "detail": "Released by Astra Blue as an official music video. The release does not name the models, director or crew.", "source": "https://www.youtube.com/watch?v=5GgNIOJFb_g"}]
 musician: "Astra Blue"
@@ -29,3 +27,5 @@ It also sets viewers a small puzzle. Something happens in the first three second
 ## How it was made
 
 Astra Blue calls the video "Slopcore", the project's own name for its style. The release does not list the models or other tools.
+
+Astra Blue released the video on YouTube. The original upload is no longer available.

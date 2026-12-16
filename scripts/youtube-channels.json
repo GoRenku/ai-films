@@ -1386,7 +1386,8 @@
     "ai-sama-no-geboku",
     "dwlsdigital",
     "leijia-jiang",
-    "sun-wook-moon"
+    "sun-wook-moon",
+    "michael-heina"
    ]
   },
   {
@@ -2045,6 +2046,15 @@
    "kind": "creator",
    "artists": [
     "the-diary-of-father"
+   ]
+  },
+  {
+   "id": "UCZJ3_vT5LBPgtmc3aYmGw3A",
+   "title": "Michael Heina",
+   "handle": "@michaelheina",
+   "kind": "creator",
+   "artists": [
+    "michael-heina"
    ]
   }
  ],

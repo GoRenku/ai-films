@@ -1,5 +1,10 @@
 [
   {
+    "film": "before-the-show",
+    "since": "2026-12-16",
+    "reason": "A Brooklyn school play told from five points of view, one ordinary day at a time. In the new second episode, Hugo has the lead and six lines to learn, one of which keeps slipping away; Cristina Polo writes and directs for Magnific Originals, and every episode credits its full team and tools."
+  },
+  {
     "film": "cyclone-idai",
     "since": "2026-12-15",
     "reason": "On the night Cyclone Idai struck Beira, a mother leads her three children through flood and flying debris to a school, while her son's green glow stick guides the neighbours behind them. Dj Marcelll lives in Beira and lost his home to the storm; he made this 90-second film in Mozambican Portuguese, with every image, voice and sound generated inside Higgsfield."
@@ -18,10 +23,5 @@
     "film": "chronicles-of-bone",
     "since": "2026-12-11",
     "reason": "Kavan Cardoza's dark-fantasy saga pits Robin Hood, Captain Hook, King Arthur and Peter Pan's lost boy against the vampire Mordane Empire. The 30-minute season one finale sends the survivors back to a Neverland gone dark, and Kavan says he made it entirely with the tools inside Magnific."
-  },
-  {
-    "film": "the-frozen-fish",
-    "since": "2026-12-10",
-    "reason": "On a snowy harbour a mackerel lies asleep in the ice. A little brother is sure it only wants to go home, and his older sister gives in: two children and one scarf on the long way back to the sea. Allan Ripley tells the three-minute story in soft watercolour, a winter turn from the hitman anime of ONE LAST CALL."
   }
 ]

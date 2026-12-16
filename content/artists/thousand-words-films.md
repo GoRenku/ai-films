@@ -4,8 +4,8 @@ description: "A studio whose creature stories develop the customs and obligation
 focus: "Creature fables and continuing fantasy worlds"
 website: "https://www.youtube.com/@ThousandWordsFilmS"
 discoveredAt: "2026-11-06"
-lastVerifiedAt: "2026-12-08"
-sources: [{"label": "Original studio channel", "url": "https://www.youtube.com/@ThousandWordsFilmS"}, {"label": "Studio world and creature catalogue", "url": "https://thousandwordsfilms.com/"}, {"label": "The River Mother original", "url": "https://www.youtube.com/watch?v=J_G18bb0Izs"}, {"label": "The Clay Legion Episode 1 original release", "url": "https://www.youtube.com/watch?v=lD-m_MHcokA"}, {"label": "The Red Wolf original release", "url": "https://www.youtube.com/watch?v=iwbPRja7wyQ"}, {"label": "The King's Wolf original release", "url": "https://www.youtube.com/watch?v=aRoyUZaHWdE"}, {"label": "The Obsidian Dragon original release", "url": "https://www.youtube.com/watch?v=FeHF6gw2VZA"}, {"label": "The Arena Calf original release", "url": "https://www.youtube.com/watch?v=cOvTTAaAKOA"}, {"label": "The Fen Dragon original release", "url": "https://www.youtube.com/watch?v=8WU0BIxEFIU"}, {"label": "The Leshy original release", "url": "https://www.youtube.com/watch?v=cCAat-3jHz4"}]
+lastVerifiedAt: "2026-12-16"
+sources: [{"label": "Original studio channel", "url": "https://www.youtube.com/@ThousandWordsFilmS"}, {"label": "Studio world and creature catalogue", "url": "https://thousandwordsfilms.com/"}, {"label": "The River Mother original", "url": "https://www.youtube.com/watch?v=J_G18bb0Izs"}, {"label": "The Clay Legion Episode 1 original release", "url": "https://www.youtube.com/watch?v=lD-m_MHcokA"}, {"label": "The Red Wolf original release", "url": "https://www.youtube.com/watch?v=iwbPRja7wyQ"}, {"label": "The King's Wolf original release", "url": "https://www.youtube.com/watch?v=aRoyUZaHWdE"}, {"label": "The Obsidian Dragon original release", "url": "https://www.youtube.com/watch?v=FeHF6gw2VZA"}, {"label": "The Arena Calf original release", "url": "https://www.youtube.com/watch?v=cOvTTAaAKOA"}, {"label": "The Fen Dragon original release", "url": "https://www.youtube.com/watch?v=8WU0BIxEFIU"}, {"label": "The Leshy original release", "url": "https://www.youtube.com/watch?v=cCAat-3jHz4"}, {"label": "The Bridle original release", "url": "https://www.youtube.com/watch?v=hy3BwnI0gvw"}]
 ---
 
 ## About the studio
@@ -45,3 +45,7 @@ The studio's published catalogue describes designing creatures before making sce
 ## The Fen Dragon
 
 [The Fen Dragon](/films/the-fen-dragon/), released December 5, is a 27-minute fantasy set in the English Fens in 1380. An eel-catcher takes in a stolen dragon the size of a cat while three giants of peat, bog oak and stone wait at the edge of the marsh. The director's note says the giants never speak, only hold out an open hand, and the film lets that gesture change meaning halfway through.
+
+## The Bridle
+
+[The Bridle](/films/the-bridle/), released December 16, takes the studio to the Scottish Highlands in 1846, in the years of the Clearances. A crofter with thirty days to clear a field of stone finds the stones moving by night, and the story turns on the silver bridle of the each-uisge, the water horse of Highland folklore. The director's note says the bridle is something its holder has to carry, not a prize.
