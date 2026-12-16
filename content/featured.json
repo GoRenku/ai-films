@@ -1,5 +1,10 @@
 [
   {
+    "film": "bird-of-garbage",
+    "since": "2026-12-16",
+    "reason": "A bowerbird with a blue plastic ring around its neck falls in love with a bird-of-paradise. Öner S. Biberkökü first planned the series as an animation, then told it with lifelike birds instead, a story he calls impossible to film; three episodes are out, and he says the second passed a million views on Instagram."
+  },
+  {
     "film": "contact-diffract-studio",
     "since": "2026-12-16",
     "reason": "Three astronauts stand over stone ruins in a lunar crater in Michael Allingag's nine-minute cosmic horror, shot in 4:3 to look like a film from the 1970s. He made it in under three weeks for Wonder Studios and OpenArt, and it neared 200,000 YouTube views in its first three days, with viewers asking for a sequel."
@@ -18,10 +23,5 @@
     "film": "what-could-go-right",
     "since": "2026-12-13",
     "reason": "Claudia plays a song as a fourteen-level video game, all ink and grey wash, to win over a robot who keeps his umbrella up because he remembers every catch. anabology published the whole road to it: six earlier drafts, a 2D engine written for the film, and 4,756 drawings of the cast in motion."
-  },
-  {
-    "film": "blackout-karya-bang-jumawa",
-    "since": "2026-12-12",
-    "reason": "A pilot is ordered to launch while an enemy flyer clings to the outside of her ship. Karya Bang Jumawa, the team behind OFF LEASH, built this two-and-a-half-minute space story in code with GPT-6.3 Astra, from Blender models to a ray tracer of its own, and asks you to wear headphones and listen for the knocks."
   }
 ]
