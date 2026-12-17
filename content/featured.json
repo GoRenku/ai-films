@@ -1,5 +1,10 @@
 [
   {
+    "film": "the-keepers-of-odds-and-ends",
+    "since": "2026-12-17",
+    "reason": "A mole and a crow share one hard winter in Henry Daubrez's nine-minute fable, drawn in the spirit of the 2D animation of the 1970s to 1990s. He made it in ten days with early access to Meta's Muse Video 2, chaining each clip into the next so his time went into narration and pacing."
+  },
+  {
     "film": "bird-of-garbage",
     "since": "2026-12-16",
     "reason": "A bowerbird with a blue plastic ring around its neck falls in love with a bird-of-paradise. Öner S. Biberkökü first planned the series as an animation, then told it with lifelike birds instead, a story he calls impossible to film; three episodes are out, and he says the second passed a million views on Instagram."
@@ -18,10 +23,5 @@
     "film": "cyclone-idai",
     "since": "2026-12-15",
     "reason": "On the night Cyclone Idai struck Beira, a mother leads her three children through flood and flying debris to a school, while her son's green glow stick guides the neighbours behind them. Dj Marcelll lives in Beira and lost his home to the storm; he made this 90-second film in Mozambican Portuguese, with every image, voice and sound generated inside Higgsfield."
-  },
-  {
-    "film": "what-could-go-right",
-    "since": "2026-12-13",
-    "reason": "Claudia plays a song as a fourteen-level video game, all ink and grey wash, to win over a robot who keeps his umbrella up because he remembers every catch. anabology published the whole road to it: six earlier drafts, a 2D engine written for the film, and 4,756 drawings of the cast in motion."
   }
 ]

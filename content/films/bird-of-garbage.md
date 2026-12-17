@@ -13,8 +13,8 @@ imageAlt: "A brown bowerbird wearing a blue plastic ring around its neck in a mi
 imageCredit: "Öner S. Biberkökü · Bird of Garbage Episode 1 · YouTube release artwork"
 imageSource: "https://www.youtube.com/watch?v=xyt8VkMUn0U"
 discoveredAt: "2026-12-16"
-lastVerifiedAt: "2026-12-16"
-sources: [{"label": "Episode 1 on YouTube", "url": "https://www.youtube.com/watch?v=xyt8VkMUn0U"}, {"label": "Episode 1 release post on X", "url": "https://x.com/OnerBiberkoku/status/2130456089036816847"}, {"label": "Episode 2 on YouTube", "url": "https://www.youtube.com/watch?v=ek6-drPU2ZU"}, {"label": "Episode 2 post on X, on how the series began", "url": "https://x.com/OnerBiberkoku/status/2131392496379084982"}, {"label": "Episode 3 on X", "url": "https://x.com/OnerBiberkoku/status/2132926629081170398"}]
+lastVerifiedAt: "2026-12-17"
+sources: [{"label": "Episode 1 on YouTube", "url": "https://www.youtube.com/watch?v=xyt8VkMUn0U"}, {"label": "Episode 1 release post on X", "url": "https://x.com/OnerBiberkoku/status/2130456089036816847"}, {"label": "Episode 2 on YouTube", "url": "https://www.youtube.com/watch?v=ek6-drPU2ZU"}, {"label": "Episode 2 post on X, on how the series began", "url": "https://x.com/OnerBiberkoku/status/2131392496379084982"}, {"label": "Episode 3 on X", "url": "https://x.com/OnerBiberkoku/status/2132926629081170398"}, {"label": "Episode 3 on YouTube", "url": "https://www.youtube.com/watch?v=oubhauqDfhM"}]
 production: [{"label": "Creator", "detail": "Made by Öner S. Biberkökü, who releases it on his own YouTube channel and X account.", "source": "https://www.youtube.com/watch?v=xyt8VkMUn0U"}, {"label": "From animation to real birds", "detail": "Biberkökü says he started Bird of Garbage as an animation, then realised AI would let him tell it with real birds instead, a story he calls impossible to film.", "source": "https://x.com/OnerBiberkoku/status/2131392496379084982"}, {"label": "Tools", "detail": "Episode 1 was made with Happy Wan on fal; Biberkökü credits fal for Episodes 2 and 3 without naming the models.", "source": "https://x.com/OnerBiberkoku/status/2130456089036816847"}, {"label": "Subtitles", "detail": "The YouTube releases are marked as carrying Turkish subtitles.", "source": "https://www.youtube.com/watch?v=xyt8VkMUn0U"}]
 episodes:
   - number: 1
@@ -43,20 +43,19 @@ episodes:
     releasedOn: "2026-12-15"
     runtimeMinutes: 6.94
     status: "Watch now"
-    watchUrl: "https://x.com/OnerBiberkoku/status/2132926629081170398"
-    watchLabel: "Watch Episode 3 on X"
+    watchUrl: "https://www.youtube.com/watch?v=oubhauqDfhM"
     image: "/media/bird-of-garbage-episode-3.jpg"
-    imageAlt: "A black bird-of-paradise with bright blue markings rests on a mossy rock"
-    imageCredit: "Öner S. Biberkökü · Bird of Garbage Episode 3 · X video poster"
-    imageSource: "https://x.com/OnerBiberkoku/status/2132926629081170398"
-    source: "https://x.com/OnerBiberkoku/status/2132926629081170398"
+    imageAlt: "A black bird-of-paradise with a blue collar faces a brown bird with an orange throat in a mossy forest, beside the Bird of Garbage Episode 3 title"
+    imageCredit: "Öner S. Biberkökü · Bird of Garbage Episode 3 · YouTube release artwork"
+    imageSource: "https://www.youtube.com/watch?v=oubhauqDfhM"
+    source: "https://www.youtube.com/watch?v=oubhauqDfhM"
 ---
 
 ## About the series
 
 A bowerbird falls in love with a bird-of-paradise. Öner S. Biberkökü tells the story in short episodes with lifelike birds rather than animation. In the artwork, the bowerbird wears a blue plastic ring around its neck and stands beside a leaf laid with bottle caps and glass, and the tagline reads "If you don't dance, you have no chance."
 
-The first two episodes are on YouTube, around five minutes each. Episode 3, almost seven minutes long, is on X for now. Biberkökü says Episode 2 passed a million views on Instagram.
+All three episodes are on YouTube. The first two run around five minutes each, and Episode 3, which picks up Blue's adventure where the last one stopped, runs almost seven. Biberkökü says Episode 2 passed a million views on Instagram.
 
 ## How it was made
 

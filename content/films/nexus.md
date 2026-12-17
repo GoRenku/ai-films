@@ -13,7 +13,7 @@ imageAlt: "A chained, scaled beast roars in a crowded market square as a man wor
 imageCredit: "PJ Ace / Nexus · Episode 1 YouTube release artwork"
 imageSource: "https://www.youtube.com/watch?v=MsREdHXtdWM"
 discoveredAt: "2026-09-17"
-lastVerifiedAt: "2026-12-11"
+lastVerifiedAt: "2026-12-17"
 sources: [{"label": "PJ Ace’s release order and Episode 8, Part I", "url": "https://x.com/PJaccetturo/status/2121249227582181387"}, {"label": "PJ Ace’s Episode 6 release announcement", "url": "https://www.instagram.com/p/DewhSJmBpFE/"}, {"label":"PJ Ace — Sky Line Heist release and production breakdown","url":"https://x.com/PJaccetturo/status/2100218143625073088"},{"label":"Maki Death Games episode title and number","url":"https://x.com/PJaccetturo/status/2106010059377418604"},{"label":"Dino Demolition Squad complete release","url":"https://x.com/PJaccetturo/status/2116160696971088319"},{"label":"Episode 8 full cut on YouTube","url":"https://www.youtube.com/watch?v=q6dMyc7jfoM"}]
 episodes:
   - number: 1
@@ -40,6 +40,9 @@ episodes:
     addedAt: "2026-12-01"
   - film: "nexus-burning-the-rebel-base"
     addedAt: "2026-12-11"
+  - number: 10
+    film: "nexus-raised-by-wolves"
+    addedAt: "2026-12-17"
 ---
 
 ## About the series
@@ -53,3 +56,5 @@ PJ Ace's releases set the viewing order below. The first episode, **Wet Markets 
 The related **Airships of Egypt** competition trailer sits outside the numbered sequence. Parts II and III of Episode 8 followed on November 20 and November 28. On November 30 the whole episode came out on YouTube as one 17-minute 4K film, **[Killing the Hive Queen](/films/nexus-killing-the-hive-queen/)**, the simplest way to watch Episode 8 from start to finish.
 
 On December 10 the story continued with **[Burning the Rebel Base](/films/nexus-burning-the-rebel-base/)**, eight minutes long and directed by Theo Dudley, in which Jace, Anika and Sable take a baby titan to a rebel village in a red forest. Its description announces weekly episodes from the Nexus universe, made with Dreamina, while the feature is in development.
+
+On December 16 came **[Raised by Wolves](/films/nexus-raised-by-wolves/)**, which the release numbers Episode 10: a three-and-a-half-minute creature tale about a wolf that takes in a baby, directed, animated and edited by Chris Capel.
