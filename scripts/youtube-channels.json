@@ -2073,6 +2073,62 @@
    "artists": [
     "oner-s-biberkoku"
    ]
+  },
+  {
+   "id": "UCgZPNlaMqhUJan4yfnLL-RQ",
+   "title": "zezumre",
+   "kind": "creator",
+   "artists": [
+    "zumre-kuskapan-and-kaan-erkilic"
+   ]
+  },
+  {
+   "id": "UC-pgfNd8y_zDKSY8rx2UPYA",
+   "title": "Ariel Kotzer",
+   "kind": "creator",
+   "artists": [
+    "ariel-kotzer"
+   ]
+  },
+  {
+   "id": "UCbGMpUPnsy64swEx1JThU4Q",
+   "title": "Silicon Valley AI Film Festival",
+   "kind": "publisher",
+   "artists": [
+    "liz-chen"
+   ]
+  },
+  {
+   "id": "UCZNg5CV7KV4oIgLGP04TSdg",
+   "title": "경기콘텐츠진흥원 (Gyeonggi Content Agency)",
+   "kind": "publisher",
+   "artists": [
+    "robert-gaudette",
+    "wang-yi",
+    "park-hyosoon",
+    "emanuele-dainotti",
+    "chen-jinneng",
+    "an-hara",
+    "heerit",
+    "kim-siwon",
+    "bluelabs"
+   ]
+  },
+  {
+   "id": "UC3kkLB1YF19FKvZbLIseKtA",
+   "title": "엠케이아틀라스 (MK Atlas)",
+   "kind": "creator",
+   "artists": [
+    "park-hyosoon"
+   ]
+  },
+  {
+   "id": "UCklivQ2MlPpbIV1WDL_pl0A",
+   "title": "Jonny_simmone",
+   "kind": "creator",
+   "artists": [
+    "kim-siwon"
+   ]
   }
  ],
  "excluded": [

@@ -14,10 +14,9 @@ lastVerifiedAt: "2026-12-15"
 sources: [{"label": "AIFJ official programme", "url": "https://aifilm.jp/program_en.html"}, {"label": "AIFJ finalist and selection catalogue", "url": "https://www.aifilm.jp/nominations_en.html"}, {"label": "AIFJ official awards", "url": "https://www.aifilm.jp/#award-winners-2026"}, {"label": "Director’s DeoVR listing", "url": "https://deovr.com/m5epmh"}, {"label": "AI Movie Awards upload of the full film", "url": "https://www.youtube.com/watch?v=KritHkLs_OQ"}, {"label": "AIMA London results announcement", "url": "https://www.londondaily.news/ai-movie-awards-announces-winners-of-first-london-edition-celebrating-global-ai-filmmaking-talent/"}]
 production: [{"label": "Image and music", "detail": "The festival programme describes both as AI-generated. It does not identify the tools or models.", "source": "https://www.aifilm.jp/nominations_en.html"}]
 image: "/media/the-finding.jpg"
-imageAlt: "An orange western poster showing a rider and the title The Finding"
-imageCredit: "Vincenzo Lo Re · artwork via AI Film Festival Japan"
-imageSource: "https://www.aifilm.jp/nominations_en.html"
-imageFit: "contain"
+imageAlt: "A smiling boy in a cowboy hat faces an old man in a white hat holding a small golden figure"
+imageCredit: "Vincenzo Lo Re · frame from the AI Movie Awards YouTube release"
+imageSource: "https://www.youtube.com/watch?v=KritHkLs_OQ"
 ---
 
 ## About the film

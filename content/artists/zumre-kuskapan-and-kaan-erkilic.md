@@ -2,7 +2,7 @@
 title: "Zeynep Zümre Kuşkapan & Kaan Erkılıç"
 description: "The makers of Morek, a short about a boy trying to prove himself in a war-torn world."
 focus: "Animated drama"
-website: "https://tr.linkedin.com/posts/zezumre_morek-higgsfieldfilmfestival-aifilm-activity-7505935688190697473-82DB"
+website: "https://www.youtube.com/channel/UCgZPNlaMqhUJan4yfnLL-RQ"
 discoveredAt: "2026-11-06"
 lastVerifiedAt: "2026-11-06"
 sources: [{"label": "Official film or programme", "url": "https://higgsfield.ai/contests/higgsfield-global-film-festival"}]
