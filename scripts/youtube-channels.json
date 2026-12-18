@@ -1334,15 +1334,6 @@
    ]
   },
   {
-   "id": "UCZNg5CV7KV4oIgLGP04TSdg",
-   "title": "경기콘텐츠진흥원",
-   "kind": "publisher",
-   "artists": [
-    "bluelabs",
-    "yifei-li-and-zheng-bao"
-   ]
-  },
-  {
    "id": "UCPoZs42STdjL0-HMjw-PIqA",
    "title": "Adobe Firefly",
    "kind": "platform",
@@ -2103,6 +2094,8 @@
    "title": "경기콘텐츠진흥원 (Gyeonggi Content Agency)",
    "kind": "publisher",
    "artists": [
+    "bluelabs",
+    "yifei-li-and-zheng-bao",
     "robert-gaudette",
     "wang-yi",
     "park-hyosoon",
@@ -2110,8 +2103,7 @@
     "chen-jinneng",
     "an-hara",
     "heerit",
-    "kim-siwon",
-    "bluelabs"
+    "kim-siwon"
    ]
   },
   {

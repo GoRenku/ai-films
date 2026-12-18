@@ -7,7 +7,7 @@ format: "Series"
 genre: "Romantic drama"
 status: "Watch now"
 discoveredAt: "2026-11-19"
-lastVerifiedAt: "2026-12-11"
+lastVerifiedAt: "2026-12-18"
 watchUrl: "https://www.youtube.com/watch?v=hqWNJ3L-EeI"
 watchLabel: "Watch Episode 1"
 image: "/media/salt.jpg"
@@ -25,6 +25,8 @@ sources:
     url: "https://www.youtube.com/watch?v=drZuq0JVJgM"
   - label: "Episode 5, Pretend — original release and description"
     url: "https://www.youtube.com/watch?v=wLNFJPtFYQI"
+  - label: "Episode 6, Her Side — original release and description"
+    url: "https://www.youtube.com/watch?v=KxlwIMNBF_0"
 episodes:
   - number: 1
     title: "She Came Back"
@@ -81,6 +83,19 @@ episodes:
     imageCredit: "GlassWeaver Productions · Episode 5 release thumbnail"
     imageSource: "https://www.youtube.com/watch?v=wLNFJPtFYQI"
     source: "https://www.youtube.com/watch?v=wLNFJPtFYQI"
+  - number: 6
+    title: "Her Side"
+    synopsis: "Aubrey's side of the story: the last night of summer three years ago, what her mother did, her years in London and why she came home nearly engaged. Then the storm, and the knock on the café door."
+    releasedOn: "2026-12-17"
+    addedAt: "2026-12-18"
+    runtimeMinutes: 12.5
+    status: "Watch now"
+    watchUrl: "https://www.youtube.com/watch?v=KxlwIMNBF_0"
+    image: "/media/salt-ep6.jpg"
+    imageAlt: "Two adult women kiss at dusk by the sea, beneath the SALT Season 1 Episode 6 title"
+    imageCredit: "GlassWeaver Productions · Episode 6 release thumbnail"
+    imageSource: "https://www.youtube.com/watch?v=KxlwIMNBF_0"
+    source: "https://www.youtube.com/watch?v=KxlwIMNBF_0"
 ---
 
 ## About the series
@@ -108,3 +123,7 @@ Each instalment so far gathers the two women around one occasion, a party, a tas
 ## Episode 5: Pretend
 
 This time the occasion is the engagement dinner. In **Pretend** (December 10, about 14 minutes), Kit finds the letters her mother burned, and Aubrey walks out of the dinner into the storm, barefoot, and knocks on the café door. In the morning they have to decide whether to go back to pretending. The episode has an original song, **Let It Run**, written for SALT. As announced, Patreon members get a longer cut with a scene left out of the YouTube version. Episode 6 is announced without a date.
+
+## Episode 6: Her Side
+
+**Her Side** (December 17, about 12 minutes) steps back three years and tells the story from Aubrey's side: the last night of summer, what her mother did, three years in London and why she came home nearly engaged. It ends on the storm and the knock on the café door from Episode 5. An uncut extended version is on Patreon, and Episode 7 is announced as coming soon.
