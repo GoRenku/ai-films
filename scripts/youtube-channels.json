@@ -2129,6 +2129,33 @@
    "artists": [
     "kim-siwon"
    ]
+  },
+  {
+   "id": "UCMm21vAt3QIzTMTHgSVzGKw",
+   "title": "Astra Fleet",
+   "handle": "@astraalice",
+   "kind": "creator",
+   "artists": [
+    "robert-trusardi"
+   ]
+  },
+  {
+   "id": "UCaFb3Dk3Kpi-rgJYRiK5Nyw",
+   "title": "Killing Wonderland",
+   "handle": "@killingwonderland",
+   "kind": "creator",
+   "artists": [
+    "robert-trusardi"
+   ]
+  },
+  {
+   "id": "UC-T4YmTa2IZCFzy-fc7aVgQ",
+   "title": "Robert Trusardi",
+   "handle": "@roberttrusardi",
+   "kind": "creator",
+   "artists": [
+    "robert-trusardi"
+   ]
   }
  ],
  "excluded": [
