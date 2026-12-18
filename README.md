@@ -72,7 +72,7 @@ Every page is derived from the content collections; no section is hand-curated. 
 
 ## Analytics and privacy
 
-The site asks visitors before storing an analytics identifier. Until they answer, PostHog (EU) counts page views only, cookieless, with browser, device and location details removed and nothing stored in the browser. Yes visitors send page views, page-leave times and feature events with a browser identifier; No sends nothing at all. The footer's Analytics choice reopens the banner, and /privacy/ is the visitor-facing notice. The event list, consent states, UTM convention and PostHog configuration are documented in [Web analytics and attribution](https://github.com/GoRenku/studio/blob/main/docs/operations/web-analytics-and-attribution.md).
+The site asks visitors before storing an analytics identifier. Until they answer, PostHog (EU) counts page views only, cookieless, with browser, device and location details removed and nothing stored in the browser. Yes visitors send page views, page-leave times and feature events with a browser identifier; No sends nothing at all. The footer's Analytics choice reopens the banner, and /privacy/ is the visitor-facing notice. The event list, consent states, UTM convention and PostHog configuration are documented in [Web analytics and attribution](https://github.com/GoRenku/studio/blob/main/docs/operations/web-analytics-and-attribution.md). The **Latent Matinee** PostHog dashboard is defined in `scripts/analytics/publish-dashboard.mjs`; see [docs/analytics.md](docs/analytics.md) for how to publish it.
 
 ## Source and publication workflow
 

@@ -1,0 +1,2 @@
+# PostHog personal API key for scripts/analytics/publish-dashboard.mjs (docs/analytics.md)
+POSTHOG_PERSONAL_API_KEY=

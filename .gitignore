@@ -10,3 +10,6 @@ dist/
 
 # Local Claude Code settings (machine-specific permissions)
 .claude/settings.local.json
+
+# PostHog dashboard key (copy .publish.vars.example)
+.publish.vars

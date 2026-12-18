@@ -1,0 +1,317 @@
+#!/usr/bin/env node
+/**
+ * Creates or updates the "Latent Matinee" dashboard in PostHog
+ * (docs/analytics.md). Every chart is defined here, so running it again puts
+ * the dashboard back the way this file describes.
+ *
+ *   node scripts/analytics/publish-dashboard.mjs           runs each query, then publishes
+ *   node scripts/analytics/publish-dashboard.mjs --check   runs each query only
+ *
+ * Needs POSTHOG_PERSONAL_API_KEY in .publish.vars (or the environment): a
+ * personal API key limited to the PostHog project with Dashboard: Write,
+ * Insight: Write, Query: Read and Project: Read. Only Node built-ins;
+ * nothing to install.
+ */
+import { existsSync, readFileSync } from 'node:fs';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const APP = 'https://eu.posthog.com';
+const PROJECT_NAME = 'Renku Website';
+const DASHBOARD_NAME = 'Latent Matinee';
+const DASHBOARD_DESCRIPTION =
+  'latentmatinee.com: visits, films, artists and the homepage carousel. Managed by scripts/analytics/publish-dashboard.mjs in the ai-films repository; edits made here are overwritten.';
+const NOTE_HEAD = '## latentmatinee.com';
+const NOTE = `${NOTE_HEAD}\n\nVisits count everyone except visitors who chose No in the analytics banner, and are counted as sessions, because visitors who have not answered are new each day. Unique visitors are counted per day for the same reason. Carousel actions count only visitors who chose Yes. Local traffic is left out.`;
+
+/* ── chart builders ── */
+
+// Production only, and only this site's events in the shared project.
+const SITE = [
+  { key: '$host', value: ['latentmatinee.com'], operator: 'exact', type: 'event' },
+  { key: 'surface', value: ['matinee'], operator: 'exact', type: 'event' },
+];
+const SITE_SQL = `properties.$host = 'latentmatinee.com' AND properties.surface = 'matinee'`;
+
+const series = (event, { math = 'total', name = event, properties = [] } = {}) => ({
+  kind: 'EventsNode',
+  event,
+  name: event,
+  custom_name: name,
+  math,
+  properties,
+});
+
+const trends = (list, { interval = 'day', dateFrom = '-30d', display = 'ActionsLineGraph', breakdown } = {}) => ({
+  kind: 'InsightVizNode',
+  source: {
+    kind: 'TrendsQuery',
+    series: list,
+    interval,
+    dateRange: { date_from: dateFrom },
+    properties: SITE,
+    ...(breakdown ? { breakdownFilter: breakdown } : {}),
+    trendsFilter: { display, showLegend: true },
+  },
+});
+
+const table = (query) => ({ kind: 'DataVisualizationNode', source: { kind: 'HogQLQuery', query }, display: 'ActionsTable' });
+
+const visits = (name = 'Visits') => series('$pageview', { math: 'unique_session', name });
+
+// The kind of page, from its address (src/pages/).
+const PAGE_TYPE = `multiIf(
+  properties.$pathname = '/', 'home',
+  properties.$pathname LIKE '/films/%/episodes/%', 'episode',
+  properties.$pathname LIKE '/films/_%', 'film',
+  properties.$pathname LIKE '/films%', 'films index',
+  properties.$pathname LIKE '/artists/_%', 'artist',
+  properties.$pathname LIKE '/artists%', 'artists index',
+  properties.$pathname LIKE '/festivals/_%', 'festival',
+  properties.$pathname LIKE '/festivals%', 'festivals index',
+  properties.$pathname LIKE '/journal/_%', 'journal note',
+  properties.$pathname LIKE '/journal%', 'journal index',
+  properties.$pathname LIKE '/about%', 'about',
+  properties.$pathname LIKE '/privacy%', 'privacy',
+  'other')`;
+
+/* ── the charts, in dashboard order (12 columns) ── */
+
+const CHARTS = [
+  {
+    name: 'Latent Matinee visits by channel',
+    description: 'Visits to latentmatinee.com per week, split by where visitors came from.',
+    width: 8,
+    query: trends([visits()], {
+      interval: 'week',
+      dateFrom: '-90d',
+      display: 'ActionsBar',
+      breakdown: { breakdown: '$channel_type', breakdown_type: 'session' },
+    }),
+  },
+  {
+    name: 'Latent Matinee visits, last 30 days',
+    description: 'Sessions on latentmatinee.com, against the 30 days before.',
+    width: 4,
+    query: (() => {
+      const q = trends([visits()], { display: 'BoldNumber' });
+      q.source.compareFilter = { compare: true };
+      return q;
+    })(),
+  },
+  {
+    name: 'Latent Matinee unique visitors per day',
+    description:
+      'Different browsers that visited each day, last 30 days. A visitor who has not answered the banner gets a new code every day, so add up days with care; one who clicks Yes is counted once.',
+    width: 12,
+    query: trends([series('$pageview', { math: 'dau', name: 'Unique visitors' })], { display: 'ActionsLineGraph' }),
+  },
+  {
+    name: 'Latent Matinee visits by page type',
+    description: 'Visits in the last 30 days that opened each kind of page: home, film, episode, artist, festival, journal and their indexes.',
+    width: 6,
+    height: 6,
+    query: table(`
+      SELECT ${PAGE_TYPE} AS page_type, uniq($session_id) AS visits, count() AS page_views
+      FROM events
+      WHERE event = '$pageview' AND ${SITE_SQL} AND timestamp >= now() - INTERVAL 30 DAY
+      GROUP BY page_type
+      ORDER BY visits DESC`),
+  },
+  {
+    name: 'Where Latent Matinee visitors come from',
+    description: 'Visits in the last 30 days by referring website. $direct means no referrer.',
+    width: 6,
+    height: 6,
+    query: table(`
+      SELECT coalesce(properties.$referring_domain, '$direct') AS referrer, uniq($session_id) AS visits
+      FROM events
+      WHERE event = '$pageview' AND ${SITE_SQL} AND timestamp >= now() - INTERVAL 30 DAY
+      GROUP BY referrer
+      ORDER BY visits DESC
+      LIMIT 25`),
+  },
+  {
+    name: 'Top films',
+    description: 'Films opened in the last 30 days: visits to the film page, to its episode pages, and to either.',
+    width: 6,
+    height: 7,
+    query: table(`
+      SELECT extract(properties.$pathname, '^/films/([^/]+)') AS film,
+        uniq($session_id) AS visits,
+        uniqIf($session_id, properties.$pathname NOT LIKE '/films/%/episodes/%') AS film_page,
+        uniqIf($session_id, properties.$pathname LIKE '/films/%/episodes/%') AS episodes
+      FROM events
+      WHERE event = '$pageview' AND ${SITE_SQL} AND properties.$pathname LIKE '/films/_%'
+        AND timestamp >= now() - INTERVAL 30 DAY
+      GROUP BY film
+      ORDER BY visits DESC
+      LIMIT 50`),
+  },
+  {
+    name: 'Top artists',
+    description: 'Artist pages opened in the last 30 days.',
+    width: 6,
+    height: 7,
+    query: table(`
+      SELECT extract(properties.$pathname, '^/artists/([^/]+)') AS artist, uniq($session_id) AS visits
+      FROM events
+      WHERE event = '$pageview' AND ${SITE_SQL} AND properties.$pathname LIKE '/artists/_%'
+        AND timestamp >= now() - INTERVAL 30 DAY
+      GROUP BY artist
+      ORDER BY visits DESC
+      LIMIT 50`),
+  },
+  {
+    name: 'Featured carousel actions per week',
+    description:
+      'Homepage carousel impressions, tab choices, details clicks and watch clicks, each counted once per work per page visit. Visitors who chose Yes only.',
+    width: 12,
+    query: trends([series('matinee_feature_interaction', { name: 'Carousel actions' })], {
+      interval: 'week',
+      dateFrom: '-90d',
+      display: 'ActionsBar',
+      breakdown: { breakdown: 'action', breakdown_type: 'event' },
+    }),
+  },
+  {
+    name: 'Featured works engagement (28 days)',
+    description:
+      'Per featured work and slate start date: impressions and the share that led to a watch or details click. Under 50 impressions is directional only. Visitors who chose Yes only. scripts/featured-engagement.mjs runs the same count for the homepage review.',
+    width: 12,
+    height: 6,
+    query: table(`
+      SELECT
+        properties.film_slug AS work,
+        properties.feature_since AS featured_since,
+        any(properties.format) AS format,
+        any(properties.watch_mode) AS watch_mode,
+        min(toInt(properties.slot)) AS best_slot,
+        countIf(properties.action = 'impression') AS impressions,
+        countIf(properties.action = 'select') AS tab_choices,
+        countIf(properties.action = 'details') AS details_clicks,
+        countIf(properties.action = 'watch') AS watch_clicks,
+        round(100 * watch_clicks / nullIf(impressions, 0), 1) AS watch_pct,
+        round(100 * details_clicks / nullIf(impressions, 0), 1) AS details_pct
+      FROM events
+      WHERE event = 'matinee_feature_interaction' AND ${SITE_SQL}
+        AND timestamp >= now() - INTERVAL 28 DAY
+      GROUP BY work, featured_since
+      ORDER BY featured_since DESC, impressions DESC`),
+  },
+];
+
+/* ── publishing ── */
+
+const root = join(dirname(fileURLToPath(import.meta.url)), '../..');
+
+function apiKey() {
+  const path = join(root, '.publish.vars');
+  const line =
+    existsSync(path) && readFileSync(path, 'utf8').split('\n').find((l) => /^\s*POSTHOG_PERSONAL_API_KEY\s*=/.test(l));
+  const fromFile = line ? line.split('=').slice(1).join('=').trim().replace(/^["']|["']$/g, '') : '';
+  const key = fromFile || process.env.POSTHOG_PERSONAL_API_KEY;
+  if (!key) throw new Error('POSTHOG_PERSONAL_API_KEY is not set in .publish.vars (see docs/analytics.md).');
+  return key;
+}
+
+function client(key) {
+  return async function request(method, path, body) {
+    const res = await fetch(new URL(path, APP), {
+      method,
+      redirect: 'error',
+      headers: { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' },
+      ...(body ? { body: JSON.stringify(body) } : {}),
+      signal: AbortSignal.timeout(30000),
+    });
+    const text = await res.text();
+    if (!res.ok) {
+      const hint =
+        res.status === 401 || res.status === 403
+          ? ' Give the key Dashboard: Write, Insight: Write, Query: Read and Project: Read.'
+          : '';
+      throw new Error(`PostHog ${method} ${path} answered HTTP ${res.status}: ${text.replaceAll(key, '[key]').slice(0, 300)}${hint}`);
+    }
+    return text ? JSON.parse(text) : null;
+  };
+}
+
+/** Lays the charts out left to right in rows of 12 columns, under the note. */
+function layouts() {
+  let x = 0;
+  let y = 2;
+  let row = 0;
+  return CHARTS.map((chart) => {
+    const h = chart.height ?? 5;
+    if (x + chart.width > 12) {
+      y += row;
+      x = 0;
+      row = 0;
+    }
+    const layout = { x, y, w: chart.width, h };
+    x += chart.width;
+    row = Math.max(row, h);
+    return layout;
+  });
+}
+
+async function main() {
+  const args = process.argv.slice(2);
+  if (args.some((a) => a !== '--check')) throw new Error('Usage: node scripts/analytics/publish-dashboard.mjs [--check]');
+  const api = client(apiKey());
+  const project = await api('GET', '/api/projects/@current/');
+  if (project.name !== PROJECT_NAME) throw new Error(`The key's project is "${project.name}", not "${PROJECT_NAME}".`);
+  const base = `/api/projects/${project.id}`;
+
+  // Every query first, so a broken chart stops the run before the dashboard changes.
+  const failures = [];
+  for (const chart of CHARTS) {
+    try {
+      const result = await api('POST', `${base}/query/`, { query: chart.query.source });
+      console.log(`Checked "${chart.name}": ${result.results?.length ?? 0} rows.`);
+    } catch (e) {
+      failures.push(`"${chart.name}": ${e.message}`);
+    }
+  }
+  if (failures.length) throw new Error(`${failures.length} chart queries failed:\n${failures.join('\n')}`);
+  if (args.includes('--check')) return;
+
+  const all = await api('GET', `${base}/dashboards/?limit=200`);
+  const found = all.results.find((d) => d.name === DASHBOARD_NAME && !d.deleted);
+  const dashboard = found
+    ? await api('PATCH', `${base}/dashboards/${found.id}/`, { description: DASHBOARD_DESCRIPTION })
+    : await api('POST', `${base}/dashboards/`, { name: DASHBOARD_NAME, description: DASHBOARD_DESCRIPTION });
+  const path = `${base}/dashboards/${dashboard.id}/`;
+  const tiles = () => api('GET', path).then((d) => d.tiles.filter((t) => !t.deleted));
+
+  let current = await tiles();
+  for (const chart of CHARTS) {
+    const insight = { name: chart.name, description: chart.description, query: chart.query };
+    const tile = current.find((t) => t.insight?.name === chart.name);
+    if (tile) await api('PATCH', `${base}/insights/${tile.insight.id}/`, insight);
+    else await api('POST', `${base}/insights/`, { ...insight, dashboards: [dashboard.id] });
+  }
+  const note = current.find((t) => t.text?.body?.startsWith(NOTE_HEAD));
+  await api('PATCH', path, {
+    tiles: [note ? { id: note.id, text: { id: note.text.id, body: NOTE } } : { text: { body: NOTE } }],
+  });
+
+  current = await tiles();
+  const planned = layouts();
+  const positions = current.map((t, i) => {
+    const at = CHARTS.findIndex((c) => c.name === t.insight?.name);
+    const layout = t.text?.body?.startsWith(NOTE_HEAD)
+      ? { x: 0, y: 0, w: 12, h: 2 }
+      : at >= 0
+        ? planned[at]
+        : { x: 0, y: 100 + i * 5, w: 6, h: 5 };
+    return { id: t.id, layouts: { sm: layout, xs: { x: 0, y: layout.y, w: 1, h: layout.h } } };
+  });
+  await api('PATCH', path, { tiles: positions });
+  console.log(`Published "${DASHBOARD_NAME}" with ${CHARTS.length} charts: ${APP}/project/${project.id}/dashboard/${dashboard.id}`);
+}
+
+main().catch((e) => {
+  console.error(`[analytics-dashboard] ${e.message}`);
+  process.exitCode = 1;
+});
