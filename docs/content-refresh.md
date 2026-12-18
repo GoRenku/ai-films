@@ -68,7 +68,7 @@ Prefer the highest-quality playable source, because the site embeds YouTube full
 4. An official platform project page or screening room (Higgsfield, CLOWD/Rad, festival players).
 5. An X post, only when nothing above exists.
 
-Verify a YouTube link with `scripts/youtube.mjs video` before using it (see the runbook): public or unlisted, embeddable, the full work rather than a trailer, teaser, excerpt or Short, and the right uploader. When a better source is found for an existing record, switch `watchUrl` (and the episode `watchUrl`) and keep the earlier link in `sources`. A link that `youtube.mjs audit` reports as deleted or private loses its Watch now status until a working official release is found; an embedding-disabled link stays playable but should be replaced when an embeddable official upload exists.
+Verify a YouTube link with `scripts/youtube.mjs video` before using it (see the runbook): public or unlisted, embeddable, the full work rather than a trailer, teaser, excerpt or Short, and the right uploader. A film or feature with more than one official trailer lists them in `trailers`, newest first, each with its own `watchUrl` and credited artwork; the film's `watchUrl` and image follow the newest trailer, and earlier trailers stay in the list rather than only in `sources`. When a better source is found for an existing record, switch `watchUrl` (and the episode `watchUrl`) and keep the earlier link in `sources`. A link that `youtube.mjs audit` reports as deleted or private loses its Watch now status until a working official release is found; an embedding-disabled link stays playable but should be replaced when an embeddable official upload exists.
 
 ## Journal references and visual verification
 

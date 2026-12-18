@@ -219,6 +219,45 @@ const seriesData = isSeries && {
     </section>
   )}
 
+  {d.trailers.length > 0 && (
+    <section class="episodes trailers" id="trailers" aria-labelledby="trailers-heading" data-reveal>
+      <div class="section-head">
+        <h2 id="trailers-heading">Trailers</h2>
+        <p>{d.trailers.length === 1 ? '1 trailer' : `${d.trailers.length} trailers · newest first`}</p>
+      </div>
+      <ol class="ep-list">
+        {d.trailers.map((t) => {
+          const play = embedOf(t.watchUrl);
+          const body = (
+            <>
+              <span class:list={['ep-thumb', !t.image && 'is-blank']} style={!t.image && d.image ? `--img:url('${d.image}')` : undefined}>
+                {t.image ? <img src={t.image} alt="" loading="lazy" decoding="async" width="320" height="180" /> : <span class="ep-thumb-label">Trailer</span>}
+                {play && <span class="ep-thumb-play" aria-hidden="true"><PlayIcon /></span>}
+              </span>
+              <span class="ep-copy">
+                <span class="ep-title">{t.title}</span>
+              </span>
+              <span class="ep-meta">
+                {minutes(t.runtimeMinutes) && <span>{minutes(t.runtimeMinutes)}</span>}
+                {t.releasedOn && <time datetime={t.releasedOn}>{displayDate(t.releasedOn)}</time>}
+                <span class="ep-how is-live">{play ? `Plays here · ${play.provider}` : `Watch on ${hostOf(t.watchUrl)} ↗`}</span>
+              </span>
+            </>
+          );
+          return (
+            <li class="ep-row">
+              {play ? (
+                <a class="ep-link" href={t.watchUrl} data-play={play.src} data-title={t.title} data-source={t.watchUrl}>{body}</a>
+              ) : (
+                <a class="ep-link" href={t.watchUrl} rel="noopener noreferrer">{body}</a>
+              )}
+            </li>
+          );
+        })}
+      </ol>
+    </section>
+  )}
+
   <div class="film-body">
     <article class="prose" data-reveal>
       <Content />

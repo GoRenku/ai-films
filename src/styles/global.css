@@ -585,6 +585,7 @@ a.ep-link:hover .ep-title { color: var(--accent); }
 .ep-source { position: absolute; right: 14px; bottom: 12px; font-size: 12px; color: var(--accent); }
 .ep-source:hover { text-decoration: underline; text-underline-offset: 3px; }
 .ep-row.is-announced .ep-meta { padding-bottom: 18px; }
+.trailers .ep-link { grid-template-columns: 200px minmax(0, 1fr) auto; }
 
 /* ---------- Responsive ---------- */
 /* ---------- Festivals ---------- */
@@ -734,6 +735,7 @@ html:not(.js) .edition-panel + .edition-panel { margin-top: 72px; }
   .ep-title { font-size: 18px; }
   .ep-synopsis { font-size: 13.5px; }
   .ep-row.is-announced .ep-meta { padding-bottom: 0; }
+  .trailers .ep-link { grid-template-columns: 112px minmax(0, 1fr); }
   .ep-source { position: static; display: block; padding: 0 4px 12px 130px; }
   .ep-bar { padding: 12px; }
   .ep-step { width: 100%; }

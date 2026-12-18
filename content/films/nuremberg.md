@@ -37,6 +37,23 @@ sources:
     url: "https://x.com/tupacabra/status/2132892771518472621"
   - label: "Hans Glaser’s 1561 broadsheet, Zurich Central Library"
     url: "https://www.e-manuscripta.ch/zuzneb/content/titleinfo/2723852"
+trailers:
+  - title: "NUREMBERG 1561 — Official Trailer"
+    releasedOn: "2026-12-18"
+    runtimeMinutes: 1.92
+    watchUrl: "https://x.com/tupacabra/status/2133940360371966314"
+    image: "/media/nuremberg-1561-trailer.jpg"
+    imageAlt: "A man with slicked dark hair and a moustache, in a black overcoat, feeds pigeons by a still pool in front of a white palace"
+    imageCredit: "TUPACABRA · NUREMBERG 1561 official trailer · X video poster"
+    imageSource: "https://x.com/tupacabra/status/2133940360371966314"
+  - title: "NUREMBERG — Official Trailer"
+    releasedOn: "2026-11-13"
+    runtimeMinutes: 1.45
+    watchUrl: "https://www.youtube.com/watch?v=Xeto4CMwvzA"
+    image: "/media/nuremberg-trailer.jpg"
+    imageAlt: "Armored figures watch glowing projectiles cross the sky over a ruined city in the Nuremberg trailer"
+    imageCredit: "TUPACABRA · trailer artwork via AI Film History"
+    imageSource: "https://aifilmhistory.org/entry/nuremberg-official-trailer"
 production:
   - label: "New trailer"
     detail: "TUPACABRA released a second official trailer, NUREMBERG 1561, on December 18, 2026, and says it was made with Venice."

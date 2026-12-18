@@ -786,3 +786,7 @@ Added Joss Monzoni's 2D animated short [SNIPERS](content/films/snipers.md) (Meta
 ## December 18, 2026 — a new trailer for Nuremberg 1561
 
 [Nuremberg](content/films/nuremberg.md) now plays TUPACABRA's second official trailer, NUREMBERG 1561 (1:55, X, December 18, made with Venice), with its 1924 px video poster as the artwork; the first trailer and its YouTube upload stay in the sources. His [artist page](content/artists/tupacabra.md) gains a dated section and his YouTube channel, which joins the YouTube registry. Journal: A new trailer for Nuremberg 1561 (one work, one artist).
+
+## December 18, 2026 — trailers list on film pages
+
+Film records can now list their official trailers in a `trailers` field (newest first, each with its own link and credited artwork), shown as a Trailers list under the film's header; YouTube trailers play in the site's player and others open at their source. [Nuremberg](content/films/nuremberg.md) lists both TUPACABRA trailers: NUREMBERG 1561 (X, December 18) and the first official trailer (his YouTube upload, November 13), with its original artwork restored. The rule is documented under Watch links in docs/content-refresh.md.

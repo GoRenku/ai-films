@@ -67,6 +67,19 @@ const episode = z
   .refine((e) => e.status !== "Watch now" || Boolean(e.watchUrl), "Watch now needs a watch link")
   .refine((e) => e.status !== "Coming soon" || !e.watchUrl, "Announced episodes are not playable; cite the announcement as source")
   .refine((e) => !e.image || Boolean(e.imageAlt && e.imageCredit && e.imageSource), "Artwork requires alt text, credit and source");
+// Official trailers for a film, newest first. Each plays from its own link, with its own credited artwork.
+const trailer = z
+  .object({
+    title: z.string(),
+    releasedOn: date.optional(),
+    runtimeMinutes: z.number().positive().optional(),
+    watchUrl: url,
+    image: z.string().optional(),
+    imageAlt: z.string().optional(),
+    imageCredit: z.string().optional(),
+    imageSource: url.optional(),
+  })
+  .refine((t) => !t.image || Boolean(t.imageAlt && t.imageCredit && t.imageSource), "Artwork requires alt text, credit and source");
 const films = defineCollection({
   loader: glob({ pattern: "**/*.md", base: "./content/films" }),
   schema: z
@@ -95,6 +108,7 @@ const films = defineCollection({
       // Series only: Episode, Chapter or Part, as the maker names them.
       episodeNoun: z.enum(["Episode", "Chapter", "Part"]).default("Episode"),
       episodes: z.array(episode).default([]),
+      trailers: z.array(trailer).default([]),
     })
     .refine(
       (v) => !v.image || Boolean(v.imageAlt && v.imageCredit && v.imageSource),
