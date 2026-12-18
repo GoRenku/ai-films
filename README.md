@@ -778,3 +778,7 @@ Added Robert Trusardi's space action series [Astra Fleet](content/films/astra-fl
 ## December 18, 2026 — SNIPERS, LIFE, The Crossing and new episodes
 
 Added Joss Monzoni's 2D animated short [SNIPERS](content/films/snipers.md) (Meta Muse Video 2, X release; poster from the X video), Jenny Krakovsky's [LIFE](content/films/life-jenny-krakovsky.md), Giulio Fulchignoni's [The Crossing](content/films/the-crossing-giulio-fulchignoni.md) and Mike J Mitch's [Grandma Got Run Over by a Reindeer: The Movie](content/films/grandma-got-run-over-by-a-reindeer-the-movie.md), each with a dated note on the artist page. New episodes: [SALT](content/films/salt.md) Episode 6, Her Side, and [Before September Rain Forgets Us](content/films/before-september-rain-forgets-us.md) Episode 2, The Man from Brest. Merged a duplicated Gyeonggi Content Agency entry in the YouTube channel registry that stopped the sweep. Journal: Foxes in the snow and a film about life (six works, six artists). Homepage: LIFE leads; Cyclone Idai leaves the slate.
+
+## December 18, 2026 — SNIPERS leads the homepage
+
+[SNIPERS](content/films/snipers.md) by Joss Monzoni moves to the front of the homepage carousel at the editor's request; LIFE moves to slot two and Before the Show leaves the slate after three days. The slide plays the X release, as the film is not on YouTube yet.
