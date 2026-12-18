@@ -782,3 +782,7 @@ Added Joss Monzoni's 2D animated short [SNIPERS](content/films/snipers.md) (Meta
 ## December 18, 2026 — SNIPERS leads the homepage
 
 [SNIPERS](content/films/snipers.md) by Joss Monzoni moves to the front of the homepage carousel at the editor's request; LIFE moves to slot two and Before the Show leaves the slate after three days. The slide plays the X release, as the film is not on YouTube yet.
+
+## December 18, 2026 — a new trailer for Nuremberg 1561
+
+[Nuremberg](content/films/nuremberg.md) now plays TUPACABRA's second official trailer, NUREMBERG 1561 (1:55, X, December 18, made with Venice), with its 1924 px video poster as the artwork; the first trailer and its YouTube upload stay in the sources. His [artist page](content/artists/tupacabra.md) gains a dated section and his YouTube channel, which joins the YouTube registry. Journal: A new trailer for Nuremberg 1561 (one work, one artist).

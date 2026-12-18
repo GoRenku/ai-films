@@ -7,16 +7,24 @@ format: "Feature"
 genre: "Sci-fi"
 status: "Coming soon"
 discoveredAt: "2026-11-14"
-lastVerifiedAt: "2026-12-16"
-image: "/media/nuremberg-trailer.jpg"
-imageAlt: "Armored figures watch glowing projectiles cross the sky over a ruined city in the Nuremberg trailer"
-imageCredit: "TUPACABRA · trailer artwork via AI Film History"
-imageSource: "https://aifilmhistory.org/entry/nuremberg-official-trailer"
-watchUrl: "https://x.com/tupacabra/status/2121357879341166683"
-watchLabel: "Watch the trailer on X"
+lastVerifiedAt: "2026-12-18"
+image: "/media/nuremberg-1561-trailer.jpg"
+imageAlt: "A man with slicked dark hair and a moustache, in a black overcoat, feeds pigeons by a still pool in front of a white palace, while a bearded man in a bowler hat looks away behind him"
+imageCredit: "TUPACABRA · NUREMBERG 1561 official trailer · X video poster"
+imageSource: "https://x.com/tupacabra/status/2133940360371966314"
+watchUrl: "https://x.com/tupacabra/status/2133940360371966314"
+watchLabel: "Watch the new trailer on X"
 sources:
-  - label: "TUPACABRA’s official trailer"
+  - label: "NUREMBERG 1561 — new official trailer (X, December 18, 2026)"
+    url: "https://x.com/tupacabra/status/2133940360371966314"
+  - label: "TUPACABRA: new trailer made with Venice"
+    url: "https://x.com/tupacabra/status/2133946317949038712"
+  - label: "New trailer teaser on YouTube"
+    url: "https://www.youtube.com/watch?v=3QzfKXRBDeM"
+  - label: "TUPACABRA’s first official trailer (X, November 13, 2026)"
     url: "https://x.com/tupacabra/status/2121357879341166683"
+  - label: "First official trailer on TUPACABRA’s YouTube channel"
+    url: "https://www.youtube.com/watch?v=Xeto4CMwvzA"
   - label: "Caeraa’s feature production update"
     url: "https://x.com/AirballerJ/status/2121562990042570860"
   - label: "Trailer coverage and artwork"
@@ -30,11 +38,14 @@ sources:
   - label: "Hans Glaser’s 1561 broadsheet, Zurich Central Library"
     url: "https://www.e-manuscripta.ch/zuzneb/content/titleinfo/2723852"
 production:
+  - label: "New trailer"
+    detail: "TUPACABRA released a second official trailer, NUREMBERG 1561, on December 18, 2026, and says it was made with Venice."
+    source: "https://x.com/tupacabra/status/2133946317949038712"
   - label: "Trailer video generation"
-    detail: "TUPACABRA names Venice for video generation on the trailer. He does not name the underlying model or the feature’s production tools."
+    detail: "TUPACABRA names Venice for video generation on the first trailer. He does not name the underlying model or the feature’s production tools."
     source: "https://x.com/tupacabra/status/2121391507659948056"
-  - label: "Trailer made solo"
-    detail: "TUPACABRA says he made the trailer by himself in his office."
+  - label: "First trailer made solo"
+    detail: "TUPACABRA says he made the first trailer by himself in his office."
     source: "https://x.com/tupacabra/status/2132892771518472621"
   - label: "Feature in production"
     detail: "Caeraa reports a target of late 2027 and an estimated runtime of about 135 minutes. No firm release date, final runtime, distributor or full crew has been announced."
@@ -43,13 +54,17 @@ production:
 
 ## About the film
 
-TUPACABRA's trailer opens with a historical reference point: a broadsheet by Hans Glaser describing strange forms over Nuremberg on April 14, 1561. It carries the idea of a battle in the sky across centuries, setting armored witnesses beside wartime laboratories and fleets emerging from ice, so that each change of period gives the same mystery new stakes as the technology around it changes.
+TUPACABRA's first trailer opens with a historical reference point: a broadsheet by Hans Glaser describing strange forms over Nuremberg on April 14, 1561. It carries the idea of a battle in the sky across centuries, setting armored witnesses beside wartime laboratories and fleets emerging from ice, so that each change of period gives the same mystery new stakes as the technology around it changes.
 
-Caeraa says a feature is in production and gives late 2027 and roughly two hours and fifteen minutes as targets. For now the public video is the trailer, which AI Film History reports drew eight million views on X within a day of its release.
+Caeraa says a feature is in production and gives late 2027 and roughly two hours and fifteen minutes as targets. AI Film History reports that the first trailer drew eight million views on X within a day of its release.
+
+## December 18 — a new trailer
+
+TUPACABRA released a second official trailer, **[NUREMBERG 1561](https://x.com/tupacabra/status/2133940360371966314)**, on December 18. It runs just under two minutes, a little longer than the first, and comes under the title he now uses for the film. He teased it the day before on X and on [YouTube](https://www.youtube.com/watch?v=3QzfKXRBDeM). Its poster frame moves to a different era: a man in a black overcoat feeds pigeons beside a still pool in front of a white palace. The [first trailer](https://www.youtube.com/watch?v=Xeto4CMwvzA) is on his YouTube channel.
 
 ## How it was made
 
-TUPACABRA names Venice for video generation on the trailer, without naming the underlying model. On December 15 he added that he made the trailer by himself, in his office. The feature's tools, director and crew have not been announced.
+TUPACABRA says the new trailer was made with Venice, which he also named for video generation on the first, without naming the underlying model. On December 15 he added that he made the first trailer by himself, in his office. The feature's tools, director and crew have not been announced.
 
 ## From the same world: TEMPLES
 
