@@ -22,7 +22,7 @@ const DASHBOARD_NAME = 'Latent Matinee';
 const DASHBOARD_DESCRIPTION =
   'latentmatinee.com: visits, films, artists and the homepage carousel. Managed by scripts/analytics/publish-dashboard.mjs in the ai-films repository; edits made here are overwritten.';
 const NOTE_HEAD = '## latentmatinee.com';
-const NOTE = `${NOTE_HEAD}\n\nVisits count everyone except visitors who chose No in the analytics banner, and are counted as sessions, because visitors who have not answered are new each day. Unique visitors are counted per day for the same reason. Carousel actions count only visitors who chose Yes. Local traffic is left out.`;
+const NOTE = `${NOTE_HEAD}\n\nVisits count everyone except visitors who chose No in the analytics banner, and are counted as sessions, because visitors who have not answered are new each day. Unique visitors are counted per day for the same reason. Visit charts leave out an automated browser that reads new pages in bursts; the automated visits chart shows how many. Plays, links and carousel actions count only visitors who chose Yes. Local traffic is left out.`;
 
 /* ── chart builders ── */
 
@@ -33,6 +33,28 @@ const SITE = [
 ];
 const SITE_SQL = `properties.$host = 'latentmatinee.com' AND properties.surface = 'matinee'`;
 
+// An undeclared automated browser has read new pages in tight bursts since
+// December 2026 (docs/analytics.md, "Automated visits"). Before a banner answer
+// PostHog keeps no browser or network details, so it is recognised by how it
+// visits: a one-page visit with no referrer or tag, from a visitor who has not
+// answered, that starts within two minutes of at least four others like it.
+const BURST_WINDOW_SECONDS = 120;
+const BURST_MIN_VISITS = 5;
+const ONE_PAGE_DIRECT = `
+  SELECT $session_id AS sid, toUnixTimestamp(min(timestamp)) AS t0
+  FROM events
+  WHERE event = '$pageview' AND ${SITE_SQL} AND timestamp >= now() - INTERVAL 100 DAY
+  GROUP BY sid
+  HAVING count() = 1
+    AND any(properties.$cookieless_mode) = true
+    AND coalesce(nullIf(any(properties.$referring_domain), ''), '$direct') = '$direct'
+    AND empty(coalesce(any(properties.utm_source), ''))`;
+const AUTOMATED_SESSIONS = `
+  SELECT d.sid FROM (${ONE_PAGE_DIRECT}) AS d
+  WHERE arrayCount(x -> abs(x - d.t0) <= ${BURST_WINDOW_SECONDS}, (SELECT groupArray(t0) FROM (${ONE_PAGE_DIRECT}))) >= ${BURST_MIN_VISITS}`;
+const HUMAN_SQL = `$session_id NOT IN (${AUTOMATED_SESSIONS})`;
+const HUMAN = { type: 'hogql', key: HUMAN_SQL };
+
 const series = (event, { math = 'total', name = event, properties = [] } = {}) => ({
   kind: 'EventsNode',
   event,
@@ -42,14 +64,14 @@ const series = (event, { math = 'total', name = event, properties = [] } = {}) =
   properties,
 });
 
-const trends = (list, { interval = 'day', dateFrom = '-30d', display = 'ActionsLineGraph', breakdown } = {}) => ({
+const trends = (list, { interval = 'day', dateFrom = '-30d', display = 'ActionsLineGraph', breakdown, filters = [] } = {}) => ({
   kind: 'InsightVizNode',
   source: {
     kind: 'TrendsQuery',
     series: list,
     interval,
     dateRange: { date_from: dateFrom },
-    properties: SITE,
+    properties: [...SITE, ...filters],
     ...(breakdown ? { breakdownFilter: breakdown } : {}),
     trendsFilter: { display, showLegend: true },
   },
@@ -88,6 +110,7 @@ const CHARTS = [
       dateFrom: '-90d',
       display: 'ActionsBar',
       breakdown: { breakdown: '$channel_type', breakdown_type: 'session' },
+      filters: [HUMAN],
     }),
   },
   {
@@ -95,7 +118,7 @@ const CHARTS = [
     description: 'Sessions on latentmatinee.com, against the 30 days before.',
     width: 4,
     query: (() => {
-      const q = trends([visits()], { display: 'BoldNumber' });
+      const q = trends([visits()], { display: 'BoldNumber', filters: [HUMAN] });
       q.source.compareFilter = { compare: true };
       return q;
     })(),
@@ -104,8 +127,20 @@ const CHARTS = [
     name: 'Latent Matinee unique visitors per day',
     description:
       'Different browsers that visited each day, last 30 days. A visitor who has not answered the banner gets a new code every day, so add up days with care; one who clicks Yes is counted once.',
-    width: 12,
-    query: trends([series('$pageview', { math: 'dau', name: 'Unique visitors' })], { display: 'ActionsLineGraph' }),
+    width: 8,
+    query: trends([series('$pageview', { math: 'dau', name: 'Unique visitors' })], { display: 'ActionsLineGraph', filters: [HUMAN] }),
+  },
+  {
+    name: 'Latent Matinee automated visits left out',
+    description:
+      'Visits per week that the charts above and below leave out as automated: one-page visits with no referrer or tag, from visitors who have not answered the banner, arriving in bursts of five or more within two minutes. See docs/analytics.md.',
+    width: 4,
+    query: trends([visits('Automated visits')], {
+      interval: 'week',
+      dateFrom: '-90d',
+      display: 'ActionsBar',
+      filters: [{ type: 'hogql', key: `$session_id IN (${AUTOMATED_SESSIONS})` }],
+    }),
   },
   {
     name: 'Latent Matinee visits by page type',
@@ -115,7 +150,7 @@ const CHARTS = [
     query: table(`
       SELECT ${PAGE_TYPE} AS page_type, uniq($session_id) AS visits, count() AS page_views
       FROM events
-      WHERE event = '$pageview' AND ${SITE_SQL} AND timestamp >= now() - INTERVAL 30 DAY
+      WHERE event = '$pageview' AND ${SITE_SQL} AND timestamp >= now() - INTERVAL 30 DAY AND ${HUMAN_SQL}
       GROUP BY page_type
       ORDER BY visits DESC`),
   },
@@ -129,7 +164,7 @@ const CHARTS = [
           concat('utm: ', properties.utm_source), coalesce(properties.$referring_domain, '$direct')) AS referrer,
         uniq($session_id) AS visits
       FROM events
-      WHERE event = '$pageview' AND ${SITE_SQL} AND timestamp >= now() - INTERVAL 30 DAY
+      WHERE event = '$pageview' AND ${SITE_SQL} AND timestamp >= now() - INTERVAL 30 DAY AND ${HUMAN_SQL}
       GROUP BY referrer
       ORDER BY visits DESC
       LIMIT 25`),
@@ -146,7 +181,7 @@ const CHARTS = [
         uniqIf($session_id, properties.$pathname LIKE '/films/%/episodes/%') AS episodes
       FROM events
       WHERE event = '$pageview' AND ${SITE_SQL} AND properties.$pathname LIKE '/films/_%'
-        AND timestamp >= now() - INTERVAL 30 DAY
+        AND timestamp >= now() - INTERVAL 30 DAY AND ${HUMAN_SQL}
       GROUP BY film
       ORDER BY visits DESC
       LIMIT 50`),
@@ -160,7 +195,7 @@ const CHARTS = [
       SELECT extract(properties.$pathname, '^/artists/([^/]+)') AS artist, uniq($session_id) AS visits
       FROM events
       WHERE event = '$pageview' AND ${SITE_SQL} AND properties.$pathname LIKE '/artists/_%'
-        AND timestamp >= now() - INTERVAL 30 DAY
+        AND timestamp >= now() - INTERVAL 30 DAY AND ${HUMAN_SQL}
       GROUP BY artist
       ORDER BY visits DESC
       LIMIT 50`),
