@@ -82,6 +82,16 @@ const nav = [
       addEventListener('scroll', onScroll, { passive: true });
       onScroll();
 
+      // On phones the main nav scrolls sideways: fade whichever edge has more links past it.
+      const mainNav = header.querySelector<HTMLElement>('nav')!;
+      const markNavEdges = () => {
+        const end = mainNav.scrollWidth - mainNav.clientWidth;
+        mainNav.classList.toggle('more-left', mainNav.scrollLeft > 2);
+        mainNav.classList.toggle('more-right', mainNav.scrollLeft < end - 2);
+      };
+      mainNav.addEventListener('scroll', markNavEdges, { passive: true });
+      new ResizeObserver(markNavEdges).observe(mainNav);
+
       // Shared-element page transition: the clicked still morphs into the next page's hero media.
       addEventListener('click', (e) => {
         const link = (e.target as Element).closest<HTMLAnchorElement>('a[data-morph]');
