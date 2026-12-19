@@ -14,10 +14,12 @@ imageAlt: "A battered white and red mecha marked GATO stands beside an armoured 
 imageCredit: "Sho AI Studio · original YouTube release artwork"
 imageSource: "https://www.youtube.com/watch?v=uqBx-NrDBAQ"
 discoveredAt: "2026-12-05"
-lastVerifiedAt: "2026-12-05"
+lastVerifiedAt: "2026-12-19"
 sources:
   - label: "Part 1, The Beginning — original release, synopsis and method"
     url: "https://www.youtube.com/watch?v=uqBx-NrDBAQ"
+  - label: "Part 2, Trust Is Hard To Come — original release and synopsis"
+    url: "https://www.youtube.com/watch?v=D0Dg14XKHT4"
   - label: "Original studio channel"
     url: "https://www.youtube.com/@shoAIStudio"
 production:
@@ -35,6 +37,14 @@ episodes:
     status: "Watch now"
     watchUrl: "https://www.youtube.com/watch?v=uqBx-NrDBAQ"
     source: "https://www.youtube.com/watch?v=uqBx-NrDBAQ"
+  - number: 2
+    title: "Trust Is Hard To Come"
+    releasedOn: "2026-12-19"
+    runtimeMinutes: 20.18
+    status: "Watch now"
+    watchUrl: "https://www.youtube.com/watch?v=D0Dg14XKHT4"
+    source: "https://www.youtube.com/watch?v=D0Dg14XKHT4"
+    addedAt: "2026-12-19"
 ---
 
 ## About the series
@@ -42,6 +52,10 @@ episodes:
 In 2050 a meteor struck the Earth and left its cities in ruins. In the years since, giant creatures called MUTOs have roamed what is left. Sixteen-year-old Sho pilots Gato, the guardian mecha his father left behind, and crosses the wasteland with Rina and Yasa aboard the Nomad Carrier, taking MUTO bounties to keep the crew going. When a new bounty matches a creature from his parents' past, the hunt becomes personal.
 
 Age Of Wonder, billed as the Monster War series, is [Sho AI Studio](/artists/sho-ai-studio/)'s new original after the two [ATLAS](/films/atlas/) seasons. Part 1, The Beginning, runs just under 25 minutes.
+
+## December 19 — Part 2, Trust Is Hard To Come
+
+The crew take the Nomad Carrier out after a plant MUTO, but a pack of wolf-like MUTOs turns the hunt into a fight for survival. They are rescued by Jess, a young pilot of the sniper mecha LYNX-1, who proposes a joint hunt for a dangerous Grade A MUTO. The bounty is large, but Sho is not ready to risk his family for someone he barely knows. The episode runs about 20 minutes, and its release again names MiniMax H3.
 
 ## How it was made
 
