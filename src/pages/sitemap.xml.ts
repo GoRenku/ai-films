@@ -1,23 +1,35 @@
 import type { APIRoute } from 'astro';
 import { catalog } from '../lib/catalog';
+import { hubs } from '../lib/hubs';
+import { fileDates, newest } from '../lib/lastmod';
 import { escapeXml } from '../lib/xml';
 
-const FIXED_PAGES = ['/', '/films/', '/artists/', '/festivals/', '/journal/', '/about/', '/privacy/'];
+const file = (collection: string, id: string) => `content/${collection}/${id}.md`;
 
 export const GET: APIRoute = async ({ site }) => {
-  const { films, artists, festivals, updates, episodesOf } = await catalog();
-  const paths = [
-    ...FIXED_PAGES,
-    ...films.map((f) => `/films/${f.id}/`),
-    ...films.flatMap((f) => episodesOf(f).filter((e) => e.href && !e.film).map((e) => e.href!)),
-    ...artists.map((a) => `/artists/${a.id}/`),
-    ...festivals.map((f) => `/festivals/${f.id}/`),
-    ...updates.map((u) => `/journal/${u.id}/`),
+  const { films, artists, festivals, updates, episodesOf, filmsBy } = await catalog();
+  const everything = newest(...fileDates().keys());
+  const filmsDate = (list: typeof films) => newest(...list.map((f) => file('films', f.id)));
+  // Each URL with the date its own source last changed; list pages take their newest entry's.
+  const entries: [string, string | undefined][] = [
+    ['/', everything],
+    ['/films/', filmsDate(films)],
+    ['/artists/', newest(...artists.map((a) => file('artists', a.id)))],
+    ['/festivals/', newest(...festivals.map((f) => file('festivals', f.id)))],
+    ['/journal/', newest(...updates.map((u) => file('updates', u.id)))],
+    ['/about/', newest('src/pages/about.astro')],
+    ['/privacy/', newest('src/pages/privacy.astro')],
+    ...(await hubs()).map((h): [string, string | undefined] => [h.href, filmsDate(h.films)]),
+    ...films.map((f): [string, string | undefined] => [`/films/${f.id}/`, newest(file('films', f.id))]),
+    ...films.flatMap((f) => episodesOf(f).filter((e) => e.href && !e.film).map((e): [string, string | undefined] => [e.href!, newest(file('films', f.id))])),
+    ...artists.map((a): [string, string | undefined] => [`/artists/${a.id}/`, newest(file('artists', a.id), ...filmsBy(a.id).map((f) => file('films', f.id)))]),
+    ...festivals.map((f): [string, string | undefined] => [`/festivals/${f.id}/`, newest(file('festivals', f.id))]),
+    ...updates.map((u): [string, string | undefined] => [`/journal/${u.id}/`, newest(file('updates', u.id))]),
   ];
   const body = [
     '<?xml version="1.0" encoding="UTF-8"?>',
     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
-    ...paths.map((path) => `  <url><loc>${escapeXml(new URL(path, site).href)}</loc></url>`),
+    ...entries.map(([path, date]) => `  <url><loc>${escapeXml(new URL(path, site).href)}</loc>${date ? `<lastmod>${date}</lastmod>` : ''}</url>`),
     '</urlset>',
     '',
   ].join('\n');

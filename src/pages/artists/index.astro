@@ -4,7 +4,7 @@ import ArtistCard from '../../components/ArtistCard.astro';
 import { catalog } from '../../lib/catalog';
 const c = await catalog();
 ---
-<Layout title="Artists" description="The filmmakers and studios building bodies of work with AI.">
+<Layout title="Artists" headTitle="Filmmakers and studios" description={`The filmmakers and studios in the collection: ${c.artists.length} artists, each with their films, festival awards and where to follow them.`}>
   <header class="page-hero">
     <h1>Artists</h1>
     <p class="page-sub"><strong>{c.artists.length}</strong> filmmakers and studios with a point of view, ordered by who has been active most recently.</p>

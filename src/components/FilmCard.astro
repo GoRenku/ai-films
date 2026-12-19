@@ -1,4 +1,5 @@
 ---
+import { CARD_SIZES, srcsetOf } from '../lib/images';
 import type { Film, Artist } from '../lib/catalog';
 import { embedOf, genresOf, lengthOf, statusKey, statusLabel } from '../lib/catalog';
 import PlayIcon from './PlayIcon.astro';
@@ -24,7 +25,7 @@ const data = filterable
 <article class="card" {...data}>
   <a class="card-link" href={`/films/${film.id}/`} data-morph>
     <div class:list={['card-media', d.imageFit === 'contain' && 'is-contain']} data-morph-media style={d.image ? `--img:url('${d.image}')` : undefined}>
-      {d.image ? <img src={d.image} alt={d.imageAlt} loading={eager ? 'eager' : 'lazy'} decoding="async" width="800" height="450" /> : <span class="title-art" aria-hidden="true">{d.title}</span>}
+      {d.image ? <img src={d.image} srcset={srcsetOf(d.image)} sizes={CARD_SIZES} alt={d.imageAlt} loading={eager ? 'eager' : 'lazy'} decoding="async" width="800" height="450" /> : <span class="title-art" aria-hidden="true">{d.title}</span>}
       <span class="card-tags">
         {fresh && <span class="tag-new">{fresh}</span>}
         <span class={`pill pill-${statusKey(d.status)}`}>{statusLabel(d.status)}</span>

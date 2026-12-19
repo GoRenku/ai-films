@@ -1,0 +1,240 @@
+---
+// The one browse layout for /films/ and the genre and format pages (/films/genre/…, /films/format/…).
+// Genre chips and the format menu are links to those pages, so search engines can follow them; with
+// JavaScript, choosing one swaps the heading and the list in place (no page load), keeping search,
+// availability and sort. Search, availability, sort and (on a genre page) format filter in place.
+import Layout from '../layouts/Layout.astro';
+import FilmCard from './FilmCard.astro';
+import { catalog, genresOf, type Film } from '../lib/catalog';
+import { FORMAT_HUBS, genreHubs } from '../lib/seo';
+import type { ComponentProps } from 'astro/types';
+
+type LayoutProps = ComponentProps<typeof Layout>;
+interface Props {
+  films: Film[];
+  heading: string;
+  /** The genre group this page lists, on a genre page. */
+  genre?: string;
+  /** The format this page lists, on a format page. */
+  format?: string;
+  headTitle: string;
+  description: string;
+  shareImage?: LayoutProps['shareImage'];
+  jsonLd?: LayoutProps['jsonLd'];
+}
+const { films, heading, genre, format, headTitle, description, shareImage, jsonLd } = Astro.props;
+const c = await catalog();
+const count = (pred: (f: Film) => boolean) => films.filter(pred).length;
+const upcoming = ['Coming soon', 'Festival screening', 'In theaters'];
+const statuses = [
+  ['all', 'All', films.length],
+  ['Watch now', 'Watch now', count((f) => f.data.status === 'Watch now')],
+  ['upcoming', 'Coming soon & festivals', count((f) => upcoming.includes(f.data.status))],
+  ['Released', 'Released', count((f) => f.data.status === 'Released')],
+] as const;
+// A genre chip counts what its page holds, within this page's format.
+const genres = genreHubs
+  .map(({ name, slug }) => ({ name, href: `/films/genre/${slug}/`, n: c.films.filter((f) => genresOf(f.data.genre).includes(name) && (!format || f.data.format === format)).length }))
+  .filter((g) => g.n > 0);
+const formatPath = (value?: string) => (value ? `/films/format/${FORMAT_HUBS.find((h) => h.format === value)!.slug}/` : '/films/');
+const allGenres = formatPath(format);
+const FORMAT_OPTIONS = [['Short film', 'Shorts'], ['Feature', 'Features'], ['Series', 'Series'], ['Music video', 'Music videos']] as const;
+---
+<Layout title={heading} {headTitle} {description} {shareImage} {jsonLd}>
+  <header class="page-hero browse-hero">
+    <h1 class:list={[/[gjpqy]/.test(heading) && 'has-descender']} style={`--chars: ${heading.length}`}>{heading}</h1>
+    <p class="page-sub"><slot /></p>
+  </header>
+
+  <form class="browser" role="search" aria-label="Filter films" data-genre={genre ?? ''} data-format={format ?? ''}>
+    <div class="browser-row">
+      <label class="search"><span class="sr-only">Search films</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input type="search" name="q" placeholder="Search titles, artists, genres" autocomplete="off" /></label>
+      <div class="segmented" role="radiogroup" aria-label="Availability">
+        {statuses.map(([value, label, n], i) => <label><input type="radio" name="status" value={value} checked={i === 0} /><span>{label} <em>{n}</em></span></label>)}
+      </div>
+      <div class="selects">
+        <label><span class="sr-only">Format</span><select name="format"><option value="all" data-path={formatPath()}>All formats</option>{FORMAT_OPTIONS.map(([value, label]) => <option value={value} data-path={formatPath(value)} selected={value === format}>{label}</option>)}</select></label>
+        <label><span class="sr-only">Sort</span><select name="sort"><option value="added">Newest added</option><option value="year">Release year</option><option value="az">A–Z</option><option value="runtime">Longest first</option></select></label>
+      </div>
+    </div>
+    {genres.length > 0 && (
+      <nav class="chips" aria-label="Genre">
+        <a href={allGenres} data-genre="" aria-current={!genre ? 'page' : undefined}>All genres</a>
+        {genres.map((g) => <a href={g.href} data-genre={g.name} aria-current={g.name === genre ? 'page' : undefined}>{g.name} <em>{g.n}</em></a>)}
+      </nav>
+    )}
+  </form>
+
+  <p class="result-line" aria-live="polite"><span class="result-count">{films.length}</span> titles</p>
+  <div class="grid films-grid">
+    {films.map((f) => <FilmCard film={f} artist={c.artistOf(f)} fresh={c.freshOf(f)} filterable />)}
+  </div>
+  <div class="empty" hidden>
+    <p>No films match those filters.</p>
+    <button type="button" class="btn btn-ghost" data-reset>Clear filters</button>
+  </div>
+</Layout>
+
+<script>
+  // Elements are looked up on each use: a swap replaces everything inside <main>.
+  const $ = <T extends Element>(sel: string) => document.querySelector<T>(sel)!;
+  const form = () => $<HTMLFormElement>('.browser');
+  const upcoming = ['Coming soon', 'Festival screening', 'In theaters'];
+  const KEEP = ['q', 'status', 'sort'] as const; // carried from page to page
+  const defaults: Record<string, string> = { q: '', status: 'all', format: 'all', sort: 'added' };
+  const sorters: Record<string, (a: HTMLElement, b: HTMLElement) => number> = {
+    added: (a, b) => b.dataset.added!.localeCompare(a.dataset.added!),
+    year: (a, b) => Number(b.dataset.year) - Number(a.dataset.year) || b.dataset.added!.localeCompare(a.dataset.added!),
+    az: (a, b) => a.dataset.name!.localeCompare(b.dataset.name!),
+    runtime: (a, b) => Number(b.dataset.runtime) - Number(a.dataset.runtime),
+  };
+  // Keeps the current genre chip in view in the sideways-scrolling row.
+  const showCurrentChip = () => {
+    const row = document.querySelector<HTMLElement>('.chips'), chip = row?.querySelector<HTMLElement>('[aria-current]');
+    if (row && chip) row.scrollLeft = Math.max(0, chip.offsetLeft - row.offsetLeft - 24);
+  };
+  const state = () => Object.fromEntries(new FormData(form())) as Record<string, string>;
+
+  // The page a genre and format belong on: a genre page (format filters in place), else a format page, else /films/.
+  const pathFor = (genre: string, format: string) =>
+    genre ? document.querySelector<HTMLAnchorElement>(`.chips a[data-genre="${CSS.escape(genre)}"]`)!.pathname
+      : form().querySelector<HTMLOptionElement>(`select[name=format] option[value="${CSS.escape(format)}"]`)!.dataset.path!;
+
+  const urlFor = (path: string, s: Record<string, string>, genre: string) => {
+    const params = new URLSearchParams();
+    for (const k of KEEP) if (s[k] && s[k] !== defaults[k]) params.set(k, s[k]);
+    if (genre && s.format !== 'all') params.set('format', s.format);
+    return params.size ? `${path}?${params}` : path;
+  };
+
+  function apply() {
+    const f = state();
+    const grid = $<HTMLElement>('.films-grid');
+    const cards = [...grid.querySelectorAll<HTMLElement>('.card')];
+    const q = f.q.trim().toLowerCase();
+    let shown = 0;
+    for (const card of cards) {
+      const s = card.dataset.status!;
+      const ok =
+        (!q || card.dataset.title!.includes(q)) &&
+        (f.status === 'all' || (f.status === 'upcoming' ? upcoming.includes(s) : s === f.status)) &&
+        (f.format === 'all' || card.dataset.format === f.format);
+      card.hidden = !ok;
+      if (ok) shown++;
+    }
+    const order = new Map(cards.map((c) => [c, Number(c.dataset.order ??= String(cards.indexOf(c)))]));
+    grid.append(...[...cards].sort((a, b) => sorters[f.sort](a, b) || order.get(a)! - order.get(b)!));
+    $('.result-count').textContent = String(shown);
+    $<HTMLElement>('.empty').hidden = shown > 0;
+  }
+
+  // Puts the URL's search, availability, sort and format into the form.
+  function fromUrl() {
+    const params = new URLSearchParams(location.search);
+    const el = form().elements;
+    for (const k of [...KEEP, 'format']) {
+      if (k === 'format' && !form().dataset.genre) continue; // a format page's format is the page itself
+      const v = params.get(k) ?? defaults[k];
+      const field = el.namedItem(k);
+      if (field instanceof RadioNodeList) {
+        const match = [...field].find((r) => (r as HTMLInputElement).value === v) as HTMLInputElement | undefined;
+        (match ?? (field[0] as HTMLInputElement)).checked = true;
+      } else if (field) (field as HTMLInputElement).value = v;
+    }
+  }
+
+  // Fetched pages, by path; a chip is fetched as soon as the pointer reaches it.
+  const pages = new Map<string, Promise<Document>>();
+  const fetchPage = (path: string) => {
+    if (!pages.has(path))
+      pages.set(path, fetch(path).then((r) => (r.ok ? r.text() : Promise.reject(new Error(String(r.status))))).then((t) => new DOMParser().parseFromString(t, 'text/html')));
+    pages.get(path)!.catch(() => pages.delete(path));
+    return pages.get(path)!;
+  };
+
+  let pending = 0;
+  async function go(path: string, carried: Record<string, string>, push = true) {
+    const ticket = ++pending;
+    $('.films-grid').setAttribute('aria-busy', 'true');
+    let doc: Document;
+    try {
+      doc = await fetchPage(path);
+    } catch {
+      location.assign(urlFor(path, carried, '')); // let the browser load it the ordinary way
+      return;
+    }
+    if (ticket !== pending) return; // a later choice won
+    const swap = () => {
+      $('main').replaceChildren(...[...doc.querySelector('main')!.cloneNode(true).childNodes]);
+      document.title = doc.title;
+      for (const sel of ['meta[name="description"]', 'link[rel="canonical"]', 'meta[property="og:title"]', 'meta[property="og:description"]', 'meta[property="og:url"]']) {
+        const from = doc.querySelector(sel), to = document.querySelector(sel);
+        if (from && to) to.replaceWith(from.cloneNode(true));
+      }
+      const el = form().elements;
+      (el.namedItem('q') as HTMLInputElement).value = carried.q;
+      for (const r of el.namedItem('status') as RadioNodeList) (r as HTMLInputElement).checked = (r as HTMLInputElement).value === carried.status;
+      (el.namedItem('sort') as HTMLSelectElement).value = carried.sort;
+      if (form().dataset.genre) (el.namedItem('format') as HTMLSelectElement).value = carried.format;
+      if (push) history.pushState(null, '', urlFor(path, state(), form().dataset.genre!));
+      else fromUrl();
+      apply();
+      showCurrentChip();
+      // If the toolbar was stuck at the top, start the new list just below it, as a filter would.
+      const toolbar = form();
+      const restingTop = $<HTMLElement>('.browse-hero').getBoundingClientRect().bottom + scrollY - parseFloat(getComputedStyle(toolbar).top);
+      if (scrollY > restingTop) scrollTo(0, restingTop);
+      dispatchEvent(new Event('matinee:pageview'));
+    };
+    if (!document.startViewTransition) return swap();
+    // A quick second choice skips the first fade; its update still runs, so the skip is not an error.
+    const fade = document.startViewTransition(swap);
+    fade.ready.catch(() => {});
+    fade.finished.catch(() => {});
+    await fade.updateCallbackDone;
+  }
+
+  document.addEventListener('input', (e) => {
+    const target = e.target as HTMLInputElement;
+    if (!target.closest?.('.browser')) return;
+    const s = state();
+    const genre = form().dataset.genre!;
+    if (target.name === 'format') {
+      const path = pathFor(genre, s.format);
+      if (path !== location.pathname) return void go(path, s);
+    }
+    apply();
+    history.replaceState(null, '', urlFor(location.pathname, s, genre));
+  });
+  document.addEventListener('submit', (e) => (e.target as Element).closest('.browser') && e.preventDefault());
+  document.addEventListener('click', (e) => {
+    if ((e.target as Element).closest('[data-reset]')) {
+      history.replaceState(null, '', location.pathname);
+      form().reset();
+      fromUrl();
+      apply();
+      return;
+    }
+    const chip = (e.target as Element).closest<HTMLAnchorElement>('.chips a');
+    if (!chip || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+    e.preventDefault();
+    if (chip.getAttribute('aria-current')) return;
+    const s = state();
+    form().querySelectorAll('.chips a').forEach((a) => (a === chip ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current')));
+    go(pathFor(chip.dataset.genre!, s.format), s);
+  });
+  document.addEventListener('pointerover', (e) => {
+    const chip = (e.target as Element).closest?.<HTMLAnchorElement>('.chips a');
+    if (chip && !chip.getAttribute('aria-current')) fetchPage(chip.pathname);
+  });
+  addEventListener('popstate', () => {
+    if (!document.querySelector('.browser')) return location.reload();
+    const s = Object.fromEntries([...new URLSearchParams(location.search)]);
+    go(location.pathname, { ...defaults, ...s }, false);
+  });
+
+  pages.set(location.pathname, Promise.resolve(document.cloneNode(true) as Document));
+  fromUrl();
+  apply();
+  showCurrentChip();
+</script>

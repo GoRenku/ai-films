@@ -1,0 +1,22 @@
+---
+// A genre or format page: the Films browse layout, listing that genre's or format's works.
+import FilmBrowser from './FilmBrowser.astro';
+import { shareImageOf } from '../lib/catalog';
+import { hubFacts, type Hub } from '../lib/hubs';
+import { FORMAT_HUBS, itemListJsonLd } from '../lib/seo';
+interface Props { hub: Hub }
+const { hub } = Astro.props;
+const facts = hubFacts(hub);
+const cover = shareImageOf(hub.films.find((f) => f.data.image && f.data.imageFit === 'cover'));
+const format = hub.kind === 'format' ? FORMAT_HUBS.find((h) => h.slug === hub.slug)!.format : undefined;
+---
+<FilmBrowser
+  films={hub.films}
+  heading={hub.heading}
+  genre={hub.kind === 'genre' ? hub.label : undefined}
+  format={format}
+  headTitle={`${hub.heading} to watch`}
+  description={`${hub.intro} ${facts}`}
+  shareImage={cover}
+  jsonLd={itemListJsonLd(hub.heading, hub.href, hub.films, [['Films', '/films/'], [hub.heading, hub.href]])}
+>{hub.intro}</FilmBrowser>

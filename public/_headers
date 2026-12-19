@@ -12,3 +12,10 @@
 
 /media/*
   Cache-Control: public, max-age=604800
+
+# Keep the pages.dev hosts (production alias and previews) out of search; latentmatinee.com is canonical.
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex
+
+https://:version.:project.pages.dev/*
+  X-Robots-Tag: noindex

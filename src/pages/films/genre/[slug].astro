@@ -1,0 +1,9 @@
+---
+import HubPage from '../../../components/HubPage.astro';
+import { hubs } from '../../../lib/hubs';
+export async function getStaticPaths() {
+  return (await hubs()).filter((hub) => hub.kind === 'genre').map((hub) => ({ params: { slug: hub.slug }, props: { hub } }));
+}
+const { hub } = Astro.props;
+---
+<HubPage hub={hub} />

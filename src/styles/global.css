@@ -1,3 +1,14 @@
+/* Georgia scaled to Fraunces' width and height at display sizes (measured 0.81–0.85 wide from 176 px down to 88 px;
+   ascent 0.98, descent 0.26),
+   so a large heading keeps its size if it ever draws before Fraunces has loaded. */
+@font-face {
+  font-family: "Fraunces display fallback";
+  src: local("Georgia");
+  size-adjust: 83.5%;
+  ascent-override: 117%;
+  descent-override: 31%;
+  line-gap-override: 0%;
+}
 @font-face {
   font-family: "IBM Plex Sans";
   src: url("/fonts/ibm-plex-sans/regular.woff2") format("woff2");
@@ -304,13 +315,13 @@ html:not(.js) .rail-nav button { display: none; }
 
 /* ---------- Index pages ---------- */
 .page-hero { padding-top: clamp(56px, 8vw, 110px) !important; padding-bottom: 28px !important; display: grid; gap: 18px; }
-.page-hero h1 { font-size: clamp(68px, 12vw, 176px); font-weight: 360; line-height: 0.86; letter-spacing: -0.055em; }
+.page-hero h1 { font-family: "Fraunces Variable", "Fraunces display fallback", Georgia, serif; font-size: clamp(68px, 12vw, 176px); font-weight: 360; line-height: 0.86; letter-spacing: -0.055em; }
 .page-sub { font-size: clamp(16px, 1.4vw, 19px); max-width: 680px; color: var(--muted); }
 .page-sub strong { color: var(--text); font-weight: 500; }
 .page-sub a { color: var(--accent); text-decoration: underline; text-decoration-color: rgb(255 166 61 / 0.4); text-underline-offset: 4px; }
 .page-sub a:hover { text-decoration-color: var(--accent); }
-.browser { position: sticky; top: var(--header); z-index: 20; padding-block: 12px !important; background: rgb(11 10 8 / 0.86); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); border-bottom: 1px solid var(--line); }
-.browser-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.browser { position: sticky; top: var(--header); z-index: 20; padding-block: 16px !important; background: rgb(11 10 8 / 0.86); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); border-bottom: 1px solid var(--line); }
+.browser-row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
 .search { flex: 1 1 260px; display: flex; align-items: center; gap: 10px; height: 44px; padding: 0 16px; border-radius: 999px; background: var(--panel); box-shadow: inset 0 0 0 1px var(--line); color: var(--muted); transition: box-shadow 0.2s; }
 .search:focus-within { box-shadow: inset 0 0 0 1px var(--accent); }
 .search svg { width: 18px; height: 18px; flex: none; }
@@ -329,20 +340,35 @@ html:not(.js) .rail-nav button { display: none; }
   background: var(--panel) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='m1 1 5 5 5-5' fill='none' stroke='%23a69e90' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 15px center;
   box-shadow: inset 0 0 0 1px var(--line); color: var(--text); font: inherit; font-size: 14px;
 }
-.chips { display: flex; gap: 8px; margin-top: 10px; overflow-x: auto; scrollbar-width: none; mask-image: linear-gradient(90deg, #000 94%, transparent); }
+.chips { display: flex; gap: 8px; margin-top: 12px; overflow-x: auto; scrollbar-width: none; mask-image: linear-gradient(90deg, #000 94%, transparent); }
 .chips::-webkit-scrollbar, .segmented::-webkit-scrollbar { display: none; }
-.chips span { display: flex; align-items: center; gap: 6px; height: 34px; padding: 0 14px; border-radius: 999px; font-size: 13.5px; color: var(--soft); box-shadow: inset 0 0 0 1px var(--line); cursor: pointer; white-space: nowrap; transition: box-shadow 0.2s, color 0.2s, background 0.2s; }
-.chips span:hover { box-shadow: inset 0 0 0 1px var(--line-strong); color: var(--text); }
-.chips input:checked + span { color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); background: rgb(255 166 61 / 0.1); }
-.segmented input:focus-visible + span, .chips input:focus-visible + span { outline: 2px solid var(--accent); outline-offset: 2px; }
-.result-line { margin: 22px 0 18px; font-size: 13px; color: var(--dim); }
+/* Genre chips are links to the genre pages; the current one is marked like a selected chip. */
+.chips a { display: flex; flex: none; align-items: center; gap: 6px; height: 34px; padding: 0 14px; border-radius: 999px; font-size: 13.5px; color: var(--soft); box-shadow: inset 0 0 0 1px var(--line); white-space: nowrap; transition: box-shadow 0.2s, color 0.2s, background 0.2s; }
+.chips a:hover { box-shadow: inset 0 0 0 1px var(--line-strong); color: var(--text); }
+.chips a[aria-current] { color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); background: rgb(255 166 61 / 0.1); }
+.chips a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.chips em { font-style: normal; font-size: 11.5px; opacity: 0.6; }
+.segmented input:focus-visible + span { outline: 2px solid var(--accent); outline-offset: 2px; }
+/* Films and the genre and format pages share one hero: a one-line title and a two-line introduction,
+   so switching between them keeps the toolbar where it is. */
+/* The title keeps one line: a long one shrinks to the width (about 0.46 em a letter), in a box the height of "Films". */
+/* Spacing on an 8 px scale, tighter within a group than between groups: title to intro 16 (about 28 from the
+   baseline), intro to toolbar 32 + 16 inside it, toolbar rows 12 apart with 16 above and below, then 24 to the
+   count and 16 to the grid. The title box is the height of "Films"; a title with a descender (y, g) gets room
+   for it so it never touches the intro. */
+.browse-hero { --title: clamp(68px, 12vw, 176px); gap: 16px; padding-bottom: 32px !important; }
+.browse-hero h1 { font-size: min(var(--title), calc((100vw - 2 * var(--pad)) / (var(--chars) * 0.46))); white-space: nowrap; display: flex; align-items: flex-end; min-height: calc(var(--title) * 0.86); }
+.browse-hero h1.has-descender { min-height: calc(var(--title) * 0.86 + 0.16em); padding-bottom: 0.16em; }
+.films-grid { transition: opacity 0.2s; }
+.films-grid[aria-busy="true"] { opacity: 0.55; }
+.result-line { margin: 24px 0 16px; font-size: 13px; color: var(--dim); }
 .result-count { color: var(--text); }
 .grid { display: grid; gap: 34px 20px; }
 .films-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr)); }
 .artists-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); gap: 30px 18px; }
 .grid > [hidden], .empty[hidden] { display: none; }
 .empty { display: grid; justify-items: center; gap: 16px; padding-block: 64px !important; text-align: center; }
-html:not(.js) .browser, html:not(.js) .result-line { display: none; }
+html:not(.js) .browser-row, html:not(.js) .result-line { display: none; }
 
 /* ---------- Artist card ---------- */
 .artist-card a { display: block; }
@@ -711,6 +737,7 @@ html:not(.js) .edition-panel + .edition-panel { margin-top: 72px; }
   .stats div:nth-child(3) { border-left: 0; }
   .stats div:nth-child(n + 3) { border-top: 1px solid var(--line); }
   .browser-row { gap: 8px; }
+  .chips { margin-top: 8px; }
   .search { flex-basis: 100%; }
   .segmented { width: 100%; }
   .selects { width: 100%; }

@@ -4,7 +4,7 @@ artist: "odair-faleco"
 description: "A short visual essay asks how the same AI instrument can expand expression while increasing dependence and control."
 year: 2026
 format: "Short film"
-genre: "Documentary & essay"
+genre: "Documentary"
 runtimeMinutes: 2.56391
 status: "Watch now"
 watchUrl: "https://www.youtube.com/watch?v=gSt5mhF86HM"

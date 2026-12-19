@@ -10,7 +10,7 @@
   },
   "scripts": {
     "dev": "astro dev --host 127.0.0.1 --port 4327",
-    "build": "astro build && node scripts/validate-build.mjs",
+    "build": "astro build && node scripts/responsive-images.mjs && node scripts/validate-build.mjs",
     "preview": "astro preview --host 127.0.0.1 --port 4327",
     "check": "astro check",
     "check:pages": "node scripts/check-pages.mjs",

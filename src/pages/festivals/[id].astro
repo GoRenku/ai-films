@@ -5,6 +5,7 @@ import Sources from '../../components/Sources.astro';
 import { getCollection, render } from 'astro:content';
 import { catalog, displayDate, initials, resultsDateOf, workName, RESULT_RANK } from '../../lib/catalog';
 import { PHASE_LABEL, dateRange, phaseOf, statusLine, today } from '../../lib/festival-status';
+import { breadcrumbs } from '../../lib/seo';
 export async function getStaticPaths() {
   return (await getCollection('festivals')).map((festival) => ({ params: { id: festival.id }, props: { festival } }));
 }
@@ -45,7 +46,7 @@ const editions = d.editions
 const current = editions[0];
 const entering = (current.phase === 'open' || current.phase === 'closing') && current.edition.submitUrl;
 ---
-<Layout title={d.title} description={d.description} shareImage={cover ? { src: cover.src, alt: cover.alt } : undefined}>
+<Layout title={d.title} headTitle={`${d.title} — ${d.type === 'Festival' ? 'festival' : 'competition'}: dates, entries and winners`} description={d.description} shareImage={cover ? { src: cover.src, alt: cover.alt } : undefined} jsonLd={[breadcrumbs([['Festivals', '/festivals/'], [d.title, `/festivals/${festival.id}/`]])]}>
   <section class="artist-hero fest-hero" style={cover ? `--img:url('${cover.src}')` : undefined}>
     {cover ? <img class="artist-hero-bg" src={cover.src} alt="" fetchpriority="high" width="1600" height="900" /> : <span class="artist-hero-mono" aria-hidden="true">{initials(d.title)}</span>}
     <div class="artist-hero-body">

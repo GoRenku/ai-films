@@ -4,6 +4,7 @@ import FilmCard from '../../components/FilmCard.astro';
 import Sources from '../../components/Sources.astro';
 import { getCollection, render } from 'astro:content';
 import { awardLabel, catalog, displayDate, editionName, initials, shareImageOf, workName, workTally } from '../../lib/catalog';
+import { artistJsonLd, artistType } from '../../lib/seo';
 export async function getStaticPaths() {
   return (await getCollection('artists')).map((artist) => ({ params: { id: artist.id }, props: { artist } }));
 }
@@ -17,8 +18,12 @@ const watchable = films.filter((f) => f.data.status === 'Watch now').length;
 const honours = c.recognitionsOf(artist.id);
 const wins = honours.filter((r) => r.decisive).length;
 const { Content } = await render(artist);
+// "Dev Walker — filmmaker: 5 films", so a search for the name finds what the page holds.
+const role = artistType(artist) === 'Organization' ? 'film studio' : 'filmmaker';
+const headTitle = `${artist.data.title} — ${role}: ${workTally(films)}`;
+const description = `${artist.data.description} ${films.length ? `In the collection: ${films.slice(0, 3).map((f) => f.data.title).join(', ')}${films.length > 3 ? ` and ${films.length - 3} more` : ''}.` : ''}`.trim();
 ---
-<Layout title={artist.data.title} description={artist.data.description} shareImage={shareImageOf(cover)}>
+<Layout title={artist.data.title} headTitle={headTitle} description={description} shareImage={shareImageOf(cover)} ogType="profile" jsonLd={artistJsonLd(artist, films, cover?.data.image)}>
   <section class="artist-hero" style={cover ? `--img:url('${cover.data.image}')` : undefined}>
     {cover ? <img class="artist-hero-bg" src={cover.data.image} alt="" fetchpriority="high" width="1600" height="900" /> : <span class="artist-hero-mono" aria-hidden="true">{initials(artist.data.title)}</span>}
     <div class="artist-hero-body">

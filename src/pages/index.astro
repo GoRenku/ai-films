@@ -1,4 +1,5 @@
 ---
+import { srcsetOf } from '../lib/images';
 import { z } from 'astro/zod';
 import featureSlate from '../../content/featured.json';
 import Layout from '../layouts/Layout.astro';
@@ -6,7 +7,8 @@ import FilmCard from '../components/FilmCard.astro';
 import ArtistCard from '../components/ArtistCard.astro';
 import Rail from '../components/Rail.astro';
 import PlayIcon from '../components/PlayIcon.astro';
-import { catalog, news, lengthOf, embedOf, genresOf, genreGroups, hostOf, shortDate, displayDate, statusKey, statusLabel, isMusicVideo, workNoun } from '../lib/catalog';
+import { catalog, news, lengthOf, embedOf, genresOf, genreGroups, hostOf, shortDate, displayDate, shareImageOf, statusKey, statusLabel, isMusicVideo, workNoun, workTally } from '../lib/catalog';
+import { genreHref, websiteJsonLd } from '../lib/seo';
 
 const c = await catalog();
 const feed = await news();
@@ -61,8 +63,9 @@ const genreTiles = genreGroups
   .filter((g) => g.count > 0)
   .sort((a, b) => b.count - a.count);
 const week = feed.filter((n) => c.thisWeek(n.date));
+const homeDescription = `New AI cinema, updated daily: ${workTally(films)} and ${c.artists.length} filmmakers and studios, with where to watch, how each was made, and the festivals that award them.`;
 ---
-<Layout overlay>
+<Layout overlay headTitle="Latent Matinee — AI films, filmmakers and festivals, updated daily" description={homeDescription} shareImage={shareImageOf(slides[0])} jsonLd={websiteJsonLd()}>
   <h1 class="sr-only">Latent Matinee — new AI cinema, updated daily</h1>
   <section class="hero" aria-roledescription="carousel" aria-label="Featured films and music videos">
     {featuredWorks.map(({ film, since, expires }, i) => {
@@ -145,8 +148,8 @@ const week = feed.filter((n) => c.thisWeek(n.date));
       <div class="section-head"><h2 id="genres-h">Browse by genre</h2></div>
       <div class="genre-grid">
         {genreTiles.map((g) => (
-          <a class="genre-tile" href={`/films/?genre=${encodeURIComponent(g.name)}`}>
-            {g.cover && <img src={g.cover.data.image} alt="" loading="lazy" width="480" height="270" />}
+          <a class="genre-tile" href={genreHref(g.name)}>
+            {g.cover && <img src={g.cover.data.image} srcset={srcsetOf(g.cover.data.image)} sizes={"(max-width: 600px) 50vw, 260px"} alt="" loading="lazy" width="480" height="270" />}
             <span class="genre-name">{g.name}</span><span class="genre-count">{g.count}</span>
           </a>
         ))}

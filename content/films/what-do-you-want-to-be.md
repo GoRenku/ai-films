@@ -4,7 +4,7 @@ artist: "gavin-purcell"
 description: "A generated presenter follows a fictional pupil through a school year of AI homework, tutoring and uncertain futures."
 year: 2026
 format: "Short film"
-genre: "Documentary & essay"
+genre: "Documentary"
 runtimeMinutes: 36.31666666666667
 status: "Watch now"
 watchUrl: "https://www.youtube.com/watch?v=TzT9lNPaVXI"

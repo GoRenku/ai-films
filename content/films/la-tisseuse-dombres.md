@@ -4,7 +4,7 @@ artist: "anne-horel"
 description: "A Weaver of images and meanings becomes both tool and character in Anne Horel’s collage essay on the gaze of the machine."
 year: 2025
 format: "Short film"
-genre: "Documentary & essay"
+genre: "Documentary"
 runtimeMinutes: 5.1
 status: "Watch now"
 watchUrl: "https://www.youtube.com/watch?v=9qRb1JkFusk"

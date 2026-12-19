@@ -14,6 +14,7 @@ async function walk(dir) {
 }
 const files = await walk(root);
 const pages = files.filter((f) => f.endsWith(".html"));
+const srcsetSeen = new Map();
 for (const file of pages) {
   const html = await readFile(file, "utf8");
   if (!/<title>[^<]+<\/title>/.test(html))
@@ -41,6 +42,15 @@ for (const file of pages) {
   for (const img of html.matchAll(/<img\b[^>]*>/g)) {
     if (!/\balt="[^"]*"/.test(img[0]))
       errors.push(`${file}: image missing alt`);
+    // Responsive copies come from scripts/responsive-images.mjs; each one a page names must exist.
+    const srcset = img[0].match(/\bsrcset="([^"]+)"/)?.[1];
+    for (const candidate of srcset ? srcset.split(",") : []) {
+      const url = candidate.trim().split(/\s+/)[0];
+      if (!url.startsWith("/")) continue;
+      if (!srcsetSeen.has(url))
+        srcsetSeen.set(url, await access(join(root, decodeURIComponent(url))).then(() => true, () => false));
+      if (!srcsetSeen.get(url)) errors.push(`${file}: srcset image ${url} is not in the build`);
+    }
   }
   if (/<script\b[^>]*src="https?:/i.test(html))
     errors.push(`${file}: unexpected remote script`);

@@ -42,6 +42,7 @@ Use the routes in this order:
 node --env-file-if-exists=.env scripts/youtube.mjs status
 node --env-file-if-exists=.env scripts/youtube.mjs sweep             # new uploads on every registry channel since last sweep
 node --env-file-if-exists=.env scripts/youtube.mjs audit             # every catalogue YouTube watch link: deleted, private, embedding off
+node --env-file-if-exists=.env scripts/youtube.mjs upload-dates      # adds new YouTube links' upload times to content/video-dates.json (search video markup)
 node --env-file-if-exists=.env scripts/youtube.mjs video URL|ID …    # full description, exact runtime, uploader, embeddable, privacy, thumbnail
 node --env-file-if-exists=.env scripts/youtube.mjs uploads @handle|UC… [--since ISO] [--pages N]
 node --env-file-if-exists=.env scripts/youtube.mjs find-title "Title" --channel @handle|UC… [--pages N]   # cheap match in one channel
@@ -85,7 +86,7 @@ The deep watch runs at 12:30, before Claude's weekday peak window (05:00–11:00
 ## Validation and publication (both tasks)
 
 1. Review `git status` and the full diff. Only content-scope files may change (see AGENTS.md "Scheduled refresh scope"). Stop on anything else.
-2. Run `pnpm check` and `pnpm build`. Run the journal checks in content-refresh.md for every changed journal note.
+2. If the run added or changed a YouTube watch or trailer link, run `node --env-file-if-exists=.env scripts/youtube.mjs upload-dates` first: it adds the upload times that the film's search markup needs to content/video-dates.json (a content file in refresh scope). Then run `pnpm check` and `pnpm build`. Run the journal checks in content-refresh.md for every changed journal note.
 3. Run `pnpm check:pages --out <scratchpad>/pages` after the build. It serves `dist/` itself, opens the homepage and every page changed against `origin/main` in headless Chrome at desktop and mobile widths, and checks the opening pick, carousel control, images, script errors, page width, and each journal's film cards and artist sidebar. Then read the screenshots of the homepage (both widths), the changed journal and any page with new artwork: the hero image must read well at both crops. Act on the result without asking anyone:
    - **Exit 0 and the screenshots look right:** continue.
    - **Exit 1, or a screenshot shows a problem:** fix the content, rebuild and run it again. If the cause is outside content scope or still there after two attempts, do not commit to `main` or publish. Save the work as one local commit on `refresh/<date>`, switch back to `main`, note it in the private inbox and report the exact problem.

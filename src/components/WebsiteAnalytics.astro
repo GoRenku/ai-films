@@ -98,10 +98,45 @@ const host = 'https://eu.i.posthog.com';
       }
     }
 
+    // The Films pages swap genre and format in place (FilmBrowser); each swap is a new address, counted as a visit.
+    window.addEventListener('matinee:pageview', function () {
+      if (started && storedChoice() !== 'no') trackPage();
+    });
+
     window.addEventListener('matinee:feature-analytics', function (event) {
       if (!started || storedChoice() !== 'yes') return;
       window.posthog.capture('matinee_feature_interaction', event.detail, { transport: 'sendBeacon' });
     });
+
+    // After a Yes only: which films are played here and which outside links are followed, with the page
+    // they happened on. No link text or full address beyond the destination's domain is sent.
+    function pageOf() {
+      var m = location.pathname.match(/^\/(films|artists|festivals|journal)\/([^/]+)\//);
+      if (m && m[2] !== 'genre' && m[2] !== 'format') return { page_type: m[1].replace(/s$/, ''), slug: m[2] };
+      return { page_type: location.pathname === '/' ? 'home' : 'list' };
+    }
+    function domainOf(href) {
+      try { return new URL(href, location.href).hostname.replace(/^www\./, ''); } catch { return undefined; }
+    }
+    document.addEventListener('click', function (event) {
+      if (!started || storedChoice() !== 'yes' || !event.target.closest) return;
+      var el = event.target.closest('[data-play], [data-ep-play], a[href]');
+      if (!el) return;
+      var props = pageOf();
+      if (el.matches('[data-play], [data-ep-play]')) {
+        props.title = el.dataset.title;
+        props.provider = el.dataset.play ? domainOf(el.dataset.play) : undefined;
+        window.posthog.capture('video_played', props, { transport: 'sendBeacon' });
+        return;
+      }
+      var domain = domainOf(el.href);
+      if (!domain || domain === location.hostname) return;
+      props.domain = domain;
+      props.what = domain === 'x.com' ? 'follow'
+        : el.closest('.actions, .stage-out, [data-ep-out], .ep-list, .trailers') ? 'watch'
+        : el.closest('.sources, .credit, .slide-credit') ? 'source' : 'link';
+      window.posthog.capture('link_opened', props, { transport: 'sendBeacon' });
+    }, true);
 
     window.addEventListener('matinee:analytics-consent', function (event) {
       answer(event.detail);

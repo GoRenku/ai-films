@@ -1,4 +1,5 @@
 ---
+import { CARD_SIZES, srcsetOf } from '../lib/images';
 import type { Recognition } from '../lib/catalog';
 import { embedOf, hostOf, workName } from '../lib/catalog';
 import PlayIcon from './PlayIcon.astro';
@@ -16,7 +17,7 @@ const image = film?.data.image;
 ---
 <article class:list={['award-card', featured && 'is-featured']}>
   <div class:list={['award-media', film?.data.imageFit === 'contain' && 'is-contain']} style={image ? `--img:url('${image}')` : undefined}>
-    {image ? <img src={image} alt={film!.data.imageAlt} loading="lazy" decoding="async" width="800" height="450" /> : <span class="title-art" aria-hidden="true">{name}</span>}
+    {image ? <img src={image} srcset={srcsetOf(image)} sizes={CARD_SIZES} alt={film!.data.imageAlt} loading="lazy" decoding="async" width="800" height="450" /> : <span class="title-art" aria-hidden="true">{name}</span>}
     {r.award.result !== 'Winner' && <span class="card-tags"><span class="pill">{r.award.result}</span></span>}
     {embed && <button class="card-play" type="button" data-play={embed.src} data-title={name} data-source={watchUrl} aria-label={`Play ${name}`}><PlayIcon /></button>}
   </div>

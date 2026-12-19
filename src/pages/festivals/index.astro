@@ -20,7 +20,7 @@ const inGroup = (id: string) =>
   entries.filter((e) => e.group === id).sort((a, b) => (id === 'results' ? b.sort.localeCompare(a.sort) : a.sort.localeCompare(b.sort)));
 const count = (type: string) => c.festivals.filter((f) => f.data.type === type).length;
 ---
-<Layout title="Festivals" description="AI film festivals and competitions that publish their results: open calls for entries, upcoming dates and winners.">
+<Layout title="Festivals" headTitle="Festivals and competitions: open calls, deadlines and winners" description="Festivals and competitions that publish their results: open calls for entries, upcoming dates and winners.">
   <header class="page-hero">
     <h1>Festivals</h1>
     <p class="page-sub">AI film festivals and competitions with a named organiser, public rules, a jury or judging process and published results. What is open for entries, what is coming up, and who won.</p>

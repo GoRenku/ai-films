@@ -1,7 +1,7 @@
 // Read-only YouTube Data API v3 helper for Latent Matinee research.
 // Uses an API key only: no Google account, cookies, browser or watch history.
 // The key is read from YOUTUBE_API_KEY (git-ignored .env) and sent in a header, never in a URL or output.
-import { readFileSync, readdirSync, mkdirSync } from 'node:fs';
+import { readFileSync, readdirSync, mkdirSync, writeFileSync } from 'node:fs';
 import { homedir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
@@ -216,6 +216,19 @@ export async function runYouTube({ argv, dir, now = Date.now(), request, channel
       }
       return { checkedLinks: links.length, uniqueVideos: byId.size, problems, unitsUsedToday: api.used() };
     }
+    if (command === 'upload-dates') {
+      // Upload times of every catalogue YouTube link, for the pages' VideoObject markup (about 1 unit per 50 new links).
+      // Only links missing from content/video-dates.json are fetched; the file is public, sorted and append-only.
+      const file = flag(args, '--file') ?? join(SCRIPT_DIR, '..', 'content', 'video-dates.json');
+      let known = {};
+      try { known = JSON.parse(readFileSync(file, 'utf8')); } catch { known = {}; }
+      const missing = [...new Set(catalogueWatchLinks(flag(args, '--films')).map(link => link.id))].filter(id => !known[id]);
+      const { videos: found, unavailable } = missing.length ? await videos(api, missing, false) : { videos: [], unavailable: [] };
+      for (const v of found) if (v.publishedAt) known[v.id] = v.publishedAt;
+      const sorted = Object.fromEntries(Object.entries(known).sort(([a], [b]) => a.localeCompare(b)));
+      writeFileSync(file, JSON.stringify(sorted, null, 2) + '\n');
+      return { added: found.length, unavailable, total: Object.keys(sorted).length, unitsUsedToday: api.used() };
+    }
     if (command === 'channel') {
       if (!args.length) throw new Error('Pass one or more channel IDs, @handles or channel URLs.');
       const out = [];
@@ -283,7 +296,7 @@ export async function runYouTube({ argv, dir, now = Date.now(), request, channel
       found.sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
       return { swept, of: list.length, newUploads: found.length, unitsUsedToday: api.used(), failures, uploads: found };
     }
-    throw new Error('Commands: status, audit, video ID|URL..., channel ID|@handle|URL..., uploads CHANNEL [--since ISO] [--pages N], find-title "Title" --channel CHANNEL, search "query" [--channel CHANNEL], sweep [--days N] [--limit N].');
+    throw new Error('Commands: status, audit, upload-dates, video ID|URL..., channel ID|@handle|URL..., uploads CHANNEL [--since ISO] [--pages N], find-title "Title" --channel CHANNEL, search "query" [--channel CHANNEL], sweep [--days N] [--limit N].');
   } finally {
     db.close();
   }

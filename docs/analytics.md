@@ -1,6 +1,6 @@
 # Analytics
 
-Date: 2026-12-18
+Date: 2026-12-18 (plays and links added the same day)
 
 Status: current
 
@@ -15,6 +15,7 @@ the dashboard follows the same setup as previously.fyi and readtheupside.com.
 | --- | --- |
 | The only code that talks to PostHog | `src/components/WebsiteAnalytics.astro` |
 | Homepage carousel events | `src/lib/feature-analytics.ts` |
+| Plays and outside links (Yes only): `video_played` {page_type, slug, title, provider}, `link_opened` {page_type, slug, domain, what: watch, follow, source or link} | `src/components/WebsiteAnalytics.astro` |
 | Banner | `src/components/CookieConsent.astro` |
 | Privacy notice (`/privacy/`) | `src/pages/privacy.astro` |
 | Dashboard definition | `scripts/analytics/publish-dashboard.mjs` |
@@ -56,6 +57,7 @@ Charts:
   and unique visitors per day.
 - Visits by page type (from the page address), referring websites, top films
   (film page and episode pages) and top artists.
+- Films played and links followed per week, and the most watched films (30 days).
 - Homepage carousel actions per week and featured works engagement (28 days).
   These count only visitors who chose Yes.
 

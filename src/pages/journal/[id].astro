@@ -1,8 +1,10 @@
 ---
+import { CARD_SIZES, srcsetOf } from '../../lib/images';
 import Layout from '../../layouts/Layout.astro';
 import Sources from '../../components/Sources.astro';
 import { getCollection, getEntry, render } from 'astro:content';
-import { catalog, displayDate, statusKey, statusLabel } from '../../lib/catalog';
+import { catalog, displayDate, shareImageOf, statusKey, statusLabel } from '../../lib/catalog';
+import { journalJsonLd } from '../../lib/seo';
 export async function getStaticPaths() {
   return (await getCollection('updates')).map((update) => ({ params: { id: update.id }, props: { update } }));
 }
@@ -16,8 +18,11 @@ const idx = c.updates.findIndex((u) => u.id === update.id);
 const newer = c.updates[idx - 1];
 const older = c.updates[idx + 1];
 const { Content } = await render(update);
+const listed = films.filter((f): f is NonNullable<typeof f> => Boolean(f));
+// The note's share picture: the first film it covers that has credited artwork.
+const share = shareImageOf(listed.find((f) => f.data.image));
 ---
-<Layout title={update.data.title} description={update.data.description}>
+<Layout title={update.data.title} headTitle={`${update.data.title} — Journal`} description={update.data.description} shareImage={share} ogType="article" jsonLd={journalJsonLd(update, listed)}>
   <header class="note-hero">
     <p class="kicker"><a href="/journal/">Journal</a> · <time datetime={update.data.date}>{displayDate(update.data.date)}</time></p>
     <h1>{update.data.title}</h1>
@@ -28,7 +33,7 @@ const { Content } = await render(update);
       {films.map((f) => f && (
         <a class="note-film" href={`/films/${f.id}/`} data-morph>
           <span class:list={['entry-media', f.data.imageFit === 'contain' && 'is-contain']} style={f.data.image ? `--img:url('${f.data.image}')` : undefined} data-morph-media>
-            {f.data.image ? <img src={f.data.image} alt={f.data.imageAlt} loading="lazy" width="480" height="270" /> : <span class="monogram">{f.data.title.slice(0, 1)}</span>}
+            {f.data.image ? <img src={f.data.image} srcset={srcsetOf(f.data.image)} sizes={CARD_SIZES} alt={f.data.imageAlt} loading="lazy" width="480" height="270" /> : <span class="monogram">{f.data.title.slice(0, 1)}</span>}
           </span>
           <span class="note-film-title">{f.data.title}</span>
           <span class={`pill pill-${statusKey(f.data.status)}`}>{statusLabel(f.data.status)}</span>

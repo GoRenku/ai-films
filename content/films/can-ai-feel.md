@@ -4,7 +4,7 @@ artist: "gavin-purcell"
 description: "A generated presenter investigates consciousness before interviewing the human producer supervising her film."
 year: 2026
 format: "Short film"
-genre: "Documentary & essay"
+genre: "Documentary"
 runtimeMinutes: 29.2333
 status: "Watch now"
 watchUrl: "https://www.youtube.com/watch?v=NE84ZYfnniU"

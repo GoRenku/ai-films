@@ -20,7 +20,7 @@ const GENRE_GROUPS: [string, RegExp][] = [
   ['Drama', /drama|romance|romantic|coming-of-age|memory|family|narrative|adaptation/i],
   ['History', /historical|period/i],
   ['Adventure', /adventure|action|survival|superhero/i],
-  ['Documentary & essay', /documentar|essay|docudrama|experimental|reality/i],
+  ['Documentaries', /documentar|essay|docudrama|experimental|reality/i],
   ['Music video', /^music video$/i],
 ];
 export const genreGroups = GENRE_GROUPS.map(([name]) => name);

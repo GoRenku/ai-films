@@ -63,6 +63,7 @@ const visits = (name = 'Visits') => series('$pageview', { math: 'unique_session'
 const PAGE_TYPE = `multiIf(
   properties.$pathname = '/', 'home',
   properties.$pathname LIKE '/films/%/episodes/%', 'episode',
+  properties.$pathname LIKE '/films/genre/%' OR properties.$pathname LIKE '/films/format/%', 'films hub',
   properties.$pathname LIKE '/films/_%', 'film',
   properties.$pathname LIKE '/films%', 'films index',
   properties.$pathname LIKE '/artists/_%', 'artist',
@@ -120,11 +121,13 @@ const CHARTS = [
   },
   {
     name: 'Where Latent Matinee visitors come from',
-    description: 'Visits in the last 30 days by referring website. $direct means no referrer.',
+    description: 'Visits in the last 30 days by referring website. AI apps such as ChatGPT often send no referrer but tag the link, so a tagged visit shows its utm_source; $direct means neither.',
     width: 6,
     height: 6,
     query: table(`
-      SELECT coalesce(properties.$referring_domain, '$direct') AS referrer, uniq($session_id) AS visits
+      SELECT if(coalesce(properties.$referring_domain, '$direct') = '$direct' AND notEmpty(coalesce(properties.utm_source, '')),
+          concat('utm: ', properties.utm_source), coalesce(properties.$referring_domain, '$direct')) AS referrer,
+        uniq($session_id) AS visits
       FROM events
       WHERE event = '$pageview' AND ${SITE_SQL} AND timestamp >= now() - INTERVAL 30 DAY
       GROUP BY referrer
@@ -160,6 +163,35 @@ const CHARTS = [
         AND timestamp >= now() - INTERVAL 30 DAY
       GROUP BY artist
       ORDER BY visits DESC
+      LIMIT 50`),
+  },
+  {
+    name: 'Films played and links followed per week',
+    description:
+      'Plays on this site (video_played) and outside links followed (link_opened, by kind: watch, follow, source, link). Visitors who chose Yes only.',
+    width: 6,
+    query: trends(
+      [series('video_played', { name: 'Films played here' }), series('link_opened', { name: 'Links followed' })],
+      { interval: 'week', dateFrom: '-90d', display: 'ActionsBar' },
+    ),
+  },
+  {
+    name: 'Most watched films (30 days)',
+    description:
+      'Per film page: plays here and watch links followed to YouTube, Vimeo or the maker. Visitors who chose Yes only.',
+    width: 6,
+    height: 6,
+    query: table(`
+      SELECT properties.slug AS film,
+        countIf(event = 'video_played') AS played_here,
+        countIf(event = 'link_opened' AND properties.what = 'watch') AS watched_elsewhere,
+        played_here + watched_elsewhere AS total
+      FROM events
+      WHERE event IN ('video_played', 'link_opened') AND ${SITE_SQL} AND properties.page_type = 'film'
+        AND timestamp >= now() - INTERVAL 30 DAY
+      GROUP BY film
+      HAVING total > 0
+      ORDER BY total DESC
       LIMIT 50`),
   },
   {

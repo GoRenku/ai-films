@@ -1,10 +1,12 @@
 ---
+import { srcsetOf } from '../lib/images';
 import Layout from '../layouts/Layout.astro';
 import FilmCard from './FilmCard.astro';
 import Rail from './Rail.astro';
 import Sources from './Sources.astro';
 import PlayIcon from './PlayIcon.astro';
 import { RENKU_FILM_URL } from '../lib/external-links';
+import { episodeDescription, episodeJsonLd, episodeTitle, filmDescription, filmJsonLd, filmTitle, genreHref } from '../lib/seo';
 import { render } from 'astro:content';
 import { awardLabel, catalog, editionName, embedOf, genresOf, minutes, longMinutes, hostOf, displayDate, shareImageOf, statusKey, statusLabel, workNoun, startEpisode, releasedEpisodes, totalMinutesOf, type Film, type Episode } from '../lib/catalog';
 interface Props { film: Film; episode?: Episode }
@@ -73,7 +75,10 @@ const facts = [
 ].filter((x): x is string[] => Boolean(x));
 
 const pageTitle = episode ? `${d.title} — ${episodeName(episode)}` : d.title;
-const pageDescription = episode?.synopsis ?? d.description;
+const searchTitle = episode ? episodeTitle(film, episode, artist) : filmTitle(film, artist);
+const pageDescription = episode ? episodeDescription(film, episode, artist) : filmDescription(film, artist, isSeries ? (released.length ? `${released.length} ${released.length === 1 ? d.episodeNoun.toLowerCase() : nounPlural.toLowerCase()}` : undefined) : minutes(d.runtimeMinutes));
+const jsonLd = episode ? episodeJsonLd(film, episode, artist) : filmJsonLd(film, artist, episodes, current);
+const ogType = episode ? 'video.episode' : isSeries ? 'video.tv_show' : 'video.movie';
 const share = episode?.image && episode.imageAlt ? { src: episode.image, alt: episode.imageAlt } : shareImageOf(film);
 // What the series player needs in the browser; everything else is already in the markup.
 const seriesData = isSeries && {
@@ -93,7 +98,7 @@ const seriesData = isSeries && {
   }),
 };
 ---
-<Layout title={pageTitle} description={pageDescription} shareImage={share}>
+<Layout title={pageTitle} headTitle={searchTitle} description={pageDescription} shareImage={share} ogType={ogType} jsonLd={jsonLd}>
   <section class="film-hero" style={d.image ? `--img:url('${d.image}')` : undefined}>
     <div class="film-hero-glow" aria-hidden="true"></div>
     <div class="film-hero-inner">
@@ -137,7 +142,7 @@ const seriesData = isSeries && {
         <p class="kicker">
           {fresh && <span class="tag-new">{fresh}</span>}
           <span class={`pill pill-${statusKey(d.status)}`}>{statusLabel(d.status)}</span>
-          <a href={`/films/?genre=${encodeURIComponent(primaryGenre)}`}>{primaryGenre}</a>
+          <a href={genreHref(primaryGenre)}>{primaryGenre}</a>
           {member && <a class="series-tag" href={`/films/${member.series.id}/`}>{member.series.data.title} · {member.episode.label}</a>}
         </p>
         <h1>{d.title}</h1>
@@ -185,7 +190,7 @@ const seriesData = isSeries && {
                 <>
                   <span class="ep-num" aria-hidden="true">{e.number ?? '·'}</span>
                   <span class:list={['ep-thumb', !e.image && 'is-blank']} style={!e.image && d.image ? `--img:url('${d.image}')` : undefined}>
-                    {e.image ? <img src={e.image} alt="" loading="lazy" decoding="async" width="320" height="180" /> : <span class="ep-thumb-label">{e.number !== undefined ? `${d.episodeNoun} ${e.number}` : e.label}</span>}
+                    {e.image ? <img src={e.image} srcset={srcsetOf(e.image)} sizes={"(max-width: 600px) 40vw, 220px"} alt="" loading="lazy" decoding="async" width="320" height="180" /> : <span class="ep-thumb-label">{e.number !== undefined ? `${d.episodeNoun} ${e.number}` : e.label}</span>}
                     {embedFor(e) && <span class="ep-thumb-play" aria-hidden="true"><PlayIcon /></span>}
                     <span class="ep-bar-progress" aria-hidden="true"></span>
                   </span>
@@ -231,7 +236,7 @@ const seriesData = isSeries && {
           const body = (
             <>
               <span class:list={['ep-thumb', !t.image && 'is-blank']} style={!t.image && d.image ? `--img:url('${d.image}')` : undefined}>
-                {t.image ? <img src={t.image} alt="" loading="lazy" decoding="async" width="320" height="180" /> : <span class="ep-thumb-label">Trailer</span>}
+                {t.image ? <img src={t.image} srcset={srcsetOf(t.image)} sizes={"(max-width: 600px) 40vw, 220px"} alt="" loading="lazy" decoding="async" width="320" height="180" /> : <span class="ep-thumb-label">Trailer</span>}
                 {play && <span class="ep-thumb-play" aria-hidden="true"><PlayIcon /></span>}
               </span>
               <span class="ep-copy">
@@ -317,7 +322,7 @@ const seriesData = isSeries && {
     </Rail>
   )}
   {related.length > 0 && (
-    <Rail title={`More ${primaryGenre === 'Music video' ? 'music videos' : primaryGenre.toLowerCase()}`} href={`/films/?genre=${encodeURIComponent(primaryGenre)}`}>
+    <Rail title={`More ${primaryGenre === 'Music video' ? 'music videos' : primaryGenre.toLowerCase()}`} href={genreHref(primaryGenre)}>
       {related.map((f) => <FilmCard film={f} artist={c.artistOf(f)} fresh={c.freshOf(f)} />)}
     </Rail>
   )}

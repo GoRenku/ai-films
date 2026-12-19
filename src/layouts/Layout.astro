@@ -2,13 +2,18 @@
 import '@fontsource-variable/fraunces/opsz.css';
 import '@fontsource-variable/fraunces/opsz-italic.css';
 import '../styles/global.css';
+// The display face's Latin file, preloaded so headings draw in Fraunces from the first frame (same hashed file the CSS uses).
+import frauncesLatin from '@fontsource-variable/fraunces/files/fraunces-latin-opsz-normal.woff2?url';
 import { catalog, shortDate, workTally } from '../lib/catalog';
 import { RENKU_FOOTER_URL, RENKU_HEADER_URL } from '../lib/external-links';
 import CookieConsent from '../components/CookieConsent.astro';
 import WebsiteAnalytics from '../components/WebsiteAnalytics.astro';
+import { serialiseJsonLd } from '../lib/seo';
 const site = 'Latent Matinee';
-interface Props { title?: string; description?: string; overlay?: boolean; shareImage?: { src: string; alt: string } }
-const { title = site, description = 'An ongoing collection of films, artists and new possibilities in AI cinema.', overlay = false, shareImage } = Astro.props;
+// title: the short name (headings, share cards); headTitle: the fuller, descriptive search title, when it differs.
+interface Props { title?: string; headTitle?: string; description?: string; overlay?: boolean; shareImage?: { src: string; alt: string }; ogType?: string; jsonLd?: Record<string, unknown>[] }
+const { title = site, headTitle, description = 'An ongoing collection of films, artists and new possibilities in AI cinema.', overlay = false, shareImage, ogType = 'website', jsonLd } = Astro.props;
+const documentTitle = headTitle ? (title === site ? headTitle : `${headTitle} | ${site}`) : title === site ? title : `${title} | ${site}`;
 const path = Astro.url.pathname;
 const { latest, films, artists } = await catalog();
 const nav = [
@@ -25,16 +30,19 @@ const nav = [
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={description} />
     <meta name="theme-color" content="#0c0b09" />
+    <link rel="preload" href={frauncesLatin} as="font" type="font/woff2" crossorigin />
     <link rel="icon" href="/favicon.svg" />
-    <title>{title === site ? title : `${title} — ${site}`}</title>
+    <title>{documentTitle}</title>
     <link rel="canonical" href={new URL(path, Astro.site)} />
     <meta property="og:site_name" content={site} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={new URL(path, Astro.site)} />
+    <meta property="og:type" content={ogType} />
     {shareImage && <meta property="og:image" content={new URL(shareImage.src, Astro.site)} />}
     {shareImage && <meta property="og:image:alt" content={shareImage.alt} />}
-    {shareImage && <meta name="twitter:card" content="summary_large_image" />}
+    <meta name="twitter:card" content={shareImage ? 'summary_large_image' : 'summary'} />
+    {jsonLd && jsonLd.length > 0 && <script is:inline type="application/ld+json" set:html={serialiseJsonLd(jsonLd)} />}
     <link rel="alternate" type="application/rss+xml" title="Latent Matinee Journal" href="/journal/rss.xml" />
     <script is:inline>document.documentElement.classList.add('js')</script>
   </head>
