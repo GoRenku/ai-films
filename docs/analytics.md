@@ -58,8 +58,17 @@ Charts:
 - Visits by page type (from the page address), referring websites, top films
   (film page and episode pages) and top artists.
 - Films played and links followed per week, and the most watched films (30 days).
-- Homepage carousel actions per week and featured works engagement (28 days).
-  These count only visitors who chose Yes.
+- Yes answers per week (`$opt_in`), homepage carousel actions per week and
+  featured works engagement (28 days). These count only visitors who chose Yes.
+
+Since December 4, 2026 the page where a visitor says Yes is counted once, as
+an anonymous visit, and is not sent again under the visitor's identifier. A
+visitor who says Yes on the only page they read therefore never shows up as a
+Yes visit, so Yes visits understate how many people say Yes; the Yes answers
+chart counts the answers themselves. Before December 4, No visitors were still
+counted (cookieless, with browser details), so visits with browser details
+from before that date mix Yes and No visitors. No answers have sent nothing
+since then and cannot be counted.
 
 Page views carry no page-type property, so page type, film and artist come
 from `$pathname`. A new route in `src/pages/` needs a line in `PAGE_TYPE` in the

@@ -230,10 +230,21 @@ const CHARTS = [
       LIMIT 50`),
   },
   {
+    name: 'Latent Matinee Yes answers per week',
+    description:
+      'Visitors who chose Yes in the analytics banner each week ($opt_in). Since December 4, 2026 the page where a visitor says Yes is counted as an anonymous visit, so Yes visits understate how many say Yes; this counts the answers. No answers send nothing and cannot be counted.',
+    width: 4,
+    query: trends([series('$opt_in', { math: 'dau', name: 'Yes answers' })], {
+      interval: 'week',
+      dateFrom: '-90d',
+      display: 'ActionsBar',
+    }),
+  },
+  {
     name: 'Featured carousel actions per week',
     description:
       'Homepage carousel impressions, tab choices, details clicks and watch clicks, each counted once per work per page visit. Visitors who chose Yes only.',
-    width: 12,
+    width: 8,
     query: trends([series('matinee_feature_interaction', { name: 'Carousel actions' })], {
       interval: 'week',
       dateFrom: '-90d',
