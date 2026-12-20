@@ -1,5 +1,10 @@
 [
   {
+    "film": "mirage",
+    "since": "2026-12-20",
+    "reason": "Malfoid, the fan character who turns up across AI films, gets a dark-wizard love story that PJ Ace pitches as Harry Potter meeting John Wick. Evan Zissimopulos directed the five-minute 4K short with Seedance 2.6 on Higgsfield, and the team has shared every prompt and the file it used to automate the production."
+  },
+  {
     "film": "snipers",
     "since": "2026-12-18",
     "reason": "The soldiers are foxes in a snowy valley in Joss Monzoni's three-and-a-half-minute 2D animated short, built around a question he says he could not stop asking: if we're all so much alike, why do we keep ending up at war? He animated it from his own original images with Meta's Muse Video 2, with producer Fredrik Frizell and rmui3."
@@ -18,10 +23,5 @@
     "film": "bird-of-garbage",
     "since": "2026-12-16",
     "reason": "A bowerbird with a blue plastic ring around its neck falls in love with a bird-of-paradise. Öner S. Biberkökü first planned the series as an animation, then told it with lifelike birds instead, a story he calls impossible to film; three episodes are out, and he says the second passed a million views on Instagram."
-  },
-  {
-    "film": "contact-diffract-studio",
-    "since": "2026-12-16",
-    "reason": "Three astronauts stand over stone ruins in a lunar crater in Michael Allingag's nine-minute cosmic horror, shot in 4:3 to look like a film from the 1970s. He made it in under three weeks for Wonder Studios and OpenArt, and it neared 200,000 YouTube views in its first three days, with viewers asking for a sequel."
   }
 ]

@@ -4,8 +4,8 @@ description: "A studio whose creature stories develop the customs and obligation
 focus: "Creature fables and continuing fantasy worlds"
 website: "https://www.youtube.com/@ThousandWordsFilmS"
 discoveredAt: "2026-11-06"
-lastVerifiedAt: "2026-12-16"
-sources: [{"label": "Original studio channel", "url": "https://www.youtube.com/@ThousandWordsFilmS"}, {"label": "Studio world and creature catalogue", "url": "https://thousandwordsfilms.com/"}, {"label": "The River Mother original", "url": "https://www.youtube.com/watch?v=J_G18bb0Izs"}, {"label": "The Clay Legion Episode 1 original release", "url": "https://www.youtube.com/watch?v=lD-m_MHcokA"}, {"label": "The Red Wolf original release", "url": "https://www.youtube.com/watch?v=iwbPRja7wyQ"}, {"label": "The King's Wolf original release", "url": "https://www.youtube.com/watch?v=aRoyUZaHWdE"}, {"label": "The Obsidian Dragon original release", "url": "https://www.youtube.com/watch?v=FeHF6gw2VZA"}, {"label": "The Arena Calf original release", "url": "https://www.youtube.com/watch?v=cOvTTAaAKOA"}, {"label": "The Fen Dragon original release", "url": "https://www.youtube.com/watch?v=8WU0BIxEFIU"}, {"label": "The Leshy original release", "url": "https://www.youtube.com/watch?v=cCAat-3jHz4"}, {"label": "The Bridle original release", "url": "https://www.youtube.com/watch?v=hy3BwnI0gvw"}]
+lastVerifiedAt: "2026-12-20"
+sources: [{"label": "Original studio channel", "url": "https://www.youtube.com/@ThousandWordsFilmS"}, {"label": "Studio world and creature catalogue", "url": "https://thousandwordsfilms.com/"}, {"label": "The River Mother original", "url": "https://www.youtube.com/watch?v=J_G18bb0Izs"}, {"label": "The Clay Legion Episode 1 original release", "url": "https://www.youtube.com/watch?v=lD-m_MHcokA"}, {"label": "The Red Wolf original release", "url": "https://www.youtube.com/watch?v=iwbPRja7wyQ"}, {"label": "The King's Wolf original release", "url": "https://www.youtube.com/watch?v=aRoyUZaHWdE"}, {"label": "The Obsidian Dragon original release", "url": "https://www.youtube.com/watch?v=FeHF6gw2VZA"}, {"label": "The Arena Calf original release", "url": "https://www.youtube.com/watch?v=cOvTTAaAKOA"}, {"label": "The Fen Dragon original release", "url": "https://www.youtube.com/watch?v=8WU0BIxEFIU"}, {"label": "The Leshy original release", "url": "https://www.youtube.com/watch?v=cCAat-3jHz4"}, {"label": "The Bridle original release", "url": "https://www.youtube.com/watch?v=hy3BwnI0gvw"}, {"label": "The Third Bark original release", "url": "https://www.youtube.com/watch?v=k8IQhIFMuoY"}]
 ---
 
 ## About the studio
@@ -49,3 +49,7 @@ The studio's published catalogue describes designing creatures before making sce
 ## The Bridle
 
 [The Bridle](/films/the-bridle/), released December 16, takes the studio to the Scottish Highlands in 1846, in the years of the Clearances. A crofter with thirty days to clear a field of stone finds the stones moving by night, and the story turns on the silver bridle of the each-uisge, the water horse of Highland folklore. The director's note says the bridle is something its holder has to carry, not a prize.
+
+## The Third Bark
+
+[The Third Bark](/films/the-third-bark/), released December 19, stays in the Highlands for the Isle of Skye in 1882 and the cù-sìth, the green fairy dog whose three barks are said to count down to death. A shepherd with a scar from the glen goes after his brother and a geologist, convinced the dog barks to warn. The director's note says the film keeps the countdown and turns it around.
