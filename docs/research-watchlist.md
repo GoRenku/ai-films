@@ -909,3 +909,12 @@ Audited all **151 festival-linked canonical films**: **95** already carried Watc
 - Artwork: The Finding and A Woman Asleep now use 1280 px YouTube frames. Strings has only 4:3 pillarboxed frames; Demande à l'IA has no maxres image.
 - Featured back-catalogue candidates for the daily review: Still Sending (Paik prize, striking image), Chiptide (installation work with a stated method) and Morek (now embeddable with full credits).
 - Not checked this run: I'Mpossible, African AI Film Festival, Cue Film Fest, Korea AI Cinema Festival (December 17–19), NEXTALE (December 20), AI International Film Festival Hollywood, 1 Billion Summit (Maquette), Frame Forward, fairground_tv, AZUL COBALTO's claimed wins, and re-dating of open editions.
+
+## December 21, 2026 — daily refresh
+
+- Published: see the README summary.
+- Upcoming: MASSIVE Studios' three 22-minute animated Christmas specials, Up on the Housetop, Feliz Navidad and Deck the Halls (director Reza Sixo Safai, made with CapCut), are announced for December 24 at 3 pm ET on Roku and Fairground TV (Laughing Place; CapCut newsroom). Add them once released.
+- Held: The Girl Who Only Wanted Socks (Marcelo Pinto Coelho, -epw2ITSR3I, 2:59; a vertical CapCut x MASSIVE campaign video with the footage inset, no synopsis). Call It Whatever (Richin channel, cI3Pf8NMnCM, 4:26; clear synopsis, but the release names no maker, and the channel also carries other work). Til Death Do Us Part (PJ Ace and Steven Quach, huvfKIc8FQI, 1:06; Muse Video 2 early-access scene). LOST & FOUND (Akzhol, di-KZTFJADw, 1:30; whether it is a complete story is not established). My Mom Is an Alien (Benhamin, a0NcZGPnzPo; no synopsis).
+- To assess: Something In The Making (Kelly Boesch, JcENIDpG4Fg), More Than the Sky (antic, qjT9gXTsmds), INKBOUND and MINE! (Jun Pabon), BEAGLE PROBLEMS (Julz Cea, 3qpXEEWOhzg), Bad Odds (Daniił Vołkaŭ, lG7I8jxWotc), HEAVY and Long race (Craneo Films), Open All Night (ODD KID, n9BJV8GnZ-Y, 1:20; wait for more episodes), The Right to Light (TechTalkNavigator, X 2134654546668601537).
+- Excluded: Living Among Machines (javiexmachina; a live-action build diary), STOP BOWING (ElevenLabs creator-programme feature piece), MACAN Goodbye America (unofficial video), Christmas for Champions (Seedance early-access clip).
+- Registry: the channel For The Record (UC9n3AHH2zFACJgxlL5PI4jg) still returns playlistNotFound.

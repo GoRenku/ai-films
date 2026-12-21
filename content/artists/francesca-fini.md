@@ -4,8 +4,8 @@ description: "An artist whose augmented performance art carries live performers 
 focus: "Experimental performance"
 website: "https://www.austinaifilmfestival.com/watch/simul-action-1"
 discoveredAt: "2026-11-06"
-lastVerifiedAt: "2026-11-23"
-sources: [{"label": "Official film or programme", "url": "https://www.austinaifilmfestival.com/watch/simul-action-1"}, {"label": "Official festival award", "url": "https://www.austinaifilmfestival.com/"}, {"label": "The Ark — original release", "url": "https://www.youtube.com/watch?v=edgP8JXC5dQ"}]
+lastVerifiedAt: "2026-12-21"
+sources: [{"label": "Official film or programme", "url": "https://www.austinaifilmfestival.com/watch/simul-action-1"}, {"label": "Official festival award", "url": "https://www.austinaifilmfestival.com/"}, {"label": "The Ark — original release", "url": "https://www.youtube.com/watch?v=edgP8JXC5dQ"}, {"label": "SIMUL/ACTION #1 — behind the scenes", "url": "https://www.youtube.com/watch?v=vs0g_lN6gFg"}]
 ---
 
 ## About the artist
@@ -15,3 +15,7 @@ Francesca Fini calls [SIMUL/ACTION #1](/films/simul-action-1/) augmented perform
 ## The Ark
 
 [The Ark](/films/the-ark-francesca-fini/), released November 22 for the Higgsfield Talent Contest, is a seven-minute fully generated short about a woman keeping the climates of a lost world alive inside her house. Fini says she made it in Higgsfield Cinema Studio with Seedance 2.5.
+
+## December 21 — behind SIMUL/ACTION #1
+
+Fini published a [nine-minute behind-the-scenes film](https://www.youtube.com/watch?v=vs0g_lN6gFg) about [SIMUL/ACTION #1](/films/simul-action-1/), tracing it back to twenty years of performance art.

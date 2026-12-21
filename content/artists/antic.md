@@ -5,8 +5,8 @@ focus: "Music-video direction, iterative editing and synthetic performance"
 website: "https://www.youtube.com/@atomantic"
 x: {"url": "https://x.com/antic", "label": "antic on X", "source": "https://x.com/antic/status/2110938488292192446"}
 discoveredAt: "2026-10-17"
-lastVerifiedAt: "2026-12-13"
-sources: [{"label": "The making of Hold Still (Substack)", "url": "https://antic.substack.com/p/the-flat-tire-that-took-36-takes"}, {"label": "Original complete music video", "url": "https://www.youtube.com/watch?v=gRYIcpNLjfg"}, {"label": "Creator-linked song and channel", "url": "https://x.com/antic/status/2110938488292192446"}, {"label": "Original time and authorship account", "url": "https://x.com/antic/status/2111142939464499584"}, {"label": "Song identity and Suno version", "url": "https://suno.com/song/0ae0d114-74ad-4b38-aae7-25e9837951fe"}, {"label": "Full maker production essay", "url": "https://antic.substack.com/p/music-video-production"}, {"label": "Hold Still original release and director credit", "url": "https://www.youtube.com/watch?v=oPJ-vNSrlrU"}]
+lastVerifiedAt: "2026-12-21"
+sources: [{"label": "The making of Hold Still (Substack)", "url": "https://antic.substack.com/p/the-flat-tire-that-took-36-takes"}, {"label": "Original complete music video", "url": "https://www.youtube.com/watch?v=gRYIcpNLjfg"}, {"label": "Creator-linked song and channel", "url": "https://x.com/antic/status/2110938488292192446"}, {"label": "Original time and authorship account", "url": "https://x.com/antic/status/2111142939464499584"}, {"label": "Song identity and Suno version", "url": "https://suno.com/song/0ae0d114-74ad-4b38-aae7-25e9837951fe"}, {"label": "Full maker production essay", "url": "https://antic.substack.com/p/music-video-production"}, {"label": "Hold Still original release and director credit", "url": "https://www.youtube.com/watch?v=oPJ-vNSrlrU"}, {"label": "The Silk Star — original release", "url": "https://www.youtube.com/watch?v=TupPO29KIAY"}]
 alias: "atomantic / Adam"
 ---
 
@@ -33,3 +33,7 @@ Adam Eivy published a [final cut of Hold Still](/films/hold-still/) on December 
 ## December 12 — Born Too Soon, and a flat tire
 
 [Born Too Soon](/films/born-too-soon/) puts an empty chair on the moon. Eivy also published [The flat tire that took 36 takes](https://antic.substack.com/p/the-flat-tire-that-took-36-takes), an account of how [Hold Still](/films/hold-still/) got its street, its cast and its burst tire.
+
+## December 20 — The Silk Star
+
+[The Silk Star](/films/the-silk-star/) goes to the circus, at his daughter's suggestion. Eivy also shared the outtakes, clown included.

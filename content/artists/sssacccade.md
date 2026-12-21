@@ -4,8 +4,8 @@ description: "An independent AI studio whose HUNGER feeds a creature on a shoppe
 focus: "Surreal short"
 website: "https://higgsfield.ai/@sssacccade"
 discoveredAt: "2026-11-06"
-lastVerifiedAt: "2026-12-11"
-sources: [{"label": "Official film or programme", "url": "https://higgsfield.ai/@sssacccade/projects/hunger-ai-short-film"}, {"label": "Official festival award", "url": "https://higgsfield.ai/contests/higgsfield-global-film-festival"}, {"label": "SSSACCCADE on YouTube", "url": "https://www.youtube.com/channel/UCKW3UH1A-qbUdKhaSlNDH8g"}, {"label": "TIME FLIES — original release and credits", "url": "https://www.youtube.com/watch?v=zrlFk3Yyrro"}]
+lastVerifiedAt: "2026-12-21"
+sources: [{"label": "Official film or programme", "url": "https://higgsfield.ai/@sssacccade/projects/hunger-ai-short-film"}, {"label": "Official festival award", "url": "https://higgsfield.ai/contests/higgsfield-global-film-festival"}, {"label": "SSSACCCADE on YouTube", "url": "https://www.youtube.com/channel/UCKW3UH1A-qbUdKhaSlNDH8g"}, {"label": "TIME FLIES — original release and credits", "url": "https://www.youtube.com/watch?v=zrlFk3Yyrro"}, {"label": "HOW ARE YOU? — original release", "url": "https://www.youtube.com/watch?v=Kaq4CNuQzDA"}]
 ---
 
 ## About the artist
@@ -17,3 +17,7 @@ HUNGER received an Honorable Mention at the Higgsfield Global Film Festival. The
 ## TIME FLIES
 
 [TIME FLIES](/films/time-flies-sssacccade/), released on November 28, is a two-minute single shot through the eyes of a fly, from the dinosaurs to a melting ice cream cone. Its credits name Daria Gnetova as director, Anna Dumitskaya for the original idea, Egor Dodonov as director of photography, Sofia Vasilieva for edit and colour and Jack Lanc for sound.
+
+## December 20 — HOW ARE YOU?
+
+[HOW ARE YOU?](/films/how-are-you-sssacccade/) is a two-minute short about loneliness and friendship, built around a question people rarely answer honestly.

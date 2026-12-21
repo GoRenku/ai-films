@@ -4,7 +4,7 @@ description: "An Indonesian channel whose cyberpunk pilot OFF LEASH won the PixL
 focus: "Genre pilots, comedy shorts and parody"
 website: "https://www.youtube.com/@karyabangjumawa"
 discoveredAt: "2026-12-03"
-lastVerifiedAt: "2026-12-14"
+lastVerifiedAt: "2026-12-21"
 sources:
   - label: "OFF LEASH — original complete pilot"
     url: "https://www.youtube.com/watch?v=VMA899_YI5k"
@@ -18,6 +18,8 @@ sources:
     url: "https://www.youtube.com/watch?v=xSuCNoMPLIs"
   - label: "AMERICAN GOTHIC — original release"
     url: "https://www.youtube.com/watch?v=2aEjdsb7Tbw"
+  - label: "HOME — original release"
+    url: "https://www.youtube.com/watch?v=ulpZS8i1Lr0"
 ---
 
 ## About the studio
@@ -37,3 +39,7 @@ PixVerse, which organises PixLight, named OFF LEASH the PixLight 2026 Grand Priz
 ## December 13 — American Gothic
 
 [AMERICAN GOTHIC](/films/american-gothic-karya-bang-jumawa/) returns to PixVerse and to comedy: a farmer sitting for the famous painting refuses to move while a storm takes shape behind him.
+
+## December 20 — HOME
+
+[HOME](/films/home-karya-bang-jumawa/) is a nine-minute war drama about two soldiers on opposite sides of a valley, made for the AKOOL AI Film Challenge.

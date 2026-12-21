@@ -4,8 +4,8 @@ description: "A filmmaker building sustained speculative action around character
 focus: "Speculative action, creature partnerships and narrative continuity"
 website: "https://www.youtube.com/@jun_pabon"
 discoveredAt: "2026-10-18"
-lastVerifiedAt: "2026-12-05"
-sources: [{"label": "Dominio — original full film and authorship", "url": "https://www.youtube.com/watch?v=WDdB-xsEYG8"}, {"label": "Original creator catalogue", "url": "https://www.youtube.com/@jun_pabon"}, {"label": "They Said — original release and credits", "url": "https://www.youtube.com/watch?v=pgC03mACKxc"}, {"label": "Una Estrella Más — original release and credits", "url": "https://www.youtube.com/watch?v=iyXKQazXZnU"}]
+lastVerifiedAt: "2026-12-21"
+sources: [{"label": "Dominio — original full film and authorship", "url": "https://www.youtube.com/watch?v=WDdB-xsEYG8"}, {"label": "Original creator catalogue", "url": "https://www.youtube.com/@jun_pabon"}, {"label": "They Said — original release and credits", "url": "https://www.youtube.com/watch?v=pgC03mACKxc"}, {"label": "Una Estrella Más — original release and credits", "url": "https://www.youtube.com/watch?v=iyXKQazXZnU"}, {"label": "ONE MORE TURN — original release", "url": "https://www.youtube.com/watch?v=RHBtmu6w9UY"}]
 ---
 
 ## About the artist
@@ -21,3 +21,7 @@ Pabon says he made Dominio inside Higgsfield for the Global Film Festival, witho
 ## December 5 — Una Estrella Más
 
 [Una Estrella Más](/films/una-estrella-mas/) is a four-and-a-half-minute short about a stray black cat in Medellín who is frightened away by December fireworks, leaving her three kittens to fend for themselves. Pabón wrote and directed it, made it with Higgsfield, and dedicates it to his own adopted cats.
+
+## December 20 — ONE MORE TURN
+
+[ONE MORE TURN](/films/one-more-turn-jun-pabon/) is a wordless 88-second animated love story, made in Higgsfield for its RUN:TIME Sakuga contest.
