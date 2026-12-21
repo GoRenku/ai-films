@@ -14,11 +14,10 @@ order: 35
 sources: [{"label": "Official trailer — Başka Sinema", "url": "https://www.youtube.com/watch?v=tmpHlf3nMoQ"}, {"label": "Official film / credits", "url": "https://antalyaff.com/en/page/movies_new?movie=gercek-otesi"}, {"label": "Distributor release announcement", "url": "https://www.globenewswire.com/news-release/2025/07/14/3115260/0/en/Post-Truth-Becomes-The-First-AI-generated-Film-Released-in-Theaters.html"}, {"label": "Odin’s Eye Entertainment — film page", "url": "https://www.odinseyeent.com/post-truth"}, {"label": "Asolo Art Film Festival — film page and director’s statement", "url": "https://asoloartfilmfestival.com/en/portfolio/post-truth-3/"}, {"label": "Business Doc Europe — Asolo award", "url": "https://businessdoceurope.com/post-truth-first-ai-generated-feature-to-be-awarded-by-an-international-jury/"}, {"label": "Screen Daily — international theatrical sales", "url": "https://www.screendaily.com/news/odins-eye-lands-theatrical-sales-of-ai-generated-doc-post-truth/5219039.article"}, {"label": "ANKA — CinéAlma Discovery Award", "url": "https://ankahaber.net/haber/gercek-otesi-ne-fransa-dan-kesif-odulu-086a7042"}, {"label": "Variety — HBO Max Turkey acquires three Spongeworthy films", "url": "https://www.yahoo.com/entertainment/movies/articles/hbo-max-picks-three-ai-114053197.html"}]
 production: [{"label": "Creative credits", "detail": "Alkan Avcıoğlu directs, edits and composes; the screenplay is credited to Avcıoğlu and Vikki Bardot. Production: Mars Prodüksiyon in the Antalya credits; Spongeworthy Studio in the sales agent’s.", "source": "https://antalyaff.com/en/page/movies_new?movie=gercek-otesi"}, {"label": "Process", "detail": "Images, music and sound were made with AI. Avcıoğlu edited the film from more than 60 hours of generated footage, and the script took two years.", "source": "https://businessdoceurope.com/post-truth-first-ai-generated-feature-to-be-awarded-by-an-international-jury/"}]
 runtimeMinutes: 102
-image: "/media/post-truth.png"
-imageAlt: "Post Truth poster with bold pink lettering over a woman’s face"
-imageCredit: "Spongeworthy Studio · Post Truth · poster via Odin’s Eye Entertainment"
-imageSource: "https://www.odinseyeent.com/post-truth"
-imageFit: "contain"
+image: "/media/post-truth.jpg"
+imageAlt: "A person in a headset bristling with cameras stands in an aisle of tangled servers and cables"
+imageCredit: "Spongeworthy Studio · Post Truth · trailer still via Başka Sinema"
+imageSource: "https://www.youtube.com/watch?v=tmpHlf3nMoQ"
 ---
 
 ## About the film

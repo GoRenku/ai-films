@@ -2086,7 +2086,8 @@
    "title": "Silicon Valley AI Film Festival",
    "kind": "publisher",
    "artists": [
-    "liz-chen"
+    "liz-chen",
+    "wenqing-shangguan"
    ]
   },
   {
@@ -2156,6 +2157,54 @@
    "kind": "creator",
    "artists": [
     "tupacabra"
+   ]
+  },
+  {
+   "id": "UCGeW6FznKtza-z7b7-yvYrw",
+   "title": "I ANTHROPOS World",
+   "kind": "creator",
+   "artists": [
+    "alexander-erokhin"
+   ]
+  },
+  {
+   "id": "UCb0yiznsCTNApBhvDWYJ1Qg",
+   "title": "Johnny Trash",
+   "kind": "creator",
+   "artists": [
+    "johnny-fine"
+   ]
+  },
+  {
+   "id": "UCcSgkRPaT0l0jcjL6BXHCxg",
+   "title": "woo woo la la 當我們同在一起",
+   "kind": "creator",
+   "artists": [
+    "hui-chuan-chang"
+   ]
+  },
+  {
+   "id": "UCLypwE1Fq5OQcF58y91yXbA",
+   "title": "Disha er Khoje",
+   "kind": "creator",
+   "artists": [
+    "anupam-mitra"
+   ]
+  },
+  {
+   "id": "UCkQIvSbGof6BWgiHTj9KEdQ",
+   "title": "Alex Demilo",
+   "kind": "creator",
+   "artists": [
+    "alex-demilo"
+   ]
+  },
+  {
+   "id": "UCrbzwkN8jKdIK7KQCxBzOQA",
+   "title": "Kyle M",
+   "kind": "creator",
+   "artists": [
+    "kyle-mccabe"
    ]
   }
  ],
