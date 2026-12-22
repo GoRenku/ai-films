@@ -4,8 +4,12 @@ description: "Maker of THE STRAY FAM, a puppet-style short about an alley cat fa
 focus: "Stop-motion-style animation"
 website: "https://www.youtube.com/@julzcea"
 discoveredAt: "2026-11-30"
-lastVerifiedAt: "2026-12-20"
+lastVerifiedAt: "2026-12-22"
 sources:
+  - label: "THE LAST SPRING — original release"
+    url: "https://www.youtube.com/watch?v=Bw5PHWmlhyc"
+  - label: "TADAIMA — original release"
+    url: "https://www.youtube.com/watch?v=zC0t39KQIQI"
   - label: "THE LAST MATCH — original release"
     url: "https://www.youtube.com/watch?v=apY_3ISSZ3w"
   - label: "ITADAKIMASU — original release"
@@ -41,3 +45,7 @@ Late November brought two short pieces made for platform programmes. [Prompted D
 ## December 19 — THE LAST MATCH
 
 [THE LAST MATCH](/films/the-last-match/) is an 80-second hand-drawn-style action comedy for Higgsfield's RUN:TIME Sakuga contest: a grandson with one match left to light his grandmother's birthday candle in a typhoon blackout, and a cat with other plans.
+
+## December 21 — TADAIMA and THE LAST SPRING
+
+Two longer films arrived on the same day, both made with MindblownAI. [TADAIMA](/films/tadaima/) uses paper-craft figures for a girl and her dog waiting for a sailor father in Hiroshima in 1945. [THE LAST SPRING](/films/the-last-spring/) follows three young dinosaurs whose friendship is tested when the sky begins to fall.

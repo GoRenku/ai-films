@@ -1657,7 +1657,8 @@
    "kind": "platform",
    "artists": [
     "lita-bosch-pablo-maestres",
-    "darin-stewart"
+    "darin-stewart",
+    "karan-malhotra"
    ]
   },
   {
@@ -2205,6 +2206,15 @@
    "kind": "creator",
    "artists": [
     "kyle-mccabe"
+   ]
+  },
+  {
+   "id": "UCYLvESJNTy-7nOAbH03eHCA",
+   "title": "Josh Daws",
+   "handle": "@JoshDawsTV",
+   "kind": "creator",
+   "artists": [
+    "josh-daws"
    ]
   }
  ],

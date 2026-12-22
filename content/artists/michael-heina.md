@@ -4,8 +4,8 @@ description: "An AI filmmaker making narrative shorts and commercials since 2023
 focus: "Science-fiction worlds and short adventures"
 website: "https://www.youtube.com/@michaelheina"
 discoveredAt: "2026-12-16"
-lastVerifiedAt: "2026-12-16"
-sources: [{"label": "Michael Heina on YouTube", "url": "https://www.youtube.com/@michaelheina"}, {"label": "Zoomies — PixVerse release", "url": "https://www.youtube.com/watch?v=s0YbXcfJ0Og"}, {"label": "SPACE URBEX official trailer", "url": "https://www.youtube.com/watch?v=cFBp-PvaTNE"}]
+lastVerifiedAt: "2026-12-22"
+sources: [{"label": "How Zoomies was made — PixVerse", "url": "https://www.youtube.com/watch?v=3eMGd80SpzI"}, {"label": "Michael Heina on YouTube", "url": "https://www.youtube.com/@michaelheina"}, {"label": "Zoomies — PixVerse release", "url": "https://www.youtube.com/watch?v=s0YbXcfJ0Og"}, {"label": "SPACE URBEX official trailer", "url": "https://www.youtube.com/watch?v=cFBp-PvaTNE"}]
 ---
 
 ## About the artist

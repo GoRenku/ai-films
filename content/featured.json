@@ -1,5 +1,10 @@
 [
   {
+    "film": "kesar",
+    "since": "2026-12-22",
+    "reason": "A marriage procession in Rajasthan is stopped by something nobody can explain. Agneepath director Karan Malhotra filmed his actors against a blue screen in a single day, then made the world around them with AI, working with his editor and a small team."
+  },
+  {
     "film": "the-word-for-horse",
     "since": "2026-12-21",
     "reason": "The founder of an AI startup returns to the Kazakh steppe to record his culture for a model, and finds a word it cannot hear. Anton Dubrovin made the film with AI, and when the model stumbled over the dombra and the hands playing it, he let that become part of the story."
@@ -18,10 +23,5 @@
     "film": "life-jenny-krakovsky",
     "since": "2026-12-18",
     "reason": "Jenny Krakovsky, who made the feature BOSS, wrote, directed, edited and performs in this seven-minute short about life. She built it with Nano Banana, Seedance, Suno and ElevenLabs and gave it a celluloid look with the Dehancer film-emulation plugin she also uses on camera work."
-  },
-  {
-    "film": "the-keepers-of-odds-and-ends",
-    "since": "2026-12-17",
-    "reason": "A mole and a crow share one hard winter in Henry Daubrez's nine-minute fable, drawn in the spirit of the 2D animation of the 1970s to 1990s. He made it in ten days with early access to Meta's Muse Video 2, chaining each clip into the next so his time went into narration and pacing."
   }
 ]

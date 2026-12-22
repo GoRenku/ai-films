@@ -4,8 +4,8 @@ description: "An artist whose augmented performance art carries live performers 
 focus: "Experimental performance"
 website: "https://www.austinaifilmfestival.com/watch/simul-action-1"
 discoveredAt: "2026-11-06"
-lastVerifiedAt: "2026-12-21"
-sources: [{"label": "Official film or programme", "url": "https://www.austinaifilmfestival.com/watch/simul-action-1"}, {"label": "Official festival award", "url": "https://www.austinaifilmfestival.com/"}, {"label": "The Ark — original release", "url": "https://www.youtube.com/watch?v=edgP8JXC5dQ"}, {"label": "SIMUL/ACTION #1 — behind the scenes", "url": "https://www.youtube.com/watch?v=vs0g_lN6gFg"}]
+lastVerifiedAt: "2026-12-22"
+sources: [{"label": "The Ark — December release", "url": "https://www.youtube.com/watch?v=nBVhVRrmlYQ"}, {"label": "Official film or programme", "url": "https://www.austinaifilmfestival.com/watch/simul-action-1"}, {"label": "Official festival award", "url": "https://www.austinaifilmfestival.com/"}, {"label": "The Ark — original release", "url": "https://www.youtube.com/watch?v=edgP8JXC5dQ"}, {"label": "SIMUL/ACTION #1 — behind the scenes", "url": "https://www.youtube.com/watch?v=vs0g_lN6gFg"}]
 ---
 
 ## About the artist
