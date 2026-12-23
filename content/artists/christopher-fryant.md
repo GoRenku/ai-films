@@ -1,12 +1,12 @@
 ---
 title: "Christopher Fryant"
-description: "A digital artist developing the supernatural anthology Circadian Stories."
+description: "A digital artist behind the supernatural anthology Circadian Stories and the sci-fi horror series Pneumatic."
 focus: "Supernatural anthology"
 website: "https://www.chrisfryant.com/"
 x: {"url": "https://x.com/cfryant", "label": "Christopher Fryant on X", "source": "https://x.com/cfryant/status/2100679455354069371"}
 discoveredAt: "2026-09-20"
-lastVerifiedAt: "2026-10-29"
-sources: [{"label": "Creator or studio release", "url": "https://x.com/cfryant/status/2100679455354069371"}, {"label": "Public profile", "url": "https://x.com/cfryant"}, {"label": "Life Lines — making-of and collaborator credits", "url": "https://x.com/cfryant/status/2104622387194896635"}, {"label": "Halloween episode original", "url": "https://x.com/cfryant/status/2115577499480641776"}]
+lastVerifiedAt: "2026-12-23"
+sources: [{"label": "Pneumatic — Episode 1", "url": "https://www.youtube.com/watch?v=971FfrVm5nw"}, {"label": "Creator or studio release", "url": "https://x.com/cfryant/status/2100679455354069371"}, {"label": "Public profile", "url": "https://x.com/cfryant"}, {"label": "Life Lines — making-of and collaborator credits", "url": "https://x.com/cfryant/status/2104622387194896635"}, {"label": "Halloween episode original", "url": "https://x.com/cfryant/status/2115577499480641776"}]
 ---
 
 ## About the artist
@@ -18,3 +18,7 @@ Fryant’s release mentions roughly two months of production and credits CapCut 
 ## October 29 — a short Halloween episode
 
 Fryant introduces **You Have to See** as a Halloween **Circadian Stories** episode in his [original release](https://x.com/cfryant/status/2115577499480641776). The 35-second video joins the [episode guide](/films/life-lines/).
+
+## December 22 — Pneumatic
+
+[Pneumatic](/films/pneumatic/) is a new science-fiction horror series, written and directed by Fryant and edited by Cate Bligh, that features real sign language. The first episode runs five minutes.

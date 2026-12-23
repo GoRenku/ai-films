@@ -1,5 +1,15 @@
 [
   {
+    "film": "beagle-problems",
+    "since": "2026-12-23",
+    "reason": "A hungry beagle watches his human finish the peanut butter toast, and then the cat is served tuna in a princess bowl. Julz Cea made the two-minute comedy alone and kept it at dog height, planning every shot in Blender and re-making any moment that drifted wide as a close-up."
+  },
+  {
+    "film": "pinch",
+    "since": "2026-12-23",
+    "reason": "Masked men, a woman in pink and a getaway under the palm trees make up Jordan Daniel Chesney's sunlit Christmas crime story. A director for more than twenty years before AI, Chesney made it with Seedance 2.5, mostly in CapCut's Video Studio."
+  },
+  {
     "film": "kesar",
     "since": "2026-12-22",
     "reason": "A marriage procession in Rajasthan is stopped by something nobody can explain. Agneepath director Karan Malhotra filmed his actors against a blue screen in a single day, then made the world around them with AI, working with his editor and a small team."
@@ -13,15 +23,5 @@
     "film": "mirage",
     "since": "2026-12-20",
     "reason": "Malfoid, the fan character who turns up across AI films, gets a dark-wizard love story that PJ Ace pitches as Harry Potter meeting John Wick. Evan Zissimopulos directed the five-minute 4K short with Seedance 2.6 on Higgsfield, and the team has shared every prompt and the file it used to automate the production."
-  },
-  {
-    "film": "snipers",
-    "since": "2026-12-18",
-    "reason": "The soldiers are foxes in a snowy valley in Joss Monzoni's three-and-a-half-minute 2D animated short, built around a question he says he could not stop asking: if we're all so much alike, why do we keep ending up at war? He animated it from his own original images with Meta's Muse Video 2, with producer Fredrik Frizell and rmui3."
-  },
-  {
-    "film": "life-jenny-krakovsky",
-    "since": "2026-12-18",
-    "reason": "Jenny Krakovsky, who made the feature BOSS, wrote, directed, edited and performs in this seven-minute short about life. She built it with Nano Banana, Seedance, Suno and ElevenLabs and gave it a celluloid look with the Dehancer film-emulation plugin she also uses on camera work."
   }
 ]

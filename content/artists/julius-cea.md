@@ -4,8 +4,10 @@ description: "Maker of THE STRAY FAM, a puppet-style short about an alley cat fa
 focus: "Stop-motion-style animation"
 website: "https://www.youtube.com/@julzcea"
 discoveredAt: "2026-11-30"
-lastVerifiedAt: "2026-12-22"
+lastVerifiedAt: "2026-12-23"
 sources:
+  - label: "BEAGLE PROBLEMS — original release"
+    url: "https://www.youtube.com/watch?v=3qpXEEWOhzg"
   - label: "THE LAST SPRING — original release"
     url: "https://www.youtube.com/watch?v=Bw5PHWmlhyc"
   - label: "TADAIMA — original release"
@@ -41,6 +43,10 @@ Late November brought two short pieces made for platform programmes. [Prompted D
 ## December 13 — ITADAKIMASU
 
 [ITADAKIMASU](/films/itadakimasu/) leaves the puppets for Japan in 1946, where a mother and son sit down to eat. Julz made the 90-second film alone, with Japanese dialogue.
+
+## December 16 — BEAGLE PROBLEMS
+
+[BEAGLE PROBLEMS](/films/beagle-problems/) is a two-minute comedy about a dog who has not been fed, told entirely in close and medium shots. Julz made it alone, planning each shot in Blender.
 
 ## December 19 — THE LAST MATCH
 

@@ -943,3 +943,12 @@ Audited all **151 festival-linked canonical films**: **95** already carried Watc
 - Excluded: THE ONE (Julz Cea, a Cars24 spec advertisement), Bear VS Machine (Dave Clark, a Kling 4.5 trial), ANIMEVERSE (The Blue Horizon, a fan film with existing characters), GABU GABU NYAN! (a one-minute opening), Malfoid full-song uploads (audio releases), CRITTERZ game video, studio reels and Shorts.
 - Festival leads: TechTalkNavigator's BORDER won the grand prix and a category award at Re-ROBO AI Short Movie Fess 2026 (Akiba Tech Connect, Akihabara, November 14), according to the studio's site; check the organiser's results.
 - The registry channel For The Record still returns playlistNotFound.
+
+## December 23, 2026 — daily refresh
+
+- Published: see the README summary.
+- Held: Beautiful (Jordan Daniel Chesney, 6AqcoajeJ6M, 2:40; produced by CapCut, no synopsis; next in line for this artist). A PENNY TO LOOK (Karya Bang Jumawa, iZ0FAqOI3lM, 1:11; true story of Maria Gunning, made with an OpenArt affiliate link). A GIRL DANCES ALONE AT NIGHT (Tomás Peña, 1HOlV-9uWpE; maker still to be confirmed). THE SACRED BULL (Francesca Fini, nBQbTaTKsl8, 4:23; Kling animation challenge, assess as an authored short). AI SLOP POLICE (little god, BDsXjgr1Els, 1:52; empty description). Open All Night #2 (ODD KID, 8Br84BhEVP8, 1:28; find episode 1 and consider the series).
+- Due: QUEEN 1 (Ryan Patterson, kHy54ZuRzVI) is a scheduled premiere, not yet released. MASSIVE Studios' three Christmas films arrive December 24.
+- To assess: 《人世間》 (3-dPB3-FssU), FAE BOUND Season 2 Episode 3 (A5Ns9rmMl5g) and 《東經計劃》 Season 2 Episode 1 (uo11ewZJ2jo), all AAAAAIGC, without synopses or credits; The Hay Keeper (Thousand Words FilmS, ykXavncfiJI, 24:44; clear synopsis, released this morning).
+- Excluded: Darth Revan fan film (JSFILMZ), Kling 4.5, PixVerse V7 and Firefly demonstrations, DotPockett tests, The Alien Universe video essay (BK FILM), OPERA-POCALYPSE and other Shorts, schmede livestream.
+- Festival lead: Cue Xmas '26 (Cue Film Fest, AFRO TV, Orlando, December 12) gave Best AI Animation to Daney Varghese's Candy Cane, according to Gulf News; winners list at cuefilmfest.com/winners.

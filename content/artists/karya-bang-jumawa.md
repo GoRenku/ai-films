@@ -4,8 +4,10 @@ description: "An Indonesian channel whose cyberpunk pilot OFF LEASH won the PixL
 focus: "Genre pilots, comedy shorts and parody"
 website: "https://www.youtube.com/@karyabangjumawa"
 discoveredAt: "2026-12-03"
-lastVerifiedAt: "2026-12-21"
+lastVerifiedAt: "2026-12-23"
 sources:
+  - label: "STRING — original release"
+    url: "https://www.youtube.com/watch?v=U66JHiPMfLo"
   - label: "OFF LEASH — original complete pilot"
     url: "https://www.youtube.com/watch?v=VMA899_YI5k"
   - label: "PixVerse — Grand Prize release"
@@ -43,3 +45,7 @@ PixVerse, which organises PixLight, named OFF LEASH the PixLight 2026 Grand Priz
 ## December 20 — HOME
 
 [HOME](/films/home-karya-bang-jumawa/) is a nine-minute war drama about two soldiers on opposite sides of a valley, made for the AKOOL AI Film Challenge.
+
+## December 22 — STRING
+
+[STRING](/films/string-karya-bang-jumawa/) follows a red balloon, patched with a sticking plaster, out of a girl's hands in 1956 and back again seventy years later.
