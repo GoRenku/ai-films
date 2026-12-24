@@ -13,9 +13,9 @@ production: []
 runtimeMinutes: 9.3333
 watchUrl: "https://higgsfield.ai/@davidacfilm/projects/the-coat"
 watchLabel: "Watch the full film"
-image: "/media/the-coat-davidacfilm.png"
-imageAlt: "Hands knit a dark red coat in the original film player"
-imageCredit: "davidacfilm · original release frame via Higgsfield"
+image: "/media/the-coat-davidacfilm.webp"
+imageAlt: "Close-up of two hands knitting in dark red wool"
+imageCredit: "davidacfilm · release thumbnail via Higgsfield"
 imageSource: "https://higgsfield.ai/@davidacfilm/projects/the-coat"
 ---
 

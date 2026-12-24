@@ -33,7 +33,7 @@ editions:
       - {category: "Creative Winner", result: "Winner", film: "anything-you-want", credit: "Blue Foxes (director, writer and editor Renan Giroldi)", addedAt: "2026-11-26", source: "https://capcut.creaite26.com/"}
       - {category: "Commercial Winner", result: "Winner", title: "Wonder Toy Store: Imagination Starts Here", credit: "Victor Banya", watchUrl: "https://www.youtube.com/watch?v=mm8AUT5NKc4", addedAt: "2026-11-26", source: "https://capcut.creaite26.com/"}
       - {category: "Student Vision Award", result: "Winner", film: "childfree", credit: "Kate Polet", addedAt: "2026-11-26", source: "https://capcut.creaite26.com/"}
-      - {category: "Film Honoree", result: "Honourable mention", title: "Salty", credit: "Jordan Daniel Chesney", watchUrl: "https://www.youtube.com/watch?v=iapXQ-Y36sI", addedAt: "2026-11-26", source: "https://capcut.creaite26.com/"}
+      - {category: "Film Honoree", result: "Honourable mention", film: "salty", credit: "Jordan Daniel Chesney", addedAt: "2026-11-26", source: "https://capcut.creaite26.com/"}
       - {category: "Series Honoree", result: "Honourable mention", title: "FINAL BOSS MADE DINNER", credit: "Denny Ramadhian Kurniawan", watchUrl: "https://www.youtube.com/watch?v=vjaVsKgQsXc", addedAt: "2026-11-26", source: "https://capcut.creaite26.com/"}
       - {category: "Creative Honoree", result: "Honourable mention", title: "A Moment's Respite", credit: "Bird", addedAt: "2026-11-26", source: "https://capcut.creaite26.com/"}
       - {category: "Commercial Honoree", result: "Honourable mention", title: "THE ENCOUNTER", credit: "Ana Maria Garcia Wolff", watchUrl: "https://www.youtube.com/watch?v=zQNH_YMOdiI", addedAt: "2026-11-26", source: "https://capcut.creaite26.com/"}

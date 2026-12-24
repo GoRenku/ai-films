@@ -9,7 +9,7 @@ cadence: "Biannual"
 website: "https://www.omnifilmfestival.com/"
 x: {url: "https://x.com/OMNI_AI_Film", label: "@OMNI_AI_Film on X", source: "https://www.omnifilmfestival.com/"}
 discoveredAt: "2026-11-02"
-lastVerifiedAt: "2026-12-14"
+lastVerifiedAt: "2026-12-24"
 sources:
   - {label: "OMNI TOKYO 2027 call, categories, prizes and jury", url: "https://www.omnitokyo.com/2027/"}
   - {label: "OMNI: ERRATA 2027 call (home page)", url: "https://www.omnifilmfestival.com/"}

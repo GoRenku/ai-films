@@ -2226,6 +2226,80 @@
    "artists": [
     "josh-daws"
    ]
+  },
+  {
+   "id": "UCBTRo8ZUbUjMtJJZdguSSIQ",
+   "title": "keigo_matsumaru",
+   "kind": "creator",
+   "artists": [
+    "keigo-matsumaru"
+   ]
+  },
+  {
+   "id": "UC7pIDwjXQ08QytRxA4fuDjw",
+   "title": "Minima",
+   "kind": "creator",
+   "artists": [
+    "minima"
+   ]
+  },
+  {
+   "id": "UCyy1Uj4EVqz2gbLGZMddpPw",
+   "title": "若松剛速球 / ショートアニメ",
+   "kind": "creator",
+   "artists": [
+    "gosokkyu-wakamatsu"
+   ]
+  },
+  {
+   "id": "UCrX5Zp19tg5qRf2vv9BUltw",
+   "title": "zouba pav",
+   "kind": "creator",
+   "artists": [
+    "zoubeir-jlassi"
+   ]
+  },
+  {
+   "id": "UCPQEDYw17cWaCMJ8NS2M1zg",
+   "title": "Eight17 Studio",
+   "kind": "creator",
+   "artists": [
+    "ka-betancourt"
+   ]
+  },
+  {
+   "id": "UCwaRcon_caPr2M7mdOWSWhg",
+   "title": "NATSU STUDIOS",
+   "kind": "creator",
+   "artists": [
+    "natsu-studios"
+   ]
+  },
+  {
+   "id": "UCG1Tq3uv65iaoRO3cJ-jQGQ",
+   "title": "Rodson Verr",
+   "kind": "creator",
+   "artists": [
+    "rodson-verr-suarez"
+   ]
+  },
+  {
+   "id": "UCk5w6gKsZeLD3yudhHIe8Jg",
+   "title": "Kortocircuito - Casa di produzione video Milano",
+   "kind": "publisher"
+  },
+  {
+   "id": "UCicaT5OOFPDizQAZsxx907Q",
+   "title": "COLOTEK / コロテック",
+   "kind": "publisher"
+  },
+  {
+   "id": "UC1KhJt_bOM0o3nQpq2IWXLA",
+   "title": "Higgsfield Animation",
+   "kind": "platform",
+   "artists": [
+    "higgsfield-studio"
+   ]
   }
  ],
  "excluded": [

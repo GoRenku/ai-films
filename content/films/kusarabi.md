@@ -7,15 +7,15 @@ format: "Music video"
 genre: "Music video"
 status: "Watch now"
 discoveredAt: "2026-11-13"
-lastVerifiedAt: "2026-11-13"
+lastVerifiedAt: "2026-12-24"
 image: "/media/kusarabi.jpg"
 imageAlt: "A red, folded-paper creature with bowl-shaped eyes crawls across a wooden floor"
 imageCredit: "MINIMA · original X video poster"
 imageSource: "https://x.com/minima_ai/status/2107391242732790072"
-sources: [{"label": "Festival programme and director statement", "url": "https://www.shortshorts.org/2026autumn/en/program/kusarabi/"}, {"label": "Creator’s full video and tool disclosure", "url": "https://x.com/minima_ai/status/2107391242732790072"}, {"label": "SAC artist portfolio", "url": "https://sac.epoch-inc.jp/member/minima/"}]
+sources: [{"label": "Full video — MINIMA on YouTube", "url": "https://www.youtube.com/watch?v=8mqzhVN3B9Q"}, {"label": "Festival programme and director statement", "url": "https://www.shortshorts.org/2026autumn/en/program/kusarabi/"}, {"label": "Creator’s full video and tool disclosure", "url": "https://x.com/minima_ai/status/2107391242732790072"}, {"label": "SAC artist portfolio", "url": "https://sac.epoch-inc.jp/member/minima/"}]
 runtimeMinutes: 2.5544333333333333
-watchUrl: "https://x.com/minima_ai/status/2107391242732790072"
-watchLabel: "Watch MINIMA’s video in the quoted original release"
+watchUrl: "https://www.youtube.com/watch?v=8mqzhVN3B9Q"
+watchLabel: "Watch the video on YouTube"
 musician: "MINIMA"
 ---
 

@@ -7,7 +7,7 @@ organiser: "Runway"
 cadence: "Annual"
 website: "https://aif.runwayml.com/"
 discoveredAt: "2026-11-02"
-lastVerifiedAt: "2026-11-30"
+lastVerifiedAt: "2026-12-24"
 sources:
   - {label: "Official festival site and 2026 winners", url: "https://aif.runwayml.com/"}
   - {label: "Screening room archive", url: "https://aif.runwayml.com/screening-room"}

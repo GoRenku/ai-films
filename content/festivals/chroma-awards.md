@@ -9,7 +9,7 @@ cadence: "Annual"
 website: "https://chromaawards.com/"
 x: {url: "https://x.com/chromaawards", label: "@chromaawards on X", source: "https://x.com/chromaawards"}
 discoveredAt: "2026-11-02"
-lastVerifiedAt: "2026-11-05"
+lastVerifiedAt: "2026-12-24"
 sources:
   - {label: "Official site, rules and Season 2 timeline", url: "https://chromaawards.com/"}
   - {label: "Season 2 official rules", url: "https://chromaawards.com/terms"}
