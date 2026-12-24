@@ -1,5 +1,10 @@
 [
   {
+    "film": "white-lie",
+    "since": "2026-12-24",
+    "reason": "A six-year-old asks whether Santa is real, and Claudia, who may not tell even a white lie, sings her way to an answer. Claude Opus 5.6 drew the whole toy winter country in Blender from code, under anabology’s direction, with bedsheets for hills and flour for snow."
+  },
+  {
     "film": "beagle-problems",
     "since": "2026-12-23",
     "reason": "A hungry beagle watches his human finish the peanut butter toast, and then the cat is served tuna in a princess bowl. Julz Cea made the two-minute comedy alone and kept it at dog height, planning every shot in Blender and re-making any moment that drifted wide as a close-up."
@@ -18,10 +23,5 @@
     "film": "the-word-for-horse",
     "since": "2026-12-21",
     "reason": "The founder of an AI startup returns to the Kazakh steppe to record his culture for a model, and finds a word it cannot hear. Anton Dubrovin made the film with AI, and when the model stumbled over the dombra and the hands playing it, he let that become part of the story."
-  },
-  {
-    "film": "mirage",
-    "since": "2026-12-20",
-    "reason": "Malfoid, the fan character who turns up across AI films, gets a dark-wizard love story that PJ Ace pitches as Harry Potter meeting John Wick. Evan Zissimopulos directed the five-minute 4K short with Seedance 2.6 on Higgsfield, and the team has shared every prompt and the file it used to automate the production."
   }
 ]

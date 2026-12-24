@@ -4,8 +4,10 @@ description: "Maker of ChildFree, the animated comedy-drama series that won CapC
 focus: "Animated series about adult friendship"
 website: "https://www.youtube.com/@poletproduction"
 discoveredAt: "2026-11-30"
-lastVerifiedAt: "2026-12-13"
+lastVerifiedAt: "2026-12-24"
 sources:
+  - label: "Champions’ Christmas, Episode 2 — original release"
+    url: "https://www.youtube.com/watch?v=68VOPS7xkAg"
   - label: "Gingerbread is stealing Christmas? — original release"
     url: "https://www.youtube.com/watch?v=KfgKlQCX8BE"
   - label: "Polet Production — YouTube channel"
@@ -23,3 +25,7 @@ Her subject is ordinary adult life: friendship, marriage and the choice of wheth
 ## December 13 — a Christmas comedy
 
 [Gingerbread is stealing Christmas?](/films/gingerbread-is-stealing-christmas/) is a short holiday caper about a gingerbread man, a video game and a Santa who won't wake up.
+
+## December 21 — Champions' Christmas
+
+[Champions’ Christmas](/films/champions-christmas/) is a new series about Melvin, a hockey-playing reindeer with no time for anyone else, and Luke, a boy in New York who needs him. Two episodes are out.

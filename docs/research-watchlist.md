@@ -952,3 +952,13 @@ Audited all **151 festival-linked canonical films**: **95** already carried Watc
 - To assess: 《人世間》 (3-dPB3-FssU), FAE BOUND Season 2 Episode 3 (A5Ns9rmMl5g) and 《東經計劃》 Season 2 Episode 1 (uo11ewZJ2jo), all AAAAAIGC, without synopses or credits; The Hay Keeper (Thousand Words FilmS, ykXavncfiJI, 24:44; clear synopsis, released this morning).
 - Excluded: Darth Revan fan film (JSFILMZ), Kling 4.5, PixVerse V7 and Firefly demonstrations, DotPockett tests, The Alien Universe video essay (BK FILM), OPERA-POCALYPSE and other Shorts, schmede livestream.
 - Festival lead: Cue Xmas '26 (Cue Film Fest, AFRO TV, Orlando, December 12) gave Best AI Animation to Daney Varghese's Candy Cane, according to Gulf News; winners list at cuefilmfest.com/winners.
+
+## December 24, 2026 — daily refresh
+
+- Published: see the README summary.
+- Due: MASSIVE Studios' Up on the Housetop, Feliz Navidad and Deck the Halls (directed by Reza Sixo Safai, about 22 minutes each, CapCut as technology partner) debut on Fairground TV and Roku on December 24 at 3 pm ET, after this run; confirm the release and find artwork next time. QUEEN 1 (Ryan Patterson, kHy54ZuRzVI) is still a scheduled premiere; its trailer is XnE-rVu3YK4. Malfoid - Merry Christmas (schmede, Sp7lyAZvxek) is a scheduled premiere.
+- Held: Heels Down (Magnific with five unnamed AI artists, HappyWan-Prime; Alibaba Cloud's YouTube cut oYe0vW5iUyg runs 3:33, while Magnific's X post 2135692410420105297 announces ten minutes; needs the full cut and the artists' names). My Toxic Boss Is A Fox? (Production Pi, vertical series, Episodes 1–5 rboxpFQ1wjo to ZkAvY5kzg2I; clear synopsis, no credits or tools). Smart Lamps & Booster Seats (Gossip Goblin, UrpVzAsRt5k; empty description). Non! (Extraltodeus, 9abyopy_CBE; made locally with YuE2, no description of the video). A Little Out Of Time (Kelly Boesch, 8XVInE_oueM; the release describes the song). The Impossible Archive Episode 3 (JAMESDRAKE TV, d5tkbm8urLs; assess with the studio). ほうじょうのはらわた (MINIMA says it is on YouTube; upload not located).
+- To assess: 《蝦仁不眨眼》 (AAAAAIGC, PTPdG8ox_d4), MOLT (ODD KID, Parts 1–6, Shorts), Open All Night #3, OVIS AI's She Remembered (ZY591SgJZ48) and CUT TO: Between Worlds (gacaAII6Pkg).
+- Excluded: La doublure (a Muse 2 test), Kling 4.5 and Muse demonstrations, tutorials, the Disha er Khoje and ATLAS greetings, Lindo Habie lyric video, OPERA-POCALYPSE and other Shorts, schmede livestream, Cold Gun chapter trailer (Alex Demilo), LouieVerse and Luciana one-minute clips.
+- Festival lead: FFTG Awards 2026 is publishing winners (Lioness by Maansi T, AI-Driven Music Video, u2uCSOkVeeM).
+- The registry channel For The Record still returns playlistNotFound.

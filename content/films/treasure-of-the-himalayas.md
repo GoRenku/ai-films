@@ -24,7 +24,7 @@ episodes: [{"number": 1, "synopsis": "The opening instalment introduces the expe
 
 A Victorian heiress leads an expedition into a lost Himalayan world of ancient civilisations and giant cyclopes. Christopher Gwinn cites 1960s Technicolor adventure as the visual frame, and Part Two includes a forest pursuit.
 
-The series is a joint project of Roninfilm and Grindhouse Glitch. Gwinn names Peter Hyoguchi as writer, director and executive producer, and Roninfilm describes the production as a hybrid of live-action performance and generative AI. The makers have spoken of a possible feature.
+The series is a joint project of Roninfilm and Grindhouse Glitch. Gwinn names [Peter Hyoguchi](/artists/peter-tei-hyoguchi/) as writer, director and executive producer, and Roninfilm describes the production as a hybrid of live-action performance and generative AI. The makers have spoken of a possible feature.
 
 ## Three parts so far
 
