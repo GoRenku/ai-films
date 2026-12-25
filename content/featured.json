@@ -1,5 +1,10 @@
 [
   {
+    "film": "the-veil-king",
+    "since": "2026-12-25",
+    "reason": "A king takes the gold of his villages, then their land and their faith, and goes back to his throne wanting more. The Dor Brothers tell the 23-minute fable without a word, with the stiff movements and black banners of a medieval puppet show."
+  },
+  {
     "film": "white-lie",
     "since": "2026-12-24",
     "reason": "A six-year-old asks whether Santa is real, and Claudia, who may not tell even a white lie, sings her way to an answer. Claude Opus 5.6 drew the whole toy winter country in Blender from code, under anabology’s direction, with bedsheets for hills and flour for snow."
@@ -18,10 +23,5 @@
     "film": "kesar",
     "since": "2026-12-22",
     "reason": "A marriage procession in Rajasthan is stopped by something nobody can explain. Agneepath director Karan Malhotra filmed his actors against a blue screen in a single day, then made the world around them with AI, working with his editor and a small team."
-  },
-  {
-    "film": "the-word-for-horse",
-    "since": "2026-12-21",
-    "reason": "The founder of an AI startup returns to the Kazakh steppe to record his culture for a model, and finds a word it cannot hear. Anton Dubrovin made the film with AI, and when the model stumbled over the dombra and the hands playing it, he let that become part of the story."
   }
 ]

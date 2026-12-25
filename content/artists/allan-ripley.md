@@ -5,8 +5,8 @@ description: "A filmmaker exploring constructed realities and human emotion thro
 focus: "Psychological science fiction & shared process"
 website: "https://www.youtube.com/@MidnightMonkeysStudio"
 discoveredAt: "2026-09-17"
-lastVerifiedAt: "2026-12-14"
-sources: [{"label": "STANDING WAVES — original release and tools", "url": "https://www.youtube.com/watch?v=j9Xgo7XuREQ"}, {"label": "Midnight Monkeys — filmmaker’s channel", "url": "https://www.youtube.com/@MidnightMonkeysStudio/about"}, {"label": "Midnight Monkeys — official film and production credits", "url": "https://www.youtube.com/watch?v=_MhKwYjkWFc"}, {"label": "Allan Ripley — public production project", "url": "https://higgsfield.ai/@allan_ripley/projects/the-prompter"}, {"label": "OTSUKAI — original release and credits", "url": "https://www.youtube.com/watch?v=enhIoKbufeY"}, {"label": "ONE LAST CALL — original release and credits", "url": "https://www.youtube.com/watch?v=hNGpZ9IdAkA"}, {"label": "THE FROZEN FISH — original release", "url": "https://www.youtube.com/watch?v=NfDYXK_sWO4"}, {"label": "STILL LIFE — original release and tools", "url": "https://www.youtube.com/watch?v=PzST8FcUbio"}]
+lastVerifiedAt: "2026-12-25"
+sources: [{"label": "TSUYA — original release and credits", "url": "https://www.youtube.com/watch?v=ObBHZpeOM50"}, {"label": "STANDING WAVES — original release and tools", "url": "https://www.youtube.com/watch?v=j9Xgo7XuREQ"}, {"label": "Midnight Monkeys — filmmaker’s channel", "url": "https://www.youtube.com/@MidnightMonkeysStudio/about"}, {"label": "Midnight Monkeys — official film and production credits", "url": "https://www.youtube.com/watch?v=_MhKwYjkWFc"}, {"label": "Allan Ripley — public production project", "url": "https://higgsfield.ai/@allan_ripley/projects/the-prompter"}, {"label": "OTSUKAI — original release and credits", "url": "https://www.youtube.com/watch?v=enhIoKbufeY"}, {"label": "ONE LAST CALL — original release and credits", "url": "https://www.youtube.com/watch?v=hNGpZ9IdAkA"}, {"label": "THE FROZEN FISH — original release", "url": "https://www.youtube.com/watch?v=NfDYXK_sWO4"}, {"label": "STILL LIFE — original release and tools", "url": "https://www.youtube.com/watch?v=PzST8FcUbio"}]
 ---
 
 ## About the artist
@@ -38,3 +38,7 @@ His work moves between genres. [The Prompter](/films/the-prompter/) is psycholog
 ## STANDING WAVES
 
 [STANDING WAVES](/films/standing-waves/), released October 25, is the seventeen-minute pilot of a science-fiction series about a man who evaluates synthetics. Ripley wrote and directed it for [PixLight](/festivals/pixlight/), where it received a Spotlight Award, and shared the whole Canvas project.
+
+## TSUYA
+
+[TSUYA](/films/tsuya/), released December 24, is a cyberpunk anime about the night people keep watch over the dead. Ripley wrote and directed it in Japanese, made it with Anime Studio on Higgsfield and shared the project publicly.

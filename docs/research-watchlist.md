@@ -979,3 +979,13 @@ Audited all **151 festival-linked canonical films**: **95** already carried Watc
 - To assess: Keigo Matsumaru's The Genesis Witch (uS5_A2mHCv0, 4:20, with tools) and NATSU STUDIOS' The Great Esama of Benin (IxEwFPQ8RZM, 15:02).
 - Artwork: Immune Prime (2560 px festival still), The Morisca (1440 px frame from the Escape release) and The Coat (1080 px, without the player interface) replaced. A Day in Nevada's Vimeo embed now answers 403 with no thumbnail; recheck its playback. The other flagged records are X, vertical, 4:3 or poster-only sources; Pelagos, Raphael, Labalab and Dreams of Violets offered nothing larger today.
 - Featured back-catalogue candidates for the daily review: The Pins, HEAVENLY // GHOST (full production notes) and Lily.
+
+## December 25, 2026 — daily refresh
+
+- Published: see the README summary. The MASSIVE Studios specials due December 24 are live on Roku (Play, free with ads) and are now in the catalogue; no YouTube release found.
+- Due: QUEEN 1 (Ryan Patterson, kHy54ZuRzVI) is still a scheduled premiere. NETER (DjMarcelll, trailer aesUd3wM1qw) and SALT Episode 7 (Patreon first, YouTube later) are announced.
+- Held: Home Stallone III (Skyebrows, PgqcjTsyctI, 3:34; cameo list, no description of the video; the two earlier parts are n4tNTgDM5Dk and _WZ1Fe1rsug). Let Christmas Find You (LouieVerse, 5gG_6PSe0IE, 5:18; a lyric version). Christmas Werx Unchained (Higginswerx, 5o4YNkhRpNg, 26:47; six songs performed, assess as a concert film). Anakin, Why'd You Do It (Funny Story Musicals, o9u-eS_ktMU; an unofficial Star Wars parody without a synopsis). The Wall Street Santa Story (AI Film Festival Japan, E0QVNis1r-k, 1:25; no maker named). She Packed Christmas for Dad (PixVerse, sg6RLqc3SKU; a single-generation demonstration). The Candy Cane Waltz (Elderwall, fYWrkhYDzCw, 1:05). 年に一度の人たち (TechTalkNavigator, X 2136100198988537930; runtime not known).
+- To assess: The Dor Brothers' APEX (V5AFQaEbHQU, 3:15, made in a day with Seedance 2.0), Logan Paul: The Good Guy (15 minutes) and their music videos; AIST's DETOUR and its making-of (nNvrWlsNbf4); ほうじょうのはらわた (AoS3T1xjHOs).
+- Excluded: Higgsfield Animation tutorials and model comparisons, the JSFILMZ comparison, Gyeonggi Content Agency recap, FFTG award clips, COLOTEK excerpts, Malfoid full-song audio uploads, The Clean Copy scene, OPERA-POCALYPSE and other Shorts.
+- Festival lead: FFTG Awards keeps publishing 2026 Grand Jury Choice winners (SIZE QUEEN, PLANTED, DOWNBEAT); check which are AI films.
+- The registry channel For The Record still returns playlistNotFound.

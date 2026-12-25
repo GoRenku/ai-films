@@ -6,8 +6,8 @@ focus: "Music-video direction, recurring characters and editing"
 website: "https://javiexmachina.com/"
 x: {"url": "https://x.com/javif4_", "label": "Javier Fan on X", "source": "https://x.com/javif4_/status/2109314007899259255"}
 discoveredAt: "2026-10-12"
-lastVerifiedAt: "2026-10-27"
-sources: [{"label": "Original music-video release", "url": "https://www.youtube.com/watch?v=40kUdtNVLyE"}, {"label": "Creator announcement", "url": "https://x.com/javif4_/status/2109314007899259255"}, {"label": "Creator project and credits", "url": "https://javiexmachina.com/"}, {"label": "Public process and development versions", "url": "https://javiexmachina.com/process/"}, {"label": "a 1959 reimagining original release", "url": "https://www.youtube.com/watch?v=QrYwaNhsGwE"}, {"label": "Complete FREE MONDAY", "url": "https://www.youtube.com/watch?v=peCHJBtkeKU"}, {"label": "Making-of and credits", "url": "https://javiexmachina.com/freemonday?v=2"}, {"label": "PUT THE CHIP IN original release", "url": "https://www.youtube.com/watch?v=YdibWsjsT5E"}]
+lastVerifiedAt: "2026-12-25"
+sources: [{"label": "AI agents at OpenAI got married — original release", "url": "https://www.youtube.com/watch?v=euNoRuUfhUY"}, {"label": "Original music-video release", "url": "https://www.youtube.com/watch?v=40kUdtNVLyE"}, {"label": "Creator announcement", "url": "https://x.com/javif4_/status/2109314007899259255"}, {"label": "Creator project and credits", "url": "https://javiexmachina.com/"}, {"label": "Public process and development versions", "url": "https://javiexmachina.com/process/"}, {"label": "a 1959 reimagining original release", "url": "https://www.youtube.com/watch?v=QrYwaNhsGwE"}, {"label": "Complete FREE MONDAY", "url": "https://www.youtube.com/watch?v=peCHJBtkeKU"}, {"label": "Making-of and credits", "url": "https://javiexmachina.com/freemonday?v=2"}, {"label": "PUT THE CHIP IN original release", "url": "https://www.youtube.com/watch?v=YdibWsjsT5E"}]
 ---
 
 ## About the artist
@@ -33,3 +33,7 @@ The [public process page](https://javiexmachina.com/process/) names **Suno** for
 ## November 22 — PUT THE CHIP IN
 
 [PUT THE CHIP IN (TELEPATHY)](/films/put-the-chip-in/) turns brain-chip telepathy into a retro-futurist pop number. The announcement credits Suno and slopcannontv.
+
+## December 24 — a wedding song
+
+[AI agents at OpenAI got married](/films/ai-agents-got-married/) sets quotes from an OpenAI report to music, sung by a choir of robots in wedding veils.
