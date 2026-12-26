@@ -1,0 +1,20 @@
+---
+title: "Epic AI Films"
+alias: "Alex"
+description: "One filmmaker in London making feature-length fantasy, science fiction and disaster films, including the Age of Kingdoms saga."
+focus: "Feature-length fantasy and disaster films"
+website: "https://www.epicaifilms.com/about"
+discoveredAt: "2026-12-26"
+lastVerifiedAt: "2026-12-26"
+sources: [{"label": "Epic AI Films — about the filmmaker", "url": "https://www.epicaifilms.com/about"}, {"label": "Epic AI Films — film catalogue", "url": "https://www.epicaifilms.com/films"}, {"label": "Epic AI Films on YouTube", "url": "https://www.youtube.com/channel/UC5FCyk1QkTBLgWm-w866PGg"}, {"label": "Dante's Inferno — full film and director's note", "url": "https://www.youtube.com/watch?v=Sz3mpE6Yof4"}]
+---
+
+## About the studio
+
+Epic AI Films is one person. Alex, who lives in London and gives only a first name, started it in September 2024 and makes long films there: stories of an hour or more, released free on YouTube every few weeks. Alex writes the characters, directs the images, edits and shapes the sound, and describes AI as part of the production process.
+
+[Age of Kingdoms](/films/age-of-kingdoms/) is the largest of them, a fantasy saga about a prince robbed of his crown, with eight feature-length episodes in 2026. The catalogue also includes [Age of Dragons](https://www.youtube.com/watch?v=46mo0VFuYoM), about a girl who becomes a mother to dragons, and disaster films such as [Earthquake: The Last Day](https://www.youtube.com/watch?v=gc6nfjiklRQ).
+
+## December 21 — Dante's Inferno
+
+[Dante's Inferno](/films/dantes-inferno-epic-ai-films/) sends a widower down through the nine circles of Hell to find his wife. It was made with PixVerse, which had also backed the Age of Kingdoms episode Blood Revenge.

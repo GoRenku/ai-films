@@ -4,8 +4,8 @@ description: "The writer and director of the puppet series Tomorrow Never Knows 
 focus: "Puppets, miniatures and serial storytelling"
 website: "https://roninfilm.com/"
 discoveredAt: "2026-12-24"
-lastVerifiedAt: "2026-12-24"
-sources: [{"label": "Peter Tei-Hyoguchi on YouTube", "url": "https://www.youtube.com/channel/UC1yJnYTQ8tFG4KuqSXo8kjQ"}, {"label": "Tomorrow Never Knows, Episode 1 — credits and background", "url": "https://www.youtube.com/watch?v=nJYiI84-kvM"}, {"label": "Roninfilm — Tomorrow Never Knows", "url": "https://roninfilm.com/tomorrow-never-knows"}, {"label": "Roninfilm — Treasure of the Himalayas", "url": "https://roninfilm.com/treasureofthehimalayas"}]
+lastVerifiedAt: "2026-12-26"
+sources: [{"label": "Tomorrow Never Knows — Pilot Episode", "url": "https://www.youtube.com/watch?v=o1yaFZMYN1Y"}, {"label": "Peter Tei-Hyoguchi on YouTube", "url": "https://www.youtube.com/channel/UC1yJnYTQ8tFG4KuqSXo8kjQ"}, {"label": "Tomorrow Never Knows, Episode 1 — credits and background", "url": "https://www.youtube.com/watch?v=nJYiI84-kvM"}, {"label": "Roninfilm — Tomorrow Never Knows", "url": "https://roninfilm.com/tomorrow-never-knows"}, {"label": "Roninfilm — Treasure of the Himalayas", "url": "https://roninfilm.com/treasureofthehimalayas"}]
 ---
 
 ## About the artist
@@ -17,3 +17,7 @@ Peter Tei-Hyoguchi, also credited as Peter Hyoguchi, writes, directs and produce
 ## Treasure of the Himalayas
 
 Hyoguchi is the writer, director and executive producer of [Treasure of the Himalayas](/films/treasure-of-the-himalayas/), a Victorian adventure serial made with [Christopher Gwinn](/artists/christopher-gwinn/) of Grindhouse Glitch.
+
+## December 26 — a half-hour pilot
+
+Two days after the last short episode, Hyoguchi released a 28-minute [pilot](/films/tomorrow-never-knows/) of Tomorrow Never Knows, with credits for the whole team of puppet makers, model builders and voice actors.

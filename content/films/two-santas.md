@@ -6,15 +6,13 @@ year: 2026
 format: "Short film"
 genre: "Animated Christmas comedy"
 runtimeMinutes: 6.52
-status: "Watch now"
-watchUrl: "https://www.youtube.com/watch?v=fcBDmEMYqbk"
-watchLabel: "Watch the film on YouTube"
+status: "Released"
 image: "/media/two-santas.jpg"
 imageAlt: "Two cartoon Santas, one large and white-bearded, one thin with a fake beard slipping off, shout at each other nose to nose around the title Two Santas"
 imageCredit: "AIST / AISTLabs · original YouTube release artwork"
 imageSource: "https://www.youtube.com/watch?v=fcBDmEMYqbk"
 discoveredAt: "2026-12-25"
-lastVerifiedAt: "2026-12-25"
+lastVerifiedAt: "2026-12-26"
 sources: [{"label": "Original release and synopsis", "url": "https://www.youtube.com/watch?v=fcBDmEMYqbk"}]
 production: [{"label": "Production", "detail": "A film by the AISTLabs team. Individual names and roles are not given.", "source": "https://www.youtube.com/watch?v=fcBDmEMYqbk"}, {"label": "Platform", "detail": "AIST builds and sells its own AI production platform, and the release invites viewers to try it. It does not list the models used for this film.", "source": "https://www.youtube.com/watch?v=fcBDmEMYqbk"}]
 ---
@@ -25,7 +23,7 @@ Jerry is a professional burglar with a cheap Santa suit and a fake beard. The pl
 
 Eight-year-old Millie finds them both in her living room and settles it with a Christmas competition: which one is the real Santa Claus? The makers suggest staying to the very end for her last wish.
 
-[AIST](/artists/aist/) released the six-and-a-half-minute comedy on **December 24, 2026**.
+[AIST](/artists/aist/) released the six-and-a-half-minute comedy on YouTube on **December 24, 2026**. The video is not public at the moment.
 
 ## How it was made
 

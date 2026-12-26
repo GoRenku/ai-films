@@ -1,5 +1,10 @@
 [
   {
+    "film": "mechanical-evolution",
+    "since": "2026-12-26",
+    "reason": "A small machine takes itself apart and rebuilds itself to cross whatever is in its way: a gap, a sandstorm, a sea. Pradeep Kapoor made the wordless two-minute film with Claude Opus 5.6 entirely from code, music included, and shares the first prompt and the source."
+  },
+  {
     "film": "the-veil-king",
     "since": "2026-12-25",
     "reason": "A king takes the gold of his villages, then their land and their faith, and goes back to his throne wanting more. The Dor Brothers tell the 23-minute fable without a word, with the stiff movements and black banners of a medieval puppet show."
@@ -18,10 +23,5 @@
     "film": "pinch",
     "since": "2026-12-23",
     "reason": "Masked men, a woman in pink and a getaway under the palm trees make up Jordan Daniel Chesney's sunlit Christmas crime story. A director for more than twenty years before AI, Chesney made it with Seedance 2.5, mostly in CapCut's Video Studio."
-  },
-  {
-    "film": "kesar",
-    "since": "2026-12-22",
-    "reason": "A marriage procession in Rajasthan is stopped by something nobody can explain. Agneepath director Karan Malhotra filmed his actors against a blue screen in a single day, then made the world around them with AI, working with his editor and a small team."
   }
 ]

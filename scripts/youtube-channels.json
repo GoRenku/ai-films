@@ -2315,6 +2315,18 @@
    "title": "Ember",
    "kind": "creator",
    "artists": ["ember"]
+  },
+  {
+   "id": "UC5FCyk1QkTBLgWm-w866PGg",
+   "title": "Epic AI Films",
+   "kind": "creator",
+   "artists": ["epic-ai-films"]
+  },
+  {
+   "id": "UC9fG77ap5kCEd-cZDoSbWqw",
+   "title": "Mike Staniforth",
+   "kind": "creator",
+   "artists": ["mike-staniforth"]
   }
  ],
  "excluded": [

@@ -5,8 +5,10 @@ description: "Jae Solina makes virtual shorts and documents the tools and produc
 focus: "Virtual filmmaking, atmosphere and short-form horror"
 website: "https://jsfilmz.artstation.com/"
 discoveredAt: "2026-11-14"
-lastVerifiedAt: "2026-12-24"
+lastVerifiedAt: "2026-12-26"
 sources:
+  - label: "UNHOLY NIGHT — original release"
+    url: "https://www.youtube.com/watch?v=ZXWmH1aeoW8"
   - label: "BLOOD DEBT — original release"
     url: "https://www.youtube.com/watch?v=xj_loJMvf8I"
   - label: "JSFILMZ portfolio"
@@ -26,3 +28,7 @@ Jae Solina makes virtual shorts as JSFILMZ, and his portfolio spans real-time an
 ## December 23 — Blood Debt
 
 [BLOOD DEBT](/films/blood-debt-jsfilmz/) is a dark fantasy about an orc, an undead rogue and a stolen daughter. JSFILMZ made it with Kling 4.5 for about $100, mostly on a phone.
+
+## December 25 — Unholy Night
+
+[UNHOLY NIGHT](/films/unholy-night-jsfilmz/) brings Santa and Krampus together in an abandoned cathedral. It was made with Kling 4.5.

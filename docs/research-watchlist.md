@@ -1000,3 +1000,17 @@ Audited all **151 festival-linked canonical films**: **95** already carried Watc
 - Published: The Bible, Ember (@emberclips_ai). The watch link is the official upload j0Un-8IeHfM (3:10:57, embeddable) on @emberclips_ai, whose handle and runtime match the X release. Not used: the re-uploads by Bob The Bacon (mReQQdyXIvw, 3:10:29) and Stickmanhistory (kPNn4rSYb88, in parts).
 - Credits: Ember says the Bible was translated into Japanese in the workflow; the closing card credits the Japan Bible Society's 1954–55 text and the World English Bible. Both are stated on the page.
 - To assess: Ember's Home Alone anime (X 2135034321245503919, about 81 minutes), a retelling of an existing studio film with no permission statement found.
+
+## December 26, 2026 — daily refresh
+
+- Published: see the README summary.
+- Two Santas (AIST, fcBDmEMYqbk) went private within two days of release and AIST's channel has no replacement; the page is Released without a player. Recheck the channel and restore the link if it returns.
+- Due: WHITE RABBIT (Henry Daubrez / ODD KID), nearly ten minutes, made in three to four days with Kling 4.5, is expected the week of December 28 or in early January; MOLT follows (X 2136603737787711816). Cracked Chimes has reached part 8 of 20.
+- Mechanical Evolution plays on X only; switch to YouTube if Pradeep Kapoor uploads it. Artwork is a frame at 2:00.
+- Epic AI Films: to assess The Lord of Souls (Oln8pnw-udY), Age of Dragons (46mo0VFuYoM, _VqQezjbLes, ifoO7aHLuIU, ndVF-mDnv2c), Iron Heavens (2kC5XhSVoug) and Earthquake (gc6nfjiklRQ). Dante's Inferno lists a making-of at 2:00:27, past the upload's 1:55:05 end.
+- UPGRADE: the RUN:TIME win is Benhamin's own statement; confirm it against the organiser's winners list.
+- Held: My Toxic Boss Is A Fox? Episode 6 (vcXhSF36jEQ; no credits or tools, series still held). THE SACRED BULL (Francesca Fini, nBQbTaTKsl8; a mythological visual piece for a Kling challenge). Beautiful (Jordan Daniel Chesney; no synopsis). APEX (The Dor Brothers, V5AFQaEbHQU; no synopsis, ends "to be continued"). Catch 22 (Butterfingers / Bewilderbeats, wamCv405WpI, 4:46; the release does not say how the clip was made or who directed it). Aftermath of Nega and IN NEGA GRAVITY (MINIMA, X; clips without a description).
+- To assess: 《山海圖》 Part 4 (fW1EHGtpnS8), 《天鎖》河神 (PnDoc7CuOh8) and FAE BOUND Season 2 Episode 4 (0ODtdx9BVAI), all AAAAAIGC, without synopses or credits.
+- Excluded: Bahadır Karasu's Moon-landing documentary remaster (sN--wsgGr7w; archival documentary with no AI disclosure), Malfoid full-song uploads, PLAY DEAD (57 seconds), OPERA-POCALYPSE and other Shorts, AMBIANCE Episode 3 excerpt, Let's Go Again (FFTG award clip), Magnific's Santa contest clips, Apollonian gasket.
+- Festival lead: Higgsfield's RUN:TIME winners were announced on December 16, according to an entrant's dated post on Higgsfield's blog.
+- The registry channel For The Record still returns playlistNotFound.
