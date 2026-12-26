@@ -838,3 +838,7 @@ New films: [The Veil King](content/films/the-veil-king.md) and [MAINTENANCE](con
 ## December 26, 2026 — an orange hat in Beijing
 
 New film: [Tiantongyuan (天通苑)](content/films/tiantongyuan.md), a three-minute animation about one working day in Beijing, by [Frankie_Film](content/artists/frankie-film.md), a new artist record. The maker's name comes from the Bilibili mark in circulating copies. Journal: [An orange hat in Beijing](content/updates/2026-12-26-an-orange-hat-in-beijing.md).
+
+### Also December 26 — the Gospels as a three-hour anime
+
+New film: [The Bible](content/films/the-bible-ember.md), a 3:10:57 anime of the life of Jesus in Japanese with English subtitles, by [Ember](content/artists/ember.md), a new artist record. It plays from Ember's own YouTube upload. Journal: [The Gospels as a three-hour anime](content/updates/2026-12-26-the-gospels-as-a-three-hour-anime.md).

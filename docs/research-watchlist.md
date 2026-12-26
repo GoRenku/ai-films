@@ -994,3 +994,9 @@ Audited all **151 festival-linked canonical films**: **95** already carried Watc
 
 - Published: Tiantongyuan (天通苑), Frankie_Film. Attribution: the Bilibili uploader mark "Frankie_Film" in the YouTube copies je7pE4XF3zQ and MnIxkHxCGqc, both of which also credit the account; the mark is blurred in the X copy. The Bilibili upload BV1WJUfz5E5D is gone and no official upload was found, so the watch link is Teacher Li's X post. Switch it if Frankie_Film publishes an official release.
 - To assess: Frankie_Film's 《我的故乡》 My Hometown (BV1A8Hj6VEZE, 5:01) and 《李超回来了》 Li Chao Is Back (BV1oA446uEFh, 7:59), both on the maker's Bilibili page. Also the uncredited AI short 《全员上岸》 (X 2134836251052396847, 2:12); find its maker.
+
+## December 26, 2026 — The Bible by Ember (user submission)
+
+- Published: The Bible, Ember (@emberclips_ai). The watch link is the official upload j0Un-8IeHfM (3:10:57, embeddable) on @emberclips_ai, whose handle and runtime match the X release. Not used: the re-uploads by Bob The Bacon (mReQQdyXIvw, 3:10:29) and Stickmanhistory (kPNn4rSYb88, in parts).
+- Credits: Ember says the Bible was translated into Japanese in the workflow; the closing card credits the Japan Bible Society's 1954–55 text and the World English Bible. Both are stated on the page.
+- To assess: Ember's Home Alone anime (X 2135034321245503919, about 81 minutes), a retelling of an existing studio film with no permission statement found.
