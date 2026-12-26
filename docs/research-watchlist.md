@@ -989,3 +989,8 @@ Audited all **151 festival-linked canonical films**: **95** already carried Watc
 - Excluded: Higgsfield Animation tutorials and model comparisons, the JSFILMZ comparison, Gyeonggi Content Agency recap, FFTG award clips, COLOTEK excerpts, Malfoid full-song audio uploads, The Clean Copy scene, OPERA-POCALYPSE and other Shorts.
 - Festival lead: FFTG Awards keeps publishing 2026 Grand Jury Choice winners (SIZE QUEEN, PLANTED, DOWNBEAT); check which are AI films.
 - The registry channel For The Record still returns playlistNotFound.
+
+## December 26, 2026 — Tiantongyuan (user submission)
+
+- Published: Tiantongyuan (天通苑), Frankie_Film. Attribution: the Bilibili uploader mark "Frankie_Film" in the YouTube copies je7pE4XF3zQ and MnIxkHxCGqc, both of which also credit the account; the mark is blurred in the X copy. The Bilibili upload BV1WJUfz5E5D is gone and no official upload was found, so the watch link is Teacher Li's X post. Switch it if Frankie_Film publishes an official release.
+- To assess: Frankie_Film's 《我的故乡》 My Hometown (BV1A8Hj6VEZE, 5:01) and 《李超回来了》 Li Chao Is Back (BV1oA446uEFh, 7:59), both on the maker's Bilibili page. Also the uncredited AI short 《全员上岸》 (X 2134836251052396847, 2:12); find its maker.
