@@ -1,6 +1,6 @@
 # Analytics
 
-Date: 2026-12-19 (automated visits left out of visit charts)
+Date: 2026-12-27 (shares counted)
 
 Status: current
 
@@ -16,6 +16,7 @@ the dashboard follows the same setup as previously.fyi and readtheupside.com.
 | The only code that talks to PostHog | `src/components/WebsiteAnalytics.astro` |
 | Homepage carousel events | `src/lib/feature-analytics.ts` |
 | Plays and outside links (Yes only): `video_played` {page_type, slug, title, provider}, `link_opened` {page_type, slug, domain, what: watch, follow, source or link} | `src/components/WebsiteAnalytics.astro` |
+| Share button (Yes only): `page_shared` {page_type, slug, outcome: menu, copied or cancelled} | `src/components/ShareButton.astro`, sent by `WebsiteAnalytics.astro` |
 | Banner | `src/components/CookieConsent.astro` |
 | Privacy notice (`/privacy/`) | `src/pages/privacy.astro` |
 | Dashboard definition | `scripts/analytics/publish-dashboard.mjs` |
@@ -58,6 +59,7 @@ Charts:
 - Visits by page type (from the page address), referring websites, top films
   (film page and episode pages) and top artists.
 - Films played and links followed per week, and the most watched films (30 days).
+- Shares and people who shared per week, and the most shared pages (30 days).
 - Yes answers per week (`$opt_in`), homepage carousel actions per week and
   featured works engagement (28 days). These count only visitors who chose Yes.
 
@@ -99,8 +101,8 @@ script selects visits that:
 
 Visit charts (channels, 30-day total, unique visitors, page types, referrers,
 top films and top artists) leave those visits out; **Latent Matinee automated
-visits left out** shows how many per week. Plays, links followed and carousel
-actions need a Yes and were never affected.
+visits left out** shows how many per week. Plays, links followed, shares and
+carousel actions need a Yes and were never affected.
 
 Limits: the rule is a pattern, not an identification. It misses the
 browser's slower visits outside bursts and any long visit (one read 121 pages

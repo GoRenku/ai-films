@@ -108,10 +108,18 @@ const host = 'https://eu.i.posthog.com';
       window.posthog.capture('matinee_feature_interaction', event.detail, { transport: 'sendBeacon' });
     });
 
+    // After a Yes only: a page shared with the Share button (ShareButton.astro). Where it was sent is not known.
+    window.addEventListener('matinee:share', function (event) {
+      if (!started || storedChoice() !== 'yes') return;
+      var props = pageOf();
+      props.outcome = event.detail.outcome;
+      window.posthog.capture('page_shared', props);
+    });
+
     // After a Yes only: which films are played here and which outside links are followed, with the page
     // they happened on. No link text or full address beyond the destination's domain is sent.
     function pageOf() {
-      var m = location.pathname.match(/^\/(films|artists|festivals|journal)\/([^/]+)\//);
+      var m = location.pathname.match(/^\/(films|artists|festivals|journal|guides)\/([^/]+)\//);
       if (m && m[2] !== 'genre' && m[2] !== 'format') return { page_type: m[1].replace(/s$/, ''), slug: m[2] };
       return { page_type: location.pathname === '/' ? 'home' : 'list' };
     }

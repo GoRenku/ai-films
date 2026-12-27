@@ -22,7 +22,7 @@ const DASHBOARD_NAME = 'Latent Matinee';
 const DASHBOARD_DESCRIPTION =
   'latentmatinee.com: visits, films, artists and the homepage carousel. Managed by scripts/analytics/publish-dashboard.mjs in the ai-films repository; edits made here are overwritten.';
 const NOTE_HEAD = '## latentmatinee.com';
-const NOTE = `${NOTE_HEAD}\n\nVisits count everyone except visitors who chose No in the analytics banner, and are counted as sessions, because visitors who have not answered are new each day. Unique visitors are counted per day for the same reason. Visit charts leave out an automated browser that reads new pages in bursts; the automated visits chart shows how many. Plays, links and carousel actions count only visitors who chose Yes. Local traffic is left out.`;
+const NOTE = `${NOTE_HEAD}\n\nVisits count everyone except visitors who chose No in the analytics banner, and are counted as sessions, because visitors who have not answered are new each day. Unique visitors are counted per day for the same reason. Visit charts leave out an automated browser that reads new pages in bursts; the automated visits chart shows how many. Plays, links, shares and carousel actions count only visitors who chose Yes. Local traffic is left out.`;
 
 /* ── chart builders ── */
 
@@ -79,6 +79,9 @@ const trends = (list, { interval = 'day', dateFrom = '-30d', display = 'ActionsL
 
 const table = (query) => ({ kind: 'DataVisualizationNode', source: { kind: 'HogQLQuery', query }, display: 'ActionsTable' });
 
+// A Share press that went through: the device's menu or a copied link.
+const SHARED = { key: 'outcome', value: ['menu', 'copied'], operator: 'exact', type: 'event' };
+
 const visits = (name = 'Visits') => series('$pageview', { math: 'unique_session', name });
 
 // The kind of page, from its address (src/pages/).
@@ -94,6 +97,8 @@ const PAGE_TYPE = `multiIf(
   properties.$pathname LIKE '/festivals%', 'festivals index',
   properties.$pathname LIKE '/journal/_%', 'journal note',
   properties.$pathname LIKE '/journal%', 'journal index',
+  properties.$pathname LIKE '/guides/_%', 'guide',
+  properties.$pathname LIKE '/guides%', 'guides index',
   properties.$pathname LIKE '/about%', 'about',
   properties.$pathname LIKE '/privacy%', 'privacy',
   'other')`;
@@ -144,7 +149,7 @@ const CHARTS = [
   },
   {
     name: 'Latent Matinee visits by page type',
-    description: 'Visits in the last 30 days that opened each kind of page: home, film, episode, artist, festival, journal and their indexes.',
+    description: 'Visits in the last 30 days that opened each kind of page: home, film, episode, artist, festival, journal, guide and their indexes.',
     width: 6,
     height: 6,
     query: table(`
@@ -227,6 +232,36 @@ const CHARTS = [
       GROUP BY film
       HAVING total > 0
       ORDER BY total DESC
+      LIMIT 50`),
+  },
+  {
+    name: 'Latent Matinee shares per week',
+    description:
+      'Share button on film, artist and guide pages (page_shared, since December 27, 2026): shares through the device menu or by copying the link, and how many different people shared. Cancelled menus are left out. Whether a copied link was posted is not known. Visitors who chose Yes only.',
+    width: 6,
+    query: trends(
+      [
+        series('page_shared', { name: 'Shares', properties: [SHARED] }),
+        series('page_shared', { math: 'dau', name: 'People who shared', properties: [SHARED] }),
+      ],
+      { interval: 'week', dateFrom: '-90d', display: 'ActionsBar' },
+    ),
+  },
+  {
+    name: 'Most shared pages (30 days)',
+    description:
+      'Per film, artist or guide: people who shared it, shares through the device menu, links copied, and menus opened but cancelled. Visitors who chose Yes only.',
+    width: 6,
+    query: table(`
+      SELECT properties.page_type AS page_type, properties.slug AS page,
+        uniqIf(distinct_id, properties.outcome IN ('menu', 'copied')) AS people,
+        countIf(properties.outcome = 'menu') AS share_menu,
+        countIf(properties.outcome = 'copied') AS links_copied,
+        countIf(properties.outcome = 'cancelled') AS cancelled
+      FROM events
+      WHERE event = 'page_shared' AND ${SITE_SQL} AND timestamp >= now() - INTERVAL 30 DAY
+      GROUP BY page_type, page
+      ORDER BY share_menu + links_copied DESC
       LIMIT 50`),
   },
   {

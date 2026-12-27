@@ -73,7 +73,7 @@ Every page is derived from the content collections; no section is hand-curated. 
 
 ## Analytics and privacy
 
-The site asks visitors before storing an analytics identifier. Until they answer, PostHog (EU) counts page views only, cookieless, with browser, device and location details removed and nothing stored in the browser. Yes visitors send page views, page-leave times, feature events, films played on the site (`video_played`) and outside links followed (`link_opened`) with a browser identifier; No sends nothing at all. The footer's Analytics choice reopens the banner, and /privacy/ is the visitor-facing notice. The event list, consent states, UTM convention and PostHog configuration are documented in [Web analytics and attribution](https://github.com/GoRenku/studio/blob/main/docs/operations/web-analytics-and-attribution.md). The **Latent Matinee** PostHog dashboard is defined in `scripts/analytics/publish-dashboard.mjs`; see [docs/analytics.md](docs/analytics.md) for how to publish it.
+The site asks visitors before storing an analytics identifier. Until they answer, PostHog (EU) counts page views only, cookieless, with browser, device and location details removed and nothing stored in the browser. Yes visitors send page views, page-leave times, feature events, films played on the site (`video_played`), outside links followed (`link_opened`) and pages shared (`page_shared`) with a browser identifier; No sends nothing at all. The footer's Analytics choice reopens the banner, and /privacy/ is the visitor-facing notice. The event list, consent states, UTM convention and PostHog configuration are documented in [Web analytics and attribution](https://github.com/GoRenku/studio/blob/main/docs/operations/web-analytics-and-attribution.md). The **Latent Matinee** PostHog dashboard is defined in `scripts/analytics/publish-dashboard.mjs`; see [docs/analytics.md](docs/analytics.md) for how to publish it.
 
 ## Source and publication workflow
 
@@ -858,4 +858,4 @@ New section: [Guides](content/guides/), with five guides: [New to AI films? Star
 
 ### Also December 27 — Sharing
 
-Film, artist and guide pages have a Share button that opens the device's share sheet or copies the page's address. The Films, Artists, Festivals and Journal pages now carry a share picture, taken from a film in each list with wide artwork, and every page allows large image previews in search results. The build fails if a list page loses its share picture.
+Film, artist and guide pages have a Share button that opens the device's share sheet or copies the page's address. The Films, Artists, Festivals and Journal pages now carry a share picture, taken from a film in each list with wide artwork, and every page allows large image previews in search results. The build fails if a list page loses its share picture. Shares by visitors who chose Yes are counted on the PostHog dashboard.

@@ -16,6 +16,8 @@ const { title } = Astro.props;
       clearTimeout(timer);
       timer = window.setTimeout(() => (label.textContent = 'Share'), 2400);
     };
+    // WebsiteAnalytics counts these, after a Yes only.
+    const report = (outcome: 'menu' | 'copied' | 'cancelled') => window.dispatchEvent(new CustomEvent('matinee:share', { detail: { outcome } }));
     button.addEventListener('click', async () => {
       // The public address without tracking tags. Series pages change the path as episodes are picked, so read it now.
       const canonical = document.querySelector<HTMLLinkElement>('link[rel="canonical"]')!.href;
@@ -23,15 +25,20 @@ const { title } = Astro.props;
       if (navigator.canShare?.(data)) {
         try {
           await navigator.share(data);
+          report('menu');
           return;
         } catch (error) {
           // Closing the share sheet, or pressing twice while it is open, needs no answer.
-          if (error instanceof DOMException && ['AbortError', 'InvalidStateError'].includes(error.name)) return;
+          if (error instanceof DOMException && ['AbortError', 'InvalidStateError'].includes(error.name)) {
+            if (error.name === 'AbortError') report('cancelled');
+            return;
+          }
         }
       }
       try {
         await navigator.clipboard.writeText(data.url);
         say('Link copied');
+        report('copied');
       } catch {
         say('Couldn’t copy the link');
       }
