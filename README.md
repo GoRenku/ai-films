@@ -855,3 +855,7 @@ New films: [DETOUR](content/films/detour-aist.md) (AIST, with its production jou
 ### Also December 27 — Guides
 
 New section: [Guides](content/guides/), with five guides: [New to AI films? Start with an hour](content/guides/start-here.md), [AI feature films you can watch now](content/guides/feature-films.md), [Festival winners you can watch](content/guides/festival-winners.md), [AI films in cinemas and on the way](content/guides/coming-soon.md) and [What AI films cost to make](content/guides/what-ai-films-cost.md). Film pages link to the guides they appear in. The refresh rules are in [content-refresh.md](docs/content-refresh.md), "Guides". [Raphael](content/films/raphael-mateo-ai-studio.md) is now in theaters, with its opening on November 25 and its reported budget. [Where the Robots Grow](content/films/where-the-robots-grow.md) gains its running time and synopsis, and [Dreams of Violets](content/films/dreams-of-violets.md) links to its own free viewing page.
+
+### Also December 27 — Sharing
+
+Film, artist and guide pages have a Share button that opens the device's share sheet or copies the page's address. The Films, Artists, Festivals and Journal pages now carry a share picture, taken from a film in each list with wide artwork, and every page allows large image previews in search results. The build fails if a list page loses its share picture.
