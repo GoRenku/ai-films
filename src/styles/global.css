@@ -845,3 +845,7 @@ html:not(.js) .edition-panel + .edition-panel { margin-top: 72px; }
   .site-header nav a.renku-pill { margin-left: 6px; }
 }
 @media (min-width: 761px) and (max-width: 900px) { .header-inner .pulse-pill { display: none; } }
+
+/* The Share button needs scripting */
+html:not(.js) .share-btn { display: none; }
+.guide-hero .actions { margin-top: 18px; }

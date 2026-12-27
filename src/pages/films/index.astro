@@ -1,10 +1,10 @@
 ---
 import FilmBrowser from '../../components/FilmBrowser.astro';
-import { catalog, isMusicVideo } from '../../lib/catalog';
+import { catalog, isMusicVideo, listShareImage } from '../../lib/catalog';
 const { films } = await catalog();
 const musicVideos = films.filter(isMusicVideo).length;
 const free = films.filter((f) => f.data.status === 'Watch now').length;
 ---
-<FilmBrowser films={films} heading="Films" headTitle="Films to watch: shorts, features, series and music videos" description={`Browse ${films.length} films: shorts, features, series and music videos, with who made them and where to watch. ${free} are free to watch now.`}>
+<FilmBrowser films={films} shareImage={listShareImage(films)} heading="Films" headTitle="Films to watch: shorts, features, series and music videos" description={`Browse ${films.length} films: shorts, features, series and music videos, with who made them and where to watch. ${free} are free to watch now.`}>
   <strong>{films.length - musicVideos}</strong> shorts, features and series{musicVideos > 0 && <>, plus <strong>{musicVideos}</strong> music {musicVideos === 1 ? 'video' : 'videos'}</>}. <strong>{free}</strong> free to watch now.
 </FilmBrowser>

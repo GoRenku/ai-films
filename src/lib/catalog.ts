@@ -1,3 +1,5 @@
+import { readFileSync } from 'node:fs';
+import { imageSize, MIN_WIDTH } from '../../scripts/artwork.mjs';
 import { getCollection, type CollectionEntry } from 'astro:content';
 
 export type Film = CollectionEntry<'films'>;
@@ -45,6 +47,16 @@ export function workTally(works: Film[]) {
 }
 /** A page's share picture: the film's own credited artwork, used unchanged (the schema requires alt text with every image). */
 export const shareImageOf = (film?: Film) => (film?.data.image && film.data.imageAlt ? { src: film.data.image, alt: film.data.imageAlt } : undefined);
+/** Large and close to 16:9, the shape link previews show; other shapes would be cropped. */
+function isWide(src: string) {
+  const size = imageSize(readFileSync(`public${src}`));
+  const ratio = size ? size.width / size.height : 0;
+  return ratio > 1.6 && ratio < 2 && size!.width >= MIN_WIDTH;
+}
+/** A list page's share picture: its first film with wide artwork. `nth` keeps lists that start with the same film apart. */
+export function listShareImage(films: Film[], nth = 0) {
+  for (const film of new Set(films)) if (film.data.image && isWide(film.data.image) && nth-- === 0) return shareImageOf(film);
+}
 export const statusLabel = (status: Film['data']['status']) => (status === 'Festival screening' ? 'Festival' : status);
 
 /** A playable embed for YouTube and Vimeo links; everything else opens at the source. */

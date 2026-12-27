@@ -1,12 +1,12 @@
 ---
 import { CARD_SIZES, srcsetOf } from '../../lib/images';
 import Layout from '../../layouts/Layout.astro';
-import { catalog, displayDate } from '../../lib/catalog';
+import { catalog, displayDate, listShareImage } from '../../lib/catalog';
 const c = await catalog();
 const [lead, ...rest] = c.updates;
 const thumbs = (u: (typeof c.updates)[number], n: number) => c.notesFilms(u).filter((f) => f.data.image).slice(0, n);
 ---
-<Layout title="Journal" headTitle="Journal: new releases, discoveries and how they were made" description="Field notes: discoveries, release milestones and production craft in AI cinema.">
+<Layout shareImage={listShareImage(c.updates.flatMap((u) => c.notesFilms(u)), 1)} title="Journal" headTitle="Journal: new releases, discoveries and how they were made" description="Field notes: discoveries, release milestones and production craft in AI cinema.">
   <header class="page-hero">
     <h1>Journal</h1>
     <p class="page-sub">Field notes on discoveries, release milestones and how the work gets made. <a href="/journal/rss.xml">RSS feed</a></p>

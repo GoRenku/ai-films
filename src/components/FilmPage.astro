@@ -5,6 +5,7 @@ import FilmCard from './FilmCard.astro';
 import Rail from './Rail.astro';
 import Sources from './Sources.astro';
 import PlayIcon from './PlayIcon.astro';
+import ShareButton from './ShareButton.astro';
 import { RENKU_FILM_URL } from '../lib/external-links';
 import { episodeDescription, episodeJsonLd, episodeTitle, filmDescription, filmJsonLd, filmTitle, genreHref } from '../lib/seo';
 import { guidesFeaturing } from '../lib/guides';
@@ -164,12 +165,14 @@ const seriesData = isSeries && {
             {latest && latest !== current && <a class="btn btn-ghost" href={latest.href} data-ep-latest data-select={latest.film ? undefined : latest.key}>Latest: {latest.label}</a>}
             <a class="btn btn-ghost" href={`/films/${film.id}/`} data-ep-restart hidden>From the start</a>
             {artist.data.x && <a class="btn btn-ghost" href={artist.data.x.url}>Follow on X ↗</a>}
+            <ShareButton title={`${d.title} by ${artist.data.title}`} />
           </div>
         ) : (
           <div class="actions">
             {playable && embed && <a class="btn btn-primary" href={d.watchUrl} data-play={embed.src} data-title={d.title} data-source={d.watchUrl}><PlayIcon /> {d.status === 'Watch now' ? 'Play' : 'Play trailer'}</a>}
             {d.watchUrl && <a class:list={['btn', playable ? 'btn-ghost' : 'btn-primary']} href={d.watchUrl} rel="noopener noreferrer">{playable ? `Open on ${host}` : d.watchLabel} ↗</a>}
             {artist.data.x && <a class="btn btn-ghost" href={artist.data.x.url}>Follow on X ↗</a>}
+            <ShareButton title={`${d.title} by ${artist.data.title}`} />
           </div>
         )}
         <dl class="fact-strip">{facts.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}</dl>

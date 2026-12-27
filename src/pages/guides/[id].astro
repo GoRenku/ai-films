@@ -1,6 +1,7 @@
 ---
 import { CARD_SIZES, srcsetOf } from '../../lib/images';
 import Layout from '../../layouts/Layout.astro';
+import ShareButton from '../../components/ShareButton.astro';
 import { render } from 'astro:content';
 import { displayDate, lengthOf, shareImageOf, statusKey, statusLabel } from '../../lib/catalog';
 import { guides, winnersByFestival, type Guide } from '../../lib/guides';
@@ -20,6 +21,7 @@ const share = shareImageOf(guide.rows.find((r) => r.film.data.image && r.film.da
     <p class="kicker"><a href="/guides/">Guides</a> · <span>Updated <time datetime={guide.updated}>{displayDate(guide.updated)}</time></span></p>
     <h1>{guide.title}</h1>
     <p class="page-sub">{guide.description}</p>
+    <div class="actions"><ShareButton title={guide.title} /></div>
     <dl class="week">{guide.facts.map(([label, value]) => <div><dt>{label}</dt><dd>{value}</dd></div>)}</dl>
   </header>
   {guide.sections.map((s) => (

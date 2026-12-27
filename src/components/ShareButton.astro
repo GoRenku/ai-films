@@ -1,0 +1,40 @@
+---
+// Opens the device's share sheet, or copies the page's address where there isn't one.
+interface Props { title: string }
+const { title } = Astro.props;
+---
+<button class="btn btn-ghost share-btn" type="button" data-share={title}>
+  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3m0 0L7.5 7.5M12 3l4.5 4.5M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" /></svg>
+  <span data-share-label aria-live="polite">Share</span>
+</button>
+<script>
+  document.querySelectorAll<HTMLButtonElement>('[data-share]').forEach((button) => {
+    const label = button.querySelector<HTMLElement>('[data-share-label]')!;
+    let timer = 0;
+    const say = (text: string) => {
+      label.textContent = text;
+      clearTimeout(timer);
+      timer = window.setTimeout(() => (label.textContent = 'Share'), 2400);
+    };
+    button.addEventListener('click', async () => {
+      // The public address without tracking tags. Series pages change the path as episodes are picked, so read it now.
+      const canonical = document.querySelector<HTMLLinkElement>('link[rel="canonical"]')!.href;
+      const data = { title: button.dataset.share!, url: new URL(location.pathname, canonical).href };
+      if (navigator.canShare?.(data)) {
+        try {
+          await navigator.share(data);
+          return;
+        } catch (error) {
+          // Closing the share sheet, or pressing twice while it is open, needs no answer.
+          if (error instanceof DOMException && ['AbortError', 'InvalidStateError'].includes(error.name)) return;
+        }
+      }
+      try {
+        await navigator.clipboard.writeText(data.url);
+        say('Link copied');
+      } catch {
+        say('Couldn’t copy the link');
+      }
+    });
+  });
+</script>

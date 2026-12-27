@@ -103,8 +103,11 @@ async function checkFeed() {
 }
 
 async function checkShareImages() {
+  for (const list of ["films", "artists", "festivals", "guides", "journal"])
+    if (!/<meta property="og:image"/.test(await readBuilt(`${list}/index.html`))) errors.push(`${list}/index.html: no share image`);
   for (const file of pages) {
     const html = await readFile(file, "utf8");
+    if (!html.includes('<meta name="robots" content="max-image-preview:large"')) errors.push(`${file}: no large image preview setting`);
     for (const m of html.matchAll(/<meta property="og:image" content="([^"]+)"/g)) {
       const url = decode(m[1]);
       if (!url.startsWith(`${site}/`)) {

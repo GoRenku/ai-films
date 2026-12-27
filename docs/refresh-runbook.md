@@ -9,7 +9,7 @@ Two local Claude scheduled tasks maintain Latent Matinee. Times are Europe/Madri
 
 The editorial standard, record rules, journal checks and featured rules are in [content-refresh.md](content-refresh.md). The X API procedure is in [x-discovery.md](x-discovery.md). This runbook is the operating procedure; when they disagree on editorial matters, content-refresh.md wins.
 
-Private state lives outside Git in `$PRIVATE` = `/Users/keremk/.codex/.chatgpt-projects/g-p-6aabb55f14b8819192b8a0d2bee9108b` (the X and YouTube state databases, `film-queue.py`, `discovery-inbox.md`, `festival-inbox.md`, `public-evidence/`, `x-thread-requests/`). Never copy it into the repository or public output.
+Private state lives outside Git in `$PRIVATE` = `/Users/keremk/.codex/.chatgpt-projects/g-p-6aabb55f14b8819192b8a0d2bee9108b` (the X and YouTube state databases, `film-queue.py`, `discovery-inbox.md`, `festival-inbox.md`, `maker-notes.md`, `public-evidence/`, `x-thread-requests/`). Never copy it into the repository or public output.
 
 ## Research tools and safety
 
@@ -72,6 +72,7 @@ Verifying a YouTube full release means: the uploader is the credited creator or 
 8. **Guides.** Bring `content/guides/` in line with today's changes, following "Guides" in content-refresh.md: a new or changed feature, a reported cost, a film that is no longer free to watch, a stated cinema date that has passed. Most days nothing changes.
 9. **Publish.** See "Validation and publication" below.
 10. **Close the loop.** Resolve every processed queue record (`film-queue.py resolve`) and mark inbox leads only after the live site serves them. Festival leads found today go to `festival-inbox.md` for the deep watch, not into festival files.
+11. **Maker notes.** Once the new pages are live, draft a note for each new maker in `$PRIVATE/maker-notes.md`, following the instructions at the top of that file. Only draft: the owner sends them. Never send, post, submit a form or sign in.
 
 ## Deep watch (Monday and Thursday, 12:30)
 
@@ -84,6 +85,7 @@ The deep watch runs at 12:30, before Claude's weekday peak window (05:00–11:00
 5. **Upkeep.** Add channels for artists without one, review `excluded` entries, and propose X watchlist changes when the pool changes. Watchlist regrouping keeps the existing caps.
 6. **Guides.** Update `festival-winners` when new results give a film a second festival win or a top prize, and check `coming-soon` against the makers' and distributors' announcements ("Guides" in content-refresh.md).
 7. **Publish** as below, with a journal note for new festivals, results or substantial discoveries.
+8. **Maker notes.** As in the daily refresh, step 11.
 
 ## Validation and publication (both tasks)
 

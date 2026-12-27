@@ -1,7 +1,7 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import FestivalCard from '../../components/FestivalCard.astro';
-import { catalog } from '../../lib/catalog';
+import { catalog, listShareImage } from '../../lib/catalog';
 import { PHASE_GROUP, phaseOf, sortKeyOf, today } from '../../lib/festival-status';
 const c = await catalog();
 const day = today();
@@ -18,9 +18,11 @@ const groups = [
 ] as const;
 const inGroup = (id: string) =>
   entries.filter((e) => e.group === id).sort((a, b) => (id === 'results' ? b.sort.localeCompare(a.sort) : a.sort.localeCompare(b.sort)));
+// Share picture: the newest winning film with wide artwork.
+const share = listShareImage(inGroup('results').flatMap((e) => e.winners.flatMap((r) => r.film ?? [])));
 const count = (type: string) => c.festivals.filter((f) => f.data.type === type).length;
 ---
-<Layout title="Festivals" headTitle="Festivals and competitions: open calls, deadlines and winners" description="Festivals and competitions that publish their results: open calls for entries, upcoming dates and winners.">
+<Layout shareImage={share} title="Festivals" headTitle="Festivals and competitions: open calls, deadlines and winners" description="Festivals and competitions that publish their results: open calls for entries, upcoming dates and winners.">
   <header class="page-hero">
     <h1>Festivals</h1>
     <p class="page-sub">AI film festivals and competitions with a named organiser, public rules, a jury or judging process and published results. What is open for entries, what is coming up, and who won.</p>
