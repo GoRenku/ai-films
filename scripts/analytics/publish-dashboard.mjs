@@ -79,6 +79,10 @@ const trends = (list, { interval = 'day', dateFrom = '-30d', display = 'ActionsL
 
 const table = (query) => ({ kind: 'DataVisualizationNode', source: { kind: 'HogQLQuery', query }, display: 'ActionsTable' });
 
+// A page opened from a Share button link. Read from the address: for Yes visitors PostHog repeats a link's
+// utm_source on later pages and visits, which would count people again.
+const FROM_SHARE = `match(toString(properties.$current_url), '[?&]utm_source=share(&|#|$)')`;
+
 // A Share press that went through: the device's menu or a copied link.
 const SHARED = { key: 'outcome', value: ['menu', 'copied'], operator: 'exact', type: 'event' };
 
@@ -237,7 +241,7 @@ const CHARTS = [
   {
     name: 'Latent Matinee shares per week',
     description:
-      'Share button on film, artist and guide pages (page_shared, since December 27, 2026): shares through the device menu or by copying the link, and how many different people shared. Cancelled menus are left out. Whether a copied link was posted is not known. Visitors who chose Yes only.',
+      'Share button on film, artist and guide pages (page_shared, since December 27, 2026): shares through the device menu or by copying the link, and how many different people shared. Cancelled menus are left out. Whether a copied link was posted is not known; the visits it brings are in the shared links charts. Visitors who chose Yes only.',
     width: 6,
     query: trends(
       [
@@ -262,6 +266,31 @@ const CHARTS = [
       WHERE event = 'page_shared' AND ${SITE_SQL} AND timestamp >= now() - INTERVAL 30 DAY
       GROUP BY page_type, page
       ORDER BY share_menu + links_copied DESC
+      LIMIT 50`),
+  },
+  {
+    name: 'Latent Matinee visits from shared links per week',
+    description:
+      'Visits that opened a link given out by a Share button (utm_source=share in the address, since December 27, 2026). Counts everyone except visitors who chose No, whoever shared the link.',
+    width: 6,
+    query: trends([visits('Visits from shared links')], {
+      interval: 'week',
+      dateFrom: '-90d',
+      display: 'ActionsBar',
+      filters: [{ type: 'hogql', key: FROM_SHARE }],
+    }),
+  },
+  {
+    name: 'Pages opened from shared links (30 days)',
+    description: 'Pages opened through a Share button link, and the website the link was on where the browser says so; $direct means it did not, as with most messaging apps.',
+    width: 6,
+    query: table(`
+      SELECT properties.$pathname AS page, coalesce(nullIf(properties.$referring_domain, ''), '$direct') AS opened_from,
+        uniq($session_id) AS visits
+      FROM events
+      WHERE event = '$pageview' AND ${SITE_SQL} AND ${FROM_SHARE} AND timestamp >= now() - INTERVAL 30 DAY
+      GROUP BY page, opened_from
+      ORDER BY visits DESC
       LIMIT 50`),
   },
   {

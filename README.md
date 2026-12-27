@@ -858,4 +858,4 @@ New section: [Guides](content/guides/), with five guides: [New to AI films? Star
 
 ### Also December 27 — Sharing
 
-Film, artist and guide pages have a Share button that opens the device's share sheet or copies the page's address. The Films, Artists, Festivals and Journal pages now carry a share picture, taken from a film in each list with wide artwork, and every page allows large image previews in search results. The build fails if a list page loses its share picture. Shares by visitors who chose Yes are counted on the PostHog dashboard.
+Film, artist and guide pages have a Share button that opens the device's share sheet or copies the page's address. The Films, Artists, Festivals and Journal pages now carry a share picture, taken from a film in each list with wide artwork, and every page allows large image previews in search results. The build fails if a list page loses its share picture. Shared links end in `?utm_source=share`. The PostHog dashboard counts shares by visitors who chose Yes, and visits that arrive through shared links.

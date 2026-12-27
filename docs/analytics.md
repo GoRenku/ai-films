@@ -60,6 +60,10 @@ Charts:
   (film page and episode pages) and top artists.
 - Films played and links followed per week, and the most watched films (30 days).
 - Shares and people who shared per week, and the most shared pages (30 days).
+- Visits from shared links per week, and the pages they opened (30 days). Links
+  from the Share button end in `?utm_source=share`, so these count everyone
+  except No visitors. They read the tag from the page address: for Yes visitors
+  PostHog repeats a link's `utm_source` on later pages and visits.
 - Yes answers per week (`$opt_in`), homepage carousel actions per week and
   featured works engagement (28 days). These count only visitors who chose Yes.
 

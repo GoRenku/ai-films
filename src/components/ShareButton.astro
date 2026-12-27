@@ -19,9 +19,10 @@ const { title } = Astro.props;
     // WebsiteAnalytics counts these, after a Yes only.
     const report = (outcome: 'menu' | 'copied' | 'cancelled') => window.dispatchEvent(new CustomEvent('matinee:share', { detail: { outcome } }));
     button.addEventListener('click', async () => {
-      // The public address without tracking tags. Series pages change the path as episodes are picked, so read it now.
+      // The public address with only the share tag, so visits from shared links can be counted (docs/analytics.md).
+      // Series pages change the path as episodes are picked, so read it now.
       const canonical = document.querySelector<HTMLLinkElement>('link[rel="canonical"]')!.href;
-      const data = { title: button.dataset.share!, url: new URL(location.pathname, canonical).href };
+      const data = { title: button.dataset.share!, url: new URL(`${location.pathname}?utm_source=share`, canonical).href };
       if (navigator.canShare?.(data)) {
         try {
           await navigator.share(data);
