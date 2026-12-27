@@ -5,8 +5,8 @@ description: "One filmmaker in London making feature-length fantasy, science fic
 focus: "Feature-length fantasy and disaster films"
 website: "https://www.epicaifilms.com/about"
 discoveredAt: "2026-12-26"
-lastVerifiedAt: "2026-12-26"
-sources: [{"label": "Epic AI Films — about the filmmaker", "url": "https://www.epicaifilms.com/about"}, {"label": "Epic AI Films — film catalogue", "url": "https://www.epicaifilms.com/films"}, {"label": "Epic AI Films on YouTube", "url": "https://www.youtube.com/channel/UC5FCyk1QkTBLgWm-w866PGg"}, {"label": "Dante's Inferno — full film and director's note", "url": "https://www.youtube.com/watch?v=Sz3mpE6Yof4"}]
+lastVerifiedAt: "2026-12-27"
+sources: [{"label": "The Lord of Souls — full film", "url": "https://www.youtube.com/watch?v=Oln8pnw-udY"}, {"label": "Epic AI Films — about the filmmaker", "url": "https://www.epicaifilms.com/about"}, {"label": "Epic AI Films — film catalogue", "url": "https://www.epicaifilms.com/films"}, {"label": "Epic AI Films on YouTube", "url": "https://www.youtube.com/channel/UC5FCyk1QkTBLgWm-w866PGg"}, {"label": "Dante's Inferno — full film and director's note", "url": "https://www.youtube.com/watch?v=Sz3mpE6Yof4"}]
 ---
 
 ## About the studio
@@ -18,3 +18,7 @@ Epic AI Films is one person. Alex, who lives in London and gives only a first na
 ## December 21 — Dante's Inferno
 
 [Dante's Inferno](/films/dantes-inferno-epic-ai-films/) sends a widower down through the nine circles of Hell to find his wife. It was made with PixVerse, which had also backed the Age of Kingdoms episode Blood Revenge.
+
+## December 16 — The Lord of Souls
+
+[The Lord of Souls](/films/the-lord-of-souls/) opens a new dark fantasy, about a monster hunter looking for a child born without a shadow. It runs 95 minutes.

@@ -5,7 +5,7 @@ focus: "Puppets, miniatures and serial storytelling"
 website: "https://roninfilm.com/"
 discoveredAt: "2026-12-24"
 lastVerifiedAt: "2026-12-26"
-sources: [{"label": "Tomorrow Never Knows — Pilot Episode", "url": "https://www.youtube.com/watch?v=o1yaFZMYN1Y"}, {"label": "Peter Tei-Hyoguchi on YouTube", "url": "https://www.youtube.com/channel/UC1yJnYTQ8tFG4KuqSXo8kjQ"}, {"label": "Tomorrow Never Knows, Episode 1 — credits and background", "url": "https://www.youtube.com/watch?v=nJYiI84-kvM"}, {"label": "Roninfilm — Tomorrow Never Knows", "url": "https://roninfilm.com/tomorrow-never-knows"}, {"label": "Roninfilm — Treasure of the Himalayas", "url": "https://roninfilm.com/treasureofthehimalayas"}]
+sources: [{"label": "Tomorrow Never Knows — Pilot Episode", "url": "https://www.youtube.com/watch?v=N9HPSjeJFdc"}, {"label": "Peter Tei-Hyoguchi on YouTube", "url": "https://www.youtube.com/channel/UC1yJnYTQ8tFG4KuqSXo8kjQ"}, {"label": "Tomorrow Never Knows, Episode 1 — credits and background", "url": "https://www.youtube.com/watch?v=nJYiI84-kvM"}, {"label": "Roninfilm — Tomorrow Never Knows", "url": "https://roninfilm.com/tomorrow-never-knows"}, {"label": "Roninfilm — Treasure of the Himalayas", "url": "https://roninfilm.com/treasureofthehimalayas"}]
 ---
 
 ## About the artist

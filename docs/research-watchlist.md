@@ -1014,3 +1014,16 @@ Audited all **151 festival-linked canonical films**: **95** already carried Watc
 - Excluded: Bahadır Karasu's Moon-landing documentary remaster (sN--wsgGr7w; archival documentary with no AI disclosure), Malfoid full-song uploads, PLAY DEAD (57 seconds), OPERA-POCALYPSE and other Shorts, AMBIANCE Episode 3 excerpt, Let's Go Again (FFTG award clip), Magnific's Santa contest clips, Apollonian gasket.
 - Festival lead: Higgsfield's RUN:TIME winners were announced on December 16, according to an entrant's dated post on Higgsfield's blog.
 - The registry channel For The Record still returns playlistNotFound.
+
+## December 27, 2026 — daily refresh
+
+- Published: see the README summary.
+- Wrath (Ember) plays on X only; its artwork is a frame at 1:45:54. Switch to YouTube when Ember uploads it (channel UCT75HKLupNyV-tpcEP9WUCw).
+- MADAM P!NK: the Shanghai International Film Festival premiere is Junie Lau's own statement; one search found no programme listing. To assess by the same maker: Dear "Stranger" (UCiSWcHSdYE, 9:48), One Blink (nTVLeH2ALNM, 3:00), Infinite Frames (ELt1s2p2axk, 6:39), LOVE FROM VOID (kLAQU3nsNP8) and What If, Mother (e1lp-LR6m9Y).
+- WINGLESS: the Cine Prague award and SVAIFF Korea nomination are ICO's own statements; confirm them with the organisers. ICO also lists memory of father. (WAIFF 2026 Kyoto finalist) and NOVA.
+- FIRST SHOT (KaKa Creation): its January 2027 season names おまっめ, DiDi, 角煮星丸, EGGMAYA and 絵空事テレビ. Whether this DiDi is the catalogue's DiDi_OK is not established.
+- To assess: AIST's Hercules & Deia (Ol8wUM6eOQc) and ARTIFICIAL Episode 1 (BIBMatUi2d4); Queen One Studios' Aria: Memories of a Distant Present (DFsRT44KAFQ, 6:19, director Mingdi Li); 《唐妖傳》拾叁 (t-KrM04p6y8) and FAE BOUND Season 2 Episodes 5–7 (HZoXCj5d_oU), AAAAAIGC, without synopses or credits; ICO's conversation with AI様の下僕 (UoRXdK_GxkA) as a production source.
+- Held: Back to Where I Belong (Korgamiai, 03podY7uZlM, 3:33; the release does not describe the video). Three short pieces by machina9000 on X (2136848561992048777, 2136839654548607349, 2136818250700804340; runtime and completeness unknown).
+- Upcoming: The Last Days of Beethoven (Monique Pryce) is announced to premiere in late March 2027 (X 2136956089618808930). WHITE RABBIT: The Roofer (Henry Daubrez) has a teaser. Asylum Zero (Dave Clark) is in production in Blender and Unreal Engine (X 2136945243694203264). PRAY TO GACHA: spring 2027.
+- Excluded: Shorts and series clips, 경기콘텐츠진흥원 and FFTG interview and award clips, schmede's livestream, Glasswing Radio (antic; an audio-reactive visual), Steve Balderson's interview.
+- The registry channel For The Record still returns playlistNotFound.

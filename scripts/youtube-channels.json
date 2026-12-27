@@ -2314,19 +2314,52 @@
    "id": "UCT75HKLupNyV-tpcEP9WUCw",
    "title": "Ember",
    "kind": "creator",
-   "artists": ["ember"]
+   "artists": [
+    "ember"
+   ]
   },
   {
    "id": "UC5FCyk1QkTBLgWm-w866PGg",
    "title": "Epic AI Films",
    "kind": "creator",
-   "artists": ["epic-ai-films"]
+   "artists": [
+    "epic-ai-films"
+   ]
   },
   {
    "id": "UC9fG77ap5kCEd-cZDoSbWqw",
    "title": "Mike Staniforth",
    "kind": "creator",
-   "artists": ["mike-staniforth"]
+   "artists": [
+    "mike-staniforth"
+   ]
+  },
+  {
+   "id": "UCle1FxHDY4imWrKuMSqtiJw",
+   "title": "FIRST SHOT【AIアニメ】",
+   "handle": "@firstshot_kaka",
+   "kind": "publisher",
+   "artists": [
+    "ico",
+    "nobu"
+   ]
+  },
+  {
+   "id": "UC6WjflYNdy4FvsKb0k5QfkA",
+   "title": "ICO",
+   "handle": "@ICOaivideo",
+   "kind": "creator",
+   "artists": [
+    "ico"
+   ]
+  },
+  {
+   "id": "UCbQtw2mJEXbQse8DMwSObcA",
+   "title": "PRAY TO GACHA",
+   "kind": "creator",
+   "artists": [
+    "ico"
+   ]
   }
  ],
  "excluded": [

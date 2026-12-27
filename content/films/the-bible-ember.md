@@ -14,8 +14,8 @@ imageAlt: "Jesus in a crown of thorns and a red robe looks towards the viewer in
 imageCredit: "Ember · The Bible · YouTube release artwork"
 imageSource: "https://www.youtube.com/watch?v=j0Un-8IeHfM"
 discoveredAt: "2026-12-26"
-lastVerifiedAt: "2026-12-26"
-sources: [{"label": "Ember — full film on YouTube", "url": "https://www.youtube.com/watch?v=j0Un-8IeHfM"}, {"label": "Ember — original release on X", "url": "https://x.com/emberclips_ai/status/2136543010812997968"}, {"label": "Ember — how the film was made", "url": "https://x.com/emberclips_ai/status/2136582945460953103"}]
+lastVerifiedAt: "2026-12-27"
+sources: [{"label": "Ember — English version on YouTube", "url": "https://www.youtube.com/watch?v=HirnUDceFbY"}, {"label": "Ember — full film on YouTube", "url": "https://www.youtube.com/watch?v=j0Un-8IeHfM"}, {"label": "Ember — original release on X", "url": "https://x.com/emberclips_ai/status/2136543010812997968"}, {"label": "Ember — how the film was made", "url": "https://x.com/emberclips_ai/status/2136582945460953103"}]
 production: [{"label": "Tools", "detail": "Claude Opus 5.6 and Higgsfield Anime Studio, connected through MCP, as credited by Ember.", "source": "https://www.youtube.com/watch?v=j0Un-8IeHfM"}, {"label": "Workflow", "detail": "Ember says they uploaded the Bible to Claude, had it translated into Japanese, connected Claude to Higgsfield Anime Studio and let it do the work through their own automated generation pipeline.", "source": "https://x.com/emberclips_ai/status/2136582945460953103"}, {"label": "Cost", "detail": "Around $6,000 in total, by Ember's account.", "source": "https://x.com/emberclips_ai/status/2136582945460953103"}, {"label": "Bible texts", "detail": "The closing card credits the Japan Bible Society's colloquial Japanese translation of 1954 and 1955, and the World English Bible for the English text.", "source": "https://www.youtube.com/watch?v=j0Un-8IeHfM"}]
 ---
 
@@ -25,7 +25,7 @@ It opens near the end of the story, with Jesus in the crown of thorns, and then 
 
 From there it follows the Gospels in titled chapters: Mary's visit to Elizabeth, the carpenter's workshop in Nazareth, the wilderness, the calling of the disciples, the healings in Galilee, the last supper, Peter's denial, the cross and the tomb. It continues past the resurrection to the disciples gathered with Mary, as told in Acts. The last image is a small boat on calm water at dusk, under the words "Who then is this?"
 
-The dialogue and narration are in Japanese, with English subtitles in the picture. [Ember](/artists/ember/) released the film on X on **December 25, 2026**, calling it "the Holy Bible" as an anime, and put the full three hours and eleven minutes on YouTube within hours.
+The dialogue and narration are in Japanese, with English subtitles in the picture. [Ember](/artists/ember/) released the film on X on **December 25, 2026**, calling it "the Holy Bible" as an anime, and put the full three hours and eleven minutes on YouTube within hours. An [English version](https://www.youtube.com/watch?v=HirnUDceFbY) of the same length followed on December 27.
 
 ## How it was made
 

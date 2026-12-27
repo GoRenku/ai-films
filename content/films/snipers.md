@@ -6,16 +6,16 @@ year: 2026
 format: "Short film"
 genre: "Animated drama"
 status: "Watch now"
-runtimeMinutes: 3.44
-watchUrl: "https://x.com/JossMonzoni/status/2133550897519378616"
-watchLabel: "Watch the film on X"
+runtimeMinutes: 3.45
+watchUrl: "https://www.youtube.com/watch?v=a6HzHoP1cW0"
+watchLabel: "Watch the film on YouTube"
 image: "/media/snipers.jpg"
 imageAlt: "A helmeted animated fox soldier aims a rifle from a snowy trench beneath a rock overhang"
 imageCredit: "Joss Monzoni · SNIPERS · X video poster"
 imageSource: "https://x.com/JossMonzoni/status/2133550897519378616"
 discoveredAt: "2026-12-18"
-lastVerifiedAt: "2026-12-18"
-sources: [{"label": "Joss Monzoni — full film, credits and notes (X, December 17)", "url": "https://x.com/JossMonzoni/status/2133550897519378616"}]
+lastVerifiedAt: "2026-12-27"
+sources: [{"label": "Joss Monzoni — full film on YouTube", "url": "https://www.youtube.com/watch?v=a6HzHoP1cW0"}, {"label": "Joss Monzoni — full film, credits and notes (X, December 17)", "url": "https://x.com/JossMonzoni/status/2133550897519378616"}]
 production:
   - label: "Model"
     detail: "Made with Meta's Muse Video 2, which Meta invited Monzoni to try; he animated from his own original images."
@@ -32,7 +32,7 @@ production:
 
 If we're all so much alike, why do we keep ending up at war? Joss Monzoni says he could not stop asking, so he made a short film about it. **SNIPERS** is a 2D animated short set in a snowy valley where the soldiers are foxes, and joins his earlier animated fables [The Fall](/films/the-fall/) and [Grimble & Wobbles](/films/grimble-and-wobbles/).
 
-The film runs about three and a half minutes and was released on X on **December 17, 2026**.
+The film runs about three and a half minutes and was released on X on **December 17, 2026** and on YouTube ten days later.
 
 ## How it was made
 

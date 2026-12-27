@@ -4,8 +4,10 @@ description: "Maker of THE STRAY FAM, a puppet-style short about an alley cat fa
 focus: "Stop-motion-style animation"
 website: "https://www.youtube.com/@julzcea"
 discoveredAt: "2026-11-30"
-lastVerifiedAt: "2026-12-23"
+lastVerifiedAt: "2026-12-27"
 sources:
+  - label: "UNCREDITED — original release"
+    url: "https://www.youtube.com/watch?v=VBiZRZn63rQ"
   - label: "BEAGLE PROBLEMS — original release"
     url: "https://www.youtube.com/watch?v=3qpXEEWOhzg"
   - label: "THE LAST SPRING — original release"
@@ -55,3 +57,7 @@ Late November brought two short pieces made for platform programmes. [Prompted D
 ## December 21 — TADAIMA and THE LAST SPRING
 
 Two longer films arrived on the same day, both made with MindblownAI. [TADAIMA](/films/tadaima/) uses paper-craft figures for a girl and her dog waiting for a sailor father in Hiroshima in 1945. [THE LAST SPRING](/films/the-last-spring/) follows three young dinosaurs whose friendship is tested when the sky begins to fall.
+
+## December 27 — UNCREDITED
+
+[UNCREDITED](/films/uncredited/) is an 80-second action short about a woman who takes every hit and never shows her face, made for Kling's Action Film Challenge.
