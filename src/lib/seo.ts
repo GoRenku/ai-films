@@ -205,6 +205,12 @@ export function itemListJsonLd(name: string, path: string, films: Film[], trail:
   ];
 }
 
+/** A guide: an authored list of films, in the order the page shows them. */
+export function guideJsonLd(guide: { title: string; description: string; updated: string; href: string }, films: Film[]): Json[] {
+  const [page, trail] = itemListJsonLd(guide.title, guide.href, films, [['Guides', '/guides/'], [guide.title, guide.href]]);
+  return [{ ...page, description: guide.description, dateModified: guide.updated, author: publisher, publisher }, trail];
+}
+
 /** Drops undefined fields and wraps the nodes in one @graph, safe to put inside a <script> element. */
 export function serialiseJsonLd(nodes: Json[]) {
   const json = JSON.stringify({ '@context': 'https://schema.org', '@graph': nodes }, (_, v) => (v === undefined || (Array.isArray(v) && v.length === 0) ? undefined : v));

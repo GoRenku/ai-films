@@ -34,6 +34,7 @@ Cloudflare setup (already in place; do not recreate): `latent-matinee` is a clas
 - content/films/<slug>.md: film details, artist reference, availability, watch links, source and image credits, and sourced production disclosures.
 - content/festivals/<slug>.md: an AI film festival or competition with its editions, dated milestones (calls, deadlines, shortlists, votes, screenings, results) and organiser-published awards. Phases such as Entries open or Results are computed from the dates; awards feed artist and film pages.
 - content/updates/YYYY-MM-DD-<slug>.md: a dated note referencing films, artists and festivals.
+- content/guides/<slug>.md: a guide that answers one viewer question with a set of films, each with a line written for it. Lengths, availability, awards and tallies are read from the film and festival entries.
 - src/content.config.ts: frontmatter schema. Required fields and reference checks run during build.
 - public/media/: credited promotional stills and thumbnails used to identify films.
 

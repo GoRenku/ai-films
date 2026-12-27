@@ -69,8 +69,9 @@ Verifying a YouTube full release means: the uploader is the credited creator or 
 5. **Research and records.** For each lead, verify the release, authorship and credits from original sources and write or update the canonical film and artist records under the editorial standard. Prefer a YouTube full release for `watchUrl` (see "Watch links" in content-refresh.md). Download and credit real artwork. Add new creators' YouTube channels to `scripts/youtube-channels.json` (resolve with `channel`) and verified X handles to the artist record.
 6. **Journal.** Write a dated note for substantive discoveries and production accounts, following the journal rules and checks.
 7. **Featured review.** Follow "Homepage features" in content-refresh.md every day: provisional pick after intake, final decision before publishing.
-8. **Publish.** See "Validation and publication" below.
-9. **Close the loop.** Resolve every processed queue record (`film-queue.py resolve`) and mark inbox leads only after the live site serves them. Festival leads found today go to `festival-inbox.md` for the deep watch, not into festival files.
+8. **Guides.** Bring `content/guides/` in line with today's changes, following "Guides" in content-refresh.md: a new or changed feature, a reported cost, a film that is no longer free to watch, a stated cinema date that has passed. Most days nothing changes.
+9. **Publish.** See "Validation and publication" below.
+10. **Close the loop.** Resolve every processed queue record (`film-queue.py resolve`) and mark inbox leads only after the live site serves them. Festival leads found today go to `festival-inbox.md` for the deep watch, not into festival files.
 
 ## Deep watch (Monday and Thursday, 12:30)
 
@@ -81,12 +82,13 @@ The deep watch runs at 12:30, before Claude's weekday peak window (05:00–11:00
 3. **YouTube upgrades.** Take a rotating batch of about 25 films whose `watchUrl` is not YouTube or that have no player, oldest `lastVerifiedAt` first. Check the creator's channel with `find-title` before using `search`. Switch the watch link only after the full-release check above; keep the previous link in `sources`.
 4. **Featured back catalogue.** Note up to three older catalogue works that deserve a featured turn, for the next daily reviews.
 5. **Upkeep.** Add channels for artists without one, review `excluded` entries, and propose X watchlist changes when the pool changes. Watchlist regrouping keeps the existing caps.
-6. **Publish** as below, with a journal note for new festivals, results or substantial discoveries.
+6. **Guides.** Update `festival-winners` when new results give a film a second festival win or a top prize, and check `coming-soon` against the makers' and distributors' announcements ("Guides" in content-refresh.md).
+7. **Publish** as below, with a journal note for new festivals, results or substantial discoveries.
 
 ## Validation and publication (both tasks)
 
 1. Review `git status` and the full diff. Only content-scope files may change (see AGENTS.md "Scheduled refresh scope"). Stop on anything else.
-2. If the run added or changed a YouTube watch or trailer link, run `node --env-file-if-exists=.env scripts/youtube.mjs upload-dates` first: it adds the upload times that the film's search markup needs to content/video-dates.json (a content file in refresh scope). Then run `pnpm check` and `pnpm build`. Run the journal checks in content-refresh.md for every changed journal note.
+2. If the run added or changed a YouTube watch or trailer link, run `node --env-file-if-exists=.env scripts/youtube.mjs upload-dates` first: it adds the upload times that the film's search markup needs to content/video-dates.json (a content file in refresh scope). Then run `pnpm check` and `pnpm build`, and resolve every `[guides]` line the build prints (see "Guides" in content-refresh.md). Run the journal checks in content-refresh.md for every changed journal note.
 3. Run `pnpm check:pages --out <scratchpad>/pages` after the build. It serves `dist/` itself, opens the homepage and every page changed against `origin/main` in headless Chrome at desktop and mobile widths, and checks the opening pick, carousel control, images, script errors, page width, and each journal's film cards and artist sidebar. Then read the screenshots of the homepage (both widths), the changed journal and any page with new artwork: the hero image must read well at both crops. Act on the result without asking anyone:
    - **Exit 0 and the screenshots look right:** continue.
    - **Exit 1, or a screenshot shows a problem:** fix the content, rebuild and run it again. If the cause is outside content scope or still there after two attempts, do not commit to `main` or publish. Save the work as one local commit on `refresh/<date>`, switch back to `main`, note it in the private inbox and report the exact problem.

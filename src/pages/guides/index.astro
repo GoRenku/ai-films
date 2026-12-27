@@ -1,0 +1,40 @@
+---
+import { CARD_SIZES, srcsetOf } from '../../lib/images';
+import Layout from '../../layouts/Layout.astro';
+import { shareImageOf } from '../../lib/catalog';
+import { guides } from '../../lib/guides';
+import { abs, breadcrumbs } from '../../lib/seo';
+const listed = (await guides()).filter((g) => g.listed);
+// Three stills per guide, none shown twice on this page.
+const used = new Set<string>();
+const cards = listed.map((guide) => {
+  const stills = guide.rows.map((r) => r.film).filter((f) => f.data.image && f.data.imageFit === 'cover' && !used.has(f.id)).slice(0, 3);
+  stills.forEach((f) => used.add(f.id));
+  return { guide, stills };
+});
+const description = 'Where to start, what to watch tonight, what won, what is on the way and what it cost to make: guides to AI films.';
+const jsonLd = [
+  { '@type': 'CollectionPage', name: 'Guides', url: abs('/guides/'), description, mainEntity: { '@type': 'ItemList', numberOfItems: listed.length, itemListElement: listed.map((g, i) => ({ '@type': 'ListItem', position: i + 1, name: g.title, url: abs(g.href) })) } },
+  breadcrumbs([['Guides', '/guides/']]),
+];
+---
+<Layout title="Guides" headTitle="Guides to AI films: where to start, what to watch and what they cost" description={description} shareImage={shareImageOf(cards[0]?.stills[0])} jsonLd={jsonLd}>
+  <header class="page-hero">
+    <h1>Guides</h1>
+    <p class="page-sub">Where to start, what to watch tonight, what won, what is on the way and what it cost to make.</p>
+  </header>
+  <ul class="guide-cards">
+    {cards.map(({ guide, stills }) => (
+      <li>
+        <a class="guide-card" href={guide.href} data-reveal>
+          <span class:list={['jl-mosaic', `n${stills.length}`]}>{stills.map((f) => <img src={f.data.image} srcset={srcsetOf(f.data.image)} sizes={CARD_SIZES} alt="" width="640" height="360" />)}</span>
+          <div class="guide-card-copy">
+            <p class="kicker">{guide.summary}</p>
+            <h2 class="guide-card-title">{guide.title}</h2>
+            <p class="jl-desc">{guide.description}</p>
+          </div>
+        </a>
+      </li>
+    ))}
+  </ul>
+</Layout>

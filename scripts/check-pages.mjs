@@ -14,7 +14,7 @@ import { homedir, tmpdir } from "node:os";
 import { extname, join, resolve, sep } from "node:path";
 import { pathToFileURL } from "node:url";
 
-const SECTIONS = { films: "films", artists: "artists", festivals: "festivals", updates: "journal" };
+const SECTIONS = { films: "films", artists: "artists", festivals: "festivals", guides: "guides", updates: "journal" };
 const VIEWPORTS = [
   { name: "desktop", width: 1280, height: 800, mobile: false },
   { name: "mobile", width: 375, height: 812, mobile: true },
@@ -40,7 +40,7 @@ export function parseArgs(argv) {
 
 /** Content file path -> page path, or null when the file has no page of its own. */
 export function pageFor(file) {
-  const match = file.match(/^content\/(films|artists|festivals|updates)\/([^/]+)\.md$/);
+  const match = file.match(/^content\/(films|artists|festivals|guides|updates)\/([^/]+)\.md$/);
   return match ? `/${SECTIONS[match[1]]}/${match[2]}/` : null;
 }
 

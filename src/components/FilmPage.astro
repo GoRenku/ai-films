@@ -7,6 +7,7 @@ import Sources from './Sources.astro';
 import PlayIcon from './PlayIcon.astro';
 import { RENKU_FILM_URL } from '../lib/external-links';
 import { episodeDescription, episodeJsonLd, episodeTitle, filmDescription, filmJsonLd, filmTitle, genreHref } from '../lib/seo';
+import { guidesFeaturing } from '../lib/guides';
 import { render } from 'astro:content';
 import { awardLabel, catalog, editionName, embedOf, genresOf, minutes, longMinutes, hostOf, displayDate, shareImageOf, statusKey, statusLabel, workNoun, startEpisode, releasedEpisodes, totalMinutesOf, type Film, type Episode } from '../lib/catalog';
 interface Props { film: Film; episode?: Episode }
@@ -20,6 +21,7 @@ const primaryGenre = genresOf(d.genre)[0];
 const byArtist = c.filmsBy(artist.id).filter((f) => f.id !== film.id);
 const related = c.films.filter((f) => f.id !== film.id && f.data.artist.id !== artist.id && genresOf(f.data.genre).includes(primaryGenre)).slice(0, 12);
 const notes = c.updates.filter((u) => u.data.films.some((r) => r.id === film.id));
+const inGuides = await guidesFeaturing(film.id);
 const fresh = c.freshOf(film);
 const honours = c.recognitionsFor(film.id);
 
@@ -291,6 +293,12 @@ const seriesData = isSeries && {
         <div class="aside-block">
           <p class="kicker">In the journal</p>
           {notes.map((u) => <a class="aside-note" href={`/journal/${u.id}/`}><time datetime={u.data.date}>{displayDate(u.data.date)}</time>{u.data.title}</a>)}
+        </div>
+      )}
+      {inGuides.length > 0 && (
+        <div class="aside-block">
+          <p class="kicker">In the guides</p>
+          {inGuides.map((g) => <a class="aside-note" href={g.href}>{g.title}</a>)}
         </div>
       )}
       <Sources sources={d.sources} checked={d.lastVerifiedAt} />

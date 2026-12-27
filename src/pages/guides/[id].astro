@@ -1,0 +1,69 @@
+---
+import { CARD_SIZES, srcsetOf } from '../../lib/images';
+import Layout from '../../layouts/Layout.astro';
+import { render } from 'astro:content';
+import { displayDate, lengthOf, shareImageOf, statusKey, statusLabel } from '../../lib/catalog';
+import { guides, winnersByFestival, type Guide } from '../../lib/guides';
+import { guideJsonLd } from '../../lib/seo';
+export async function getStaticPaths() {
+  return (await guides()).map((guide) => ({ params: { id: guide.id }, props: { guide } }));
+}
+const { guide } = Astro.props as { guide: Guide };
+const { Content } = await render(guide.entry);
+const hasNotes = Boolean(guide.entry.body?.trim());
+const byFestival = guide.kind === 'winners' ? (await winnersByFestival()).festivals : [];
+const others = (await guides()).filter((g) => g.listed && g.id !== guide.id);
+const share = shareImageOf(guide.rows.find((r) => r.film.data.image && r.film.data.imageFit === 'cover')?.film);
+---
+<Layout title={guide.title} headTitle={guide.searchTitle} description={guide.description} shareImage={share} jsonLd={guideJsonLd(guide, guide.rows.map((r) => r.film))}>
+  <header class="guide-hero">
+    <p class="kicker"><a href="/guides/">Guides</a> · <span>Updated <time datetime={guide.updated}>{displayDate(guide.updated)}</time></span></p>
+    <h1>{guide.title}</h1>
+    <p class="page-sub">{guide.description}</p>
+    <dl class="week">{guide.facts.map(([label, value]) => <div><dt>{label}</dt><dd>{value}</dd></div>)}</dl>
+  </header>
+  {guide.sections.map((s) => (
+    <section class="guide-section" data-reveal>
+      <div class="section-head"><h2>{s.heading}</h2>{s.note && <p>{s.note}</p>}</div>
+      <ol class="guide-list">
+        {s.rows.map(({ film, artist, text, figure, won }) => {
+          const d = film.data;
+          return (
+            <li>
+              <a class:list={['guide-row', figure && 'has-figure']} href={`/films/${film.id}/`} data-morph>
+                <span class:list={['entry-media', d.imageFit === 'contain' && 'is-contain']} style={d.image ? `--img:url('${d.image}')` : undefined} data-morph-media>
+                  {d.image ? <img src={d.image} srcset={srcsetOf(d.image)} sizes={CARD_SIZES} alt={d.imageAlt} loading="lazy" decoding="async" width="480" height="270" /> : <span class="title-art" aria-hidden="true">{d.title}</span>}
+                </span>
+                <div class="guide-copy">
+                  <h3 class="guide-title">{d.title}</h3>
+                  <p class="guide-meta">
+                    {[artist.data.title, d.genre, lengthOf(film)].filter(Boolean).join(' · ')}
+                    {guide.kind === 'costs' && d.status !== 'Watch now' && <span class={`pill pill-${statusKey(d.status)}`}>{statusLabel(d.status)}</span>}
+                  </p>
+                  <p class="guide-text">{text}</p>
+                  {won && <p class="guide-won">{won}</p>}
+                </div>
+                {figure && <strong class="guide-figure">{figure}</strong>}
+              </a>
+            </li>
+          );
+        })}
+      </ol>
+    </section>
+  ))}
+  {hasNotes && <section class="guide-section"><div class="prose"><Content /></div></section>}
+  {byFestival.length > 0 && (
+    <section class="guide-section" data-reveal>
+      <div class="section-head"><h2>More winners, by festival</h2><p>Every festival here has winners you can watch.</p></div>
+      <ul class="guide-festivals">
+        {byFestival.map(({ festival, films }) => <li><a href={`/festivals/${festival.id}/`}><span>{festival.data.title}</span><span>{films} {films === 1 ? 'film' : 'films'}</span></a></li>)}
+      </ul>
+    </section>
+  )}
+  {others.length > 0 && (
+    <section class="guide-section" data-reveal>
+      <div class="section-head"><h2>More guides</h2></div>
+      <ul class="guide-more">{others.map((g) => <li><a href={g.href}><strong>{g.title}</strong><span>{g.summary}</span></a></li>)}</ul>
+    </section>
+  )}
+</Layout>

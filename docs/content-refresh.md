@@ -6,7 +6,7 @@ Private discovery inbox: `/Users/keremk/.codex/.chatgpt-projects/g-p-6aabb55f14b
 
 ## Content-only boundary
 
-The scheduled refresh may change content/films/*.md, content/artists/*.md, content/festivals/*.md, content/updates/*.md, the editorial content/featured.json slate, credited real assets in public/media/, README refresh summaries and editorial notes in docs/research-watchlist.md. Private tracking remains outside the repository. It must not change src/, CSS, Astro templates, components, layouts, scripts, package files, lockfiles, deployment configuration, headers or fonts. Report layout or schema/code issues for a separate explicitly requested task; do not fix them during content refreshes. Inspect the changed-file list before committing or deploying and stop on changes outside this scope or unrelated concurrent work.
+The scheduled refresh may change content/films/*.md, content/artists/*.md, content/festivals/*.md, content/updates/*.md, content/guides/*.md, the editorial content/featured.json slate, credited real assets in public/media/, README refresh summaries and editorial notes in docs/research-watchlist.md. Private tracking remains outside the repository. It must not change src/, CSS, Astro templates, components, layouts, scripts, package files, lockfiles, deployment configuration, headers or fonts. Report layout or schema/code issues for a separate explicitly requested task; do not fix them during content refreshes. Inspect the changed-file list before committing or deploying and stop on changes outside this scope or unrelated concurrent work.
 
 Use the existing configured `pnpm deploy:cloudflare` command to publish the exact GitHub-pushed commit to https://latentmatinee.com. Do not use Sites, its tools, its remote or .openai/hosting.json for publishing. Preserve the existing Cloudflare project, domains, DNS, redirects and audience.
 
@@ -112,6 +112,24 @@ At each homepage review, run `node --env-file-if-exists=.env scripts/featured-en
 Use watch clicks per impression as the main audience signal where there is a direct watch action. Compare against works in similar slots and watch modes, with format as context. Use details clicks per impression for works without a direct watch action. Tab selections measure active curiosity and can overlap the other actions. The site counts each action once per work per page visit for consenting visitors, so these are visit-based signals. An impression means the active slide was at least half visible for one second or the visitor actively chose or clicked it. Watch clicks measure intent, including outbound links. A details click followed by a watch action elsewhere is outside this report.
 
 Treat fewer than 50 impressions in a comparable group as directional evidence only. Sparse or unavailable analytics never delay an editorial rotation. Leave room for new and underexposed work. Across multiple rotations, look for repeatable patterns in artwork, formats and availability, and use them to inform future picks alongside editorial judgment. Keep all diversity, rotation and artwork rules.
+
+## Guides
+
+`content/guides/` holds one Markdown file per guide. A guide answers one question a viewer has (where to start, what to watch tonight, what won, what it cost, what is on the way) with a set of catalogue films, each introduced by a line written for that guide. They are linked from the Guides page and from every film they include.
+
+The build reads titles, makers, lengths, statuses, awards and tallies from the film and festival entries, so correct those entries and never repeat such a value in a guide's text or description. It also leaves out a film that no longer fits: one that is no longer free to watch leaves the feature, winners and programme guides, and an announced feature moves to the cinema section when its status changes. A guide with fewer than five films left keeps its address but is no longer linked.
+
+`pnpm build` prints a `[guides]` line for each film that was left off a page and each eligible feature that has no text yet. Act on every line in the same run: remove the first kind from the guide, write an entry for the second.
+
+- **`feature-films`** lists every feature that is free to watch, under the section its length falls in, shortest first.
+- **`festival-winners`** lists about 30 winners, not all of them; the festival list at the foot of the page covers the rest. Add a film that wins at a second festival or takes a top prize. When the list passes 35, take out a single-category winner for each addition.
+- **`what-ai-films-cost`** lists every work with a sourced cost. `figure` is what the makers or the press reported, and the text says what it covers and what it leaves out. The numbers in `figure` must appear in the film's `production` notes; the build checks this. Never add up partial figures, estimate a missing one, convert a price per take into a total, or count prize money. Order each section from the lowest figure to the highest.
+- **`start-here`** is a programme of about an hour that the owner chooses. Do not change its films or their order. If one stops being free to watch, report it and suggest a replacement in the run summary.
+- **`coming-soon`** lists features in cinemas, announced or showing at festivals. When a stated date has passed, check whether the film opened and correct its entry first. Give a date only when the makers or distributor have given one.
+
+Write each line in the house voice, from the film's own entry and its sources, in one to three short sentences: the premise, or for the cost guide what the figure covers. A film in two guides gets a different line in each, and neither repeats its `description` or a sentence from its page. Do not put counts, rankings or "newest", "first" and "longest" claims in the text, because they go out of date.
+
+Change `updated` only when a guide's films or text changed in substance, never for a routine check. A change to a guide needs no journal note of its own. Do not add, rename or remove a guide during a scheduled refresh; suggest it in the run summary.
 
 ## Research and publishing
 

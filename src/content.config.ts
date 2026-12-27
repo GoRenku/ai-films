@@ -262,4 +262,38 @@ const updates = defineCollection({
     sources: z.array(source).min(1),
   }),
 });
-export const collections = { artists, films, festivals, updates };
+// A guide answers one viewer question with a set of catalogue films, each introduced by a line written for that guide.
+// Titles, makers, lengths, availability, awards and tallies come from the film and festival entries (src/lib/guides.ts).
+const guides = defineCollection({
+  loader: glob({ pattern: "**/*.md", base: "./content/guides" }),
+  schema: z
+    .object({
+      title: z.string(),
+      // The search title, when it should say more than the heading does.
+      searchTitle: z.string().optional(),
+      description: z.string(),
+      // Decides which films belong and which facts the page states.
+      kind: z.enum(["features", "winners", "costs", "programme", "upcoming"]),
+      order: z.number(),
+      // The day its films or text last changed in substance; never a routine check.
+      updated: date,
+      sections: z
+        .array(
+          z.object({
+            heading: z.string(),
+            note: z.string().optional(),
+            // "upcoming" only: films move to the section that matches their entry's status.
+            status: status.optional(),
+            films: z.array(z.object({ film: reference("films"), text: z.string().min(40), figure: z.string().optional() })).default([]),
+          }),
+        )
+        .min(1),
+    })
+    .refine((g) => {
+      const ids = g.sections.flatMap((s) => s.films.map((f) => f.film.id));
+      return new Set(ids).size === ids.length;
+    }, "A guide lists each film once")
+    .refine((g) => g.sections.every((s) => s.films.every((f) => (g.kind === "costs") === Boolean(f.figure))), "Cost guides, and only cost guides, give a figure for every film")
+    .refine((g) => g.sections.every((s) => (g.kind === "upcoming") === Boolean(s.status)), "Sections of an upcoming guide, and only those, name a status"),
+});
+export const collections = { artists, films, festivals, updates, guides };

@@ -7,6 +7,7 @@ const good = { status: 200, h1: "Title", width: 375, scrollWidth: 375, brokenIma
 test("maps content files to pages", () => {
   assert.equal(pageFor("content/updates/2026-12-12-note.md"), "/journal/2026-12-12-note/");
   assert.equal(pageFor("content/films/blackout.md"), "/films/blackout/");
+  assert.equal(pageFor("content/guides/feature-films.md"), "/guides/feature-films/");
   assert.equal(pageFor("README.md"), null);
 });
 
