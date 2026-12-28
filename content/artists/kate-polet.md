@@ -4,7 +4,7 @@ description: "Maker of ChildFree, the animated comedy-drama series that won CapC
 focus: "Animated series about adult friendship"
 website: "https://www.youtube.com/@poletproduction"
 discoveredAt: "2026-11-30"
-lastVerifiedAt: "2026-12-24"
+lastVerifiedAt: "2026-12-28"
 sources:
   - label: "Champions’ Christmas, Episode 2 — original release"
     url: "https://www.youtube.com/watch?v=68VOPS7xkAg"
@@ -28,4 +28,4 @@ Her subject is ordinary adult life: friendship, marriage and the choice of wheth
 
 ## December 21 — Champions' Christmas
 
-[Champions’ Christmas](/films/champions-christmas/) is a new series about Melvin, a hockey-playing reindeer with no time for anyone else, and Luke, a boy in New York who needs him. Two episodes are out.
+[Champions’ Christmas](/films/champions-christmas/) is a new series about Melvin, a hockey-playing reindeer with no time for anyone else, and Luke, a boy in New York who needs him. Three episodes are out, the latest on December 28.

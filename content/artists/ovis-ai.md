@@ -4,8 +4,8 @@ description: "A two-person creative team behind the fantasy feature Beyond the W
 focus: "Independent fantasy adventure"
 website: "https://www.youtube.com/watch?v=gwJfa9-AMx4"
 discoveredAt: "2026-09-24"
-lastVerifiedAt: "2026-12-24"
-sources: [{"label": "Original feature and studio production statement", "url": "https://www.youtube.com/watch?v=gwJfa9-AMx4"}, {"label": "FIRST SEA — original release", "url": "https://www.youtube.com/watch?v=lWgXxEXKLBw"}]
+lastVerifiedAt: "2026-12-28"
+sources: [{"label": "Santa, That Won’t Fit! — original release", "url": "https://www.youtube.com/watch?v=ZC_-RO0hxOU"}, {"label": "Original feature and studio production statement", "url": "https://www.youtube.com/watch?v=gwJfa9-AMx4"}, {"label": "FIRST SEA — original release", "url": "https://www.youtube.com/watch?v=lWgXxEXKLBw"}]
 ---
 
 ## About the studio
@@ -17,3 +17,7 @@ They say it began as a 5–10 minute short planned for the Higgsfield Global Fil
 ## December 23 — First Sea
 
 [FIRST SEA](/films/first-sea/) is a seven-minute drama about a pair of glasses that replays memories, and the day a father took his daughter to the sea. OVIS AI made it for an AI summit.
+
+## December 27 — Santa and the washing machine
+
+[Santa, That Won't Fit!](/films/santa-that-wont-fit/) is a two-minute comedy about one tiny chimney and one very large present.

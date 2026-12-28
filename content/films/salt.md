@@ -7,7 +7,7 @@ format: "Series"
 genre: "Romantic drama"
 status: "Watch now"
 discoveredAt: "2026-11-19"
-lastVerifiedAt: "2026-12-18"
+lastVerifiedAt: "2026-12-28"
 watchUrl: "https://www.youtube.com/watch?v=hqWNJ3L-EeI"
 watchLabel: "Watch Episode 1"
 image: "/media/salt.jpg"
@@ -27,6 +27,8 @@ sources:
     url: "https://www.youtube.com/watch?v=wLNFJPtFYQI"
   - label: "Episode 6, Her Side — original release and description"
     url: "https://www.youtube.com/watch?v=KxlwIMNBF_0"
+  - label: "Episode 7, Hands to Yourself — original release and description"
+    url: "https://www.youtube.com/watch?v=EocDPQtAsJc"
 episodes:
   - number: 1
     title: "She Came Back"
@@ -96,6 +98,19 @@ episodes:
     imageCredit: "GlassWeaver Productions · Episode 6 release thumbnail"
     imageSource: "https://www.youtube.com/watch?v=KxlwIMNBF_0"
     source: "https://www.youtube.com/watch?v=KxlwIMNBF_0"
+  - number: 7
+    title: "Hands to Yourself"
+    synopsis: "The two women agree on nothing until Aubrey has told him. Then come a lighthouse, a field, a chip shop and a Sunday lunch with a very narrow corridor."
+    releasedOn: "2026-12-27"
+    addedAt: "2026-12-28"
+    runtimeMinutes: 11.68
+    status: "Watch now"
+    watchUrl: "https://www.youtube.com/watch?v=EocDPQtAsJc"
+    image: "/media/salt-ep7.jpg"
+    imageAlt: "Two adult women face each other closely in warm light, above the title SALT, Season 1, Episode 7"
+    imageCredit: "GlassWeaver Productions · Episode 7 release thumbnail"
+    imageSource: "https://www.youtube.com/watch?v=EocDPQtAsJc"
+    source: "https://www.youtube.com/watch?v=EocDPQtAsJc"
 ---
 
 ## About the series
@@ -127,3 +142,7 @@ This time the occasion is the engagement dinner. In **Pretend** (December 10, ab
 ## Episode 6: Her Side
 
 **Her Side** (December 17, about 12 minutes) steps back three years and tells the story from Aubrey's side: the last night of summer, what her mother did, three years in London and why she came home nearly engaged. It ends on the storm and the knock on the café door from Episode 5. An uncut extended version is on Patreon, and Episode 7 is announced as coming soon.
+
+## Episode 7: Hands to Yourself
+
+Ren and Aubrey make a deal: nothing until Aubrey has told Freddie. **Hands to Yourself** (December 27, almost 12 minutes) tests it at a lighthouse, in a field, in a chip shop and at a Sunday lunch where the corridor is far too narrow. Kit collects Aubrey from the harbour at dawn, and Priya sees the car. Patreon has a longer cut of the hallway scene. The series song is by ManuTension, and Episode 8 is announced.

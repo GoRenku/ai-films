@@ -5,8 +5,8 @@ description: "A three-person team in Korea and Canada whose Souls of the Shipwre
 focus: "Poetic fable, grief and recovery"
 website: "https://www.youtube.com/@dejawa0812"
 discoveredAt: "2026-11-02"
-lastVerifiedAt: "2026-12-25"
-sources: [{"label": "THE SPIDER — original release and credits", "url": "https://www.youtube.com/watch?v=lTGvLoz6ZK0"}, {"label": "AI for Good 2025 winner announcement and interview", "url": "https://aiforgood.itu.int/final-cut-the-ai-for-good-film-festival-2025-crowns-this-years-winning-film/"}, {"label": "Official festival credits", "url": "https://aiforgood.itu.int/ai-for-good-film-festival/"}, {"label": "Complete film and team credit", "url": "https://www.youtube.com/watch?v=YJWmxh901nk"}]
+lastVerifiedAt: "2026-12-28"
+sources: [{"label": "THE SPIDER — original release and credits", "url": "https://www.youtube.com/watch?v=oI4MzHjUsR8"}, {"label": "AI for Good 2025 winner announcement and interview", "url": "https://aiforgood.itu.int/final-cut-the-ai-for-good-film-festival-2025-crowns-this-years-winning-film/"}, {"label": "Official festival credits", "url": "https://aiforgood.itu.int/ai-for-good-film-festival/"}, {"label": "Complete film and team credit", "url": "https://www.youtube.com/watch?v=YJWmxh901nk"}]
 ---
 
 ## About the filmmakers

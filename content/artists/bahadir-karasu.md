@@ -6,7 +6,7 @@ focus: "Psychological thrillers and science fiction"
 website: "https://www.bkfilm.net/"
 x: {"url": "https://x.com/clarkkarmstrong", "label": "@clarkkarmstrong on X", "source": "https://www.bkfilm.net/"}
 discoveredAt: "2026-12-14"
-lastVerifiedAt: "2026-12-14"
+lastVerifiedAt: "2026-12-28"
 sources:
   - label: "BKFILM — biography and awards"
     url: "https://www.bkfilm.net/about"
@@ -14,6 +14,8 @@ sources:
     url: "https://www.bkfilm.net/films"
   - label: "BKFILM — how the films are made"
     url: "https://www.bkfilm.net/ai-filmmaking"
+  - label: "The Other — final trailer"
+    url: "https://www.youtube.com/watch?v=ZScrnj-exxA"
   - label: "Official YouTube channel"
     url: "https://www.youtube.com/@BKFILM22"
   - label: "Cinematix profile"
@@ -34,4 +36,4 @@ Memory, atmosphere and uncertain perception run through his films, and he descri
 
 [First Contact Protocol](/films/first-contact-protocol-bahadir-karasu/) is a fourteen-minute fan film set in the Alien universe, two days before the Marines of Aliens arrive. Karasu made it alone. [Recall](/films/recall/) is a cyberpunk series in short vertical episodes, about a detective who encounters memories that should not exist.
 
-The psychological science-fiction film The Other has a [trailer](https://www.youtube.com/watch?v=OhNSh0hVOOc) and is listed as coming soon.
+In the psychological science-fiction film The Other, a woman comes back to Earth fifteen years after a failed mission and may not be the person who left. Its [final trailer](https://www.youtube.com/watch?v=ZScrnj-exxA) came out on December 27, 2026. The [film's page](https://www.bkfilm.net/the-other) does not give a release date yet.

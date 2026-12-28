@@ -13,8 +13,8 @@ imageAlt: "Jinx clutches a paper amid machinery beneath Shred at Midnight and Pr
 imageCredit: "Daniił Vołkaŭ · original Episode 7 YouTube artwork"
 imageSource: "https://www.youtube.com/watch?v=usDgPd0cbrk"
 discoveredAt: "2026-10-19"
-lastVerifiedAt: "2026-11-18"
-sources: [{"label": "Complete Episode 6, authorship and earlier episode links", "url": "https://www.youtube.com/watch?v=XoO7dLCDBDs"}, {"label": "Maker’s episode-specific Pika production disclosure", "url": "https://x.com/machina9000/status/2111816436783952217"}, {"label": "Original series catalogue", "url": "https://www.youtube.com/@DaniilVolkau/videos"}, {"label": "Later Episode 6 promotion", "url": "https://x.com/machina9000/status/2112227988578193545"}, {"label": "Maker’s later Dreamina disclosure", "url": "https://x.com/machina9000/status/2112228204781896009"}, {"label": "Episode 7 complete original, synopsis and credits", "url": "https://www.youtube.com/watch?v=usDgPd0cbrk"}, {"label": "Episode 8 — full original, title, date and credits", "url": "https://www.youtube.com/watch?v=3uA1kuYpaMM"}]
+lastVerifiedAt: "2026-12-28"
+sources: [{"label": "Complete Episode 6, authorship and earlier episode links", "url": "https://www.youtube.com/watch?v=XoO7dLCDBDs"}, {"label": "Maker’s episode-specific Pika production disclosure", "url": "https://x.com/machina9000/status/2111816436783952217"}, {"label": "Original series catalogue", "url": "https://www.youtube.com/@DaniilVolkau/videos"}, {"label": "Later Episode 6 promotion", "url": "https://x.com/machina9000/status/2112227988578193545"}, {"label": "Maker’s later Dreamina disclosure", "url": "https://x.com/machina9000/status/2112228204781896009"}, {"label": "Episode 7 complete original, synopsis and credits", "url": "https://www.youtube.com/watch?v=usDgPd0cbrk"}, {"label": "Episode 8 — full original, title, date and credits", "url": "https://www.youtube.com/watch?v=3uA1kuYpaMM"}, {"label": "Episode 9, Terms Updated — original release and synopsis", "url": "https://www.youtube.com/watch?v=svMNgdn9e5E"}]
 production: [{"label": "Credit and episodes", "detail": "The October 18 release credits a film by Daniił Vołkaŭ and names Episode 6 The Auction. Episode 6 runs 5:39. The official description links Episodes 1 and 5.", "source": "https://www.youtube.com/watch?v=XoO7dLCDBDs"}, {"label": "Episode 6 tools", "detail": "The maker says Episode 6 was created with the Pika ChatGPT Plugin inside ChatGPT. The announcement quotes Pika’s OpenAI partnership launch. The underlying models, voices, music, team size and budget are not disclosed.", "source": "https://x.com/machina9000/status/2111816436783952217"}, {"label": "Episode 6 and Dreamina", "detail": "In a direct reply under the October 19 Episode 6 promotion, the maker names Dreamina. Neither post explains how the work was divided between Dreamina and the Pika ChatGPT Plugin.", "source": "https://x.com/machina9000/status/2112228204781896009"}, {"label": "Episode 7", "detail": "The October 26 release names Episode 7 Proof of Purchase and credits Daniił Vołkaŭ; it runs about 5:37. The models, voice and music contributors and budget are not given for this episode.", "source": "https://www.youtube.com/watch?v=usDgPd0cbrk"}]
 episodes:
   - number: 1
@@ -64,6 +64,19 @@ episodes:
     status: "Watch now"
     watchUrl: "https://www.youtube.com/watch?v=3uA1kuYpaMM"
     source: "https://www.youtube.com/watch?v=3uA1kuYpaMM"
+  - number: 9
+    title: "Terms Updated"
+    synopsis: "At midnight, anyone who keeps doing what they are doing accepts the company’s new terms. A whole market freezes, but 32 sleeping passengers cannot be told to stop sleeping."
+    releasedOn: "2026-12-27"
+    addedAt: "2026-12-28"
+    runtimeMinutes: 8.07
+    status: "Watch now"
+    watchUrl: "https://www.youtube.com/watch?v=svMNgdn9e5E"
+    image: "/media/space-pirates-terms-updated.jpg"
+    imageAlt: "Jinx pinches his nose and holds his breath while a glowing red salesman taps his watch, beside the words Don’t breathe. It counts as a yes."
+    imageCredit: "Daniił Vołkaŭ · original Episode 9 YouTube artwork"
+    imageSource: "https://www.youtube.com/watch?v=svMNgdn9e5E"
+    source: "https://www.youtube.com/watch?v=svMNgdn9e5E"
 ---
 
 ## About the series
@@ -93,3 +106,9 @@ Jinx and his pirate family raid a corporate archive, where speaking aloud is a r
 **OMNI-COGNITA** offers Jinx a free call home, with the charge taken from seven jars holding his memories of his mother. The pirate crew tries to register as his household and pay instead, and Voss arrives to decide who counts as family.
 
 The English-language episode is credited as **a film by Daniił Vołkaŭ**. Its description does not list the tools, voice or music credits, team size or budget.
+
+## December 27 — Episode 9: Terms Updated
+
+In [Terms Updated](https://www.youtube.com/watch?v=svMNgdn9e5E), carrying on counts as consent. The company's new terms take effect at midnight for anyone who goes on doing what they were doing, and that includes breathing. A whole market stands still. Jinx can rewrite the rules with a red crayon, but the only paper he has is the map to his mother, and each new rule costs him a page.
+
+At eight minutes it is the longest of the recent episodes. The description does not list the tools.

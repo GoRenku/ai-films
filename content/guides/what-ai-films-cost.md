@@ -4,7 +4,7 @@ searchTitle: "What AI films cost to make: budgets reported by the makers"
 description: "Budgets reported by makers and the press, from the electricity for a gaming PC to a cinema feature. Each entry says what the figure covers, where the makers have said."
 kind: costs
 order: 4
-updated: "2026-12-27"
+updated: "2026-12-28"
 sections:
   - heading: "Feature films"
     films:
@@ -43,6 +43,9 @@ sections:
         text: "Reported from the press screening of a cinema release that took about six months. Roughly 500 to 600 million won of it went on generative AI tools."
   - heading: "Short films"
     films:
+      - film: "created-the-shortflix"
+        figure: "about $64"
+        text: "What Saad Anwer was charged for the video, much of it made in two weeks of free generations. Pictures, voices and music aren’t in the figure."
       - film: "blood-debt-jsfilmz"
         figure: "~$100"
         text: "JSFILMZ made this fantasy with Kling 4.5, mostly on a phone while stuck in traffic."

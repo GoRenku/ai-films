@@ -1,5 +1,10 @@
 [
   {
+    "film": "created-the-shortflix",
+    "since": "2026-12-28",
+    "reason": "A war robot walks through a dead city to the last lit window and asks an old carver who made him. Saad Anwer spent 38 days on the candlelit ten-minute film, and tells its story through everything that went wrong, from a vanishing mallet to a God with three arms."
+  },
+  {
     "film": "detour-aist",
     "since": "2026-12-27",
     "reason": "A pizza rider who never takes risks and a stranger in a panda hat cross a Tokyo that is turning into an arcade racer. Four people made it in 28 days for about $7,000, and their production journal recalls 472 attempts at one left turn."
@@ -18,10 +23,5 @@
     "film": "white-lie",
     "since": "2026-12-24",
     "reason": "A six-year-old asks whether Santa is real, and Claudia, who may not tell even a white lie, sings her way to an answer. Claude Opus 5.6 drew the whole toy winter country in Blender from code, under anabology’s direction, with bedsheets for hills and flour for snow."
-  },
-  {
-    "film": "beagle-problems",
-    "since": "2026-12-23",
-    "reason": "A hungry beagle watches his human finish the peanut butter toast, and then the cat is served tuna in a princess bowl. Julz Cea made the two-minute comedy alone and kept it at dog height, planning every shot in Blender and re-making any moment that drifted wide as a close-up."
   }
 ]

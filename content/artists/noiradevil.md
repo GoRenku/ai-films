@@ -5,8 +5,8 @@ focus: "Cyberpunk anime music-video storytelling"
 website: "https://www.youtube.com/@NoiraDEVIL"
 x: {"url": "https://x.com/NoiraDEVIL", "label": "NoiraDEVIL on X", "source": "https://x.com/NoiraDEVIL/status/2117378363161506165"}
 discoveredAt: "2026-11-04"
-lastVerifiedAt: "2026-12-23"
-sources: [{"label": "Spin the Wheel — original release", "url": "https://www.youtube.com/watch?v=FzITOiwzfFA"}, {"label": "Original creator release share", "url": "https://x.com/NoiraDEVIL/status/2117378363161506165"}, {"label": "Complete release and character credits", "url": "https://www.youtube.com/watch?v=57Bzpl21-KQ"}, {"label": "Not Going Down Today original release", "url": "https://www.youtube.com/watch?v=kqV6aSFvjvo"}, {"label": "Digital Dreams — original release", "url": "https://www.youtube.com/watch?v=3LpYY_KQFmc"}, {"label": "Ten Thousand Swords — original release", "url": "https://www.youtube.com/watch?v=r0Y54kPJYHk"}]
+lastVerifiedAt: "2026-12-28"
+sources: [{"label": "Коя е лоша? (I Am!) — original release", "url": "https://www.youtube.com/watch?v=qs0wvtvpV2k"}, {"label": "Spin the Wheel — original release", "url": "https://www.youtube.com/watch?v=FzITOiwzfFA"}, {"label": "Original creator release share", "url": "https://x.com/NoiraDEVIL/status/2117378363161506165"}, {"label": "Complete release and character credits", "url": "https://www.youtube.com/watch?v=57Bzpl21-KQ"}, {"label": "Not Going Down Today original release", "url": "https://www.youtube.com/watch?v=kqV6aSFvjvo"}, {"label": "Digital Dreams — original release", "url": "https://www.youtube.com/watch?v=3LpYY_KQFmc"}, {"label": "Ten Thousand Swords — original release", "url": "https://www.youtube.com/watch?v=r0Y54kPJYHk"}]
 ---
 
 ## About the project
@@ -30,3 +30,7 @@ NoiraDEVIL describes itself as an AI music artist making anime worlds and cinema
 ## December 22 — Spin the Wheel
 
 The demon sisters return in [Spin the Wheel](/films/spin-the-wheel-noiradevil/), where Noira bets her sword at a rigged roulette table to win back her sister's wings.
+
+## December 27 — I Am!
+
+[Коя е лоша? (I Am!)](/films/i-am-noiradevil/) is sung half in Bulgarian and half in English, by a girl who promised to be good.
