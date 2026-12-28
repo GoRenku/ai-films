@@ -9,8 +9,8 @@ runtimeMinutes: 75
 status: "Watch now"
 watchUrl: "https://watch.fountain0.com/movies/dreams-of-violets"
 watchLabel: "Watch free on Fountain 0"
-image: "/media/dreams-of-violets.jpg"
-imageAlt: "Official festival still from Dreams of Violets"
+image: "/media/dreams-of-violets-still.jpg"
+imageAlt: "A masked woman in black raises her fist in a street full of protesters behind a barrier"
 imageCredit: "Fountain 0 · festival still via Tribeca"
 imageSource: "https://tribecafilm.com/films/dreams-of-violets-2026"
 order: 5

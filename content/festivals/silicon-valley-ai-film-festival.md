@@ -8,8 +8,8 @@ sponsors: "Pollo AI was title sponsor of the first festival. RexTrix, an AI crea
 cadence: "Annual"
 website: "https://www.svaiff.com/"
 discoveredAt: "2026-12-21"
-lastVerifiedAt: "2026-12-21"
-sources: [{"label": "Official site", "url": "https://www.svaiff.com/"}, {"label": "Winners of the first edition", "url": "https://www.svaiff.com/awards"}, {"label": "Festival YouTube channel, with winners' films", "url": "https://www.youtube.com/channel/UCbGMpUPnsy64swEx1JThU4Q"}, {"label": "Los Angeles 2026 rules and global final dates", "url": "https://la.svaiff.com/competition"}, {"label": "New York 2026 rules", "url": "https://newyork.svaiff.com/competition"}, {"label": "Boston 2026", "url": "https://boston.svaiff.com/"}, {"label": "RexTrix partnership and Audience Choice Awards", "url": "https://www.svaiff.com/post/rextrix-partners-with-2026-silicon-valley-ai-film-festival-on-10k-in-cash-prizes-for-ai-creators"}, {"label": "Organiser release on the first edition", "url": "https://rcnamericaca.blogspot.com/2026/01/the-inaugural-silicon-valley-ai-film.html"}, {"label": "The Stanford Daily on the first edition", "url": "https://stanforddaily.com/2026/01/13/san-jose-hosts-inaugural-silicon-valley-ai-film-festival/"}, {"label": "Pacvia TV on the Los Angeles awards (in Chinese)", "url": "https://www.youtube.com/watch?v=pC8ATx1y-6E"}]
+lastVerifiedAt: "2026-12-28"
+sources: [{"label": "Seoul 2026 winners", "url": "https://korea.svaiff.com/winners"}, {"label": "Official site", "url": "https://www.svaiff.com/"}, {"label": "Winners of the first edition", "url": "https://www.svaiff.com/awards"}, {"label": "Festival YouTube channel, with winners' films", "url": "https://www.youtube.com/channel/UCbGMpUPnsy64swEx1JThU4Q"}, {"label": "Los Angeles 2026 rules and global final dates", "url": "https://la.svaiff.com/competition"}, {"label": "New York 2026 rules", "url": "https://newyork.svaiff.com/competition"}, {"label": "Boston 2026", "url": "https://boston.svaiff.com/"}, {"label": "RexTrix partnership and Audience Choice Awards", "url": "https://www.svaiff.com/post/rextrix-partners-with-2026-silicon-valley-ai-film-festival-on-10k-in-cash-prizes-for-ai-creators"}, {"label": "Organiser release on the first edition", "url": "https://rcnamericaca.blogspot.com/2026/01/the-inaugural-silicon-valley-ai-film.html"}, {"label": "The Stanford Daily on the first edition", "url": "https://stanforddaily.com/2026/01/13/san-jose-hosts-inaugural-silicon-valley-ai-film-festival/"}, {"label": "Pacvia TV on the Los Angeles awards (in Chinese)", "url": "https://www.youtube.com/watch?v=pC8ATx1y-6E"}]
 editions:
   - label: "2025"
     location: "San Jose, California"
@@ -94,6 +94,34 @@ editions:
       - {"category": "Best Screenplay", "result": "Winner", "title": "The Last Witness", "credit": "Kenfor Hayes", "watchUrl": "https://www.youtube.com/watch?v=Ug5Q63j--Z4", "addedAt": "2026-12-21", "source": "https://www.youtube.com/watch?v=Ug5Q63j--Z4"}
       - {"category": "Best Shot Design", "result": "Winner", "film": "together-alexander-erokhin", "credit": "Alexander Erokhin", "addedAt": "2026-12-21", "source": "https://www.youtube.com/watch?v=27JLVWSFAcw"}
       - {"category": "Selected shortlist", "result": "Shortlisted", "film": "kafkas-metamorphosis", "credit": "Kyle McCabe", "addedAt": "2026-12-21", "source": "https://www.youtube.com/watch?v=_sYMukDI304"}
+  - label: "Seoul 2026"
+    location: "Gabin Art Hall, Seoul"
+    url: "https://korea.svaiff.com/winners"
+    brief: "The Korean edition, held as SVAIFF Korea 2026. The organiser counts 1,213 entries from 57 countries and regions and gave awards to 49 works."
+    prizes: "KRW 30 million in total, with KRW 10 million for the Grand Prize. Thirty Finalist Encouragement Awards carry no cash."
+    milestones:
+      - {"kind": "Shortlist", "date": "2026-12-14", "note": "49 nominees announced", "source": "https://korea.svaiff.com/news?post=nominees-1214"}
+      - {"kind": "Ceremony", "date": "2026-12-17", "source": "https://korea.svaiff.com/winners"}
+    awards:
+      - {"category": "Grand Prize", "result": "Winner", "title": "The Unsmiling Woman (웃지 않는 여인)", "credit": "GUJUN LEE", "addedAt": "2026-12-28", "source": "https://korea.svaiff.com/winners"}
+      - {"category": "AI Narrative Film — Best", "result": "Winner", "title": "1592 Shin Rip's Dream (1592 신립의 꿈)", "credit": "HAN MOK CHO", "addedAt": "2026-12-28", "source": "https://korea.svaiff.com/winners"}
+      - {"category": "AI Animation — Best", "result": "Winner", "title": "OPERATION: COUCH POTATO (出门大作战)", "credit": "ZIHAO (REX) WANG", "addedAt": "2026-12-28", "source": "https://korea.svaiff.com/winners"}
+      - {"category": "AI Advertising & Branded Content — Best", "result": "Winner", "title": "The Model Answer (모범답안)", "credit": "WONJONG HYUN", "addedAt": "2026-12-28", "source": "https://korea.svaiff.com/winners"}
+      - {"category": "AI Narrative Film — Excellence", "result": "Runner-up", "title": "RECKLESS (레클리스)", "credit": "SEJUNE KIM", "addedAt": "2026-12-28", "source": "https://korea.svaiff.com/winners"}
+      - {"category": "AI Animation — Excellence", "result": "Runner-up", "film": "flown-xjk", "credit": "JINKU ZHANG", "addedAt": "2026-12-28", "source": "https://korea.svaiff.com/winners"}
+      - {"category": "AI Advertising & Branded Content — Excellence", "result": "Runner-up", "title": "Just One More Chapter (딱 한 챕터만)", "credit": "INSEO PARK", "addedAt": "2026-12-28", "source": "https://korea.svaiff.com/winners"}
+      - {"category": "AI Music Video Award", "result": "Winner", "title": "FLAG – Don't Blink (FLAG – 눈 깜짝할 새)", "credit": "KUNHOON OH", "addedAt": "2026-12-28", "source": "https://korea.svaiff.com/winners"}
+      - {"category": "Arirang K-Culture Award", "result": "Winner", "title": "ARIRANG: A Lantern for Tomorrow (아리랑 : 내일을 비추는 식탁)", "credit": "HAERI OH", "addedAt": "2026-12-28", "source": "https://korea.svaiff.com/winners"}
+      - {"category": "AI Documentary Award", "result": "Winner", "title": "Deus Ex Machina", "credit": "HOYEON HWANG", "addedAt": "2026-12-28", "source": "https://korea.svaiff.com/winners"}
+      - {"category": "Jury Award", "result": "Jury selection", "title": "The Whale in the Wall (벽 속의 고래)", "credit": "SEUNGHYUN SON", "addedAt": "2026-12-28", "source": "https://korea.svaiff.com/winners"}
+      - {"category": "Special Award", "result": "Jury selection", "film": "dear-santa-junghun-byun", "credit": "JUNGHUN BYUN", "addedAt": "2026-12-28", "source": "https://korea.svaiff.com/winners"}
+      - {"category": "University Creator Award", "result": "Winner", "title": "UP (Karma) (업(業))", "credit": "SEHOON KIM", "addedAt": "2026-12-28", "source": "https://korea.svaiff.com/winners"}
+      - {"category": "University Creator Award", "result": "Winner", "title": "LIMIT WALKER", "credit": "SHUHENG LI", "addedAt": "2026-12-28", "source": "https://korea.svaiff.com/winners"}
+      - {"category": "University Creator Award", "result": "Winner", "title": "Prayers for Power (青词宰相)", "credit": "ZIJIE DAI", "addedAt": "2026-12-28", "source": "https://korea.svaiff.com/winners"}
+      - {"category": "Youth Creator Award", "result": "Winner", "title": "Answer Key (모범답안)", "credit": "JOONHEE YANG", "addedAt": "2026-12-28", "source": "https://korea.svaiff.com/winners"}
+      - {"category": "Youth Creator Award", "result": "Winner", "title": "The Cursed Borgia (El Borgia Maldito)", "credit": "DAVID GARCÍA DE LA TORRE", "addedAt": "2026-12-28", "source": "https://korea.svaiff.com/winners"}
+      - {"category": "Youth Creator Award", "result": "Winner", "title": "Beyond Artificial", "credit": "MARIA PETROSYAN", "addedAt": "2026-12-28", "source": "https://korea.svaiff.com/winners"}
+      - {"category": "Finalist Encouragement Award", "result": "Finalist", "film": "wingless-ico", "credit": "ICO", "addedAt": "2026-12-28", "source": "https://korea.svaiff.com/winners"}
   - label: "2026 Global Final"
     location: "Silicon Valley, California"
     url: "https://la.svaiff.com/competition"
@@ -110,6 +138,8 @@ editions:
 The Silicon Valley AI Film Festival is run by Star Alliance Culture Inc. After a first edition in San Jose it became a tour: cities in the United States, Asia and Europe hold their own events, with screenings, an industry forum and awards, and send films on to a global final in California. The festival publishes shortlisted and winning films in full on its YouTube channel.
 
 ## Editions
+
+**Seoul 2026.** The Korean edition gave its awards at Gabin Art Hall on December 17. The Grand Prize went to Gujun Lee's *The Unsmiling Woman*. Jinku Zhang's [Flown](/films/flown-xjk/), about a chicken with home-made wings, won an Excellence Award for animation, and Junghun Byun's [Dear Santa](/films/dear-santa-junghun-byun/) the Special Award. ICO's [WINGLESS](/films/wingless-ico/) was among the finalists.
 
 **New York 2026.** Alexander Erokhin won twice, with Best Film for [The Beacon](/films/the-beacon-alexander-erokhin/) and Best Shot Design for [Together](/films/together-alexander-erokhin/). Best Editing went to Anupam Mitra's historical epic [Umbarkhind](/films/umbarkhind/). Kyle McCabe's [Kafka's Metamorphosis](/films/kafkas-metamorphosis/) was on the shortlist.
 

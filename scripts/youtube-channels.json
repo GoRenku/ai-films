@@ -2385,6 +2385,83 @@
    "artists": [
     "kevin-mendiboure"
    ]
+  },
+  {
+   "id": "UCu1yyEXYL75hWAFLewmmnpw",
+   "title": "Mise Creative",
+   "handle": "@misecreative",
+   "kind": "creator",
+   "artists": [
+    "brent-bonacorso"
+   ]
+  },
+  {
+   "id": "UCGhOQ22aXySNlY2LL5vzlcQ",
+   "title": "Magenta Rúne",
+   "kind": "creator",
+   "artists": [
+    "magenta-rune"
+   ]
+  },
+  {
+   "id": "UC20znDVah3j9kGyWt4DpaXw",
+   "title": "Аскеевич",
+   "kind": "creator",
+   "artists": [
+    "bakytbek-asylbek-uulu"
+   ]
+  },
+  {
+   "id": "UCelqrqoBea1LOXpglZoJLIg",
+   "title": "변정훈 ByunJungHun",
+   "handle": "@byunjunghun",
+   "kind": "creator",
+   "artists": [
+    "junghun-byun"
+   ]
+  },
+  {
+   "id": "UCHcd_mD2jUZZfysJJs6moEA",
+   "title": "XJK",
+   "handle": "@yszwxjk",
+   "kind": "creator",
+   "artists": [
+    "jinku-zhang"
+   ]
+  },
+  {
+   "id": "UC0pNfzX4Nwh3Ts1rUubXI7Q",
+   "title": "ODNGR",
+   "kind": "creator",
+   "artists": [
+    "adrian-bruck"
+   ]
+  },
+  {
+   "id": "UCBHKANSpmYtKOF31w7fDo4Q",
+   "title": "모자이크 AI 스튜디오",
+   "handle": "@mozaicfilm",
+   "kind": "creator",
+   "artists": [
+    "oh-dongha"
+   ]
+  },
+  {
+   "id": "UCBbJY08zLLL1D9YnLbRwsWA",
+   "title": "Illustrated Cinema",
+   "kind": "creator",
+   "artists": [
+    "matteo-bernardini"
+   ]
+  },
+  {
+   "id": "UCmBO2ckmDwohiDojw8K9w4Q",
+   "title": "We Are Human Festival",
+   "kind": "publisher",
+   "artists": [
+    "brent-bonacorso",
+    "daria-krivtsov"
+   ]
   }
  ],
  "excluded": [

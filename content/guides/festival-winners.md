@@ -4,7 +4,7 @@ searchTitle: "AI film festival winners you can watch in full"
 description: "AI films that won at a festival or competition and are free to watch in full, with where each one won. The festival pages have the full results."
 kind: winners
 order: 3
-updated: "2026-12-27"
+updated: "2026-12-28"
 sections:
   - heading: "Winners at more than one festival"
     films:
@@ -35,6 +35,8 @@ sections:
         text: "An archivist who lives alone takes home a doll he found caught on his bumper after an accident. In French, and chosen from 3,500 entries."
       - film: "closet"
         text: "Two bedrooms, one wardrobe, and somebody frightened on each side of it: M., who has just moved the thing in, and a small monster called Mo. Almost without dialogue."
+      - film: "query-brent-bonacorso"
+        text: "Jay has one question to answer and an entire absurd bureaucracy to get through first. Brent Bonacorso’s comedy began as a joke about who is really on the other end of an AI app."
       - film: "costa-verde"
         text: "Léo Cannone’s memory film looks through a child’s first camera at one summer in Corsica."
       - film: "total-pixel-space"

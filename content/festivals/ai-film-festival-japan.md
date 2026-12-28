@@ -34,6 +34,7 @@ editions:
       - {category: "Best AI Documentary Award", result: "Winner", film: "the-cinema-that-never-was", credit: "Mark Wachholz", source: "https://aifilm.jp/index.php?page_id=2529"}
       - {category: "Best AI Comedy Award", result: "Winner", film: "andys-days-42", credit: "Ryo Matsumoto", source: "https://aifilm.jp/index.php?page_id=2529"}
       - {category: "Special Jury Award", result: "Winner", film: "el-dia-que-me-quieras", credit: "Matias Mera", source: "https://aifilm.jp/index.php?page_id=2529"}
+      - {"category": "Best AI Critic Award", "result": "Winner", "film": "zero-oh-dongha", "credit": "DONGHA OH", "addedAt": "2026-12-28", "source": "https://aifilm.jp/index.php?page_id=2529"}
   - label: "LOOP 2126 Prelude (spring 2026)"
     location: "Tokyo Innovation Base"
     url: "https://aifilm.jp/spring.html"
@@ -78,7 +79,7 @@ AIFJ is Japan's main international AI film festival, and it connects filmmakers 
 
 ## Editions
 
-The first edition's winners were published on November 2, 2025. They include [What Remains](/films/what-remains/), [WALLED DREAMS](/films/walled-dreams/), [Last Call Before A.G.I](/films/last-call-before-agi/), [The Cinema That Never Was](/films/the-cinema-that-never-was/), [Andy's Days #42](/films/andys-days-42/) and the Special Jury Award winner [El día que me quieras](/films/el-dia-que-me-quieras/). The Best AI Narrative winner, *Chairman* by STUDIO 011, has no public release this journal could find. At the spring 2026 LOOP 2126 Prelude event, [What is Real?](/films/what-is-real/) by Kennex Ma won the Grand Prix in the free-theme category. The organiser's spring page does not say on which day the Grand Prix was announced; the event dates it here.
+The first edition's winners were published on November 2, 2025. An AI juror gave its own prize, the Best AI Critic Award, to Oh Dongha's [ZERO](/films/zero-oh-dongha/). The winners also include [What Remains](/films/what-remains/), [WALLED DREAMS](/films/walled-dreams/), [Last Call Before A.G.I](/films/last-call-before-agi/), [The Cinema That Never Was](/films/the-cinema-that-never-was/), [Andy's Days #42](/films/andys-days-42/) and the Special Jury Award winner [El día que me quieras](/films/el-dia-que-me-quieras/). The Best AI Narrative winner, *Chairman* by STUDIO 011, has no public release this journal could find. At the spring 2026 LOOP 2126 Prelude event, [What is Real?](/films/what-is-real/) by Kennex Ma won the Grand Prix in the free-theme category. The organiser's spring page does not say on which day the Grand Prix was announced; the event dates it here.
 
 The second edition ran at Tokyo Innovation Base from October 31 to November 2, 2026, with the awards ceremony on November 1. The organiser announced an official selection of 68 films and 21 finalists from more than 730 entries; [A Face Only a Mother Could Love](/films/a-face-only-a-mother-could-love/) is in the official selection. Kennex Ma, a spring Grand Prix winner, sits on the 2026 jury. A different film called *The Well*, by Ryeongmi Jo, is in the 2026 selection; it is not [The Well](/films/the-well/) in this collection.
 

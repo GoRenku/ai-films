@@ -12,10 +12,10 @@ status: "In theaters"
 watchUrl: "https://www.bilibili.com/video/BV1GSaG6gEH3/"
 watchLabel: "Release-date trailer on Bilibili"
 sources: [{"label": "Bona announcement reported by AWN China", "url": "https://awnchina.cn/chinas-first-ai-generated-theatrical-feature-sanxingdui-future-past-scheduled-for-october-23/"}, {"label": "Yicai — theatrical release and story", "url": "https://www.yicaiglobal.com/news/chinas-film-industry-reaches-new-milepost-with-first-ai-theatrical-release"}, {"label": "AFP original opening-day report", "url": "https://www.afp.com/en/chinas-first-ai-film-hits-cinemas-ticket-sales-lag"}, {"label": "Maoyan current release news index", "url": "https://i.maoyan.com/client"}, {"label": "Interim exhibition reporting", "url": "https://www.fortune.com/2026/10/27/china-first-ai-film-sanxingdui-box-office/"}]
-image: "/media/sanxingdui.jpg"
-imageAlt: "Sanxingdui bronze-mask imagery beside a futuristic city and flying bird"
-imageCredit: "Sanxingdui: Future Past · release artwork via Yicai Global"
-imageSource: "https://www.yicaiglobal.com/news/chinas-film-industry-reaches-new-milepost-with-first-ai-theatrical-release"
+image: "/media/sanxingdui-future-past.jpg"
+imageAlt: "A man in dark robes holds a glowing carved sphere in front of one eye"
+imageCredit: "Sanxingdui: Future Past · official release-date trailer artwork via Bilibili"
+imageSource: "https://www.bilibili.com/video/BV1GSaG6gEH3/"
 production: [{"label": "Reported credits and production system", "detail": "Writer-director: Yue Ming. Producer-in-chief: Jiang Defu. Executive producer: Quji Xiaojiang. Bona’s Boka Cloud Film Studio supports production.", "source": "https://awnchina.cn/chinas-first-ai-generated-theatrical-feature-sanxingdui-future-past-scheduled-for-october-23/"}, {"label": "Synthetic cast and iteration", "detail": "The announcement describes original digital characters, human-led story and artistic decisions, two years of technical exploration and over 1.2 million source images. Exact model versions and a total budget are not disclosed.", "source": "https://awnchina.cn/chinas-first-ai-generated-theatrical-feature-sanxingdui-future-past-scheduled-for-october-23/"}]
 ---
 

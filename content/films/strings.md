@@ -14,8 +14,8 @@ production: [{"label": "Budget and team", "detail": "The director reports a crew
 watchUrl: "https://www.youtube.com/watch?v=DHMk1yvUQ8s"
 watchLabel: "Watch the film"
 runtimeMinutes: 74.33
-image: "/media/strings.png"
-imageAlt: "Official artwork for Strings"
+image: "/media/strings-wide.jpg"
+imageAlt: "A young woman in a pink bonnet holds its ribbon in front of a country house at dusk, beside the title Strings"
 imageCredit: "Hooroo Jackson · official film artwork"
 imageSource: "https://hooroojackson.com/portfolio-item/strings/"
 ---
