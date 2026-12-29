@@ -4,8 +4,10 @@ description: "Maker of THE STRAY FAM, a puppet-style short about an alley cat fa
 focus: "Stop-motion-style animation"
 website: "https://www.youtube.com/@julzcea"
 discoveredAt: "2026-11-30"
-lastVerifiedAt: "2026-12-27"
+lastVerifiedAt: "2026-12-29"
 sources:
+  - label: "ONE SLASH OF FIRE AND ICE — original release"
+    url: "https://www.youtube.com/watch?v=XCgj0nXi3Z8"
   - label: "UNCREDITED — original release"
     url: "https://www.youtube.com/watch?v=VBiZRZn63rQ"
   - label: "BEAGLE PROBLEMS — original release"
@@ -61,3 +63,7 @@ Two longer films arrived on the same day, both made with MindblownAI. [TADAIMA](
 ## December 27 — UNCREDITED
 
 [UNCREDITED](/films/uncredited/) is an 80-second action short about a woman who takes every hit and never shows her face, made for Kling's Action Film Challenge.
+
+## December 28 — ONE SLASH OF FIRE AND ICE
+
+[ONE SLASH OF FIRE AND ICE](/films/one-slash-of-fire-and-ice/) sends two samurai against a corrupted warrior they turn out to know. Julz made the three-minute film for the Kling 4.5 Preview Animation Challenge.

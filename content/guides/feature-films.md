@@ -4,7 +4,7 @@ searchTitle: "AI feature films you can watch now, free and in full"
 description: "Full-length films made with generative AI, all free to watch in full. Start with the evening you have: an hour, a full feature or a three-hour epic."
 kind: features
 order: 2
-updated: "2026-12-27"
+updated: "2026-12-29"
 sections:
   - heading: "Under an hour"
     films:
@@ -56,6 +56,8 @@ sections:
         text: "A vampire asks Kane, who hunts monsters for a living, to find a boy born without a shadow before the ghosts of dead kings do. The first chapter of a longer story."
       - film: "wrath-ember"
         text: "The Iliad as an anime, from the ships and the plain of Troy to the burning city. It finds time for an oil lamp beside a bed and a gull on a chariot rail. In Japanese with English subtitles."
+      - film: "the-crack-ember"
+        text: "Two wars and the families caught between them, starting with a powder horn in a cornfield. Washington and Lincoln are both in it, and so is Ona Judge, who ran from one of them. An anime in Japanese, with Japanese subtitles."
       - film: "dantes-inferno-epic-ai-films"
         text: "Dante walks into Hell alive, to bring Beatrice home, and the ferryman and the three-headed dog both notice that he is still breathing. There is a chapter for each of the nine circles."
       - film: "hoshi-no-uta-ga-kikoeru"

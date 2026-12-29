@@ -14,9 +14,9 @@ imageAlt: "An iced pink bun on a plate in the foreground, with a red-haired girl
 imageCredit: "Danioros · video poster from the original X release"
 imageSource: "https://x.com/Dani__oros/status/2135427653293441208"
 discoveredAt: "2026-12-24"
-lastVerifiedAt: "2026-12-24"
-sources: [{"label": "Danioros — full release on X (December 22)", "url": "https://x.com/Dani__oros/status/2135427653293441208"}]
-production: [{"label": "Solo production", "detail": "Danioros reports making the film alone in four days.", "source": "https://x.com/Dani__oros/status/2135427653293441208"}, {"label": "Tools and technique", "detail": "Kling 4.5 Preview, working only from start frames and without reference-to-video. Danioros says keeping continuity that way was a challenge.", "source": "https://x.com/Dani__oros/status/2135427653293441208"}]
+lastVerifiedAt: "2026-12-29"
+sources: [{"label": "Danioros — how the references were arranged", "url": "https://x.com/Dani__oros/status/2137070225904595376"}, {"label": "Danioros — full release on X (December 22)", "url": "https://x.com/Dani__oros/status/2135427653293441208"}]
+production: [{"label": "References", "detail": "For each segment Danioros packed all the image references into one collage and had Claude specify what each panel was for.", "source": "https://x.com/Dani__oros/status/2137070225904595376"}, {"label": "Solo production", "detail": "Danioros reports making the film alone in four days.", "source": "https://x.com/Dani__oros/status/2135427653293441208"}, {"label": "Tools and technique", "detail": "Kling 4.5 Preview, working only from start frames and without reference-to-video. Danioros says keeping continuity that way was a challenge.", "source": "https://x.com/Dani__oros/status/2135427653293441208"}]
 ---
 
 ## About the film
@@ -28,3 +28,5 @@ A broad-shouldered man with a moustache and a magenta cape, and a small companio
 ## How it was made
 
 Danioros made the film alone in four days with Kling 4.5 Preview. Every shot grew from a start frame, without the reference-to-video mode that helps a model remember its characters, and Danioros says keeping continuity was the hard part.
+
+On December 27 they [explained how](https://x.com/Dani__oros/status/2137070225904595376). For each part of the film they packed every reference picture into a single collage, and had Claude spell out what each panel was for. The one thing that drifted was the moth, which was tiny and had no reference sheet of its own.

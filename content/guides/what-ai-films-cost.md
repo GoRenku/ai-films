@@ -4,7 +4,7 @@ searchTitle: "What AI films cost to make: budgets reported by the makers"
 description: "Budgets reported by makers and the press, from the electricity for a gaming PC to a cinema feature. Each entry says what the figure covers, where the makers have said."
 kind: costs
 order: 4
-updated: "2026-12-28"
+updated: "2026-12-29"
 sections:
   - heading: "Feature films"
     films:
@@ -29,6 +29,9 @@ sections:
       - film: "wrath-ember"
         figure: "~$11,000"
         text: "Ember’s total for the Iliad as an anime, made with the same two tools."
+      - film: "the-crack-ember"
+        figure: "$13,900"
+        text: "Ember again, with the same tools, for nearly two hours set between the American Revolution and the Civil War."
       - film: "boss"
         figure: "~$17,000"
         text: "What Jenny Krakovsky, in a BBC interview, estimated she spent on technology. It doesn’t include labour."

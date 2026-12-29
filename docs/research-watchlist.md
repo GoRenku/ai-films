@@ -1055,3 +1055,16 @@ Audited all **151 festival-linked canonical films**: **95** already carried Watc
 - New source: The Daring Creatives (thedaringcreatives.com/creator-stories), a weekly profile series on AI makers. To assess from it: Dear Upstairs Neighbors (Connie He, with Google DeepMind), Hisko Hulsing's Danse Macabre, Simon Meyer's Kling 4.0 music video (sponsored by Kling, Instagram only), Make Believe (Montlouis Mane), The Thread (Stadolnik Studio), Good Boy (Dair Karakeev), Rainbow Bridge and MY WORLD (Mozaic AI Studio).
 - Assessed and still held: The Genesis Witch (no story in the release), The Great Esama of Benin (empty description), ほうじょうのはらわた (nothing about the video), One More Minute (no synopsis). Ready to add: Aria: Memories of a Distant Present (DFsRT44KAFQ, director Mingdi Li) and Pyaar Ya Paisa (BeK8B-0oO7g, with tools). To assess: The Sky Remains (Mise Creative, wad7V5YuCCU, an Icarus story).
 - Featured candidates for the daily review: And Where Are We Going?, ZERO and Brine, all with an embeddable full release and a production account.
+
+## December 29, 2026 — daily refresh
+
+- Published: see the README summary.
+- Ypres, 22 April 1915 and THE CRACK play on X only; frames were sampled across both in the signed-out browser, and neither was viewed in full. The Ypres post has no title. Switch to YouTube if either maker uploads (Ember: UCT75HKLupNyV-tpcEP9WUCw).
+- Dear Upstairs Neighbors: only the trailer and making-of films are public. Google DeepMind said in January that it would release the film; recheck its channel. Google and Tribeca spell the director Connie He and Connie Qin He.
+- Hisko Hulsing's Danse Macabre had its world premiere at Annecy in June 2026, according to Motionographer. Still to assess.
+- To assess: FAE BOUND Season 2 Episode 9 (G-zSD6iifzk), 《東經計劃》 Season 2 Episode 1 (_R3an1TGFlg) and 《致命遊戲 2》 Episode 11 (yPDlptY6KF8), AAAAAIGC, without synopses or credits. Santa's Helpers' Troubled X-Mas, two episodes by Matteo Bernardini (HVzKOCEFlqw, H86Af5X-boA): the release credits him as illustrator and does not mention AI, and Brine is described as his first AI film, so it is probably hand-made.
+- Held: Queen One Studios' Holiday Special (aFhLpEtwQmw, 2:26; no director credited). Mouth of Many (GLUMLOT, X 2137534743734559184) and a garage-king clip (machina9000, X 2137543507745137108): X only, runtime and completeness unknown. Still On? (antic), unchanged.
+- Upcoming: BLACKADAR (Joss Monzoni) is at work on episode 17. WHITE RABBIT (Henry Daubrez) had not been released by this morning's sweep.
+- Excluded: JSFILMZ's Halo fan fight (unofficial fan fight and model showcase), The White Fence behind the scenes (PixVerse), Malfoid full-song uploads and livestream, MASSIVE Studios booth clip (CapCut), Mohammed H. Solan's showreel, ANGER (50 seconds), 경기콘텐츠진흥원 and FFTG clips, tutorials, excerpts and Shorts.
+- THE LONG WAY HOME is entered in Chroma Awards Season 2, according to its maker.
+- The registry channel For The Record still returns playlistNotFound.
