@@ -4,7 +4,7 @@ searchTitle: "AI feature films you can watch now, free and in full"
 description: "Full-length films made with generative AI, all free to watch in full. Start with the evening you have: an hour, a full feature or a three-hour epic."
 kind: features
 order: 2
-updated: "2026-12-29"
+updated: "2026-12-30"
 sections:
   - heading: "Under an hour"
     films:
@@ -33,6 +33,8 @@ sections:
         text: "An elite mech squad can carry out extraordinary operations, but first the base has to move back into the sushi-burger delivery zone and somebody needs to find a birthday cake."
       - film: "dreams-of-violets"
         text: "Tehran, January 2026: five strangers hide in an alley at dawn, and a boy watching from a window decides to act. Ash Koosha’s docudrama, in Farsi, was in the 2026 Tribeca programme."
+      - film: "dark-wave-domain-filmes"
+        text: "Earth is finished, and the last ship out has gone to the wrong planet. The forest has creatures in it and the sea is behaving strangely. By the studio behind the Black Horizon films."
   - heading: "A full evening"
     note: "80 minutes to two hours."
     films:
@@ -46,10 +48,14 @@ sections:
         text: "Somebody has accused a powerful man, and the news is on its way to a high-society wedding. The film exists in two looks, stop-motion and classic 2D; its page here plays the stop-motion one."
       - film: "mirror9-the-hollowing"
         text: "Somebody has been turning a city’s love into tainted Halloween candy. The heroes sent to get it back have powers, though limited and rather awkward ones. A superhero comedy."
+      - film: "beowulf-higgsfield"
+        text: "Grendel, his mother and a dragon, in that order. An anime of the Old English poem, with Japanese subtitles, by the team at Higgsfield."
       - film: "where-the-robots-grow"
         text: "Cru is the newest model of farm robot on a planet called Oracle. Then a pod turns up with a baby in it, the last human one. An animated adventure for the family."
       - film: "dreadclub-vampires-verdict"
         text: "A college romance in an anime style ends up in court when one of the lovers is accused of vampirism."
+      - film: "dantes-divine-comedy-hell"
+        text: "All 34 cantos of the Inferno, with Virgil as the guide. This anime Dante speaks Japanese and falls back on Italian for the lines that matter most. English subtitles."
       - film: "my-boyfriend-is-a-superhero"
         text: "A secretary, her employer and the identity he has been hiding from her. The heroine, Abigail, comes in two versions; the one on YouTube is Abigail A."
       - film: "the-lord-of-souls"

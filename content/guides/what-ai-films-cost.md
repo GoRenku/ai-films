@@ -4,13 +4,16 @@ searchTitle: "What AI films cost to make: budgets reported by the makers"
 description: "Budgets reported by makers and the press, from the electricity for a gaming PC to a cinema feature. Each entry says what the figure covers, where the makers have said."
 kind: costs
 order: 4
-updated: "2026-12-29"
+updated: "2026-12-30"
 sections:
   - heading: "Feature films"
     films:
       - film: "dreadclub-vampires-verdict"
         figure: "$405"
         text: "Hooroo Jackson’s total for a feature made alone over six months in 2024, from more than 17,000 generated images."
+      - film: "dantes-divine-comedy-hell"
+        figure: "~$900"
+        text: "API and compute for an anime of the whole Inferno: about 2,600 clips, of which 593 shots were used. One person directed it in under three days."
       - film: "strings"
         figure: "under $1,000"
         text: "Jackson’s budget for a later feature, a period drama, again with a crew of one."

@@ -1068,3 +1068,15 @@ Audited all **151 festival-linked canonical films**: **95** already carried Watc
 - Excluded: JSFILMZ's Halo fan fight (unofficial fan fight and model showcase), The White Fence behind the scenes (PixVerse), Malfoid full-song uploads and livestream, MASSIVE Studios booth clip (CapCut), Mohammed H. Solan's showreel, ANGER (50 seconds), 경기콘텐츠진흥원 and FFTG clips, tutorials, excerpts and Shorts.
 - THE LONG WAY HOME is entered in Chroma Awards Season 2, according to its maker.
 - The registry channel For The Record still returns playlistNotFound.
+
+## December 30, 2026 — daily refresh
+
+- Published: see the README summary.
+- Beowulf plays on X only. Frames were sampled across the complete 84:31 video in the signed-out browser; it was not viewed in full. The post names no director or crew. Switch to YouTube if Higgsfield uploads it.
+- Festival channel uploads from the Silicon Valley AI Film Festival's London edition, without synopses: Reliqua (Zhixiang Yu, 8TFubDlx7jo), Europa - The Sampling Mission (Yikun Zhu, WM7yEVBGSSU), Lullaby of Homeland (Wenrui Dai, wXjmhb7G_GU), Above the Angels (Tianyi Chen, PaxNDsDz_-o), The Giant (Qiuying Lin, BTASfaLSeS8), Europa's Reply (Caya Wang, alEjS0gHpbM) and The Mother and the Sea Serpent (Abdul Baseer, COidUJcWbHc). All shortlisted. Title searches for four of them found no upload by the makers.
+- To assess: TechTalkNavigator's year-end Kling film about three robots and one container (uAgGl6L0rcY, 1:52, vertical, no title); makevoid's Outside the Lines (VZ8jsU-Q7io) and DEADSTAR (nsXp_e2QObI); Dair Karakeev's three-part Dead Signal; Paris City Tours (Wytse Koetse, _Vy2kqp4alg, 1:19); javiexmachina's Who's the Tamagotchi now? (Zg3Sq6TY6sg) and FIFTEEN THINGS (X 2138176846030332210), song videos about posts on X.
+- Held, AAAAAIGC without credits: 《祭》 Part 4 (f2ftt0oegGw), 《唐妖傳》拾伍 (NQ59EW1XhiY), FAE BOUND Season 2 Episode 10 (Hnga-7-N42k) and its Seasons 1–2 compilation (WouhOHhUyoo), AI - O 001-002 (yI7z7tBNjkI).
+- I DON'T LUV: the maker's upload has gone; the watch link now goes to the AI Movie Awards' official upload. ANTHROPY's old upload has gone too; the link goes to the upload on the maker's channel.
+- WHITE RABBIT (Henry Daubrez) had not been released by this morning's sweep.
+- Excluded: Kling AI's annual film (platform promotion), JSFILMZ's Halo fan fights, AGONY (46 seconds), Creepy Things and Heart Things (30-second clips), Grindhouse Glitch's giallo clip, Higgsfield's Make a Wish tutorial, INDIGO WORKFLOW promotions, BK FILM's video essay, Malfoid livestream, FFTG and 경기콘텐츠진흥원 clips, talk shows, excerpts and Shorts.
+- The registry channel For The Record still returns playlistNotFound.

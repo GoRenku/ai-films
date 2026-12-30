@@ -5,8 +5,8 @@ description: "Writer, director, editor and sound designer of The Yield."
 focus: "Dystopian science fiction"
 website: "https://www.youtube.com/channel/UCb0yiznsCTNApBhvDWYJ1Qg"
 discoveredAt: "2026-12-21"
-lastVerifiedAt: "2026-12-22"
-sources: [{"label": "MEMO MACHINE — original release", "url": "https://www.youtube.com/watch?v=LjR9myQt52g"}, {"label": "Johnny Trash on YouTube", "url": "https://www.youtube.com/channel/UCb0yiznsCTNApBhvDWYJ1Qg"}, {"label": "The Yield — release and credits", "url": "https://www.youtube.com/watch?v=2wE94wdfA5g"}]
+lastVerifiedAt: "2026-12-30"
+sources: [{"label": "GINGER 2077 — original release", "url": "https://www.youtube.com/watch?v=-wyCaA7AUGA"}, {"label": "MEMO MACHINE — original release", "url": "https://www.youtube.com/watch?v=LjR9myQt52g"}, {"label": "Johnny Trash on YouTube", "url": "https://www.youtube.com/channel/UCb0yiznsCTNApBhvDWYJ1Qg"}, {"label": "The Yield — release and credits", "url": "https://www.youtube.com/watch?v=2wE94wdfA5g"}]
 ---
 
 ## About the artist
@@ -16,3 +16,7 @@ Johnny Fine is the name Ivan Shubin uses for his film work. He wrote, directed, 
 ## December 11 — MEMO MACHINE
 
 [MEMO MACHINE](/films/memo-machine/) is a 90-second cyberpunk short about a man who spends his last credits in a street booth that sells happy memories.
+
+## December 29 — GINGER 2077
+
+[GINGER 2077](/films/ginger-2077/) is a hundred-second animation about a cat and an android bartender in a city without people.

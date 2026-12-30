@@ -2463,6 +2463,23 @@
     "brent-bonacorso",
     "daria-krivtsov"
    ]
+  },
+  {
+   "id": "UCjYSYIDMrb51mrOVuLZ04yw",
+   "title": "Makevoid Anime",
+   "handle": "@makevoidanime",
+   "kind": "creator",
+   "artists": [
+    "makevoid"
+   ]
+  },
+  {
+   "id": "UC8cP97HnL7k4ipeqYEHqFHQ",
+   "title": "Wytse Koetse",
+   "kind": "creator",
+   "artists": [
+    "wytse-koetse"
+   ]
   }
  ],
  "excluded": [

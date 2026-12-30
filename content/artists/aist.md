@@ -6,8 +6,8 @@ focus: "Historical drama, genre shorts and an animated comedy series"
 website: "https://aistlabs.ai/"
 x: {"url": "https://x.com/aistlabs", "label": "AISTLabs on X", "source": "https://www.youtube.com/@aistlabs/about"}
 discoveredAt: "2026-11-02"
-lastVerifiedAt: "2026-12-28"
-sources: [{"label": "Hercules & Deia — original release", "url": "https://www.youtube.com/watch?v=Ol8wUM6eOQc"}, {"label": "DETOUR — original release", "url": "https://www.youtube.com/watch?v=E6_3_kyq6Qw"}, {"label": "DETOUR — production journal", "url": "https://aistlabs.ai/guides/detour"}, {"label": "Two Santas — original release", "url": "https://www.youtube.com/watch?v=wVUD84SMVzs"}, {"label": "Studio YouTube channel and linked profiles", "url": "https://www.youtube.com/@aistlabs/about"}, {"label": "Fukushima — complete original", "url": "https://www.youtube.com/watch?v=IrYiXEO8WpY"}, {"label": "Higgsfield project", "url": "https://higgsfield.ai/@aist/projects/fukushima"}, {"label": "Studio website", "url": "https://aistlabs.ai/"}]
+lastVerifiedAt: "2026-12-30"
+sources: [{"label": "How Fukushima was made", "url": "https://www.youtube.com/watch?v=9Le-YCKv3TE"}, {"label": "Hercules & Deia — original release", "url": "https://www.youtube.com/watch?v=Ol8wUM6eOQc"}, {"label": "DETOUR — original release", "url": "https://www.youtube.com/watch?v=E6_3_kyq6Qw"}, {"label": "DETOUR — production journal", "url": "https://aistlabs.ai/guides/detour"}, {"label": "Two Santas — original release", "url": "https://www.youtube.com/watch?v=wVUD84SMVzs"}, {"label": "Studio YouTube channel and linked profiles", "url": "https://www.youtube.com/@aistlabs/about"}, {"label": "Fukushima — complete original", "url": "https://www.youtube.com/watch?v=IrYiXEO8WpY"}, {"label": "Higgsfield project", "url": "https://higgsfield.ai/@aist/projects/fukushima"}, {"label": "Studio website", "url": "https://aistlabs.ai/"}]
 ---
 
 ## About the studio
@@ -27,3 +27,7 @@ The studio also sells its own production platform, AISTLabs, and much of its cha
 ## Also from AIST
 
 [Hercules & Deia](/films/hercules-and-deia/), from May 2026, plays Greek mythology as an action comedy about a married couple. [ARTIFICIAL](/films/artificial-aist/) is an office mockumentary set in a studio much like AIST.
+
+## December 29 — inside Fukushima
+
+AIST has published [a breakdown and the prompts](/films/fukushima/) behind Fukushima, which four people made in a week as one continuous shot.

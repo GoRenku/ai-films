@@ -7,16 +7,16 @@ format: "Short film"
 genre: "Family drama"
 runtimeMinutes: 7.2167
 status: "Watch now"
-watchUrl: "https://www.youtube.com/watch?v=10_yIOIZvQ8"
+watchUrl: "https://www.youtube.com/watch?v=IIiAkVD38hA"
 watchLabel: "Watch the full film on YouTube"
 image: "/media/anthropy.jpg"
 imageAlt: "A woman's face half in shadow under cold blue light, with the title ANTHROPY across it and the Higgsfield Talent Contest laurel"
 imageCredit: "Yaroslav Kashchieiev · original YouTube release artwork"
-imageSource: "https://www.youtube.com/watch?v=10_yIOIZvQ8"
+imageSource: "https://www.youtube.com/watch?v=IIiAkVD38hA"
 discoveredAt: "2026-12-07"
-lastVerifiedAt: "2026-12-07"
-sources: [{"label": "Original full release, synopsis and credit", "url": "https://www.youtube.com/watch?v=10_yIOIZvQ8"}, {"label": "Higgsfield project page", "url": "https://higgsfield.ai/@kasheev/projects/anthropy"}, {"label": "Higgsfield Talent Contest winners and jury comment", "url": "https://higgsfield.ai/contests/talent-contest?tab=winners"}]
-production: [{"label": "Director", "detail": "Credited to AI director Kashchieiev Yaroslav (@kkkasheev).", "source": "https://www.youtube.com/watch?v=10_yIOIZvQ8"}, {"label": "Platform", "detail": "Made for the Higgsfield Talent Contest, whose rules required the film's AI images and video to be generated in a contest project on Higgsfield. The release does not name the models, voices or music tools.", "source": "https://www.youtube.com/watch?v=10_yIOIZvQ8"}, {"label": "Recognition", "detail": "First place and US$200,000 at the Higgsfield Talent Contest, chosen by juror Jama Jurabaev.", "source": "https://higgsfield.ai/contests/talent-contest?tab=winners"}]
+lastVerifiedAt: "2026-12-30"
+sources: [{"label": "Original full release, synopsis and credit", "url": "https://www.youtube.com/watch?v=IIiAkVD38hA"}, {"label": "Higgsfield project page", "url": "https://higgsfield.ai/@kasheev/projects/anthropy"}, {"label": "Higgsfield Talent Contest winners and jury comment", "url": "https://higgsfield.ai/contests/talent-contest?tab=winners"}]
+production: [{"label": "Director", "detail": "Credited to AI director Kashchieiev Yaroslav (@kkkasheev).", "source": "https://www.youtube.com/watch?v=IIiAkVD38hA"}, {"label": "Platform", "detail": "Made for the Higgsfield Talent Contest, whose rules required the film's AI images and video to be generated in a contest project on Higgsfield. The release does not name the models, voices or music tools.", "source": "https://www.youtube.com/watch?v=IIiAkVD38hA"}, {"label": "Recognition", "detail": "First place and US$200,000 at the Higgsfield Talent Contest, chosen by juror Jama Jurabaev.", "source": "https://higgsfield.ai/contests/talent-contest?tab=winners"}]
 ---
 
 ## About the film

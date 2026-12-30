@@ -13,8 +13,8 @@ imageAlt: "A porcelain woman in filmstrip frames beside the words Porcelain Does
 imageCredit: "Daniił Vołkaŭ · original Episode 2 YouTube artwork"
 imageSource: "https://www.youtube.com/watch?v=OYqKe0do8uQ"
 discoveredAt: "2026-10-16"
-lastVerifiedAt: "2026-11-28"
-sources: [{"label": "Complete original Episode 1 and synopsis", "url": "https://www.youtube.com/watch?v=kYShS_-n_9I"}, {"label": "Creator’s October 15 release share", "url": "https://x.com/machina9000/status/2110786873270440212"}, {"label": "Creator’s Dreamina disclosure", "url": "https://x.com/machina9000/status/2110786974600540583"}, {"label": "Episode 2 complete original, synopsis and authorship", "url": "https://www.youtube.com/watch?v=OYqKe0do8uQ"}, {"label": "Episode 3 complete original and synopsis", "url": "https://www.youtube.com/watch?v=hQUb6XBNRWw"}]
+lastVerifiedAt: "2026-12-30"
+sources: [{"label": "Episode 4 complete original and synopsis", "url": "https://www.youtube.com/watch?v=eyYLABxnqMQ"}, {"label": "Complete original Episode 1 and synopsis", "url": "https://www.youtube.com/watch?v=kYShS_-n_9I"}, {"label": "Creator’s October 15 release share", "url": "https://x.com/machina9000/status/2110786873270440212"}, {"label": "Creator’s Dreamina disclosure", "url": "https://x.com/machina9000/status/2110786974600540583"}, {"label": "Episode 2 complete original, synopsis and authorship", "url": "https://www.youtube.com/watch?v=OYqKe0do8uQ"}, {"label": "Episode 3 complete original and synopsis", "url": "https://www.youtube.com/watch?v=hQUb6XBNRWw"}]
 production: [{"label": "Author and episode", "detail": "The original release names Daniił Vołkaŭ and Episode 1, The Other Half. It was first uploaded on October 2.", "source": "https://www.youtube.com/watch?v=kYShS_-n_9I"}, {"label": "Tools", "detail": "The creator’s release reply names Dreamina. The release does not name the image and video models, audio tools, collaborators, team size or budget.", "source": "https://x.com/machina9000/status/2110786974600540583"}]
 episodes:
   - number: 1
@@ -51,6 +51,19 @@ episodes:
     imageCredit: "Daniił Vołkaŭ · original Episode 3 YouTube artwork"
     imageSource: "https://www.youtube.com/watch?v=hQUb6XBNRWw"
     source: "https://www.youtube.com/watch?v=hQUb6XBNRWw"
+  - number: 4
+    title: "Provenance"
+    synopsis: "In the Spire’s ledger Klara finds her friend Jakob paired with an enemy soldier. She can cross out one name."
+    releasedOn: "2026-12-29"
+    addedAt: "2026-12-30"
+    runtimeMinutes: 7.52
+    status: "Watch now"
+    watchUrl: "https://www.youtube.com/watch?v=eyYLABxnqMQ"
+    image: "/media/bone-china-provenance.jpg"
+    imageAlt: "A red-haired young soldier with a cracked porcelain cheek holds a pen over two portraits in a ledger, beside the words Bone China, Choose One, Episode Four"
+    imageCredit: "Daniił Vołkaŭ · original Episode 4 YouTube artwork"
+    imageSource: "https://www.youtube.com/watch?v=eyYLABxnqMQ"
+    source: "https://www.youtube.com/watch?v=eyYLABxnqMQ"
 ---
 
 ## About the series
@@ -72,3 +85,7 @@ The complete **[Newsreel](https://www.youtube.com/watch?v=OYqKe0do8uQ)** went up
 **[Ambrosia](https://www.youtube.com/watch?v=hQUb6XBNRWw)**, uploaded **November 27**, runs about **8:06** and takes Klara from the trenches into the Spire itself. At the October Ball every porcelain guest must empty a glass of Ambrosia, the drink that keeps them whole. Klara cannot refuse it, and it helps her, which is worse.
 
 A stranger’s sacrifice hides the crack in her face long enough for her to learn what Ambrosia is made from: the men of her own sector, entered in a ledger before they die. Porcelain survival is no longer something the Angels do to soldiers in the night; it is something Klara must take part in to stay whole.
+
+## December 29 — Episode 4: Provenance
+
+Every night the Angels come down for the dying, and Klara has found the book that tells them who. In **[Provenance](https://www.youtube.com/watch?v=eyYLABxnqMQ)** her friend Jakob shares a line with a soldier from the other side. She can cross out one name, and learns only afterwards who will take his place. The episode runs seven and a half minutes.

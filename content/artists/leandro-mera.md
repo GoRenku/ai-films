@@ -4,8 +4,8 @@ description: "An Argentine filmmaker whose Seven Domes, released by Cráneo Film
 focus: "Colonial history and desert mirage"
 website: "https://www.youtube.com/@CraneoFilms"
 discoveredAt: "2026-11-23"
-lastVerifiedAt: "2026-12-29"
-sources: [{"label": "Wreck Quest — original release", "url": "https://www.youtube.com/watch?v=pTU9UGngSmg"}, {"label": "Wreck Quest 2 — original release", "url": "https://www.youtube.com/watch?v=XU05R6Z5Efk"}, {"label": "Seven Domes — original release (Cráneo Films)", "url": "https://www.youtube.com/watch?v=77yu7dFamFw"}, {"label": "El día que me quieras — official trailer and credits (Cráneo Films)", "url": "https://www.youtube.com/watch?v=SEI39T2ASE0"}, {"label": "Old-Timer — original release (Cráneo Films)", "url": "https://www.youtube.com/watch?v=oRFE0B_3Md0"}]
+lastVerifiedAt: "2026-12-30"
+sources: [{"label": "HELL’S APARTMENT — original release", "url": "https://www.youtube.com/watch?v=U14p2bK1v3c"}, {"label": "Wreck Quest — original release", "url": "https://www.youtube.com/watch?v=pTU9UGngSmg"}, {"label": "Wreck Quest 2 — original release", "url": "https://www.youtube.com/watch?v=XU05R6Z5Efk"}, {"label": "Seven Domes — original release (Cráneo Films)", "url": "https://www.youtube.com/watch?v=77yu7dFamFw"}, {"label": "El día que me quieras — official trailer and credits (Cráneo Films)", "url": "https://www.youtube.com/watch?v=SEI39T2ASE0"}, {"label": "Old-Timer — original release (Cráneo Films)", "url": "https://www.youtube.com/watch?v=oRFE0B_3Md0"}]
 ---
 
 ## About the artist
@@ -21,3 +21,7 @@ Mera turned to comedy with [Old-Timer](/films/old-timer/), a one-minute breakfas
 ## Wreck Quest
 
 [WRECK QUEST](/films/wreck-quest/) is Mera's homage to 1980s horror comedy, in two parts from September and November. A walkthrough of how it was made followed on December 28.
+
+## December 29 — HELL’S APARTMENT
+
+[HELL’S APARTMENT](/films/hells-apartment/) is a cartoon about a courier, five flights of stairs and the neighbors.

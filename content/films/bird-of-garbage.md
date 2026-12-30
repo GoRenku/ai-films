@@ -13,8 +13,8 @@ imageAlt: "A brown bowerbird wearing a blue plastic ring around its neck in a mi
 imageCredit: "Öner S. Biberkökü · Bird of Garbage Episode 1 · YouTube release artwork"
 imageSource: "https://www.youtube.com/watch?v=xyt8VkMUn0U"
 discoveredAt: "2026-12-16"
-lastVerifiedAt: "2026-12-23"
-sources: [{"label": "Episode 1 on YouTube", "url": "https://www.youtube.com/watch?v=xyt8VkMUn0U"}, {"label": "Episode 1 release post on X", "url": "https://x.com/OnerBiberkoku/status/2130456089036816847"}, {"label": "Episode 2 on YouTube", "url": "https://www.youtube.com/watch?v=ek6-drPU2ZU"}, {"label": "Episode 2 post on X, on how the series began", "url": "https://x.com/OnerBiberkoku/status/2131392496379084982"}, {"label": "Episode 3 on X", "url": "https://x.com/OnerBiberkoku/status/2132926629081170398"}, {"label": "Episode 3 on YouTube", "url": "https://www.youtube.com/watch?v=oubhauqDfhM"}, {"label": "Episode 4 on YouTube", "url": "https://www.youtube.com/watch?v=nIvrB-tZnaI"}]
+lastVerifiedAt: "2026-12-30"
+sources: [{"label": "Episode 5 on YouTube", "url": "https://www.youtube.com/watch?v=0DTyrdEY4XI"}, {"label": "Episode 1 on YouTube", "url": "https://www.youtube.com/watch?v=xyt8VkMUn0U"}, {"label": "Episode 1 release post on X", "url": "https://x.com/OnerBiberkoku/status/2130456089036816847"}, {"label": "Episode 2 on YouTube", "url": "https://www.youtube.com/watch?v=ek6-drPU2ZU"}, {"label": "Episode 2 post on X, on how the series began", "url": "https://x.com/OnerBiberkoku/status/2131392496379084982"}, {"label": "Episode 3 on X", "url": "https://x.com/OnerBiberkoku/status/2132926629081170398"}, {"label": "Episode 3 on YouTube", "url": "https://www.youtube.com/watch?v=oubhauqDfhM"}, {"label": "Episode 4 on YouTube", "url": "https://www.youtube.com/watch?v=nIvrB-tZnaI"}]
 production: [{"label": "Creator", "detail": "Made by Öner S. Biberkökü, who releases it on his own YouTube channel and X account.", "source": "https://www.youtube.com/watch?v=xyt8VkMUn0U"}, {"label": "From animation to real birds", "detail": "Biberkökü says he started Bird of Garbage as an animation, then realised AI would let him tell it with real birds instead, a story he calls impossible to film.", "source": "https://x.com/OnerBiberkoku/status/2131392496379084982"}, {"label": "Tools", "detail": "Episode 1 was made with Happy Wan on fal; Biberkökü credits fal for Episodes 2, 3 and 4 without naming the models.", "source": "https://x.com/OnerBiberkoku/status/2130456089036816847"}, {"label": "Subtitles", "detail": "The YouTube releases are marked as carrying Turkish subtitles.", "source": "https://www.youtube.com/watch?v=xyt8VkMUn0U"}]
 episodes:
   - number: 1
@@ -61,13 +61,25 @@ episodes:
     imageCredit: "Öner S. Biberkökü · Bird of Garbage Episode 4 · YouTube release artwork"
     imageSource: "https://www.youtube.com/watch?v=nIvrB-tZnaI"
     source: "https://www.youtube.com/watch?v=nIvrB-tZnaI"
+  - number: 5
+    synopsis: "Blue’s hunt for a dance teacher brings him to a sloth."
+    releasedOn: "2026-12-30"
+    addedAt: "2026-12-30"
+    runtimeMinutes: 8.27
+    status: "Watch now"
+    watchUrl: "https://www.youtube.com/watch?v=0DTyrdEY4XI"
+    image: "/media/bird-of-garbage-episode-5.jpg"
+    imageAlt: "A sloth hangs from a mossy branch and looks at a small dark bird perched beside it, under the Bird of Garbage title and 5. Bölüm"
+    imageCredit: "Öner S. Biberkökü · Bird of Garbage Episode 5 · YouTube release artwork"
+    imageSource: "https://www.youtube.com/watch?v=0DTyrdEY4XI"
+    source: "https://www.youtube.com/watch?v=0DTyrdEY4XI"
 ---
 
 ## About the series
 
 A bowerbird falls in love with a bird-of-paradise. Öner S. Biberkökü tells the story in short episodes with lifelike birds rather than animation. In the artwork, the bowerbird wears a blue plastic ring around its neck and stands beside a leaf laid with bottle caps and glass, and the tagline reads "If you don't dance, you have no chance."
 
-All four episodes are on YouTube. The first two run around five minutes each, and Episode 3, which picks up Blue's adventure where the last one stopped, runs almost seven. Biberkökü says Episode 2 passed a million views on Instagram.
+All the episodes are on YouTube. The first two run around five minutes each, and Episode 3, which picks up Blue's adventure where the last one stopped, runs almost seven. Biberkökü says Episode 2 passed a million views on Instagram.
 
 ## How it was made
 
@@ -78,3 +90,7 @@ He is also the director of Ezhel's music video [Uchigatana](/films/uchigatana-ez
 ## December 22 — Episode 4
 
 [The fourth episode](https://www.youtube.com/watch?v=nIvrB-tZnaI) runs a little over seven minutes. Blue is still looking for the one bird who can teach him to dance, and its artwork introduces a kakapo, the heavy green parrot, sitting on a mound of moss and red berries.
+
+## December 30 — Episode 5
+
+[The fifth episode](https://www.youtube.com/watch?v=0DTyrdEY4XI) is the longest so far, at a little over eight minutes. Blue is still looking for the one bird who can teach him to dance. The artwork has him on a branch beside a sloth.

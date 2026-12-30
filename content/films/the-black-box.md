@@ -10,7 +10,7 @@ watchUrl: "https://www.youtube.com/watch?v=Z9SdL6VIHaY"
 watchLabel: "Watch Episode 1"
 order: 10
 discoveredAt: "2026-09-17"
-lastVerifiedAt: "2026-11-25"
+lastVerifiedAt: "2026-12-30"
 sources:
   [
     {
@@ -23,6 +23,7 @@ sources:
     },
     {"label": "Magnific — Episode 1, The Debut, on YouTube", "url": "https://www.youtube.com/watch?v=Z9SdL6VIHaY"},
     {"label": "Magnific — Episode 2, The Favor, on YouTube with credits", "url": "https://www.youtube.com/watch?v=0-H7TmJNhsM"},
+    {"label": "Magnific — Episode 3, The Desert, on YouTube with credits", "url": "https://www.youtube.com/watch?v=N5-Bxdi6T-Q"},
     {"label": "Magnific — Episode 2 release post", "url": "https://x.com/magnific/status/2125258138257662392"},
   ]
 production:
@@ -52,6 +53,11 @@ production:
       "detail": "Magnific says the team built the scenes in Magnific Spaces and used Seedance 2.5 Pro for video.",
       "source": "https://www.youtube.com/watch?v=0-H7TmJNhsM",
     },
+    {
+      "label": "Episode 3 credits and tools",
+      "detail": "Original idea and art direction: John Olivos. Directed, edited, scored and sound designed by Iván Jiménez. Written by Jhon Narváez. World and concept development: Laura Posada. Produced by Carmen Callejón and Cristina Cortés. AI visuals by Jessica Saavedra, Mauricio Sarmiento and John Olivos. Built in Magnific Spaces with Seedance 2.5 Pro for video and Nano Banana 2 and Nano Banana Pro for images.",
+      "source": "https://www.youtube.com/watch?v=N5-Bxdi6T-Q",
+    },
   ]
 image: "/media/the-black-box.jpg"
 imageAlt: "Close-up of a man’s lowered eyes in The Black Box"
@@ -77,6 +83,19 @@ episodes:
     imageCredit: "Magnific Originals · Episode 2 release artwork"
     imageSource: "https://www.youtube.com/watch?v=0-H7TmJNhsM"
     source: "https://www.youtube.com/watch?v=0-H7TmJNhsM"
+  - number: 3
+    title: "The Desert"
+    synopsis: "Kendrick lets his sister believe he won. Jaden drives him across the desert to a capoeira circle in an old factory, where someone recognizes him."
+    releasedOn: "2026-12-29"
+    addedAt: "2026-12-30"
+    runtimeMinutes: 10
+    status: "Watch now"
+    watchUrl: "https://www.youtube.com/watch?v=N5-Bxdi6T-Q"
+    image: "/media/the-black-box-ep3.jpg"
+    imageAlt: "Two men ride a motorbike through desert dust under the face of a grey-haired man and rows of screens, beside The Black Box Episode Three title"
+    imageCredit: "Magnific Originals · Episode 3 release artwork"
+    imageSource: "https://www.youtube.com/watch?v=N5-Bxdi6T-Q"
+    source: "https://www.youtube.com/watch?v=N5-Bxdi6T-Q"
 ---
 
 ## About the series
@@ -94,3 +113,9 @@ Olivos names shot-to-shot consistency as a central challenge, and describes tyin
 Magnific published the second episode, **The Favor**, on November 24. Kendrick’s first bout is against Kraken, the league’s undefeated champion, with his sister Nia’s treatment riding on the result. The episode’s release describes the sound falling away and time stretching in the cage, until the fight becomes a question of how much Kendrick actually controls.
 
 The credits have grown and shifted. John Olivos keeps the original idea and art direction and is one of three AI visual artists, with Jessica Saavedra and Mauricio Sarmiento. Iván Jiménez, the generative editor on the first episode, now directs, edits, scores and sound-designs. Laura Posada is credited as writer, and Carmen Callejón and Cristina Cortés as producers. Magnific says the scenes were built in Magnific Spaces, with Seedance 2.5 Pro for video.
+
+## December 29 — Episode 3: The Desert
+
+Nia is eating breakfast and drawing again, so the treatment must be working. She asks Kendrick if he won. In **[The Desert](https://www.youtube.com/watch?v=N5-Bxdi6T-Q)** he doesn't correct her, and goes off with Jaden to an abandoned factory, where people are dancing capoeira and nobody is trying to kill him. Then somebody from the fight knows his face.
+
+Iván Jiménez directs, edits and scores again. Jhon Narváez is the new writer, and Laura Posada, who wrote the second episode, is credited with world and concept development. Magnific names Seedance 2.5 Pro for the video, and Nano Banana 2 and Nano Banana Pro for the images.
