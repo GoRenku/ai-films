@@ -87,3 +87,7 @@ The makers linked **FBRC.AI’s listing** for a screening of [Gods Don't Give Gi
 The studio’s **21:51 behind-the-scenes documentary** walks through several production decisions. At about **8:40–10:10**, the team describes combining selected costume, body and set elements through compositing and photo- and kit-bashing, and designing the interrogation room around a glass observation dome. At **10:13–12:40**, they explain that the process starts with a scene’s purpose, camera, blocking and voice performance, and that they turn down outputs that look good but have the wrong eyeline or timing. The editor describes changing the video or the sound when generated timing drifts from the recorded dialogue.
 
 The documentary names **Ben Kersley** on screen as a voice actor, in sessions that try out different accents and deliveries. The score section at **13:49–15:35** covers recorded viola textures, percussion and organ. The Foley section at **16:02–17:37** shows old leather boots supplying the Patchwright’s movement as well as his footsteps, then layers of clothing and contact sounds. [Original documentary](https://www.youtube.com/watch?v=Pq_jcHj6914).
+
+## December 2025 — WOODNUTS
+
+[WOODNUTS](/films/woodnuts/) is a ten-minute cosmic horror film about a labourer who harvests sap from trees that remember everything. It belongs to the studio's *Thirteen Cycles of Humanity*, and was written by London and Jacob Batchelor.

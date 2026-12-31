@@ -8,7 +8,7 @@ sponsors: "MiniMax and CapCut, among others"
 cadence: "Annual"
 website: "https://worldaifilmfestival.com/"
 discoveredAt: "2026-11-02"
-lastVerifiedAt: "2026-11-19"
+lastVerifiedAt: "2026-12-31"
 sources:
   - {label: "Official site and regional editions", url: "https://worldaifilmfestival.com/"}
   - {label: "Current Cannes 2027 entry page and fee stages", url: "https://worldaifilmfestival.com/cannes-2027/"}

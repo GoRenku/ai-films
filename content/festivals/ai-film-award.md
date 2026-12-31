@@ -8,7 +8,7 @@ sponsors: "2026: Google (Gemini). 2027: TikTok and Dreamina Seedance. Each editi
 cadence: "Annual"
 website: "https://www.1billionsummit.com/ai-award-2027"
 discoveredAt: "2026-12-24"
-lastVerifiedAt: "2026-12-24"
+lastVerifiedAt: "2026-12-31"
 sources: [{"label":"AI Film Award 2027 — rules, dates and FAQ","url":"https://www.1billionsummit.com/ai-award-2027"},{"label":"Google MENA — the 2026 winner and finalists","url":"https://blog.google/intl/en-mena/company-news/technology/lily-the-winner-of-the-global-ai-film-award/"},{"label":"Arab News — the 2026 ceremony and judging process","url":"https://www.arabnews.com/media/tunisian-filmmaker-wins-1-million-global-ai-film-contest-in-dubai-2628850"},{"label":"The summit's announcement of the 2026 finalists","url":"https://www.youtube.com/watch?v=jNuiJuOIRF8"}]
 editions:
   - label: "2026"

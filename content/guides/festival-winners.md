@@ -4,7 +4,7 @@ searchTitle: "AI film festival winners you can watch in full"
 description: "AI films that won at a festival or competition and are free to watch in full, with where each one won. The festival pages have the full results."
 kind: winners
 order: 3
-updated: "2026-12-28"
+updated: "2026-12-31"
 sections:
   - heading: "Winners at more than one festival"
     films:
@@ -55,6 +55,8 @@ sections:
         text: "A girl and a small robot travel from planet to planet planting life. She is trying to make the Earth again, and has been at it for tens of thousands of years."
   - heading: "Animation"
     films:
+      - film: "tegaki"
+        text: "Nozomi’s viewers love that she draws everything by hand. Then a browser tab gives them a reason to doubt it. In Japanese, with English subtitles."
       - film: "papernaught"
         text: "A boy has been abducted, and his father goes after him into a handmade world that breaks easily."
       - film: "walled-dreams"

@@ -8,7 +8,7 @@ sponsors: "TapNow (2026 Canvas Award)"
 cadence: "Annual"
 website: "https://aiff.hkust.edu.hk/"
 discoveredAt: "2026-12-03"
-lastVerifiedAt: "2026-12-14"
+lastVerifiedAt: "2026-12-31"
 sources:
   - {label: "Official site and third-edition call for submissions", url: "https://aiff.hkust.edu.hk/"}
   - {label: "Second edition (2026): programme, judges and awards", url: "https://aiff.hkust.edu.hk/event/hkustfilm2026.html"}

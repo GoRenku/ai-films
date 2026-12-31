@@ -7,8 +7,9 @@ organiser: "Gyeonggi Province, run by the Gyeonggi Content Agency (경기콘텐�
 cadence: "Annual"
 website: "https://www.youtube.com/channel/UCZNg5CV7KV4oIgLGP04TSdg"
 discoveredAt: "2026-12-17"
-lastVerifiedAt: "2026-12-17"
+lastVerifiedAt: "2026-12-31"
 sources:
+  - {label: "Interview with the 2026 mid-length winner (in Korean)", url: "https://www.youtube.com/watch?v=iXR8VzwGM5s"}
   - {label: "Gyeonggi Content Agency on YouTube: winners' films with juror notes", url: "https://www.youtube.com/channel/UCZNg5CV7KV4oIgLGP04TSdg"}
   - {label: "2026 call for entries, categories, prizes and dates (Gyeonggi Province magazine)", url: "https://www.gg.go.kr/myggd/vol205/3_6.php"}
   - {label: "2026 event sketch (October 15–16, Lotte Cinema Suwon)", url: "https://www.youtube.com/watch?v=TUtL9mjn9hE"}
@@ -47,6 +48,7 @@ editions:
       - {category: "Short Competition, 2nd place", result: "Runner-up", film: "the-olive-tree-below", credit: "PARK Hyosoon", addedAt: "2026-12-17", source: "https://www.youtube.com/watch?v=0lPccRtl8RI"}
       - {category: "Short Competition, 3rd place", result: "Runner-up", film: "chiptide", credit: "Emanuele DAINOTTI", addedAt: "2026-12-17", source: "https://www.youtube.com/watch?v=IEPZLtgonCg"}
       - {category: "Short Competition, 3rd place", result: "Runner-up", film: "a-cats-life-chen-jinneng", credit: "CHEN Jinneng", addedAt: "2026-12-17", source: "https://www.youtube.com/watch?v=By4FFOqdMQ0"}
+      - {category: "Mid-length Competition, 1st place", result: "Winner", title: "Roy on the Road (로이 온 더 로드)", credit: "장권호", addedAt: "2026-12-31", source: "https://www.youtube.com/watch?v=iXR8VzwGM5s"}
       - {category: "Mid-length Competition, 2nd place", result: "Runner-up", film: "forty-nine-days-to-rebirth", credit: "AN Hara", addedAt: "2026-12-17", source: "https://www.youtube.com/watch?v=j_TEf1qpPvM"}
       - {category: "Nam June Paik Special Award, 1st place", result: "Winner", film: "still-sending", credit: "Heerit", addedAt: "2026-12-17", source: "https://www.youtube.com/watch?v=1snzho7w-ho"}
       - {category: "Nam June Paik Special Award, 2nd place", result: "Runner-up", film: "the-rabbit-asks", credit: "KIM Siwon", addedAt: "2026-12-17", source: "https://www.youtube.com/watch?v=t1ejTJDK1OM"}
