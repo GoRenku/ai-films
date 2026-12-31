@@ -5,8 +5,8 @@ focus: "Comedy and folk-theatre worlds"
 website: "https://www.youtube.com/@lindohabie"
 x: {"url": "https://x.com/lindohabie", "label": "@lindohabie on X", "source": "https://higgsfield.ai/@lindohabie"}
 discoveredAt: "2026-12-07"
-lastVerifiedAt: "2026-12-10"
-sources: [{"label": "Official YouTube channel", "url": "https://www.youtube.com/@lindohabie"}, {"label": "Higgsfield profile", "url": "https://higgsfield.ai/@lindohabie"}, {"label": "Higgsfield Talent Contest winners", "url": "https://higgsfield.ai/contests/talent-contest?tab=winners"}, {"label": "That Green Is Always Greener — original release", "url": "https://www.youtube.com/watch?v=W98Rkz52mZI"}]
+lastVerifiedAt: "2026-12-31"
+sources: [{"label": "The Year That Wore My Face — original release", "url": "https://www.youtube.com/watch?v=A95F_W1WMbA"}, {"label": "Official YouTube channel", "url": "https://www.youtube.com/@lindohabie"}, {"label": "Higgsfield profile", "url": "https://higgsfield.ai/@lindohabie"}, {"label": "Higgsfield Talent Contest winners", "url": "https://higgsfield.ai/contests/talent-contest?tab=winners"}, {"label": "That Green Is Always Greener — original release", "url": "https://www.youtube.com/watch?v=W98Rkz52mZI"}]
 ---
 
 ## About the artist
@@ -16,3 +16,7 @@ Lindo Habie makes films, songs and sound, and describes being a filmmaker since 
 ## December 9 — That Green Is Always Greener
 
 [That Green Is Always Greener](/films/that-green-is-always-greener/) is a ninety-second drama about a poor schoolgirl who steals the shiniest shoes on the rack before learning where the green patch on her own came from. Habie made it in Higgsfield for the RUN:TIME Hackathon and shared the project publicly.
+
+## December 30 — The Year That Wore My Face
+
+In [The Year That Wore My Face](/films/the-year-that-wore-my-face/) the old year possesses a dancer on New Year's Eve. It is the first piece Habie and the Stoic Studios AI team have made as Higgsfield creative partners.

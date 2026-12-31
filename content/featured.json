@@ -1,5 +1,10 @@
 [
   {
+    "film": "bike-didi-ok",
+    "since": "2026-12-31",
+    "reason": "Da Hua the bear loves his bicycle so much that the multiverse is coming apart, and it wants him off. DiDi_OK says he has turned up in every short film of the past year, and gives him this one as a last daydream before midnight."
+  },
+  {
     "film": "latent-allan-ripley",
     "since": "2026-12-30",
     "reason": "An AI model stopped answering two hours ago, and so did the man inside it. Allan Ripley drew this ten-minute anime rescue with Midjourney, animated it with Kling 4.5, and ends by asking viewers what they think really happened."
@@ -18,10 +23,5 @@
     "film": "detour-aist",
     "since": "2026-12-27",
     "reason": "A pizza rider who never takes risks and a stranger in a panda hat cross a Tokyo that is turning into an arcade racer. Four people made it in 28 days for about $7,000, and their production journal recalls 472 attempts at one left turn."
-  },
-  {
-    "film": "mechanical-evolution",
-    "since": "2026-12-26",
-    "reason": "A small machine takes itself apart and rebuilds itself to cross whatever is in its way: a gap, a sandstorm, a sea. Pradeep Kapoor made the wordless two-minute film with Claude Opus 5.6 entirely from code, music included, and shares the first prompt and the source."
   }
 ]

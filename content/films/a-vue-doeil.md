@@ -14,17 +14,22 @@ imageAlt: "A young man looks through an empty gilt picture frame while many hand
 imageCredit: "Tell me Songs · original YouTube release artwork"
 imageSource: "https://www.youtube.com/watch?v=fqYCum03BN0"
 discoveredAt: "2026-12-03"
-lastVerifiedAt: "2026-12-03"
+lastVerifiedAt: "2026-12-31"
 sources:
   - label: "Original complete short and synopsis"
     url: "https://www.youtube.com/watch?v=fqYCum03BN0"
+  - label: "Making-of — emotions in AI performances"
+    url: "https://www.youtube.com/watch?v=v0cs1JcHKXQ"
 production:
   - label: "Release and context"
     detail: "Released on the Tell me Songs channel on December 2, the five-minute short is labelled for the 2026 Artefact AI Film Festival and its theme, (Dis)Connection."
     source: "https://www.youtube.com/watch?v=fqYCum03BN0"
-  - label: "Unknowns"
-    detail: "The description names no tools, cast, voices or collaborators."
-    source: "https://www.youtube.com/watch?v=fqYCum03BN0"
+  - label: "Tools"
+    detail: "Made with Seedance on Dreamina, ElevenLabs and Suno, according to the making-of."
+    source: "https://www.youtube.com/watch?v=v0cs1JcHKXQ"
+  - label: "The maker on screen"
+    detail: "Ramboanasolo appears in the making-of as a generated figure, built from the maker’s own face and voice."
+    source: "https://www.youtube.com/watch?v=v0cs1JcHKXQ"
 ---
 
 ## About the film
@@ -37,4 +42,6 @@ It is a change of scale for [Loïc Ramboanasolo](/artists/loic-ramboanasolo/), w
 
 ## How it was made
 
-Ramboanasolo released the short on his Tell me Songs channel on December 2. The description does not name the tools, cast, voices or collaborators.
+Ramboanasolo released the short on the Tell me Songs channel on December 2, and a three-minute [making-of](https://www.youtube.com/watch?v=v0cs1JcHKXQ) on December 30. It is about performance: how to get an AI character to trip over her first word, so that you believe she is hurt.
+
+The film was made with Seedance on Dreamina, ElevenLabs and Suno. The person walking down the street in the making-of is Ramboanasolo, more or less: a generated double, made from the maker's own face and voice.

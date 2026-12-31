@@ -1080,3 +1080,17 @@ Audited all **151 festival-linked canonical films**: **95** already carried Watc
 - WHITE RABBIT (Henry Daubrez) had not been released by this morning's sweep.
 - Excluded: Kling AI's annual film (platform promotion), JSFILMZ's Halo fan fights, AGONY (46 seconds), Creepy Things and Heart Things (30-second clips), Grindhouse Glitch's giallo clip, Higgsfield's Make a Wish tutorial, INDIGO WORKFLOW promotions, BK FILM's video essay, Malfoid livestream, FFTG and 경기콘텐츠진흥원 clips, talk shows, excerpts and Shorts.
 - The registry channel For The Record still returns playlistNotFound.
+
+## December 31, 2026 — daily refresh
+
+- Published: see the README summary.
+- My Toxic Boss Is A Fox? was held on December 24 for want of credits; Production Pi's portfolio on Dropshot Match now supplies the production account. Its price and five-day figures describe a three-minute cut and an estimate for similar commissions, so they are not used as the series' cost.
+- James Drake Media: The Only Way Out (creative director Oscar Burgos), Freedom, The Little Prince, Checkmate to Death, Between the Lines and My Grandfather's Guernica are still to assess, with the studio's making-of articles. The Fell Walker (N8fcLXYq9fk) and THE FINDING (4GePmmFViI8) play on its channel without a named maker.
+- Santa's Helpers' Troubled X-Mas (Matteo Bernardini), now at Episode 3: the release credits him as illustrator and does not mention AI; not added.
+- Held, AAAAAIGC without credits or synopsis: 《行星》 (anFKtb31lus, 22:36).
+- To assess: 雪煙, makevoid's snowboard music video (-FnCKFnVoiQ, 1:28); GLUMLOT, Extraltodeus and Korgamiai clips carry titles only.
+- Gods Don't Give Gifts: Gossip Goblin posted a 69-second vertical spot for January 22 (vd8Ee8m5u5Y); the date is unchanged.
+- PRAY TO GACHA: the coming-soon guide does not list it (it is a short film); recheck in spring 2027.
+- Left to the deep watch: Silicon Valley AI Film Festival winners from Paris, and the Korea AI Content Awards mid-length winner 로이 온 더 로드 (장권호), with a six-minute interview (iXR8VzwGM5s).
+- Excluded: neverfar and Heliogram (spec ads for invented companies), Black Castle (one-minute clip), Kling AI's year-end creator reflections, Yaroflasher and JSFILMZ model comparisons, PixVerse, Magnific and Higgsfield tutorials, INDIGO WORKFLOW promotions, Nightway Fantasy's visualizer, FFTG winner clips, livestreams, talk shows, excerpts and Shorts.
+- The registry channel For The Record still returns playlistNotFound.

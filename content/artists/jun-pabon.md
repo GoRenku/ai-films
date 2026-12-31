@@ -4,8 +4,8 @@ description: "A filmmaker building sustained speculative action around character
 focus: "Speculative action, creature partnerships and narrative continuity"
 website: "https://www.youtube.com/@jun_pabon"
 discoveredAt: "2026-10-18"
-lastVerifiedAt: "2026-12-27"
-sources: [{"label": "LO IMPORTANTE — original release", "url": "https://www.youtube.com/watch?v=ICsKfW6a9A8"}, {"label": "Dominio — original full film and authorship", "url": "https://www.youtube.com/watch?v=WDdB-xsEYG8"}, {"label": "Original creator catalogue", "url": "https://www.youtube.com/@jun_pabon"}, {"label": "They Said — original release and credits", "url": "https://www.youtube.com/watch?v=pgC03mACKxc"}, {"label": "Una Estrella Más — original release and credits", "url": "https://www.youtube.com/watch?v=iyXKQazXZnU"}, {"label": "ONE MORE TURN — original release", "url": "https://www.youtube.com/watch?v=RHBtmu6w9UY"}, {"label": "OKOSUNA — original release", "url": "https://www.youtube.com/watch?v=udoDeuY3RJ4"}]
+lastVerifiedAt: "2026-12-31"
+sources: [{"label": "365 Days — original release", "url": "https://www.youtube.com/watch?v=HEVBspg9QRM"}, {"label": "LO IMPORTANTE — original release", "url": "https://www.youtube.com/watch?v=ICsKfW6a9A8"}, {"label": "Dominio — original full film and authorship", "url": "https://www.youtube.com/watch?v=WDdB-xsEYG8"}, {"label": "Original creator catalogue", "url": "https://www.youtube.com/@jun_pabon"}, {"label": "They Said — original release and credits", "url": "https://www.youtube.com/watch?v=pgC03mACKxc"}, {"label": "Una Estrella Más — original release and credits", "url": "https://www.youtube.com/watch?v=iyXKQazXZnU"}, {"label": "ONE MORE TURN — original release", "url": "https://www.youtube.com/watch?v=RHBtmu6w9UY"}, {"label": "OKOSUNA — original release", "url": "https://www.youtube.com/watch?v=udoDeuY3RJ4"}]
 ---
 
 ## About the artist
@@ -33,3 +33,7 @@ Pabon says he made Dominio inside Higgsfield for the Global Film Festival, witho
 ## December 26 — LO IMPORTANTE
 
 [LO IMPORTANTE](/films/lo-importante/) is a two-minute animated Christmas film about a father who keeps texting his son. Pabón wrote and directed it.
+
+## December 30 — 365 Days
+
+[365 Days: Let's Not Forget to Live](/films/365-days-jun-pabon/) fits a year into 73 seconds.

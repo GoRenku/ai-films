@@ -25,4 +25,4 @@ The completed 22:48 film received the OPUS Grand Prix on November 14.
 
 ## Spring 2027 — PRAY TO GACHA
 
-A trailer released on December 27 sets the public release of [PRAY TO GACHA](/films/pray-to-gacha/) for spring 2027.
+A trailer released on December 27 sets the public release of [PRAY TO GACHA](/films/pray-to-gacha/) for spring 2027. A version with English subtitles came out on December 31.

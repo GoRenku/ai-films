@@ -4,7 +4,7 @@ description: "A creator adapting fan-written stories into Malfoid, an ongoing se
 focus: "Dialogue adaptation and character continuity"
 x: {"url": "https://x.com/schmede_AI", "label": "schmede on X", "source": "https://www.youtube.com/watch?v=os8ULNNjEWI"}
 discoveredAt: "2026-10-13"
-lastVerifiedAt: "2026-12-25"
+lastVerifiedAt: "2026-12-31"
 sources: [{"label": "Merry Christmas — original release", "url": "https://www.youtube.com/watch?v=Sp7lyAZvxek"}, {"label": "Original complete short and credits", "url": "https://www.youtube.com/watch?v=os8ULNNjEWI"}, {"label": "Maker — references and prompted acting", "url": "https://x.com/schmede_AI/status/2109356101351145768"}, {"label": "Don’t Wait for Me Part 2", "url": "https://www.youtube.com/watch?v=cp8VYGsG7O0"}, {"label": "WRATH full song", "url": "https://www.youtube.com/watch?v=lrotWzEqC0g"}, {"label": "Part 3 original", "url": "https://www.youtube.com/watch?v=nU807C2rgVU"}, {"label": "Part 3 production and subtitle note", "url": "https://x.com/schmede_AI/status/2112691761537552832"}, {"label": "Part 4 writing statement", "url": "https://x.com/schmede_AI/status/2113014086183338228"}, {"label": "Part 5 complete release", "url": "https://www.youtube.com/watch?v=i16WEtbV4ZM"}, {"label": "Part 5 writing account", "url": "https://x.com/schmede_AI/status/2113710377628307842"}, {"label": "Combined complete short", "url": "https://www.youtube.com/watch?v=3ieOEFLKMD4"}, {"label": "WRATH original narrative release", "url": "https://www.youtube.com/watch?v=6pTjAOCgfIM"}, {"label": "WRATH Italian-subtitled version", "url": "https://www.youtube.com/watch?v=hHP0n346vCU"}, {"label": "Daphne continuation complete release", "url": "https://www.youtube.com/watch?v=FJFiu8JL3R8"}, {"label": "Original continuation announcement", "url": "https://x.com/schmede_AI/status/2114403745698115810"}, {"label": "I Was Joking, The Long Cut", "url": "https://www.youtube.com/watch?v=SeKQwKjr5l4"}]
 website: "https://www.youtube.com/@schmede_AI"
 ---
@@ -68,3 +68,7 @@ schmede joined the sixteen parts of I Was Joking into [one 48-minute film](/film
 ## December 24 — Merry Christmas
 
 The [Malfoid series](/films/malfoid-i-wasnt-joking/) has a Christmas story. **Merry Christmas** follows Harry and Draconia to Hogsmeade on the day after the Yule Ball.
+
+## December 30 — Something Serious
+
+The second season of the [Malfoid series](/films/malfoid-i-wasnt-joking/) continues with **Something Serious**, an eleven-minute episode set the day after Harry and Draconia's first date.

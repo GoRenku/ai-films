@@ -10,4 +10,4 @@ sources: [{"label": "James Drake Media", "url": "https://jamesdrakemedia.com/aim
 
 ## About the artist
 
-Thomas Righini Carrington is a director and co-founder of James Drake Media, and previously worked at Sky. [The Daughter Who Saved De Gaulle](/films/the-daughter-who-saved-de-gaulle/) tells the story of Charles de Gaulle and his daughter Anne. It won an award in Magaluf at the [AI Movie Awards](/festivals/ai-movie-awards/), where the company is a sponsor and the London partner.
+Thomas Righini Carrington is a director and co-founder of [James Drake Media](/artists/james-drake-media/), and previously worked at Sky. [The Daughter Who Saved De Gaulle](/films/the-daughter-who-saved-de-gaulle/) tells the story of Charles de Gaulle and his daughter Anne. It won an award in Magaluf at the [AI Movie Awards](/festivals/ai-movie-awards/), where the company is a sponsor and the London partner.
