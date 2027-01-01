@@ -5,8 +5,8 @@ focus: "Studio · hybrid animation"
 website: "https://higgsfield.ai/ja/@higgsfield.studio/projects/passport-rush"
 x: {"url": "https://x.com/higgsfield", "label": "Higgsfield studio and platform on X", "source": "https://x.com/higgsfield/status/2103565160610972101"}
 discoveredAt: "2026-09-26"
-lastVerifiedAt: "2026-12-30"
-sources: [{"label": "Beowulf — original release", "url": "https://x.com/adilinthewild/status/2138041916512194642"}, {"label": "Higgsfield — original full release", "url": "https://x.com/higgsfield/status/2103565160610972101"}, {"label": "Studio project brief and production breakdown", "url": "https://higgsfield.ai/ja/@higgsfield.studio/projects/passport-rush"}, {"label": "Studio — eight production lessons", "url": "https://x.com/higgsfield_ai/status/2103570077325095208"}]
+lastVerifiedAt: "2027-01-01"
+sources: [{"label": "Inside Higgsfield — how the animated films are made", "url": "https://higgsfield.ai/blog/inside-higgsfield-4-how-we-make-animated-films"}, {"label": "Beowulf — original release", "url": "https://x.com/adilinthewild/status/2138041916512194642"}, {"label": "Higgsfield — original full release", "url": "https://x.com/higgsfield/status/2103565160610972101"}, {"label": "Studio project brief and production breakdown", "url": "https://higgsfield.ai/ja/@higgsfield.studio/projects/passport-rush"}, {"label": "Studio — eight production lessons", "url": "https://x.com/higgsfield_ai/status/2103570077325095208"}]
 ---
 
 ## About the studio
@@ -18,3 +18,7 @@ The studio's project brief describes a team of animators, an in-house color arti
 ## December 29 — Beowulf
 
 Higgsfield’s second film here is a feature. [Beowulf](/films/beowulf-higgsfield/) is an 84-minute anime of the Old English poem, made with the company’s MAGI-2 Anime model and released on X by Adil Alimzhanov.
+
+## Kök Börü, ITOKIRI and Make a Wish
+
+The company's animation department has its own story, told on the page of [Shakhnazar Borboev](/artists/shakhnazar-borboev/): [Kök Börü](/films/kok-boru/) came first, and [ITOKIRI](/films/itokiri/) and [Make a Wish](/films/make-a-wish-borboev/) followed in December 2026.

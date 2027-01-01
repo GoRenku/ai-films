@@ -2,6 +2,22 @@
  "_about": "YouTube channels swept daily by scripts/youtube.mjs sweep. creator = credited maker or studio; publisher = festival, curator, distributor or production company releasing others' work (verify the credited maker before attribution); platform = AI tool company (often commissions films; exclude capability demos). artists lists catalogue slugs seen on the channel. Add channels deliberately; record exclusions with a reason.",
  "channels": [
   {
+   "id": "UCf9Mx4XPvAtDr8iaCKRlopQ",
+   "title": "PRODUCE9",
+   "kind": "creator",
+   "artists": [
+    "derek-kim"
+   ]
+  },
+  {
+   "id": "UCh13OyDSm-Kb8ij3yZArtFg",
+   "title": "Higgsfield AI",
+   "kind": "platform",
+   "artists": [
+    "shakhnazar-borboev"
+   ]
+  },
+  {
    "id": "UCw6FVbCyfQO9tyxDPm6XnVQ",
    "title": "2XLabs",
    "handle": "@2xlabs",

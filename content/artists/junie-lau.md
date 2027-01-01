@@ -4,8 +4,8 @@ description: "A director from Guangdong behind the Cantonese cyberpunk comedy Go
 focus: "Genre stories with women as heroes"
 website: "https://www.youtube.com/@junielaux"
 discoveredAt: "2026-11-23"
-lastVerifiedAt: "2026-12-28"
-sources: [{"label": "Dear “Stranger” — original release and statement", "url": "https://www.youtube.com/watch?v=UCiSWcHSdYE"}, {"label": "MADAM P!NK — original release", "url": "https://www.youtube.com/watch?v=SPTqbYrE6xA"}, {"label": "WELCOME TO EDEN — original release", "url": "https://www.youtube.com/watch?v=RhtSn-F1b_0"}, {"label": "Wonder Studios — Goldfish Mayhem release", "url": "https://www.youtube.com/watch?v=8R4hEVX46fA"}, {"label": "Wonder Studios — Goldfish Mayhem behind the scenes", "url": "https://www.youtube.com/watch?v=4nqVxmtilzA"}, {"label": "Junie Lau YouTube channel", "url": "https://www.youtube.com/@junielaux"}]
+lastVerifiedAt: "2027-01-01"
+sources: [{"label": "The Last Tram of the Year — original release", "url": "https://www.youtube.com/watch?v=ynRu1Z0YObE"}, {"label": "Dear “Stranger” — original release and statement", "url": "https://www.youtube.com/watch?v=UCiSWcHSdYE"}, {"label": "MADAM P!NK — original release", "url": "https://www.youtube.com/watch?v=SPTqbYrE6xA"}, {"label": "WELCOME TO EDEN — original release", "url": "https://www.youtube.com/watch?v=RhtSn-F1b_0"}, {"label": "Wonder Studios — Goldfish Mayhem release", "url": "https://www.youtube.com/watch?v=8R4hEVX46fA"}, {"label": "Wonder Studios — Goldfish Mayhem behind the scenes", "url": "https://www.youtube.com/watch?v=4nqVxmtilzA"}, {"label": "Junie Lau YouTube channel", "url": "https://www.youtube.com/@junielaux"}]
 ---
 
 ## About the artist
@@ -21,3 +21,7 @@ Two films arrived on the same day, each with a heroine called EDEN. [MADAM P!NK]
 ## Earlier films
 
 [Dear "Stranger"](/films/dear-stranger-junie-lau/) (May 2025), made with Google, follows a grandmother and grandchild through parallel worlds and is dedicated to Lau's own grandmother. In [One Blink](/films/one-blink/) (January 2026), a flower market exists in two centuries at once for a single minute. [Infinite Frames](/films/infinite-frames/) (February 2026) sends a seventeen-year-old through a string of film-like universes.
+
+## January 1 — The Last Tram of the Year
+
+[The Last Tram of the Year](/films/last-tram-junie-lau/) is a New Year's present: two newlyweds, a lost shoe and a goose leg, on a tram through Hong Kong.

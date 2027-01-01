@@ -5,7 +5,7 @@ description: "A Korean video production company whose first animated short, FIX,
 focus: "Paper-craft animation, school comedy and material consistency"
 website: "https://www.pi-pie.com/"
 discoveredAt: "2026-11-02"
-lastVerifiedAt: "2026-12-31"
+lastVerifiedAt: "2027-01-01"
 sources: [{"label": "My Toxic Boss Is A Fox? — series portfolio and production notes", "url": "https://match.dropshot.io/portfolio/0fAZZ20NbBAXxN2PO076"}, {"label": "Studio YouTube channel and linked website", "url": "https://www.youtube.com/@pipiecom"}, {"label": "FIX — complete original", "url": "https://www.youtube.com/watch?v=bp078TAll4g"}, {"label": "Higgsfield project", "url": "https://higgsfield.ai/@production_pi_korea/projects/fix"}, {"label": "Official Lumara director credit", "url": "https://lumarafilmfestival.com/"}, {"label": "Santa Zombie — original release", "url": "https://www.youtube.com/watch?v=rrusjA5Tq8I"}, {"label": "Santa Zombie — Higgsfield project", "url": "https://higgsfield.ai/@production_pi/projects/santa-zombi"}]
 ---
 
@@ -21,4 +21,4 @@ Lumara credits **Eunha Lee, Sora Lee and Hakhoon Lee** as the film's directors; 
 
 ## December 31 — My Toxic Boss Is A Fox?
 
-[My Toxic Boss Is A Fox?](/films/my-toxic-boss-is-a-fox/) is the studio's vertical drama series, an office romance between a new hire and a manager who is a fox. Seven episodes are out.
+[My Toxic Boss Is A Fox?](/films/my-toxic-boss-is-a-fox/) is the studio's vertical drama series, an office romance between a new hire and a manager who is a fox. The eighth episode came out on New Year's Day.

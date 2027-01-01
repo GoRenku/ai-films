@@ -59,6 +59,6 @@ The related **Airships of Egypt** competition trailer sits outside the numbered 
 
 On December 10 the story continued with **[Burning the Rebel Base](/films/nexus-burning-the-rebel-base/)**, eight minutes long and directed by Theo Dudley, in which Jace, Anika and Sable take a baby titan to a rebel village in a red forest. Its description announces weekly episodes from the Nexus universe, made with Dreamina, while the feature is in development.
 
-On December 16 came **[Raised by Wolves](/films/nexus-raised-by-wolves/)**, which the release numbers Episode 10: a three-and-a-half-minute creature tale about a wolf that takes in a baby, directed, animated and edited by Chris Capel.
+On December 16 came **[Raised by Wolves](/films/nexus-raised-by-wolves/)**, which the release numbers Episode 10: a three-and-a-half-minute creature tale about a wolf that takes in a baby, directed, animated and edited by Chris Capel. An anime version of the same film followed on December 31.
 
 On December 24 the series had its Christmas special, **[MERY KRISMUS](/films/nexus-mery-krismus/)**, three minutes long and also directed by Chris Capel. Santa goes down in the snow, and Thump from Dino Demolition Squad takes his suit, his sleigh and his list.
