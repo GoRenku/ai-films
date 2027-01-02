@@ -2472,7 +2472,8 @@
    "kind": "publisher",
    "artists": [
     "ico",
-    "nobu"
+    "nobu",
+    "omamme"
    ]
   },
   {
@@ -2609,6 +2610,24 @@
    "kind": "creator",
    "artists": [
     "wytse-koetse"
+   ]
+  },
+  {
+   "id": "UCzRj7SlyBSmqlJMgh4VFvNA",
+   "title": "HARD8",
+   "handle": "@hard8co",
+   "kind": "creator",
+   "artists": [
+    "eric-hsiao"
+   ]
+  },
+  {
+   "id": "UCCLW92uiNnYxbRHsJeKuPaQ",
+   "title": "Zero To Hero",
+   "handle": "@zerotohero_media",
+   "kind": "creator",
+   "artists": [
+    "hugo-blendl"
    ]
   }
  ],

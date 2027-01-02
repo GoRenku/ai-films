@@ -4,8 +4,8 @@ description: "An artist whose augmented performance art carries live performers 
 focus: "Experimental performance"
 website: "https://www.austinaifilmfestival.com/watch/simul-action-1"
 discoveredAt: "2026-11-06"
-lastVerifiedAt: "2026-12-22"
-sources: [{"label": "The Ark — December release", "url": "https://www.youtube.com/watch?v=nBVhVRrmlYQ"}, {"label": "Official film or programme", "url": "https://www.austinaifilmfestival.com/watch/simul-action-1"}, {"label": "Official festival award", "url": "https://www.austinaifilmfestival.com/"}, {"label": "The Ark — original release", "url": "https://www.youtube.com/watch?v=edgP8JXC5dQ"}, {"label": "SIMUL/ACTION #1 — behind the scenes", "url": "https://www.youtube.com/watch?v=vs0g_lN6gFg"}]
+lastVerifiedAt: "2027-01-02"
+sources: [{"label": "THE THREAD, Part 1 — original release", "url": "https://www.youtube.com/watch?v=HuA_KOIl38A"}, {"label": "The Ark — December release", "url": "https://www.youtube.com/watch?v=nBVhVRrmlYQ"}, {"label": "Official film or programme", "url": "https://www.austinaifilmfestival.com/watch/simul-action-1"}, {"label": "Official festival award", "url": "https://www.austinaifilmfestival.com/"}, {"label": "The Ark — original release", "url": "https://www.youtube.com/watch?v=edgP8JXC5dQ"}, {"label": "SIMUL/ACTION #1 — behind the scenes", "url": "https://www.youtube.com/watch?v=vs0g_lN6gFg"}]
 ---
 
 ## About the artist
@@ -19,3 +19,7 @@ Francesca Fini calls [SIMUL/ACTION #1](/films/simul-action-1/) augmented perform
 ## December 21 — behind SIMUL/ACTION #1
 
 Fini published a [nine-minute behind-the-scenes film](https://www.youtube.com/watch?v=vs0g_lN6gFg) about [SIMUL/ACTION #1](/films/simul-action-1/), tracing it back to twenty years of performance art.
+
+## January 1 — The Thread
+
+[THE THREAD](/films/the-thread-francesca-fini/) is a horror story with sewn cloth faces and button eyes. In Part 1, a bride comes back from her dressmaker with a wound she can't explain.

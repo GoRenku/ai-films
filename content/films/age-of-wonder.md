@@ -14,8 +14,10 @@ imageAlt: "A battered white and red mecha marked GATO stands beside an armoured 
 imageCredit: "Sho AI Studio · original YouTube release artwork"
 imageSource: "https://www.youtube.com/watch?v=uqBx-NrDBAQ"
 discoveredAt: "2026-12-05"
-lastVerifiedAt: "2026-12-19"
+lastVerifiedAt: "2027-01-02"
 sources:
+  - label: "Part 3, When Past and Present Meet — original release and synopsis"
+    url: "https://www.youtube.com/watch?v=qJxAzvEvw68"
   - label: "Part 1, The Beginning — original release, synopsis and method"
     url: "https://www.youtube.com/watch?v=uqBx-NrDBAQ"
   - label: "Part 2, Trust Is Hard To Come — original release and synopsis"
@@ -45,6 +47,19 @@ episodes:
     watchUrl: "https://www.youtube.com/watch?v=D0Dg14XKHT4"
     source: "https://www.youtube.com/watch?v=D0Dg14XKHT4"
     addedAt: "2026-12-19"
+  - number: 3
+    title: "When Past and Present Meet"
+    synopsis: "Gato is in the workshop when a distress call comes in, and Sho has to fly a mecha he doesn't know."
+    releasedOn: "2027-01-01"
+    addedAt: "2027-01-02"
+    runtimeMinutes: 21.03
+    status: "Watch now"
+    watchUrl: "https://www.youtube.com/watch?v=qJxAzvEvw68"
+    image: "/media/age-of-wonder-part-3.jpg"
+    imageAlt: "Three anime pilots above a row of red, gold and blue mecha, beside the title Episode 3: When Past and Present Meet"
+    imageCredit: "Sho AI Studio · original YouTube release artwork"
+    imageSource: "https://www.youtube.com/watch?v=qJxAzvEvw68"
+    source: "https://www.youtube.com/watch?v=qJxAzvEvw68"
 ---
 
 ## About the series
@@ -56,6 +71,10 @@ Age Of Wonder, billed as the Monster War series, is [Sho AI Studio](/artists/sho
 ## December 19 — Part 2, Trust Is Hard To Come
 
 The crew take the Nomad Carrier out after a plant MUTO, but a pack of wolf-like MUTOs turns the hunt into a fight for survival. They are rescued by Jess, a young pilot of the sniper mecha LYNX-1, who proposes a joint hunt for a dangerous Grade A MUTO. The bounty is large, but Sho is not ready to risk his family for someone he barely knows. The episode runs about 20 minutes, and its release again names MiniMax H3.
+
+## January 1 — Part 3, When Past and Present Meet
+
+The Nomad crew take Gato to Professor Decker to be upgraded for the plant MUTO. Then a distress call arrives from the professor's family, deep in the Swarm Zone, and Gato is in pieces. Sho goes after them in an unfamiliar mecha with a new power system, and without Ato's voice to help him. The episode runs 21 minutes.
 
 ## How it was made
 

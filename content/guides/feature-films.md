@@ -4,7 +4,7 @@ searchTitle: "AI feature films you can watch now, free and in full"
 description: "Full-length films made with generative AI, all free to watch in full. Start with the evening you have: an hour, a full feature or a three-hour epic."
 kind: features
 order: 2
-updated: "2026-12-30"
+updated: "2027-01-02"
 sections:
   - heading: "Under an hour"
     films:
@@ -60,6 +60,8 @@ sections:
         text: "A secretary, her employer and the identity he has been hiding from her. The heroine, Abigail, comes in two versions; the one on YouTube is Abigail A."
       - film: "the-lord-of-souls"
         text: "A vampire asks Kane, who hunts monsters for a living, to find a boy born without a shadow before the ghosts of dead kings do. The first chapter of a longer story."
+      - film: "lord-of-souls-night-of-the-dead"
+        text: "The second part of Kane’s story. Five hundred men hold a wall against orcs, trolls and the dead, while a rider heads away through the forest with the child they all want."
       - film: "wrath-ember"
         text: "The Iliad as an anime, from the ships and the plain of Troy to the burning city. It finds time for an oil lamp beside a bed and a gull on a chariot rail. In Japanese with English subtitles."
       - film: "the-crack-ember"
